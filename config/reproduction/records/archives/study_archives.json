@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "title": "WorldEvidence: From Physical Experience to Decisions with World Models",
+  "author": "Riya Basak",
+  "historical": {
+    "stages": [
+      "V1",
+      "V2",
+      "V3",
+      "V4",
+      "V5",
+      "V6",
+      "V7",
+      "V8",
+      "V9",
+      "V10",
+      "V11",
+      "V12",
+      "V13",
+      "V14",
+      "V15"
+    ],
+    "code": "worldevidence/",
+    "archive_manifest": "config/reproduction/records/archive_hashes.json"
+  },
+  "experiments": [
+    {
+      "stage": "PLA01",
+      "archive": "WorldEvidence_PLA01_Complete.zip",
+      "sha256": "9356145a0b77a4334ceb8d183c21c032b42b181536bd684d289425abae332134"
+    },
+    {
+      "stage": "PLA02",
+      "archive": "WorldEvidence_PLA02_Complete.zip",
+      "sha256": "ee75e4480d0a0354d5ab5204f4437cd530228d26496dc467b3a03356940bfae1"
+    },
+    {
+      "stage": "PLA03A–E",
+      "archives": [
+        "WorldEvidence_PLA03_Complete.zip",
+        "WorldEvidence_PLA03B_Complete.zip",
+        "WorldEvidence_PLA03C_Complete.zip",
+        "WorldEvidence_PLA03D_Complete.zip",
+        "WorldEvidence_PLA03E_Complete.zip"
+      ]
+    },
+    {
+      "stage": "PLA04A–E",
+      "archives": [
+        "WorldEvidence_PLA04A_Complete.zip",
+        "WorldEvidence_PLA04B_Original_Complete.zip",
+        "WorldEvidence_PLA04B_ReachabilityRepair_Complete.zip",
+        "WorldEvidence_PLA04C_Original_Complete.zip",
+        "WorldEvidence_PLA04C_ReachabilityRepair_Complete.zip",
+        "WorldEvidence_PLA04D_CPU_Core.zip",
+        "WorldEvidence_PLA04D_CPU_Extensions.zip",
+        "WorldEvidence_PLA04E_CPU_Complete.zip"
+      ]
+    },
+    {
+      "stage": "PLA05A",
+      "source_report": "pla05a/original_experiment_report.md",
+      "original_verification": "pla05a/original_manifest_verification.log",
+      "record_type": "historical experiment report and 1731-member verification record",
+      "reexecution_status": "independent replacement study completed and verified; historical implementation remains unlocated",
+      "independent_replication": {
+        "source": "pla05a/independent_replication/",
+        "archive_manifest": "pla05a/independent_replication/archive_manifest.json",
+        "core_results": "../results/pla/pla05a/independent_replication/run/results.json",
+        "core_verification": "../results/pla/pla05a/independent_replication/run/verification.json",
+        "manuscript_status": "New independent evaluated protocols; original report preserved for provenance."
+      }
+    },
+    {
+      "stage": "PLA05B",
+      "archive": "WorldEvidence_PLA05B_CPU_Core.zip",
+      "sha256": "86a9addd7614dd097f28e3dfb9e66df5eea5caa0019effc404567fb9ceea5654",
+      "runner": "python scripts/reproduce_pla05bc.py b <archive> --output runs/pla05b",
+      "replication_results": "../results/pla/pla05b/replication_results_20261227.json",
+      "regenerated_archives": "pla05b/replication_backup_manifest.json"
+    },
+    {
+      "stage": "PLA05C",
+      "archive": "WorldEvidence_PLA05C_CPU_Core.zip",
+      "sha256": "8a82a802a1229551ac9aeb46241a21310bae0954db14164acb0523a199a9adcf",
+      "runner": "python scripts/reproduce_pla05bc.py c <archive> --output runs/pla05c",
+      "replication_results": "../results/pla/pla05c/replication_results_20261227.json",
+      "regenerated_archives": "pla05c/replication_backup_manifest.json"
+    },
+    {
+      "stage": "PLA05D–F",
+      "archives": [
+        "WorldEvidence_PLA05D_CPU_Complete.zip",
+        "WorldEvidence_PLA05E_CPU_Complete.zip",
+        "WorldEvidence_PLA05F_CPU_Complete.zip"
+      ]
+    },
+    {
+      "stage": "PLA05G",
+      "archive": "WorldEvidence_PLA05G_CPU_Complete.zip",
+      "source_manifest": "experiments/pla05g/source_backup_manifest_20261227.json",
+      "runner": "python scripts/recover_pla05g_source.py <archive> --output data/pla05g"
+    },
+    {
+      "stage": "PLA05H",
+      "archive": "WorldEvidence_PLA05H_Reproduction.zip",
+      "source": "experiments/pla05h"
+    },
+    {
+      "stage": "PLA05I–K",
+      "archive": "WorldEvidence_PLA05IJK_Reproduction.zip",
+      "source": [
+        "experiments/pla05i",
+        "experiments/pla05j"
+      ]
+    },
+    {
+      "stage": "PLA05L–P",
+      "archive": "WorldEvidence_PLA05L-P_Reproduction.zip"
+    },
+    {
+      "stage": "PLA05Q",
+      "archive": "WorldEvidence_PLA05Q_Reproduction.zip",
+      "source": [
+        "experiments/pla05q_cube",
+        "experiments/pla05q_audit",
+        "experiments/preplay_reacher"
+      ]
+    },
+    {
+      "stage": "PLA05R",
+      "archive": "WorldEvidence_PLA05R_Competitor_Reproduction.zip",
+      "source": [
+        "experiments/pla05r_competitor",
+        "experiments/pla05r_gawm",
+        "experiments/pla05r_intact"
+      ]
+    },
+    {
+      "stage": "PLA05S",
+      "archive": "WorldEvidence_PLA05S_TwoRoom_Reproduction.zip",
+      "source": [
+        "experiments/fourth_tworoom",
+        "experiments/fourth_models",
+        "experiments/fourth_lol",
+        "experiments/pla05s_golewm",
+        "experiments/pla05s_intact"
+      ]
+    },
+    {
+      "stage": "PLA05A prospective control",
+      "source": "experiments/pla05a/prospective_control",
+      "archive_manifest": "experiments/pla05a/prospective_control/archive_manifest.json",
+      "native_episodes": 720,
+      "native_controls": 192000,
+      "integration_steps": 5760000,
+      "verification": "experiments/pla05a/prospective_control/prospective_results/replay_summary.json",
+      "second_verification": "experiments/pla05a/prospective_control/pause_results/replay_summary.json"
+    },
+    {
+      "stage": "Decision-evidence extension",
+      "source": "experiments/pla05a/decision_evidence_extension",
+      "archives": "experiments/pla05a/decision_evidence_extension/archive_manifest.json",
+      "phase_episodes": 336,
+      "safety_episodes": 204,
+      "settling_mechanism_contexts": 80,
+      "published_reacher_episodes": 474,
+      "common_state_queries": 160,
+      "source_bank_verified": true
+    },
+    {
+      "stage": "Learned Reacher transfer",
+      "source": "experiments/pla05a/decision_evidence_extension/learned_reacher_transfer/",
+      "archives": "experiments/pla05a/decision_evidence_extension/learned_reacher_transfer/archive_manifest.json",
+      "training_transitions": 9600,
+      "development_episodes": 96,
+      "test_episodes": 576,
+      "native_controls": 67200,
+      "verification": "experiments/pla05a/decision_evidence_extension/learned_reacher_transfer/independent_audit.json"
+    }
+  ]
+}

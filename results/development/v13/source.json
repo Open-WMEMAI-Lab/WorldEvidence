@@ -1,0 +1,13 @@
+{
+  "measurement_bundle_sha256": "67264a3136bb4f693204667e0fa9e270942c65e11e45b114756a74e54da50dd9",
+  "files": {
+    "summary.json": {
+      "archive_member": "worldevidence-v13-results/audit.json",
+      "sha256": "f76dde41fed2799655deb5831420495dc01abdc1f6ea0e12eb657e284679c9eb"
+    },
+    "paired.json": {
+      "archive_member": "worldevidence-v13-results/paired-outcomes.json",
+      "sha256": "f03497dd672e5213c62b264d342fdd2ab58f0654cf9b5f13798cabf551994952"
+    }
+  }
+}

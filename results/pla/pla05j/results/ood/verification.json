@@ -1,0 +1,5 @@
+{
+  "official_metric_checks": 18,
+  "support_and_evaluation_exact_id_and_query_hash_disjoint": true,
+  "source_only_target_mechanism_excluded": true
+}

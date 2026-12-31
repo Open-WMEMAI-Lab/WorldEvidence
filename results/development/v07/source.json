@@ -1,0 +1,10 @@
+{
+  "archive": "worldevidence-visual-v7.zip",
+  "sha256": "e14ed3bf069460a0acef52c8a8cfc9d7732e9bc0020e0bea20f8a5040f0f9fe7",
+  "files": {
+    "summary.json": {
+      "member": "evaluation/summary.json",
+      "sha256": "d4bcbe879040db48929199e7d767b865e478036d42cf24006a636ea1503d6c4a"
+    }
+  }
+}

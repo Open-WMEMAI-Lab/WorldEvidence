@@ -1,0 +1,64 @@
+{
+  "confirmation": {
+    "pairs": 512,
+    "before_overlap_filter": 512,
+    "exact_id_or_query_hash_overlap": 0,
+    "metrics": {
+      "history_kernel": {
+        "accuracy": 1.0,
+        "history_win": 0.9990234375,
+        "nre": 0.10881517357552953,
+        "endpoint_ratio": 0.0008395882274921823,
+        "pairs": 512,
+        "target_separated": 512
+      },
+      "paired_kernel": {
+        "accuracy": 0.998046875,
+        "history_win": 0.99609375,
+        "nre": 0.10430201497306803,
+        "endpoint_ratio": 0.0009379224768646155,
+        "pairs": 512,
+        "target_separated": 512
+      },
+      "legacy_pair_centered": {
+        "accuracy": 0.990234375,
+        "history_win": 0.9921875,
+        "nre": 0.10967329856339181,
+        "endpoint_ratio": 0.0026098812522813873,
+        "pairs": 512,
+        "target_separated": 512
+      }
+    }
+  },
+  "test": {
+    "pairs": 256,
+    "before_overlap_filter": 256,
+    "exact_id_or_query_hash_overlap": 0,
+    "metrics": {
+      "history_kernel": {
+        "accuracy": 1.0,
+        "history_win": 0.998046875,
+        "nre": 0.10762015772091818,
+        "endpoint_ratio": 0.0009842376085343713,
+        "pairs": 256,
+        "target_separated": 256
+      },
+      "paired_kernel": {
+        "accuracy": 0.994140625,
+        "history_win": 0.994140625,
+        "nre": 0.10298085413554912,
+        "endpoint_ratio": 0.001219848988323992,
+        "pairs": 256,
+        "target_separated": 256
+      },
+      "legacy_pair_centered": {
+        "accuracy": 0.986328125,
+        "history_win": 0.998046875,
+        "nre": 0.11509861664758124,
+        "endpoint_ratio": 0.003112621807831077,
+        "pairs": 256,
+        "target_separated": 256
+      }
+    }
+  }
+}

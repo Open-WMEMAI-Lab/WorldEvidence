@@ -1,0 +1,94 @@
+{
+  "data": {
+    "prepared.json": {
+      "bytes": 1578,
+      "sha256": "ae26dd5df01eafaa0d5ee49d351e2eea45c6594e47183d5a2f5c81dd16598b1c"
+    },
+    "windows.npz": {
+      "bytes": 109953461,
+      "sha256": "b592361ed97baa11b83ba2a70197afd0e96443fea2396773a07eaf12fe6a9157"
+    },
+    "publisher-dataset.yaml": {
+      "bytes": 114,
+      "sha256": "de94f6d88cf1576a6c86da00df612d3df531dd737c0eead458d806229508b7ac"
+    },
+    "episode-boundaries.json": {
+      "bytes": 530728,
+      "sha256": "399bd58c57c2aa667ba7a493cf8ae4a539644f2425e1b6cea660f76116e398d9"
+    }
+  },
+  "results": {
+    "summary.json": {
+      "bytes": 6299,
+      "sha256": "1cc3cc77c0d14210241e4a017697d8118d541d00ad5e4a67ba8d67453f165831"
+    },
+    "contract.json": {
+      "bytes": 1019,
+      "sha256": "9de244cdc630cf86699ee1007ab0073785a8697aab88f95f4efeb1f83147087c"
+    },
+    "complete.json": {
+      "bytes": 303,
+      "sha256": "c0839595c0abccb9923bf141c657c30bc42374b698578c5860eb2d3716998435"
+    },
+    "robot-8/records.json": {
+      "bytes": 2162647,
+      "sha256": "d3808ea2bb79a338f6b2625856378cc5a85e705264795d77f960929aa3b21415"
+    },
+    "robot-8/complete.json": {
+      "bytes": 426,
+      "sha256": "12bd4873c85e86c5dca5bc5cb212830cd0e308e961aa982a13035f781c56e849"
+    },
+    "robot-8/predictions.npz": {
+      "bytes": 13047381,
+      "sha256": "5ec9a5560f9bcdc9ea8fe31c703f3cde8d66618e5f796bbb103bc32bd1d8bac3"
+    },
+    "robot-7/records.json": {
+      "bytes": 2164065,
+      "sha256": "fd1b6977183421b4575ea85bd86075a7b56592a2a2273ea47340a50de398ae7a"
+    },
+    "robot-7/complete.json": {
+      "bytes": 426,
+      "sha256": "943473ee390b6a071493d27cf9cdf85a61eb4247fecfd220b4a869476526453f"
+    },
+    "robot-7/predictions.npz": {
+      "bytes": 13014311,
+      "sha256": "054895adac5cc5df289c4cbd7c67bcc955b90129728b7ea2186f3069cca795b8"
+    },
+    "robot-5/records.json": {
+      "bytes": 2369484,
+      "sha256": "f37159d6716e83d16bf4c6a8cb009e1084b6220a15c6cdff3cc3df530c5f4cc2"
+    },
+    "robot-5/complete.json": {
+      "bytes": 426,
+      "sha256": "0e5a6f556c351b7e179c78796224ba4700a0c24acc63340960dab9bbcdc190ec"
+    },
+    "robot-5/predictions.npz": {
+      "bytes": 14136517,
+      "sha256": "8235c5c27b286f20838f9760fdef62cda9fedacdede45c5866085d50e673495f"
+    },
+    "robot-1/records.json": {
+      "bytes": 2485283,
+      "sha256": "5685e2b44f29e1ecc48d56fde4d4e20ec96402194ea94c9006d8d8077b91ef4c"
+    },
+    "robot-1/complete.json": {
+      "bytes": 426,
+      "sha256": "e98e272d5b3eeded9357324a6331cf3fd4ed58092ca945a164295726021623b3"
+    },
+    "robot-1/predictions.npz": {
+      "bytes": 14768619,
+      "sha256": "600a0a9e6c3e291cbc8ed37c2e92ff11e15f749c0f2a4af835da72ae943b2121"
+    },
+    "robot-3/records.json": {
+      "bytes": 2513470,
+      "sha256": "1a62a5c796b780519afce38cae38ae58c3637405056fa949252f01a99e22f1a2"
+    },
+    "robot-3/complete.json": {
+      "bytes": 426,
+      "sha256": "9984c5663fd2b7593263bdc73d4048fa1ca22c01d311ab2b0f35ae7481a8ba9b"
+    },
+    "robot-3/predictions.npz": {
+      "bytes": 14873327,
+      "sha256": "841c62e4b30a9ca5a4cc770a24101a99906f4dd3b0d65ee01df1b396b6f5e68f"
+    }
+  }
+}

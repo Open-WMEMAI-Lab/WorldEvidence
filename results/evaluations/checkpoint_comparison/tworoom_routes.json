@@ -1,0 +1,45 @@
+{
+  "cases": 50,
+  "commands_per_case": 100,
+  "matched_arms": 4,
+  "actual_commands": 20000,
+  "threshold_px": 16,
+  "source_sha256": "d88e1a0212e1912c53b6fb4659575f45198855edb3bb778fddbca92a08a6d1b1",
+  "metrics": {
+    "clean": {
+      "first_hit": 50,
+      "mean_terminal_px": 14.38724530742522,
+      "mean_blocked": 0.0,
+      "mean_minimum_px": 14.38724530742522
+    },
+    "direct": {
+      "first_hit": 0,
+      "mean_terminal_px": 85.19247019237528,
+      "mean_blocked": 85.86,
+      "mean_minimum_px": 67.0734882861119
+    },
+    "one": {
+      "first_hit": 0,
+      "mean_terminal_px": 86.46806250993093,
+      "mean_blocked": 28.94,
+      "mean_minimum_px": 67.0734882861119
+    },
+    "memory": {
+      "first_hit": 30,
+      "mean_terminal_px": 19.660556931092177,
+      "mean_blocked": 16.28,
+      "mean_minimum_px": 19.660556931092177
+    }
+  },
+  "paired_memory_minus_direct_success_pp": 60.0,
+  "ci_pp": [
+    46.0,
+    74.0
+  ],
+  "paired_memory_terminal_reduction_px": 65.5319132612831,
+  "ci_terminal_reduction_px": [
+    62.17020333884215,
+    68.70717899095159
+  ],
+  "limits": "State-feedback A* on publicly known wall/door geometry and actual position; not a visual checkpoint repair. Published analytic obstacle rollback, no contact-force or hardware evidence. All cases included."
+}

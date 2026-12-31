@@ -1,0 +1,774 @@
+{
+  "source_gain": 0.40740215638947364,
+  "n_source_transitions": 14045,
+  "episodes": [
+    {
+      "seed": 10301,
+      "condition": "constant",
+      "method": "native",
+      "max_coverage": 0.9522948082784027,
+      "success_ever": true,
+      "final_coverage": 0.8832484894616242,
+      "success_final": false,
+      "mean_track_error": 0.9636586902093672,
+      "phase_track_error": [
+        0.9444375723298715,
+        0.636643890207017,
+        1.0259016178537035,
+        1.3800376166258848
+      ]
+    },
+    {
+      "seed": 10301,
+      "condition": "constant",
+      "method": "gain_compensated",
+      "max_coverage": 0.9647680123089117,
+      "success_ever": true,
+      "final_coverage": 0.7649193521463932,
+      "success_final": false,
+      "mean_track_error": 0.9492589284125382,
+      "phase_track_error": [
+        1.083732771938507,
+        0.6634058114335086,
+        1.0658735525809364,
+        1.0686428241025165
+      ]
+    },
+    {
+      "seed": 10301,
+      "condition": "switching",
+      "method": "native",
+      "max_coverage": 0.9313357927245401,
+      "success_ever": false,
+      "final_coverage": 0.8209127418328671,
+      "success_final": false,
+      "mean_track_error": 1.9850604191983185,
+      "phase_track_error": [
+        0.9444375723298715,
+        3.1881538871059885,
+        0.9918693746374004,
+        2.7108296310466384
+      ]
+    },
+    {
+      "seed": 10301,
+      "condition": "switching",
+      "method": "gain_compensated",
+      "max_coverage": 0.9039462348033259,
+      "success_ever": false,
+      "final_coverage": 0.8926189452705052,
+      "success_final": false,
+      "mean_track_error": 1.2089011556230953,
+      "phase_track_error": [
+        1.083732771938507,
+        0.9937786711777038,
+        1.2760038754708725,
+        1.5560991862041056
+      ]
+    },
+    {
+      "seed": 10302,
+      "condition": "constant",
+      "method": "native",
+      "max_coverage": 0.5443890816845883,
+      "success_ever": false,
+      "final_coverage": 0.3156282766464851,
+      "success_final": false,
+      "mean_track_error": 0.9435744856459826,
+      "phase_track_error": [
+        0.9044101369479719,
+        0.5612030098341177,
+        1.3729983953418203,
+        0.912160183518034
+      ]
+    },
+    {
+      "seed": 10302,
+      "condition": "constant",
+      "method": "gain_compensated",
+      "max_coverage": 0.5459452748156745,
+      "success_ever": false,
+      "final_coverage": 0.14125705467650987,
+      "success_final": false,
+      "mean_track_error": 1.093240195826113,
+      "phase_track_error": [
+        0.9782690411169657,
+        0.9802034660192442,
+        1.4967044797426834,
+        0.7725700193707082
+      ]
+    },
+    {
+      "seed": 10302,
+      "condition": "switching",
+      "method": "native",
+      "max_coverage": 0.09049704989386373,
+      "success_ever": false,
+      "final_coverage": 0.0,
+      "success_final": false,
+      "mean_track_error": 1.7130780077970222,
+      "phase_track_error": [
+        0.9044101369479719,
+        3.7804891643573564,
+        0.9157717091453861,
+        0.6165885917830255
+      ]
+    },
+    {
+      "seed": 10302,
+      "condition": "switching",
+      "method": "gain_compensated",
+      "max_coverage": 0.0894653847178615,
+      "success_ever": false,
+      "final_coverage": 0.0,
+      "success_final": false,
+      "mean_track_error": 0.9907676340004562,
+      "phase_track_error": [
+        0.9782690411169657,
+        1.5400597446772888,
+        0.771457944682739,
+        0.5082925948452728
+      ]
+    },
+    {
+      "seed": 10303,
+      "condition": "constant",
+      "method": "native",
+      "max_coverage": 0.9547661967205817,
+      "success_ever": true,
+      "final_coverage": 0.9316131592101354,
+      "success_final": false,
+      "mean_track_error": 1.266547764128192,
+      "phase_track_error": [
+        0.7890456628971373,
+        0.7991346036310293,
+        1.8944464788091808,
+        1.503321534083508
+      ]
+    },
+    {
+      "seed": 10303,
+      "condition": "constant",
+      "method": "gain_compensated",
+      "max_coverage": 0.9808400688041978,
+      "success_ever": true,
+      "final_coverage": 0.9372735460795081,
+      "success_final": false,
+      "mean_track_error": 1.2106848857893069,
+      "phase_track_error": [
+        0.8838495604346989,
+        0.8350166174893189,
+        1.843308072875332,
+        1.1520878329648607
+      ]
+    },
+    {
+      "seed": 10303,
+      "condition": "switching",
+      "method": "native",
+      "max_coverage": 0.9377792328974576,
+      "success_ever": false,
+      "final_coverage": 0.9259365746878508,
+      "success_final": false,
+      "mean_track_error": 2.499170914642585,
+      "phase_track_error": [
+        0.7890456628971373,
+        4.439651073534885,
+        1.4661450676690453,
+        2.8481146985098937
+      ]
+    },
+    {
+      "seed": 10303,
+      "condition": "switching",
+      "method": "gain_compensated",
+      "max_coverage": 0.9844639418489851,
+      "success_ever": true,
+      "final_coverage": 0.9290466339959795,
+      "success_final": false,
+      "mean_track_error": 1.214306964544121,
+      "phase_track_error": [
+        0.8838495604346989,
+        1.3170179748301603,
+        1.2720949226027125,
+        1.304015916136597
+      ]
+    },
+    {
+      "seed": 10304,
+      "condition": "constant",
+      "method": "native",
+      "max_coverage": 0.9609320763221658,
+      "success_ever": true,
+      "final_coverage": 0.9299553347731568,
+      "success_final": false,
+      "mean_track_error": 0.9858066791153266,
+      "phase_track_error": [
+        1.0007554919672725,
+        0.9192113437200018,
+        0.9306318628242828,
+        1.1535130937929339
+      ]
+    },
+    {
+      "seed": 10304,
+      "condition": "constant",
+      "method": "gain_compensated",
+      "max_coverage": 0.9611112038650521,
+      "success_ever": true,
+      "final_coverage": 0.903022393877141,
+      "success_final": false,
+      "mean_track_error": 1.3082990237599272,
+      "phase_track_error": [
+        1.093400537692569,
+        1.0350251025586938,
+        1.1901141349235074,
+        2.110385724883765
+      ]
+    },
+    {
+      "seed": 10304,
+      "condition": "switching",
+      "method": "native",
+      "max_coverage": 0.9508206753656666,
+      "success_ever": true,
+      "final_coverage": 0.9274790434182244,
+      "success_final": false,
+      "mean_track_error": 2.2117822065108044,
+      "phase_track_error": [
+        1.0007554919672725,
+        3.470198817435483,
+        1.014849845892018,
+        3.330582545595495
+      ]
+    },
+    {
+      "seed": 10304,
+      "condition": "switching",
+      "method": "gain_compensated",
+      "max_coverage": 0.9297118544035111,
+      "success_ever": false,
+      "final_coverage": 0.8641030692308945,
+      "success_final": false,
+      "mean_track_error": 1.1767536827479856,
+      "phase_track_error": [
+        1.093400537692569,
+        1.5999565014420207,
+        1.0160006428230877,
+        0.8664321596496958
+      ]
+    },
+    {
+      "seed": 10305,
+      "condition": "constant",
+      "method": "native",
+      "max_coverage": 0.938824992701092,
+      "success_ever": false,
+      "final_coverage": 0.938824992701092,
+      "success_final": false,
+      "mean_track_error": 0.8830919757759205,
+      "phase_track_error": [
+        1.002892859357154,
+        0.8149199300492496,
+        0.9176356964616071,
+        0.8137335797561629
+      ]
+    },
+    {
+      "seed": 10305,
+      "condition": "constant",
+      "method": "gain_compensated",
+      "max_coverage": 0.9505740956596898,
+      "success_ever": true,
+      "final_coverage": 0.9505740956596898,
+      "success_final": true,
+      "mean_track_error": 1.0457313798929728,
+      "phase_track_error": [
+        1.081372873690019,
+        0.9551771952129043,
+        1.1754309062417745,
+        0.9513718735928274
+      ]
+    },
+    {
+      "seed": 10305,
+      "condition": "switching",
+      "method": "native",
+      "max_coverage": 0.9545395761870461,
+      "success_ever": true,
+      "final_coverage": 0.9370615714248492,
+      "success_final": false,
+      "mean_track_error": 2.6726925818029166,
+      "phase_track_error": [
+        1.002892859357154,
+        5.709259253186363,
+        0.9682222448995605,
+        2.3443478025285414
+      ]
+    },
+    {
+      "seed": 10305,
+      "condition": "switching",
+      "method": "gain_compensated",
+      "max_coverage": 0.8711897033615683,
+      "success_ever": false,
+      "final_coverage": 0.870106496568813,
+      "success_final": false,
+      "mean_track_error": 1.5742118981742743,
+      "phase_track_error": [
+        1.081372873690019,
+        1.9042070928797912,
+        1.3253631986035903,
+        1.94533117995628
+      ]
+    },
+    {
+      "seed": 10306,
+      "condition": "constant",
+      "method": "native",
+      "max_coverage": 0.9663483470240443,
+      "success_ever": true,
+      "final_coverage": 0.8685181091817722,
+      "success_final": false,
+      "mean_track_error": 0.8623694186486071,
+      "phase_track_error": [
+        0.8062433623453599,
+        0.5742383834877781,
+        1.1013445284728396,
+        0.9922293629567488
+      ]
+    },
+    {
+      "seed": 10306,
+      "condition": "constant",
+      "method": "gain_compensated",
+      "max_coverage": 0.9420960298749074,
+      "success_ever": false,
+      "final_coverage": 0.9201241864244714,
+      "success_final": false,
+      "mean_track_error": 1.201706853074854,
+      "phase_track_error": [
+        0.8752624912558151,
+        0.6329862675425111,
+        1.6957580582265408,
+        1.6401552854648767
+      ]
+    },
+    {
+      "seed": 10306,
+      "condition": "switching",
+      "method": "native",
+      "max_coverage": 0.9499591642518072,
+      "success_ever": false,
+      "final_coverage": 0.9444557051716191,
+      "success_final": false,
+      "mean_track_error": 2.411113643021474,
+      "phase_track_error": [
+        0.8062433623453599,
+        4.549284374517668,
+        1.008280329878561,
+        2.912977796167668
+      ]
+    },
+    {
+      "seed": 10306,
+      "condition": "switching",
+      "method": "gain_compensated",
+      "max_coverage": 0.9479050462531435,
+      "success_ever": false,
+      "final_coverage": 0.9103667953585735,
+      "success_final": false,
+      "mean_track_error": 0.7644819426475722,
+      "phase_track_error": [
+        0.8752624912558151,
+        0.936192167081182,
+        0.30770683228813644,
+        1.0812987229280682
+      ]
+    },
+    {
+      "seed": 10307,
+      "condition": "constant",
+      "method": "native",
+      "max_coverage": 0.9634029739578416,
+      "success_ever": true,
+      "final_coverage": 0.8152859269822081,
+      "success_final": false,
+      "mean_track_error": 1.0442319083617908,
+      "phase_track_error": [
+        0.7103642705737777,
+        1.059659330737691,
+        1.0320812002548247,
+        1.3731844747464022
+      ]
+    },
+    {
+      "seed": 10307,
+      "condition": "constant",
+      "method": "gain_compensated",
+      "max_coverage": 0.9531372207886344,
+      "success_ever": true,
+      "final_coverage": 0.8652584646668919,
+      "success_final": false,
+      "mean_track_error": 1.141544065838745,
+      "phase_track_error": [
+        0.7664561945178053,
+        1.005687830426352,
+        1.2394069914373622,
+        1.5736219018803488
+      ]
+    },
+    {
+      "seed": 10307,
+      "condition": "switching",
+      "method": "native",
+      "max_coverage": 0.9547501613380167,
+      "success_ever": true,
+      "final_coverage": 0.9431586828991864,
+      "success_final": false,
+      "mean_track_error": 2.6604093587922297,
+      "phase_track_error": [
+        0.7103642705737777,
+        4.653661609003166,
+        1.6478733488609691,
+        3.1393800865911685
+      ]
+    },
+    {
+      "seed": 10307,
+      "condition": "switching",
+      "method": "gain_compensated",
+      "max_coverage": 0.9551088940826038,
+      "success_ever": true,
+      "final_coverage": 0.8967553821148013,
+      "success_final": false,
+      "mean_track_error": 1.4744302847261275,
+      "phase_track_error": [
+        0.7664561945178053,
+        1.3488745572657912,
+        1.8924545275322304,
+        1.7437016019157994
+      ]
+    },
+    {
+      "seed": 10308,
+      "condition": "constant",
+      "method": "native",
+      "max_coverage": 0.9208190921047603,
+      "success_ever": false,
+      "final_coverage": 0.9208190921047603,
+      "success_final": false,
+      "mean_track_error": 0.9790821456367621,
+      "phase_track_error": [
+        0.8641658911696402,
+        0.9851117614373456,
+        1.0604144991545812,
+        0.9629554461262803
+      ]
+    },
+    {
+      "seed": 10308,
+      "condition": "constant",
+      "method": "gain_compensated",
+      "max_coverage": 0.5263001391178718,
+      "success_ever": false,
+      "final_coverage": 0.22447812426819902,
+      "success_final": false,
+      "mean_track_error": 0.8644850858265463,
+      "phase_track_error": [
+        0.9989011940968655,
+        1.0217372210800149,
+        0.7112568602215668,
+        0.7240331130834936
+      ]
+    },
+    {
+      "seed": 10308,
+      "condition": "switching",
+      "method": "native",
+      "max_coverage": 0.682894924003452,
+      "success_ever": false,
+      "final_coverage": 0.657492241769906,
+      "success_final": false,
+      "mean_track_error": 2.0296293692117104,
+      "phase_track_error": [
+        0.8641658911696402,
+        4.360621909648208,
+        0.8625210526045428,
+        1.4492665115097842
+      ]
+    },
+    {
+      "seed": 10308,
+      "condition": "switching",
+      "method": "gain_compensated",
+      "max_coverage": 0.5279708218002561,
+      "success_ever": false,
+      "final_coverage": 0.5279708218002561,
+      "success_final": false,
+      "mean_track_error": 1.1905205824893141,
+      "phase_track_error": [
+        0.9989011940968655,
+        1.6812850026977253,
+        1.2056023389594737,
+        0.623370705863907
+      ]
+    },
+    {
+      "seed": 10309,
+      "condition": "constant",
+      "method": "native",
+      "max_coverage": 0.9510472280510517,
+      "success_ever": true,
+      "final_coverage": 0.9320197163889268,
+      "success_final": false,
+      "mean_track_error": 0.7801386601236214,
+      "phase_track_error": [
+        0.8352162812130886,
+        0.6010237259312345,
+        0.6640485496292828,
+        1.1678686060642425
+      ]
+    },
+    {
+      "seed": 10309,
+      "condition": "constant",
+      "method": "gain_compensated",
+      "max_coverage": 0.9401290680264022,
+      "success_ever": false,
+      "final_coverage": 0.8634393705000749,
+      "success_final": false,
+      "mean_track_error": 0.9208428842434134,
+      "phase_track_error": [
+        0.8792197714523864,
+        0.601667062959988,
+        0.8838147174302418,
+        1.4967719791793357
+      ]
+    },
+    {
+      "seed": 10309,
+      "condition": "switching",
+      "method": "native",
+      "max_coverage": 0.9446933787769758,
+      "success_ever": false,
+      "final_coverage": 0.8907733553642951,
+      "success_final": false,
+      "mean_track_error": 2.708198490615763,
+      "phase_track_error": [
+        0.8352162812130886,
+        4.651490135124839,
+        1.237232997576583,
+        3.8726914728135973
+      ]
+    },
+    {
+      "seed": 10309,
+      "condition": "switching",
+      "method": "gain_compensated",
+      "max_coverage": 0.9580198184012049,
+      "success_ever": true,
+      "final_coverage": 0.956273677748908,
+      "success_final": true,
+      "mean_track_error": 1.1239289515312836,
+      "phase_track_error": [
+        0.8792197714523864,
+        1.088350117681227,
+        1.1709355505415835,
+        1.3514964838698158
+      ]
+    },
+    {
+      "seed": 10310,
+      "condition": "constant",
+      "method": "native",
+      "max_coverage": 0.9647968454693037,
+      "success_ever": true,
+      "final_coverage": 0.8333148470028916,
+      "success_final": false,
+      "mean_track_error": 1.248495237802076,
+      "phase_track_error": [
+        0.7726935946934022,
+        1.1314749713306727,
+        1.4656803338520374,
+        1.574049636542911
+      ]
+    },
+    {
+      "seed": 10310,
+      "condition": "constant",
+      "method": "gain_compensated",
+      "max_coverage": 0.9689264566034772,
+      "success_ever": true,
+      "final_coverage": 0.8814161584727966,
+      "success_final": false,
+      "mean_track_error": 1.0101731136163477,
+      "phase_track_error": [
+        0.8463327362147615,
+        1.4209276214863709,
+        1.0685004408211836,
+        0.470390738405645
+      ]
+    },
+    {
+      "seed": 10310,
+      "condition": "switching",
+      "method": "native",
+      "max_coverage": 0.9137734120220762,
+      "success_ever": false,
+      "final_coverage": 0.8152213975743344,
+      "success_final": false,
+      "mean_track_error": 1.935220505131013,
+      "phase_track_error": [
+        0.7726935946934022,
+        2.4656914065597837,
+        0.8465307366654765,
+        3.935075716123772
+      ]
+    },
+    {
+      "seed": 10310,
+      "condition": "switching",
+      "method": "gain_compensated",
+      "max_coverage": 0.938799511663858,
+      "success_ever": false,
+      "final_coverage": 0.837551395342458,
+      "success_final": false,
+      "mean_track_error": 1.826213616707271,
+      "phase_track_error": [
+        0.8463327362147615,
+        1.8252016873378905,
+        2.130032365981663,
+        2.351884267342262
+      ]
+    },
+    {
+      "seed": 10311,
+      "condition": "constant",
+      "method": "native",
+      "max_coverage": 0.9505208189382173,
+      "success_ever": true,
+      "final_coverage": 0.8328209141558947,
+      "success_final": false,
+      "mean_track_error": 1.076007817217783,
+      "phase_track_error": [
+        1.1475775337818486,
+        0.8188122865357935,
+        1.0871215553130307,
+        1.3735607895338304
+      ]
+    },
+    {
+      "seed": 10311,
+      "condition": "constant",
+      "method": "gain_compensated",
+      "max_coverage": 0.9864491819155398,
+      "success_ever": true,
+      "final_coverage": 0.9284505724387492,
+      "success_final": false,
+      "mean_track_error": 1.0262100885626773,
+      "phase_track_error": [
+        1.1782159035195026,
+        1.0842008800851712,
+        0.7150276066139714,
+        1.253991809245171
+      ]
+    },
+    {
+      "seed": 10311,
+      "condition": "switching",
+      "method": "native",
+      "max_coverage": 0.6986376249769484,
+      "success_ever": false,
+      "final_coverage": 0.6986376249769484,
+      "success_final": false,
+      "mean_track_error": 2.264772500789435,
+      "phase_track_error": [
+        1.1475775337818486,
+        4.239866169381518,
+        1.0227817865256006,
+        2.282313036304648
+      ]
+    },
+    {
+      "seed": 10311,
+      "condition": "switching",
+      "method": "gain_compensated",
+      "max_coverage": 0.9557757192494774,
+      "success_ever": true,
+      "final_coverage": 0.9063277942911036,
+      "success_final": false,
+      "mean_track_error": 1.1968591836067697,
+      "phase_track_error": [
+        1.1782159035195026,
+        1.1910754675916997,
+        0.9466481084979363,
+        1.5994946503798917
+      ]
+    },
+    {
+      "seed": 10312,
+      "condition": "constant",
+      "method": "native",
+      "max_coverage": 0.9692670347566272,
+      "success_ever": true,
+      "final_coverage": 0.9334342611136721,
+      "success_final": false,
+      "mean_track_error": 1.087695282414027,
+      "phase_track_error": [
+        1.2012174357962278,
+        0.6536305430227551,
+        0.9126007856501516,
+        1.8879119832645466
+      ]
+    },
+    {
+      "seed": 10312,
+      "condition": "constant",
+      "method": "gain_compensated",
+      "max_coverage": 0.9692417304245344,
+      "success_ever": true,
+      "final_coverage": 0.9648196671679206,
+      "success_final": true,
+      "mean_track_error": 0.6427603942352359,
+      "phase_track_error": [
+        1.3178690293779114,
+        0.6968401571834374,
+        0.43330988643062235,
+        0.2007078763771783
+      ]
+    },
+    {
+      "seed": 10312,
+      "condition": "switching",
+      "method": "native",
+      "max_coverage": 0.9602424514112828,
+      "success_ever": true,
+      "final_coverage": 0.9602424514112828,
+      "success_final": true,
+      "mean_track_error": 1.9188958148182629,
+      "phase_track_error": [
+        1.2012174357962278,
+        4.633099067520417,
+        0.7105671916355369,
+        0.37776224956115506
+      ]
+    },
+    {
+      "seed": 10312,
+      "condition": "switching",
+      "method": "gain_compensated",
+      "max_coverage": 0.9427627422390485,
+      "success_ever": false,
+      "final_coverage": 0.9381696977175163,
+      "success_final": false,
+      "mean_track_error": 1.2172928320039287,
+      "phase_track_error": [
+        1.3178690293779114,
+        0.9107474690562862,
+        1.3335990567207652,
+        1.4020753419761547
+      ]
+    }
+  ]
+}

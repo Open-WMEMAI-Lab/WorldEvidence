@@ -1,0 +1,13 @@
+{
+ "scope":"Exploratory physical block-translation readout from fixed pretrained visual representations. Specified after smoke, before reviewing held-out native results.",
+ "train_seed":303905,
+ "validation_seed":303906,
+ "train_contexts":24,
+ "validation_contexts":6,
+ "ridge_alpha":20.0,
+ "feature_std_floor":0.0001,
+ "target":"block center x,y in simulator pixels",
+ "query_metric":"mean squared pairwise candidate block displacement difference (pixels squared per coordinate); all six pairs of four actions",
+ "exclude":"default_encoder_current changes the encoder; fixed-reference readout not commensurate",
+ "warning":"A probe fitted on true observed latents may fail on prediction latents. Report true-embedding readout error separately. Do not interpret readout output as direct model-native state prediction."
+}

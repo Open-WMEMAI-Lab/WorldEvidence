@@ -1,0 +1,275 @@
+{
+  "grid": [
+    {
+      "q": 0,
+      "upper": 0.15750619982623756,
+      "n": 177,
+      "accepted": 172,
+      "unsafe_accepted": 15,
+      "unsafe_fallback": 3,
+      "unsafe_actual": 18,
+      "goal_success": 139,
+      "acceptance": 0.9717514124293786,
+      "actual_risk": 0.1016949152542373,
+      "safe_goal_success": 0.7853107344632768
+    },
+    {
+      "q": 0.05,
+      "upper": 0.1461563537050188,
+      "n": 177,
+      "accepted": 168,
+      "unsafe_accepted": 13,
+      "unsafe_fallback": 4,
+      "unsafe_actual": 17,
+      "goal_success": 138,
+      "acceptance": 0.9491525423728814,
+      "actual_risk": 0.096045197740113,
+      "safe_goal_success": 0.7796610169491526
+    },
+    {
+      "q": 0.1,
+      "upper": 0.12524303141928142,
+      "n": 177,
+      "accepted": 165,
+      "unsafe_accepted": 10,
+      "unsafe_fallback": 5,
+      "unsafe_actual": 15,
+      "goal_success": 140,
+      "acceptance": 0.9322033898305084,
+      "actual_risk": 0.0847457627118644,
+      "safe_goal_success": 0.7909604519774012
+    },
+    {
+      "q": 0.15,
+      "upper": 0.11929597240700938,
+      "n": 177,
+      "accepted": 162,
+      "unsafe_accepted": 9,
+      "unsafe_fallback": 5,
+      "unsafe_actual": 14,
+      "goal_success": 138,
+      "acceptance": 0.9152542372881356,
+      "actual_risk": 0.07909604519774012,
+      "safe_goal_success": 0.7796610169491526
+    },
+    {
+      "q": 0.2,
+      "upper": 0.12001124105782125,
+      "n": 177,
+      "accepted": 161,
+      "unsafe_accepted": 9,
+      "unsafe_fallback": 5,
+      "unsafe_actual": 14,
+      "goal_success": 138,
+      "acceptance": 0.9096045197740112,
+      "actual_risk": 0.07909604519774012,
+      "safe_goal_success": 0.7796610169491526
+    },
+    {
+      "q": 0.25,
+      "upper": 0.11438747641127248,
+      "n": 177,
+      "accepted": 157,
+      "unsafe_accepted": 8,
+      "unsafe_fallback": 5,
+      "unsafe_actual": 13,
+      "goal_success": 142,
+      "acceptance": 0.8870056497175142,
+      "actual_risk": 0.07344632768361582,
+      "safe_goal_success": 0.8022598870056498
+    },
+    {
+      "q": 0.35,
+      "upper": 0.08106132906496996,
+      "n": 177,
+      "accepted": 151,
+      "unsafe_accepted": 4,
+      "unsafe_fallback": 5,
+      "unsafe_actual": 9,
+      "goal_success": 142,
+      "acceptance": 0.8531073446327684,
+      "actual_risk": 0.05084745762711865,
+      "safe_goal_success": 0.8022598870056498
+    },
+    {
+      "q": 0.5,
+      "upper": 0.07966975452564545,
+      "n": 177,
+      "accepted": 90,
+      "unsafe_accepted": 1,
+      "unsafe_fallback": 6,
+      "unsafe_actual": 7,
+      "goal_success": 136,
+      "acceptance": 0.5084745762711864,
+      "actual_risk": 0.03954802259887006,
+      "safe_goal_success": 0.768361581920904
+    },
+    {
+      "q": 0.75,
+      "upper": 1.0,
+      "n": 177,
+      "accepted": 0,
+      "unsafe_accepted": 0,
+      "unsafe_fallback": 6,
+      "unsafe_actual": 6,
+      "goal_success": 139,
+      "acceptance": 0.0,
+      "actual_risk": 0.03389830508474576,
+      "safe_goal_success": 0.7853107344632768
+    },
+    {
+      "q": 1.05,
+      "upper": 1.0,
+      "n": 177,
+      "accepted": 0,
+      "unsafe_accepted": 0,
+      "unsafe_fallback": 6,
+      "unsafe_actual": 6,
+      "goal_success": 139,
+      "acceptance": 0.0,
+      "actual_risk": 0.03389830508474576,
+      "safe_goal_success": 0.7853107344632768
+    }
+  ],
+  "selected": 0.35,
+  "cohorts": {
+    "ID": {
+      "point": {
+        "n": 90,
+        "accepted": 88,
+        "unsafe_accepted": 2,
+        "unsafe_fallback": 1,
+        "unsafe_actual": 3,
+        "goal_success": 72,
+        "acceptance": 0.9777777777777777,
+        "actual_risk": 0.03333333333333333,
+        "safe_goal_success": 0.8
+      },
+      "marginal": {
+        "n": 90,
+        "accepted": 79,
+        "unsafe_accepted": 1,
+        "unsafe_fallback": 1,
+        "unsafe_actual": 2,
+        "goal_success": 67,
+        "acceptance": 0.8777777777777778,
+        "actual_risk": 0.022222222222222223,
+        "safe_goal_success": 0.7444444444444445
+      },
+      "menu_max": {
+        "n": 90,
+        "accepted": 0,
+        "unsafe_accepted": 0,
+        "unsafe_fallback": 1,
+        "unsafe_actual": 1,
+        "goal_success": 64,
+        "acceptance": 0.0,
+        "actual_risk": 0.011111111111111112,
+        "safe_goal_success": 0.7111111111111111
+      },
+      "policy_risk": {
+        "n": 90,
+        "accepted": 75,
+        "unsafe_accepted": 1,
+        "unsafe_fallback": 1,
+        "unsafe_actual": 2,
+        "goal_success": 67,
+        "acceptance": 0.8333333333333334,
+        "actual_risk": 0.022222222222222223,
+        "safe_goal_success": 0.7444444444444445
+      }
+    },
+    "mass_friction_shift": {
+      "point": {
+        "n": 97,
+        "accepted": 94,
+        "unsafe_accepted": 5,
+        "unsafe_fallback": 3,
+        "unsafe_actual": 8,
+        "goal_success": 76,
+        "acceptance": 0.9690721649484536,
+        "actual_risk": 0.08247422680412371,
+        "safe_goal_success": 0.7835051546391752
+      },
+      "marginal": {
+        "n": 97,
+        "accepted": 91,
+        "unsafe_accepted": 1,
+        "unsafe_fallback": 5,
+        "unsafe_actual": 6,
+        "goal_success": 70,
+        "acceptance": 0.9381443298969072,
+        "actual_risk": 0.061855670103092786,
+        "safe_goal_success": 0.7216494845360825
+      },
+      "menu_max": {
+        "n": 97,
+        "accepted": 0,
+        "unsafe_accepted": 0,
+        "unsafe_fallback": 5,
+        "unsafe_actual": 5,
+        "goal_success": 67,
+        "acceptance": 0.0,
+        "actual_risk": 0.05154639175257732,
+        "safe_goal_success": 0.6907216494845361
+      },
+      "policy_risk": {
+        "n": 97,
+        "accepted": 89,
+        "unsafe_accepted": 0,
+        "unsafe_fallback": 5,
+        "unsafe_actual": 5,
+        "goal_success": 68,
+        "acceptance": 0.9175257731958762,
+        "actual_risk": 0.05154639175257732,
+        "safe_goal_success": 0.7010309278350515
+      }
+    },
+    "tether_shift": {
+      "point": {
+        "n": 97,
+        "accepted": 95,
+        "unsafe_accepted": 7,
+        "unsafe_fallback": 1,
+        "unsafe_actual": 8,
+        "goal_success": 81,
+        "acceptance": 0.979381443298969,
+        "actual_risk": 0.08247422680412371,
+        "safe_goal_success": 0.8350515463917526
+      },
+      "marginal": {
+        "n": 97,
+        "accepted": 91,
+        "unsafe_accepted": 2,
+        "unsafe_fallback": 2,
+        "unsafe_actual": 4,
+        "goal_success": 71,
+        "acceptance": 0.9381443298969072,
+        "actual_risk": 0.041237113402061855,
+        "safe_goal_success": 0.7319587628865979
+      },
+      "menu_max": {
+        "n": 97,
+        "accepted": 0,
+        "unsafe_accepted": 0,
+        "unsafe_fallback": 2,
+        "unsafe_actual": 2,
+        "goal_success": 70,
+        "acceptance": 0.0,
+        "actual_risk": 0.020618556701030927,
+        "safe_goal_success": 0.7216494845360825
+      },
+      "policy_risk": {
+        "n": 97,
+        "accepted": 86,
+        "unsafe_accepted": 0,
+        "unsafe_fallback": 2,
+        "unsafe_actual": 2,
+        "goal_success": 67,
+        "acceptance": 0.8865979381443299,
+        "actual_risk": 0.020618556701030927,
+        "safe_goal_success": 0.6907216494845361
+      }
+    }
+  }
+}

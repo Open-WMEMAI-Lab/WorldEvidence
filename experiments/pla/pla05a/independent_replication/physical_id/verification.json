@@ -1,0 +1,23 @@
+{
+  "development": {
+    "episodes": 24,
+    "macros": 8448,
+    "microsteps": 253440,
+    "python_macro_checks": 384,
+    "exact_replay": true
+  },
+  "development2": {
+    "episodes": 30,
+    "macros": 10560,
+    "microsteps": 316800,
+    "python_macro_checks": 480,
+    "exact_replay": true
+  },
+  "test": {
+    "episodes": 120,
+    "macros": 42240,
+    "microsteps": 1267200,
+    "python_macro_checks": 1920,
+    "exact_replay": true
+  }
+}

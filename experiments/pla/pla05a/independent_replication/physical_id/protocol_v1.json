@@ -1,0 +1,11 @@
+{
+  "question": "Can a transition-level physically constrained, recent-history identification model improve decisions after a mechanism shift, rather than using unrestricted polynomial residual updating?",
+  "scope": "Fresh independent corrective study; source simulator, modes and action menu shared with the parent replication. Predictor uses only observed planar position/velocity and commands; hidden physical parameters are evaluation-only.",
+  "development_seeds": [92200,92201,92202],
+  "test_seeds": [92300,92301,92302,92303,92304,92305,92306,92307,92308,92309,92310,92311],
+  "conditions": ["tether_ood","compound_ood"],
+  "arms": ["online_tracker","online_anticipation","identified_tracker","identified_anticipation"],
+  "estimator": "Fit four shared planar coefficients (inverse mass, Coulomb friction acceleration, damping acceleration, restoring stiffness acceleration) from observed macro-displacement and velocity increments, projecting to a nonnegative physically plausible set. Fit the most recent 24 transitions with recency weighting and pooled source prior; no ground truth mechanism input.",
+  "prediction": "Symplectic 30-step numerical integration with proximal Coulomb velocity shrinkage; same 17-command menu. Pause-aware controller enumerates the final 2 active commands followed by 4 or 6 mandated zero commands.",
+  "qualification": "Report actual all-microstep violations, terminal and sustained safe-stage completion, per-context paired intervals. Test seeds are disjoint from previous parent runs; no evaluation-dependent model selection."
+}

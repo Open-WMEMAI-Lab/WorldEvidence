@@ -1,0 +1,1002 @@
+[
+  {
+    "task": 0,
+    "method": "direct",
+    "final_qpos_error_rad": 1.1369737507613702,
+    "min_qpos_error_rad": 1.1369737507613702,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 114
+  },
+  {
+    "task": 0,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.1817799878662645,
+    "min_qpos_error_rad": 0.08832979917534915,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 11,
+    "contacts": 5
+  },
+  {
+    "task": 1,
+    "method": "direct",
+    "final_qpos_error_rad": 1.4089270833999368,
+    "min_qpos_error_rad": 1.4089270833999368,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 113
+  },
+  {
+    "task": 1,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.11203050789052833,
+    "min_qpos_error_rad": 0.06053506008749088,
+    "final_success_0p15rad": true,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 11,
+    "contacts": 4
+  },
+  {
+    "task": 2,
+    "method": "direct",
+    "final_qpos_error_rad": 1.3512780861013316,
+    "min_qpos_error_rad": 1.3512780861013316,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 114
+  },
+  {
+    "task": 2,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.42857150761357604,
+    "min_qpos_error_rad": 0.029058815529108068,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 10,
+    "contacts": 4
+  },
+  {
+    "task": 3,
+    "method": "direct",
+    "final_qpos_error_rad": 1.3852533005978436,
+    "min_qpos_error_rad": 1.3852533005978436,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 112
+  },
+  {
+    "task": 3,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.23714127550910344,
+    "min_qpos_error_rad": 0.04561242475320062,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 14,
+    "contacts": 6
+  },
+  {
+    "task": 4,
+    "method": "direct",
+    "final_qpos_error_rad": 1.044714122245277,
+    "min_qpos_error_rad": 1.044714122245277,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 110
+  },
+  {
+    "task": 4,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.0679956604696713,
+    "min_qpos_error_rad": 0.035511959475765166,
+    "final_success_0p15rad": true,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 19,
+    "contacts": 9
+  },
+  {
+    "task": 5,
+    "method": "direct",
+    "final_qpos_error_rad": 1.1729946822824728,
+    "min_qpos_error_rad": 1.1729946822824728,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 112
+  },
+  {
+    "task": 5,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.14638702769598785,
+    "min_qpos_error_rad": 0.03156672936778622,
+    "final_success_0p15rad": true,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 15,
+    "contacts": 7
+  },
+  {
+    "task": 6,
+    "method": "direct",
+    "final_qpos_error_rad": 1.4568280664191704,
+    "min_qpos_error_rad": 1.4568280664191704,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 113
+  },
+  {
+    "task": 6,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 1.4568280664191704,
+    "min_qpos_error_rad": 1.4568280664191704,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": 12,
+    "contacts": 113
+  },
+  {
+    "task": 7,
+    "method": "direct",
+    "final_qpos_error_rad": 1.392880995090625,
+    "min_qpos_error_rad": 1.392880995090625,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 109
+  },
+  {
+    "task": 7,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.12556187721816778,
+    "min_qpos_error_rad": 0.06593079061737721,
+    "final_success_0p15rad": true,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 19,
+    "contacts": 8
+  },
+  {
+    "task": 8,
+    "method": "direct",
+    "final_qpos_error_rad": 1.4404648789951378,
+    "min_qpos_error_rad": 1.4404648789951378,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 112
+  },
+  {
+    "task": 8,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.1345188399670931,
+    "min_qpos_error_rad": 0.01780694945727484,
+    "final_success_0p15rad": true,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 13,
+    "contacts": 5
+  },
+  {
+    "task": 9,
+    "method": "direct",
+    "final_qpos_error_rad": 1.2416986349102026,
+    "min_qpos_error_rad": 1.2416986349102026,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 111
+  },
+  {
+    "task": 9,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.30862489962877093,
+    "min_qpos_error_rad": 0.030467186655675948,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 16,
+    "contacts": 7
+  },
+  {
+    "task": 10,
+    "method": "direct",
+    "final_qpos_error_rad": 1.6233297272879443,
+    "min_qpos_error_rad": 1.6233297272879443,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 112
+  },
+  {
+    "task": 10,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.23515442894044414,
+    "min_qpos_error_rad": 0.23515442894044414,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": 13,
+    "contacts": 5
+  },
+  {
+    "task": 11,
+    "method": "direct",
+    "final_qpos_error_rad": 1.3100001284325933,
+    "min_qpos_error_rad": 1.3100001284325933,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 112
+  },
+  {
+    "task": 11,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.3275929534096409,
+    "min_qpos_error_rad": 0.015759792421208868,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 14,
+    "contacts": 6
+  },
+  {
+    "task": 12,
+    "method": "direct",
+    "final_qpos_error_rad": 1.4541915280579256,
+    "min_qpos_error_rad": 1.4541915280579256,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 113
+  },
+  {
+    "task": 12,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.5453715856298756,
+    "min_qpos_error_rad": 0.3030688410646285,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": 12,
+    "contacts": 5
+  },
+  {
+    "task": 13,
+    "method": "direct",
+    "final_qpos_error_rad": 1.197846429184279,
+    "min_qpos_error_rad": 1.197846429184279,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 114
+  },
+  {
+    "task": 13,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.12320936125628286,
+    "min_qpos_error_rad": 0.06565117334684348,
+    "final_success_0p15rad": true,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 11,
+    "contacts": 5
+  },
+  {
+    "task": 14,
+    "method": "direct",
+    "final_qpos_error_rad": 1.5283241839161361,
+    "min_qpos_error_rad": 1.5283241839161361,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 113
+  },
+  {
+    "task": 14,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 1.5283241839161361,
+    "min_qpos_error_rad": 1.5283241839161361,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": 11,
+    "contacts": 113
+  },
+  {
+    "task": 15,
+    "method": "direct",
+    "final_qpos_error_rad": 1.2287511711825494,
+    "min_qpos_error_rad": 1.2287511711825494,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 112
+  },
+  {
+    "task": 15,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.23578891938051502,
+    "min_qpos_error_rad": 0.07247660904668646,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 14,
+    "contacts": 6
+  },
+  {
+    "task": 16,
+    "method": "direct",
+    "final_qpos_error_rad": 1.2482698279555258,
+    "min_qpos_error_rad": 1.2482698279555258,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 115
+  },
+  {
+    "task": 16,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.14130471986075094,
+    "min_qpos_error_rad": 0.06689834723389754,
+    "final_success_0p15rad": true,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 9,
+    "contacts": 4
+  },
+  {
+    "task": 17,
+    "method": "direct",
+    "final_qpos_error_rad": 1.1574734441605552,
+    "min_qpos_error_rad": 1.1574734441605552,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 114
+  },
+  {
+    "task": 17,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.18638394328971938,
+    "min_qpos_error_rad": 0.09856370786244491,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 11,
+    "contacts": 5
+  },
+  {
+    "task": 18,
+    "method": "direct",
+    "final_qpos_error_rad": 1.3550075001037847,
+    "min_qpos_error_rad": 1.3550075001037847,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 112
+  },
+  {
+    "task": 18,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 1.3550075001037847,
+    "min_qpos_error_rad": 1.3550075001037847,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": 13,
+    "contacts": 112
+  },
+  {
+    "task": 19,
+    "method": "direct",
+    "final_qpos_error_rad": 1.395548592419489,
+    "min_qpos_error_rad": 1.395548592419489,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 110
+  },
+  {
+    "task": 19,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.08806092341365632,
+    "min_qpos_error_rad": 0.054892573212644936,
+    "final_success_0p15rad": true,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 17,
+    "contacts": 7
+  },
+  {
+    "task": 20,
+    "method": "direct",
+    "final_qpos_error_rad": 1.4822491316871518,
+    "min_qpos_error_rad": 1.4822491316871518,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 113
+  },
+  {
+    "task": 20,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.1437923343614434,
+    "min_qpos_error_rad": 0.06684334758681398,
+    "final_success_0p15rad": true,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 11,
+    "contacts": 4
+  },
+  {
+    "task": 21,
+    "method": "direct",
+    "final_qpos_error_rad": 1.263342852594557,
+    "min_qpos_error_rad": 1.263342852594557,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 114
+  },
+  {
+    "task": 21,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.1663885410952642,
+    "min_qpos_error_rad": 0.024026594811915516,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 11,
+    "contacts": 5
+  },
+  {
+    "task": 22,
+    "method": "direct",
+    "final_qpos_error_rad": 1.2720741139339717,
+    "min_qpos_error_rad": 1.2720741139339717,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 114
+  },
+  {
+    "task": 22,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 1.2720741139339717,
+    "min_qpos_error_rad": 1.2720741139339717,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": 10,
+    "contacts": 114
+  },
+  {
+    "task": 23,
+    "method": "direct",
+    "final_qpos_error_rad": 1.2882174536772917,
+    "min_qpos_error_rad": 1.2882174536772917,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 114
+  },
+  {
+    "task": 23,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.2041657469980773,
+    "min_qpos_error_rad": 0.1940583067394259,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": 11,
+    "contacts": 5
+  },
+  {
+    "task": 24,
+    "method": "direct",
+    "final_qpos_error_rad": 1.383227586496507,
+    "min_qpos_error_rad": 1.383227586496507,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 113
+  },
+  {
+    "task": 24,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.40743159131696555,
+    "min_qpos_error_rad": 0.11105697595475414,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 12,
+    "contacts": 5
+  },
+  {
+    "task": 25,
+    "method": "direct",
+    "final_qpos_error_rad": 1.1796561161059234,
+    "min_qpos_error_rad": 1.1796561161059234,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 111
+  },
+  {
+    "task": 25,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.06299913791618177,
+    "min_qpos_error_rad": 0.023635325843175063,
+    "final_success_0p15rad": true,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 15,
+    "contacts": 6
+  },
+  {
+    "task": 26,
+    "method": "direct",
+    "final_qpos_error_rad": 1.118349786693113,
+    "min_qpos_error_rad": 1.118349786693113,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 111
+  },
+  {
+    "task": 26,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.20305796096532966,
+    "min_qpos_error_rad": 0.03355926168140118,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 16,
+    "contacts": 7
+  },
+  {
+    "task": 27,
+    "method": "direct",
+    "final_qpos_error_rad": 1.3608280380901916,
+    "min_qpos_error_rad": 1.3608280380901916,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 111
+  },
+  {
+    "task": 27,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.32568936830989004,
+    "min_qpos_error_rad": 0.018717056101616152,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 16,
+    "contacts": 7
+  },
+  {
+    "task": 28,
+    "method": "direct",
+    "final_qpos_error_rad": 1.112260809349412,
+    "min_qpos_error_rad": 1.112260809349412,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 110
+  },
+  {
+    "task": 28,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.2330768751068054,
+    "min_qpos_error_rad": 0.06058939411542158,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 18,
+    "contacts": 8
+  },
+  {
+    "task": 29,
+    "method": "direct",
+    "final_qpos_error_rad": 1.3180850022164428,
+    "min_qpos_error_rad": 1.3180850022164428,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 113
+  },
+  {
+    "task": 29,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.1955651799511583,
+    "min_qpos_error_rad": 0.1955651799511583,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": 13,
+    "contacts": 6
+  },
+  {
+    "task": 30,
+    "method": "direct",
+    "final_qpos_error_rad": 1.5700471133364697,
+    "min_qpos_error_rad": 1.5700471133364697,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 113
+  },
+  {
+    "task": 30,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.21864238944867073,
+    "min_qpos_error_rad": 0.07700459484597388,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 11,
+    "contacts": 4
+  },
+  {
+    "task": 31,
+    "method": "direct",
+    "final_qpos_error_rad": 1.3883421675509593,
+    "min_qpos_error_rad": 1.3883421675509593,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 114
+  },
+  {
+    "task": 31,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.5303286774827822,
+    "min_qpos_error_rad": 0.1828052355662431,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": 10,
+    "contacts": 4
+  },
+  {
+    "task": 32,
+    "method": "direct",
+    "final_qpos_error_rad": 1.0440338016200519,
+    "min_qpos_error_rad": 1.0440338016200519,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 111
+  },
+  {
+    "task": 32,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.32068408600568665,
+    "min_qpos_error_rad": 0.02375927256039429,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 18,
+    "contacts": 9
+  },
+  {
+    "task": 33,
+    "method": "direct",
+    "final_qpos_error_rad": 1.4204181017178528,
+    "min_qpos_error_rad": 1.4204181017178528,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 111
+  },
+  {
+    "task": 33,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.33507614854639434,
+    "min_qpos_error_rad": 0.056561456830599925,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 16,
+    "contacts": 7
+  },
+  {
+    "task": 34,
+    "method": "direct",
+    "final_qpos_error_rad": 1.0160061699485554,
+    "min_qpos_error_rad": 1.0160061699485554,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 111
+  },
+  {
+    "task": 34,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.23007163723921534,
+    "min_qpos_error_rad": 0.058838110290111746,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 18,
+    "contacts": 9
+  },
+  {
+    "task": 35,
+    "method": "direct",
+    "final_qpos_error_rad": 1.5972353667146841,
+    "min_qpos_error_rad": 1.5972353667146841,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 113
+  },
+  {
+    "task": 35,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.2307617523323627,
+    "min_qpos_error_rad": 0.16231246700762947,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": 11,
+    "contacts": 4
+  },
+  {
+    "task": 36,
+    "method": "direct",
+    "final_qpos_error_rad": 1.3551178656326193,
+    "min_qpos_error_rad": 1.3551178656326193,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 114
+  },
+  {
+    "task": 36,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.3721030895585984,
+    "min_qpos_error_rad": 0.15639187685963984,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": 10,
+    "contacts": 4
+  },
+  {
+    "task": 37,
+    "method": "direct",
+    "final_qpos_error_rad": 1.3725435047921444,
+    "min_qpos_error_rad": 1.3725435047921444,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 112
+  },
+  {
+    "task": 37,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.3179936105811316,
+    "min_qpos_error_rad": 0.016790955695048706,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 14,
+    "contacts": 6
+  },
+  {
+    "task": 38,
+    "method": "direct",
+    "final_qpos_error_rad": 1.3122135396996353,
+    "min_qpos_error_rad": 1.3122135396996353,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 114
+  },
+  {
+    "task": 38,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.4987708144049566,
+    "min_qpos_error_rad": 0.15526846521024168,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": 10,
+    "contacts": 4
+  },
+  {
+    "task": 39,
+    "method": "direct",
+    "final_qpos_error_rad": 1.2543691766451042,
+    "min_qpos_error_rad": 1.2543691766451042,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 114
+  },
+  {
+    "task": 39,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.18452780018132933,
+    "min_qpos_error_rad": 0.12400677890785215,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 11,
+    "contacts": 5
+  },
+  {
+    "task": 40,
+    "method": "direct",
+    "final_qpos_error_rad": 1.317742862680385,
+    "min_qpos_error_rad": 1.317742862680385,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 114
+  },
+  {
+    "task": 40,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.20795347961630753,
+    "min_qpos_error_rad": 0.20795347961630753,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": 11,
+    "contacts": 5
+  },
+  {
+    "task": 41,
+    "method": "direct",
+    "final_qpos_error_rad": 1.5054340164617048,
+    "min_qpos_error_rad": 1.5054340164617048,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 112
+  },
+  {
+    "task": 41,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.14528468672582226,
+    "min_qpos_error_rad": 0.0598034149364416,
+    "final_success_0p15rad": true,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 13,
+    "contacts": 5
+  },
+  {
+    "task": 42,
+    "method": "direct",
+    "final_qpos_error_rad": 1.3450362499729502,
+    "min_qpos_error_rad": 1.3450362499729502,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 109
+  },
+  {
+    "task": 42,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.13695595321845036,
+    "min_qpos_error_rad": 0.03925077688705376,
+    "final_success_0p15rad": true,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 19,
+    "contacts": 8
+  },
+  {
+    "task": 43,
+    "method": "direct",
+    "final_qpos_error_rad": 1.0667634644563415,
+    "min_qpos_error_rad": 1.0667634644563415,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 112
+  },
+  {
+    "task": 43,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.30322133756892683,
+    "min_qpos_error_rad": 0.03210742920593653,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 16,
+    "contacts": 8
+  },
+  {
+    "task": 44,
+    "method": "direct",
+    "final_qpos_error_rad": 1.3372169096155067,
+    "min_qpos_error_rad": 1.3372169096155067,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 114
+  },
+  {
+    "task": 44,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.45334179061635405,
+    "min_qpos_error_rad": 0.06711332032063322,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 10,
+    "contacts": 4
+  },
+  {
+    "task": 45,
+    "method": "direct",
+    "final_qpos_error_rad": 1.4757222506695273,
+    "min_qpos_error_rad": 1.4757222506695273,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 113
+  },
+  {
+    "task": 45,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 1.4757222506695273,
+    "min_qpos_error_rad": 1.4757222506695273,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": 11,
+    "contacts": 113
+  },
+  {
+    "task": 46,
+    "method": "direct",
+    "final_qpos_error_rad": 1.25169433511738,
+    "min_qpos_error_rad": 1.25169433511738,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 113
+  },
+  {
+    "task": 46,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.3595992188272941,
+    "min_qpos_error_rad": 0.1042247579892785,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 12,
+    "contacts": 5
+  },
+  {
+    "task": 47,
+    "method": "direct",
+    "final_qpos_error_rad": 1.365190127681126,
+    "min_qpos_error_rad": 1.365190127681126,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 113
+  },
+  {
+    "task": 47,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.2911578398117906,
+    "min_qpos_error_rad": 0.06718174944941009,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 12,
+    "contacts": 5
+  },
+  {
+    "task": 48,
+    "method": "direct",
+    "final_qpos_error_rad": 1.4857430314879057,
+    "min_qpos_error_rad": 1.4857430314879057,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 113
+  },
+  {
+    "task": 48,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.42554049925478515,
+    "min_qpos_error_rad": 0.2539928025646967,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": 12,
+    "contacts": 5
+  },
+  {
+    "task": 49,
+    "method": "direct",
+    "final_qpos_error_rad": 1.4864210449108057,
+    "min_qpos_error_rad": 1.4864210449108057,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": false,
+    "stall_trigger_step": null,
+    "contacts": 112
+  },
+  {
+    "task": 49,
+    "method": "stall_reverse",
+    "final_qpos_error_rad": 0.32565978356117103,
+    "min_qpos_error_rad": 0.019882394104375065,
+    "final_success_0p15rad": false,
+    "ever_success_0p15rad": true,
+    "stall_trigger_step": 13,
+    "contacts": 5
+  }
+]

@@ -1,0 +1,84 @@
+{
+  "status": "independent_saved_v10_record_replay",
+  "records": 211200,
+  "unique_test_windows": 148801,
+  "unique_test_episodes": 2400,
+  "folds": 10,
+  "candidate_fits": 840,
+  "nonconverged": 0,
+  "max_record_delta_m": 0,
+  "reported_kaggle_coefficient_replay": {
+    "predictions": 13094488,
+    "max_coordinate_delta_m": 5.960464477539063e-8
+  },
+  "motion_counts": {
+    "under_5mm": 68291,
+    "from_5_to_20mm": 61432,
+    "at_least_20mm": 19078
+  },
+  "macro_mm": {
+    "lift_within": {
+      "persistence": 10.871151743288115,
+      "random_robust": 10.250974969181897,
+      "conditional_robust": 10.710479394047836,
+      "gain_robust": 11.346603645599757,
+      "full_robust": 10.224525606294893,
+      "blind_robust": 10.499068505383557
+    },
+    "push_to_lift": {
+      "persistence": 10.871151743288115,
+      "random_robust": 11.329332094213894,
+      "conditional_robust": 11.57756967130864,
+      "gain_robust": 12.253100547414059,
+      "full_robust": 11.303591039138649,
+      "blind_robust": 11.374903908338021
+    }
+  },
+  "motion_mm": {
+    "lift_within": {
+      "persistence": [
+        3.212,
+        8.874,
+        44.476
+      ],
+      "random_robust": [
+        3.755,
+        8.403,
+        39.197
+      ],
+      "gain_robust": [
+        6.379,
+        9.887,
+        33.501
+      ]
+    },
+    "push_to_lift": {
+      "persistence": [
+        3.212,
+        8.874,
+        44.476
+      ],
+      "random_robust": [
+        4.328,
+        9.187,
+        43.086
+      ],
+      "gain_robust": [
+        5.75,
+        10.069,
+        42.362
+      ]
+    }
+  },
+  "within_tail": {
+    "random_robust": {
+      "p95_mm": 35.70494,
+      "over50_fraction": 0.02294885
+    },
+    "gain_robust": {
+      "p95_mm": 31.77485,
+      "over50_fraction": 0.01601901
+    }
+  },
+  "limits": "Reaggregated saved episode errors, motion strata, fold checksums, split disjointness and budgets. The Lift prepared archive was unavailable for this check; raw source, per-episode training budgets, repeated acquisition and coefficient inference were outside its scope. Sensor strata use saved labels."
+}

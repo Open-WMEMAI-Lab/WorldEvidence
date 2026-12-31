@@ -1,0 +1,52 @@
+{
+  "status": "partial_retrospective_push_development",
+  "source_sha256": "3561b7a2915b178b0fa7799ac21429950493851c282da29b43d2f71c9fc2fc72",
+  "git_blob": "89a75cc616039d8bd054f14b73ffaea8f58340a5",
+  "completed_robots": [
+    1,
+    3,
+    5
+  ],
+  "not_completed": [
+    7,
+    8
+  ],
+  "fit_candidates": 252,
+  "nonconverged": 0,
+  "errors_mm_rounded": {
+    "1": {
+      "persistence": 11.3987,
+      "random_ridge": 11.8844,
+      "random_robust": 11.0585,
+      "conditional_ridge": 13.4754,
+      "conditional_robust": 11.1474,
+      "gain_ridge": 13.5221,
+      "gain_robust": 11.3324,
+      "full_robust": 11.0377,
+      "blind_robust": 11.0713
+    },
+    "3": {
+      "persistence": 10.6817,
+      "random_ridge": 11.1014,
+      "random_robust": 10.2497,
+      "conditional_ridge": 12.5105,
+      "conditional_robust": 10.3597,
+      "gain_ridge": 12.6802,
+      "gain_robust": 10.6007,
+      "full_robust": 10.2285,
+      "blind_robust": 10.2386
+    },
+    "5": {
+      "persistence": 9.156,
+      "random_ridge": 9.6965,
+      "random_robust": 8.7928,
+      "conditional_ridge": 11.2879,
+      "conditional_robust": 8.8847,
+      "gain_ridge": 11.0118,
+      "gain_robust": 8.9794,
+      "full_robust": 8.7612,
+      "blind_robust": 8.7735
+    }
+  },
+  "limits": "V10 module git blob matches locally executed code. Local supporting numerical V9 helper functions reproduced from repo; not a full Kaggle environment test. Remaining folds timed out; no fresh Lift outcome inspected. Gain lost to random in every completed development fold."
+}

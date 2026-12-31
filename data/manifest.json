@@ -1,0 +1,794 @@
+{
+  "schema_version": 1,
+  "datasets": [
+    {
+      "name": "PreplayWM-OOD",
+      "source": "https://huggingface.co/datasets/Zihan-Zoe/PreplayWM-OOD",
+      "revision": "cd14112f9adcca4af9fe2e5caf6893c565f4214d",
+      "license": "CC BY 4.0",
+      "local_manifest": "preplaywm/manifest.json",
+      "suite_hashes": "preplaywm/source_hashes.json",
+      "suites": 13,
+      "tasks": 650,
+      "domains": [
+        "PushT",
+        "Reacher",
+        "OGBench Cube",
+        "TwoRoom"
+      ],
+      "description": "Thirteen OOD task suites (650 tasks); study protocols specify the evaluated subsets."
+    },
+    {
+      "name": "ContextWorld",
+      "source": "https://huggingface.co/datasets/ag6666/ContextWorld",
+      "revision": "7333a70f44bbe96ed84ac8dfb565e65766cd2194",
+      "license": "CC BY 4.0",
+      "fetch": "../experiments/pla/pla05i/fetch.py",
+      "description": "Paired physical interaction fragments with study-specific splits and appearance transformations.",
+      "upstream_code": "https://github.com/Anguo-star/ContextWorld/tree/7eb848164657b0e643c4e6f452eda2e04f08ed39",
+      "prepare": "../scripts/data/contextworld_source.py",
+      "archive_sha256": "f0ed2f69b4ac500a3d863159ebd94aee4c2460d5499cecee716e6ac1d326391b",
+      "manifest_sha256": "8f59b8f076318f8dd9bbaab2270a59a5387a0247371e81174565f3f1b6d0297c",
+      "upstream_files_restored": 125,
+      "source_manifest_entries": 11105,
+      "upstream_tree_sha256": "c1897710db52bf57dec5fc5a32bb9b4db2947f089aa90d2f7da492d73184d76a",
+      "upstream_source_bytes": 5688607
+    },
+    {
+      "name": "LIBERO-CF64k",
+      "source": "https://huggingface.co/datasets/OpenWAM-Stanford/LIBERO-CF64k",
+      "revision": "c1f915a37d868dbb008d13b5621a38ec8c2eb373",
+      "license": "CC BY 4.0",
+      "source_subset": {
+        "segments": 90,
+        "contexts": 30,
+        "selection": "../experiments/pla/pla05g/selection.json",
+        "recovery": "../scripts/data/libero.py",
+        "download": "../scripts/data/libero_source.py",
+        "range_manifest": "../config/eval/libero_ranges.json",
+        "range_manifest_sha256": "12f808e44f9bdd84b13143c3a9dd727ede2fbaca3faaa0d6fac804471436ace2"
+      }
+    },
+    {
+      "name": "TriFinger RL Datasets",
+      "source": "https://github.com/rr-learning/trifinger_rl_datasets/tree/f23729f90634f570d7c3dfc2fba5d8c0e838cf44",
+      "upstream_code": "https://github.com/rr-learning/trifinger_rl_datasets/tree/f23729f90634f570d7c3dfc2fba5d8c0e838cf44",
+      "revision": "f23729f90634f570d7c3dfc2fba5d8c0e838cf44",
+      "studies": [
+        "V9",
+        "V10",
+        "V11",
+        "V12"
+      ],
+      "environment": "../config/env/trifinger.txt",
+      "variants": [
+        {
+          "id": "trifinger-cube-push-real-mixed-v0",
+          "study": "V9",
+          "manifest_url": "https://robots.real-robot-challenge.com/public/trifinger_rl_datasets/trifinger-cube-push-real-mixed-v0.zarr/dataset.yaml",
+          "manifest_sha256": "de94f6d88cf1576a6c86da00df612d3df531dd737c0eead458d806229508b7ac",
+          "data_md5": "4b7e83780dae767728ab760d9a81b99d",
+          "bytes": 980000000,
+          "data_sha256": "8de34f27cd0314e5e5de7568fbc72d1036d611bcbfb8ea1184bd10d1f144bd5c",
+          "prepared_windows_sha256": "b592361ed97baa11b83ba2a70197afd0e96443fea2396773a07eaf12fe6a9157",
+          "episode_boundaries_sha256": "399bd58c57c2aa667ba7a493cf8ae4a539644f2425e1b6cea660f76116e398d9",
+          "episodes": 3200,
+          "windows": 99200
+        },
+        {
+          "id": "trifinger-cube-lift-real-mixed-v0",
+          "study": "V10",
+          "manifest_url": "https://robots.real-robot-challenge.com/public/trifinger_rl_datasets/trifinger-cube-lift-real-mixed-v0.zarr/dataset.yaml",
+          "manifest_sha256": "f56ddc47d315c4ae693d9c49b3366b1f9ce0897b8421eaa5b7de13cac036c9b7",
+          "data_md5": "9c2e8373f9e203727ac59fc310701054",
+          "bytes": 1200000000,
+          "data_sha256": "ec9de8fe285d6a15ff76821e0d95fa0906a60dd3961a5b53d31aa7cf5faf496e",
+          "prepared_windows_sha256": "d7d9244dd5deee8c5d5d57e76919a959b53b037fd679da874a1976ff25aa997a",
+          "episode_boundaries_sha256": "95059a59e94c6a42fc74d19431e66ca473fdd4183439201dc3df5ba6b99e897e",
+          "episodes": 2400,
+          "windows": 148801
+        },
+        {
+          "id": "trifinger-cube-lift-real-weak-n-expert-v0",
+          "study": "V11",
+          "manifest_url": "https://robots.real-robot-challenge.com/public/trifinger_rl_datasets/trifinger-cube-lift-real-weak-n-expert-v0.zarr/dataset.yaml",
+          "manifest_sha256": "9e4dc529ed89d7f7a088959929185ed27c71d60c398ee31e2a2228021a9dce23",
+          "data_md5": "b9d0d74a37bb5e08dd6f5ca9da209ef4",
+          "bytes": 1200000000,
+          "data_sha256": "dca1029a91adfebd12ce4dad5992f8633ed8890116bd2eec5d605461cf81918b"
+        },
+        {
+          "id": "trifinger-cube-lift-real-smooth-expert-v0",
+          "study": "V11",
+          "manifest_url": "https://robots.real-robot-challenge.com/public/trifinger_rl_datasets/trifinger-cube-lift-real-smooth-expert-v0.zarr/dataset.yaml",
+          "manifest_sha256": "fa8c991db46f33caf724e1a7480e509dbbd563ed70fc8053943e406af1b79f65",
+          "data_md5": "787c51fd4241eccc390d3f4502a96e4f",
+          "bytes": 1300000000,
+          "data_sha256": "4349a00041705f888eee008cf16cd4caea5bb148bf647dc4da882613c979de65"
+        },
+        {
+          "id": "trifinger-cube-push-real-expert-v0",
+          "study": "V12",
+          "manifest_url": "https://robots.real-robot-challenge.com/public/trifinger_rl_datasets/trifinger-cube-push-real-expert-v0.zarr/dataset.yaml",
+          "manifest_sha256": "dfff56375db5d1c35f54b796d77f0a68af913fd0d7d9176c16f387b397dcf528",
+          "data_md5": "a768c6318b0923acbc2d0cda5a891494",
+          "bytes": 980000000,
+          "data_sha256": "358508675bb0db5a29693fd7fee73818144964ea49459850cfe502e67751c078"
+        },
+        {
+          "id": "trifinger-cube-lift-real-expert-v0",
+          "study": "V12",
+          "manifest_url": "https://robots.real-robot-challenge.com/public/trifinger_rl_datasets/trifinger-cube-lift-real-expert-v0.zarr/dataset.yaml",
+          "manifest_sha256": "6df8e741438eff3d1f7b896784cbb78bb59cb3698a1d0a5c02efca828d2bc33b",
+          "data_md5": "6da61198d512a3101ede023ae7174d9b",
+          "bytes": 1200000000,
+          "data_sha256": "c5717f1726cea959cbd2d55a99ae5aa3aee74350a4234b0dbf80e4608c5342f2"
+        }
+      ],
+      "code_license": "BSD-3-Clause",
+      "dataset_doi": "https://doi.org/10.17617/3.DXZ7TL",
+      "dataset_license": "CC BY 4.0"
+    },
+    {
+      "name": "DROID",
+      "source": "https://huggingface.co/datasets/lerobot/droid_100",
+      "revision": "16cf0ac8bcd61bcf7362ea4894d49a462c1b6bab",
+      "prepare": "../worldevidence/droid.py",
+      "environment": "../config/env/droid.txt",
+      "publisher_card_license": "MIT",
+      "upstream_license": "CC BY 4.0",
+      "upstream_reference": "https://arxiv.org/html/2403.12945v2"
+    },
+    {
+      "name": "Mobile ALOHA",
+      "source": "https://huggingface.co/datasets/lerobot/aloha_mobile_cabinet",
+      "revision": "4a8678a8ea4ea78891eada9babc1138eac01018f",
+      "studies": [
+        "V15"
+      ],
+      "prepare": "../experiments/development/v15/aloha.py"
+    },
+    {
+      "name": "LeWM",
+      "source": "https://huggingface.co/collections/quentinll/lewm",
+      "upstream_code": "https://github.com/lucas-maes/le-wm/tree/8edfeb336732b5f3ce7b8b210d0ba370a09e2cac",
+      "prepare": "../worldevidence/upstream_lewm.py",
+      "environment": "../config/env/lewm.txt",
+      "dataset_revision": "6903a2de048b13819d812da0b4dd661290bc01e4",
+      "model_revision": "77adaae0bc31deab21c93740d1f8bb947cd0bdec",
+      "publisher_card_license": "MIT",
+      "dataset_source": "https://huggingface.co/datasets/quentinll/lewm-tworooms",
+      "dataset_file": {
+        "path": "tworoom.tar.zst",
+        "bytes": 3425937909,
+        "sha256": "494b1a02f0765cd9a0d9daf1786c419ced1009977fc45d01e3158932f8d080ca"
+      }
+    },
+    {
+      "name": "Simulation cohorts",
+      "source": "../config/reproduction/records/archives/archive_hashes.json",
+      "study_catalog": "../config/eval/studies.json",
+      "description": "FetchPush, FetchSlide and study-specific simulation cohorts."
+    },
+    {
+      "name": "AdaJEPA PushObj",
+      "source": "https://github.com/agentic-learning-ai-lab/adajepa/tree/51d8665b7978824bd218decab9e05ddb6eb1f47b",
+      "release": "https://drive.google.com/drive/folders/11IVDIrVDU6W47txR_ku1RkhRUj9F4ybs",
+      "studies": [
+        "PLA03A",
+        "PLA03B",
+        "PLA03C",
+        "PLA03D",
+        "PLA03E",
+        "PLA04A",
+        "DECISION_EVIDENCE",
+        "CONFIRMATORY"
+      ],
+      "prepare": "../scripts/data/pushobj.py",
+      "code": [
+        {
+          "repository": "https://github.com/agentic-learning-ai-lab/adajepa.git",
+          "revision": "51d8665b7978824bd218decab9e05ddb6eb1f47b",
+          "license": "MIT"
+        },
+        {
+          "repository": "https://github.com/akshaymete/optta.git",
+          "revision": "6b0ba9239359133f8c567d6f040ea4faceac961b",
+          "license": "MIT"
+        }
+      ],
+      "archives": [
+        {
+          "file": "pushobj_shape_shift.zip",
+          "url": "https://drive.google.com/file/d/1tlwPmQ4CPCRDIaP0bFtsvZH_NK5t03XT/view",
+          "download": "https://drive.usercontent.google.com/download?id=1tlwPmQ4CPCRDIaP0bFtsvZH_NK5t03XT&export=download&confirm=t",
+          "bytes": 382577198,
+          "sha256": "d7dc41750e81dccfb759d40a074bf5a4555a2f95e453ef8a03705eb6799c1f62",
+          "members": [
+            {
+              "path": "pushobj_shape_shift/checkpoints/model_latest.pth",
+              "output": "checkpoints/pushobj_shape_shift/checkpoints/model_latest.pth",
+              "bytes": 418103400,
+              "sha256": "6a0a75a94eefa4ca1e261cd1010c2c886e1465ce77035ec8a802eb75db3ead95"
+            },
+            {
+              "path": "pushobj_shape_shift/hydra.yaml",
+              "output": "checkpoints/pushobj_shape_shift/hydra.yaml",
+              "bytes": 2084,
+              "sha256": "f78036e5186f236c37000f52e4532183807bd275ad5e4db1f8a2df7890e90fdd"
+            }
+          ]
+        },
+        {
+          "file": "pushobj_eval.zip",
+          "url": "https://drive.google.com/file/d/1LNoPl-3XTlBFGSPg6DFqNXF3rv01LbUf/view",
+          "download": "https://drive.usercontent.google.com/download?id=1LNoPl-3XTlBFGSPg6DFqNXF3rv01LbUf&export=download&confirm=t",
+          "bytes": 4147919,
+          "sha256": "92c81379bae925726cc8300bcd1da8db62777e39e6b006fc736622d59877f756",
+          "members": [
+            {
+              "path": "pushobj_eval/val_T/plan_targets.pkl",
+              "output": "targets/val_T/plan_targets.pkl",
+              "bytes": 808238,
+              "sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+            },
+            {
+              "path": "pushobj_eval/val_I/plan_targets.pkl",
+              "output": "targets/val_I/plan_targets.pkl",
+              "bytes": 808241,
+              "sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "LeRobot PushT",
+      "source": "https://huggingface.co/datasets/lerobot/pusht",
+      "revision": "7628202a2180972f291ba1bc6723834921e72c19",
+      "studies": [
+        "PLA05D",
+        "PLA05E",
+        "PLA05F"
+      ],
+      "prepare": "../scripts/data/pusht.py",
+      "episodes": 206,
+      "frames": 25650,
+      "files": [
+        {
+          "path": "data/chunk-000/file-000.parquet",
+          "sha256": "9abc0431f12d10c33b5b37b1bf1e6e557c8ae1c8c29fb86658969e48fcbbbf01",
+          "bytes": 674393,
+          "destination": "file-000.parquet"
+        },
+        {
+          "path": "meta/episodes/chunk-000/file-000.parquet",
+          "sha256": "bc1226f33d3d1635ec1954f9942073709be8e106fde5f4f16b9d52edc4e0ebc4",
+          "bytes": 106584,
+          "destination": "episodes.parquet"
+        },
+        {
+          "path": "meta/info.json",
+          "sha256": "0b46becc21ad92b117da1e95daf44110bb21d0bde75638b4ad167c8ccd959d38",
+          "bytes": 2261,
+          "destination": "info.json"
+        },
+        {
+          "path": "meta/stats.json",
+          "sha256": "2a58f97df48893274c587fdf09f5cecb31fe385b1e188a82197a8972ccfb9d6d",
+          "bytes": 4371,
+          "destination": "stats.json"
+        },
+        {
+          "path": "videos/observation.image/chunk-000/file-000.mp4",
+          "sha256": "f58d11857651dad5983c021b56a50a68a6ce19068834c1fb5cac099219fb3a78",
+          "bytes": 6890970,
+          "destination": "file-000.mp4"
+        },
+        {
+          "path": "meta/tasks.parquet",
+          "destination": "tasks.parquet",
+          "sha256": "95535f5152771bc0a6ab0fd93d23d7c1fecd9b7a13dc117852dfdd94f5b2c711",
+          "bytes": 2265
+        }
+      ],
+      "revision_record": "{\"repo\": \"lerobot/pusht\", \"revision\": \"7628202a2180972f291ba1bc6723834921e72c19\", \"files\": [\".gitattributes\", \"README.md\", \"data/chunk-000/file-000.parquet\", \"meta/episodes/chunk-000/file-000.parquet\", \"meta/info.json\", \"meta/stats.json\", \"meta/tasks.parquet\", \"videos/observation.image/chunk-000/file-000.mp4\"]}",
+      "revision_record_sha256": "70d71b2ac14d2baf335f1c9dca1e02e5adfebe8761ee6b5f00b550e46c12db98",
+      "publisher_card_license": "MIT"
+    }
+  ],
+  "checkpoints": [
+    {
+      "name": "LeWM TwoRoom",
+      "source": "https://huggingface.co/quentinll/lewm-tworooms",
+      "revision": "77adaae0bc31deab21c93740d1f8bb947cd0bdec",
+      "collection": "https://huggingface.co/collections/quentinll/lewm",
+      "license": "MIT",
+      "files": [
+        {
+          "path": "weights.pt",
+          "bytes": 72290849,
+          "sha256": "566f223624ea4bfb39dbfe6ae731198dd6ea73b7b8919fed6b1ecafca810f7dd"
+        },
+        {
+          "path": "config.json",
+          "bytes": 1313,
+          "sha256": "2564086e961e7b5c7c04dffc451091115b389a590645ff19653c64fd0bc16e09"
+        }
+      ]
+    },
+    {
+      "name": "GAWM",
+      "source": "https://huggingface.co/kikihuang/GA-WM",
+      "revision": "0c4545bd0d5aeb8adec62cf122493a4711be6108",
+      "checksum_file": "SHA256SUMS",
+      "checksum_sha256": "2e61186d4fbcbbb9b8722e46ac743e5216a3cb3ae8fc7c0e1a70ef0f55c50e79",
+      "files": [
+        {
+          "path": "gawm_pusht_object.ckpt",
+          "bytes": 73562863,
+          "sha256": "dd818672a0274ba7bd6383ed9685c5ef2c164197fb0a69d68df05a01fb3cc7d9"
+        },
+        {
+          "path": "gawm_reacher_object.ckpt",
+          "bytes": 73565334,
+          "sha256": "c143efb709e7dcac9ac49593242b58c3c1cb2d27ce7c657227a9d0a748fadd3e"
+        },
+        {
+          "path": "gawm_tworoom_object.ckpt",
+          "bytes": 73558767,
+          "sha256": "fad66d19c888b01a483d1571d967aa5c67c6c69d1d11a563bea2d1c5e5bc19a4"
+        }
+      ]
+    },
+    {
+      "name": "GOLeWM",
+      "source": "https://huggingface.co/JunkyByte/GOLeWM",
+      "revision": "a01541ef5604f5be0556362cf1bfe0f14cb57432",
+      "license": "MIT",
+      "files": [
+        {
+          "path": "checkpoints/GOLeWM-ogb-4slots-s3072/weights_epoch_10.pt",
+          "bytes": 60774611,
+          "sha256": "62e4d775144ad8cf9e9c8dbfee4b516a3ab951e98b460829d393c1cdfc3944fc"
+        },
+        {
+          "path": "checkpoints/GOLeWM-pusht-4slots-s3072/weights_epoch_10.pt",
+          "bytes": 60774035,
+          "sha256": "79ce96de6f7e337351692f88b69bd784e15cbb09b601acd02636e9b42ec8d160"
+        },
+        {
+          "path": "checkpoints/GOLeWM-pusht-4slots-s3072/config.json",
+          "bytes": 2518,
+          "sha256": "8df97f30f6f501d4863467a292dbda424845a245cbc106e63a60a848fe7dcbd8"
+        },
+        {
+          "path": "checkpoints/GOLeWM-ogb-4slots-s3072/config.json",
+          "bytes": 2518,
+          "sha256": "44e41d2c45203bee38dba4cd9fd2f8bd66656f8f3f60308ae5923b2aaf3c350b"
+        },
+        {
+          "path": "checkpoints/GOLeWM-ogb-4slots-s3072/config.yaml",
+          "bytes": 4436,
+          "sha256": "3e12b77f0ca9a2050966ffdc7559c39013bc63a6475445c837cce9d52bfa6d6c"
+        },
+        {
+          "path": "checkpoints/GOLeWM-tworoom-2slots-s3072/weights_epoch_10.pt",
+          "bytes": 60773011,
+          "sha256": "bd5cbaa5d343139f9aad339422a9b8784e8985eeee54c53b0efa8394c77236b4"
+        },
+        {
+          "path": "checkpoints/GOLeWM-tworoom-2slots-s3072/config.json",
+          "bytes": 2518,
+          "sha256": "365bff182636baac62c0b43d0dea60ff39294cd389baf2cc40b86ba6ac59ee05"
+        }
+      ],
+      "code": "https://github.com/JunkyByte/GOLeWM/tree/aaa800c56e53d216a8d6071f1e4207060412b89c"
+    },
+    {
+      "name": "INTACT-JEPA",
+      "source": "https://huggingface.co/INTACT-JEPA/INTACT",
+      "revision": "51a7ad90193c69b8e247a1cf434d90d4a416ae1f",
+      "license": "MIT",
+      "manifest": "INTACT-no-previous-action/MANIFEST.json",
+      "manifest_sha256": "ab7b019272bac59edcee8c492784450cb08256b17081ed24832e22026004d751",
+      "files": [
+        {
+          "path": "INTACT-no-previous-action/intact-goal-e1-single-history-free-seed0.tar.gz",
+          "bytes": 307569269,
+          "sha256": "73c28e91592c87f286a010c069897d755cb84eef0e521da10a4f72440df1f58f",
+          "member": {
+            "path": "checkpoints/intact_goal_history_free_pusht_s0_p77_v1/weights_epoch_1.pt",
+            "sha256": "a90b17296f1f4fb53771b5d0abb1aeb5f4d9b63d39aed9a893f1c71f60b5a984"
+          }
+        }
+      ],
+      "code": "https://github.com/zju3dv/INTACT-JEPA/tree/69f8a2e96c00417a1df1b321e736d2e2634ebe30"
+    },
+    {
+      "name": "LoL-WM",
+      "source": "https://huggingface.co/Delin1001/Dual-WM-Checkpoints",
+      "revision": "1e854918a4b6d0ebdf434dde78165e3c87e62ea8",
+      "files": [
+        {
+          "path": "dual-wm-checkpoints.tar.gz",
+          "bytes": 649663600,
+          "sha256": "57bcf47d41eb27c650ec6c27515354fbc3956133c7d5b8d81f6426bf8acf6ebf"
+        }
+      ]
+    },
+    {
+      "name": "LeWAM TwoRoom",
+      "source": "https://huggingface.co/LeWAM/lewam-tworoom",
+      "revision": "daf0fff66929d30e3eeab1ff4c6e9f0bd045faab",
+      "license": "MIT",
+      "files": [
+        {
+          "path": "lewam_best.pt",
+          "bytes": 63905339,
+          "sha256": "3370e82ce833d1ce2d3d483de8561c78d552cfc3d2f9738a86a9fde647d839b4"
+        }
+      ]
+    },
+    {
+      "name": "LeWM PushT",
+      "source": "https://huggingface.co/quentinll/lewm-pusht",
+      "revision": "22b330c28c27ead4bfd1888615af1340e3fe9052",
+      "license": "MIT",
+      "files": [
+        {
+          "path": "weights.pt",
+          "bytes": 72290721,
+          "sha256": "48938400ae3464c9680731287f583a9cb516f55a8ec64ea13a91be47fb15b607"
+        },
+        {
+          "path": "config.json",
+          "bytes": 1313,
+          "sha256": "2564086e961e7b5c7c04dffc451091115b389a590645ff19653c64fd0bc16e09"
+        }
+      ]
+    },
+    {
+      "name": "LeWAM PushT",
+      "source": "https://huggingface.co/LeWAM/lewam-pusht",
+      "revision": "d8e7039c6e3d8eaec320ba0d0122a5e9c9ce23c2",
+      "files": [
+        {
+          "path": "lewam_best.pt",
+          "bytes": 63906043,
+          "sha256": "e649a703b224e4144fa068b73ae6ab3735cf60b81ed2ffe36898c1e26474d5fb"
+        },
+        {
+          "path": "lewam_config.json",
+          "bytes": 1046,
+          "sha256": "ce62d0964ec1a44ce8b0c5d6438e33f3e9c91c5050cc9595ea91d75a864e7efc"
+        }
+      ],
+      "code": "https://github.com/MinghaoFu/lewam/tree/dd36038b8930ca439c2d3c7d4d92f81f1caf6c18",
+      "code_archive": {
+        "url": "https://codeload.github.com/MinghaoFu/lewam/tar.gz/dd36038b8930ca439c2d3c7d4d92f81f1caf6c18",
+        "sha256": "31cd2fd3aed07f9c2c0c557d9455ac5ecfb2f54880a3bb8f25400c86dec990fd"
+      },
+      "license": "MIT"
+    },
+    {
+      "name": "LeWM Reacher",
+      "source": "https://huggingface.co/quentinll/lewm-reacher",
+      "revision": "62adae4b71dc474ddf8f794c476ebfe737a743ca",
+      "license": "MIT",
+      "files": [
+        {
+          "path": "weights.pt",
+          "bytes": 72290849,
+          "sha256": "eb70b1fd5409f8f81875d62f5ee5a20dd220a3128a477de66b5760f475f0f469"
+        },
+        {
+          "path": "config.json",
+          "bytes": 1313,
+          "sha256": "2564086e961e7b5c7c04dffc451091115b389a590645ff19653c64fd0bc16e09"
+        }
+      ]
+    },
+    {
+      "name": "DINOv2 V8",
+      "source": "https://huggingface.co/facebook/dinov2-small",
+      "revision": "ed25f3a31f01632728cabb09d1542f84ab7b0056",
+      "publisher_card_license": "Apache-2.0",
+      "studies": [
+        "V8"
+      ],
+      "files": [
+        {
+          "path": "model.safetensors",
+          "bytes": 88249960,
+          "sha256": "ae1e99fcefd534ed978cdeb8326f08030c96e28b7a81ffcbc98a857c84d14be1"
+        },
+        {
+          "path": "config.json",
+          "bytes": 547,
+          "sha256": "1809f83e3bdb1609a501a610ad4a742f4fd8ae44d72ca4aa0df52d1f2ac8628d"
+        }
+      ]
+    },
+    {
+      "name": "DINOv2 V15",
+      "source": "https://huggingface.co/facebook/dinov2-small",
+      "revision": "8c0210022ead0e9012784aecff426ff6613bf835",
+      "publisher_card_license": "CC BY-NC 4.0",
+      "studies": [
+        "V15"
+      ],
+      "files": [
+        {
+          "path": "model.safetensors",
+          "bytes": 88249960,
+          "sha256": "ae1e99fcefd534ed978cdeb8326f08030c96e28b7a81ffcbc98a857c84d14be1"
+        },
+        {
+          "path": "config.json",
+          "bytes": 547,
+          "sha256": "1809f83e3bdb1609a501a610ad4a742f4fd8ae44d72ca4aa0df52d1f2ac8628d"
+        }
+      ]
+    },
+    {
+      "name": "PreplayWM Reacher",
+      "source": "https://huggingface.co/Zihan-Zoe/preplaywm-v1",
+      "revision": "d95c99fd7419c394b7e5ce22bd479e1ff65f21b1",
+      "license": "MIT",
+      "files": [
+        {
+          "path": "checkpoints/reacher_block_idm.pt",
+          "bytes": 1504194,
+          "sha256": "1f51502fbf1f9e7e28e44b58f2f7187bc41d765d06d63e73e6a6719f5e8844fd"
+        },
+        {
+          "path": "action_scalers_and_stats.json",
+          "bytes": 1188,
+          "sha256": "9f2dd4f5758b160435fcb344dd35c7657bc1ebef4b08b2ba720168c25daaa87d"
+        }
+      ]
+    },
+    {
+      "name": "VQ-BeT PushT",
+      "source": "https://huggingface.co/lerobot/vqbet_pusht",
+      "revision": "7ce0176df21f24097fec4f1d3ffbb95573eaffc3",
+      "directory": "vqbet",
+      "publisher_card_license": "Apache-2.0",
+      "studies": [
+        "PLA05D",
+        "PLA05E",
+        "PLA05F"
+      ],
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "4f497dcd2cfb5efe52123c358a658b1650c4e714d6353261d0465668bfcad7ba",
+          "bytes": 2955
+        },
+        {
+          "path": "config.json",
+          "sha256": "3c3b458997f04f94f8df6cbac15937c69f64a534c9c54a28b55261ead6cb8585",
+          "bytes": 1599
+        },
+        {
+          "path": "policy_postprocessor.json",
+          "sha256": "3449528c2dac8af150b108c99a87cd32b279fe529d1363acc98ad6a0a9178d20",
+          "bytes": 658
+        },
+        {
+          "path": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+          "sha256": "f56c726358235d3d17e353808a3a63544cd84c59c27f21553a9372858ad1d24f",
+          "bytes": 320
+        },
+        {
+          "path": "policy_preprocessor.json",
+          "sha256": "84beb6089849466e95375ef7147410f3faf643c5bdaf4badde7ddffbf6b933ee",
+          "bytes": 1143
+        },
+        {
+          "path": "policy_preprocessor_step_3_normalizer_processor.safetensors",
+          "sha256": "f56c726358235d3d17e353808a3a63544cd84c59c27f21553a9372858ad1d24f",
+          "bytes": 320
+        },
+        {
+          "path": "train_config.json",
+          "sha256": "31a1b6edd02d24406dae912f7cc644ad035e240cecd7d82b9df9775b6c2149dc",
+          "bytes": 5940
+        },
+        {
+          "path": "model.safetensors",
+          "sha256": "2b1f2e478621f91a00c36cfa0dc06bf8f5ab1cc7d1bc1d86f58e53fec33b866b",
+          "bytes": 158151458
+        }
+      ]
+    },
+    {
+      "name": "ACT PushT",
+      "source": "https://huggingface.co/aadarshram/act_pusht",
+      "revision": "6d403b142934aaef61fc07f5eec1515c4325751f",
+      "directory": "act",
+      "publisher_card_license": "Apache-2.0",
+      "studies": [
+        "PLA05E"
+      ],
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "33142fae10336df5c9137f3da809476ecb821c871636b814086f3a23df9bef89",
+          "bytes": 1953
+        },
+        {
+          "path": "config.json",
+          "sha256": "541ce265150b3f45ee7c8d43d308facfc31a8e07f8d8bcb95bb5fc3df86bb981",
+          "bytes": 1478
+        },
+        {
+          "path": "policy_postprocessor.json",
+          "sha256": "9ca3b5a1986e8b6d4f41238446eb7b3637776853102ae7f9e8ba29700e6a2e66",
+          "bytes": 660
+        },
+        {
+          "path": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+          "sha256": "bc174a7436ff5075efebe7be7cece5e5d8430658cc9b5314fb8a652eab912d96",
+          "bytes": 4204
+        },
+        {
+          "path": "policy_preprocessor.json",
+          "sha256": "39af97ab0d52b54f441fce4925a27b97fd2c20c67f17099d0c63c4746d5169f5",
+          "bytes": 1145
+        },
+        {
+          "path": "policy_preprocessor_step_3_normalizer_processor.safetensors",
+          "sha256": "bc174a7436ff5075efebe7be7cece5e5d8430658cc9b5314fb8a652eab912d96",
+          "bytes": 4204
+        },
+        {
+          "path": "train_config.json",
+          "sha256": "eab635d09399d34cdcd668942f3de5c31a7103eea0fbe6d296902e03cabbd4a6",
+          "bytes": 4599
+        },
+        {
+          "path": "model.safetensors",
+          "sha256": "dfa923d7f82fc152b5c70e27aa7087ebd0f5fd86a486c22ea255748d0a932208",
+          "bytes": 206666936
+        }
+      ]
+    },
+    {
+      "name": "SmolVLA PushT",
+      "source": "https://huggingface.co/cl047/MySmolvlaModel",
+      "revision": "7ab86422a76c4a4df6f13210cee801e75c64bfdf",
+      "directory": "smolvla",
+      "publisher_card_license": "Apache-2.0",
+      "studies": [
+        "PLA05E"
+      ],
+      "files": [
+        {
+          "path": "README.md",
+          "sha256": "1f4ea5dec4c9eef5ce5c1c421c781e20751a36818964b45c279ff07681d95c33",
+          "bytes": 5970
+        },
+        {
+          "path": "config.json",
+          "sha256": "73cf224ad349b1df95d83f49dfff84774118b9da137cddd0dc1dad189d34fd27",
+          "bytes": 2123
+        },
+        {
+          "path": "policy_postprocessor.json",
+          "sha256": "e4c96c985d60eabc6931a18868892cc233810a6025e8f486343fed76b3e76f3a",
+          "bytes": 660
+        },
+        {
+          "path": "policy_postprocessor_step_0_unnormalizer_processor.safetensors",
+          "sha256": "bc174a7436ff5075efebe7be7cece5e5d8430658cc9b5314fb8a652eab912d96",
+          "bytes": 4204
+        },
+        {
+          "path": "policy_preprocessor.json",
+          "sha256": "4436481c0b6a41b7fced6763cc0a99f8b36ab005140d06cd5d4f3fc151be79e4",
+          "bytes": 1566
+        },
+        {
+          "path": "policy_preprocessor_step_5_normalizer_processor.safetensors",
+          "sha256": "b45fe04562987b011112d37c84e5a607a49ff8076be197a0f70f9c93d8c001b5",
+          "bytes": 4204
+        },
+        {
+          "path": "tokenizer/chat_template.jinja",
+          "sha256": "830005085ddd94cec605b6e21b885b28ffad6e3f82ee6a212c523533e8f04f01",
+          "bytes": 403
+        },
+        {
+          "path": "tokenizer/tokenizer.json",
+          "sha256": "658fdd4589e533bda87358ad06229146e87e1d725198a40eaab4d93c75576aee",
+          "bytes": 3548727
+        },
+        {
+          "path": "tokenizer/tokenizer_config.json",
+          "sha256": "fd87e003eef34b916fce3386cfe07c513a56c5bdc7b83e2c7da93cad2efee9c3",
+          "bytes": 838
+        },
+        {
+          "path": "train_config.json",
+          "sha256": "102d142556d693ebb2a42bb9dae64c4c719c8c43e38929be9c61c9c0e56cd675",
+          "bytes": 8006
+        },
+        {
+          "path": "model.safetensors",
+          "sha256": "26a0a7d66f29377555c271cc4621ed1528273884e2a64d98a677bc5fba32ba4e",
+          "bytes": 1197789256
+        }
+      ]
+    },
+    {
+      "name": "SmolVLM2 architecture",
+      "source": "https://huggingface.co/HuggingFaceTB/SmolVLM2-500M-Video-Instruct",
+      "revision": "4cde9d208e19519c36917aa170fffc7e381aa0ad",
+      "directory": "smolvlm_arch",
+      "studies": [
+        "PLA05E"
+      ],
+      "files": [
+        {
+          "path": "added_tokens.json",
+          "sha256": "74135b8664b56088c0006f1c8e848d79a8eba003411f72ebf1dc2ee96227be3a",
+          "bytes": 4739
+        },
+        {
+          "path": "chat_template.json",
+          "sha256": "9bc4f36b8d064f824368648472a4a09268c4bbf9bf930f04fae47f1f596dae92",
+          "bytes": 517
+        },
+        {
+          "path": "config.json",
+          "sha256": "ea6bc1237e96247f6258de3e202e2e62b93d6f386dc47e7b36b5588bf3a15e17",
+          "bytes": 3767
+        },
+        {
+          "path": "generation_config.json",
+          "sha256": "34835060c9f0f74d1acb456cc72ca32746d3843d9eb5f578f9cbffac1d2eb840",
+          "bytes": 136
+        },
+        {
+          "path": "merges.txt",
+          "sha256": "0b54e8aa4e53d5383e2e4bc635a56b43f9647f7b13832d5d9ecd8f82dac4f510",
+          "bytes": 466391
+        },
+        {
+          "path": "preprocessor_config.json",
+          "sha256": "149e315d9410368e5491455bb06e0f763426e9e56cca731c13b24404a29b6374",
+          "bytes": 599
+        },
+        {
+          "path": "processor_config.json",
+          "sha256": "f3ad45028447b3562b4752be0d5916d6806c1ef589091a469608dcf0faa1737c",
+          "bytes": 67
+        },
+        {
+          "path": "special_tokens_map.json",
+          "sha256": "2dfea2a426162316ff1567c82bc6d36d9690cd9f90455f075c77daca78b45c60",
+          "bytes": 868
+        },
+        {
+          "path": "tokenizer.json",
+          "sha256": "5ece781dc8d2b2f3e2f289ca0ae50b17cfc27dd27bfe7971bb8241e0b964331a",
+          "bytes": 3548256
+        },
+        {
+          "path": "tokenizer_config.json",
+          "sha256": "8b262ec2acb7773caac7b1e59edf921671cdb4c7c815a9c714242540d3fcb531",
+          "bytes": 28713
+        },
+        {
+          "path": "vocab.json",
+          "sha256": "82b84012e3add4d01d12ba14442026e49b8cbbaead1f79ecf3d919784f82dc79",
+          "bytes": 800662
+        }
+      ],
+      "publisher_card_license": "Apache-2.0"
+    }
+  ],
+  "author_generated_artifacts_license": "CC BY 4.0"
+}

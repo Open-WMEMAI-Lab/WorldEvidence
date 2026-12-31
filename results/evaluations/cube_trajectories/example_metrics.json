@@ -1,0 +1,49 @@
+{
+  "classification": "original vector evaluation schematic with actual source case 0 Cube frames and two measured trajectories; candidate cost bars illustrative",
+  "pdf_sha256": "0bf4d7b43d2aa9915400e526e0feec566fda500ec75e33732802541689e9a3cd",
+  "png_sha256": "946901ab1a9e71920c109afad1867f9815d8d990845c0e7c9a59f5f2d39d3f8c",
+  "generator_sha256": "d9f340737db15539cb0f75d6e76c25958dacb5cdeaea9c91aefaa59d56d002a0",
+  "source_manifest_sha256": "7106af20f1fea0334c7227c1e273dac273898012c386617a2374ff2fd7819954",
+  "actual_frame_steps": [
+    0,
+    63
+  ],
+  "actual_first_hit_controls": {
+    "Direct": 115,
+    "Retained route": 63
+  },
+  "goal_radius_mm": 40,
+  "source_case": 0,
+  "frame_rgb_sha256": {
+    "0": "1f88aeced3e324574e1ff2408137138d6901de3610359d49decb3fb6f4cf09b4",
+    "63": "16b9a8d0f39bd20fb56763bcdca968e5f544b16aaac4e78113b5e4fc282164ce"
+  },
+  "max_replayed_position_difference_mm": 0.0,
+  "source_provenance": {
+    "archive": "WorldEvidence_PLA05Q_Reproduction.zip",
+    "archive_sha256": "627261a1a4092016f2880608201914bd48635253cc97e6c69be9945df8a6edd7",
+    "source_case": 0,
+    "sources": {
+      "pla05q_cube/figures/wall_detour_replay_frames.npz": {
+        "file": "wall_detour_replay_frames.npz",
+        "sha256": "6992b9a30bc746042a2d59ba003b071bc9bbc44bc8511d500b0f1c5b70efe8a5"
+      },
+      "pla05q_cube/results/00_detour_wall1.npz": {
+        "file": "00_detour_wall1.npz",
+        "sha256": "0cab4ca263927f3d4a2597000a1e273af730a7740d9caec48e57970a099299ac"
+      },
+      "pla05q_cube/results/00_direct_wall1.npz": {
+        "file": "00_direct_wall1.npz",
+        "sha256": "2962f06a0575c068901e8f9a359d1c37ce69f2849003f8621e93a38e2855f62d"
+      },
+      "pla05q_cube/suites/ogbcube_2b_ood_invisible_3d_wall.json": {
+        "file": "ogbcube_2b_ood_invisible_3d_wall.json",
+        "sha256": "becf7a641ca1a5ed9bf898f95cc95af231c9505b6605903c3545fc369b2b3c16"
+      },
+      "pla05q_cube/figures/replay_receipt.json": {
+        "file": "replay_receipt.json",
+        "sha256": "d63bc4d55d56d4c5e20fde8b3fda675c256c403c327b4607cb661185dcb4e31b"
+      }
+    }
+  }
+}

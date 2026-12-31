@@ -1,0 +1,118 @@
+{
+  "source_report": "WorldEvidence_PLA04E_Experiment_Report.md",
+  "source_kind": "original experiment report",
+  "primary": {
+    "balanced_contrast_error_mm": 0.897178,
+    "paired_contrast_error_mm": 0.785719,
+    "improvement_mm": 0.111459,
+    "ci95_mm": [
+      0.045185,
+      0.177734
+    ],
+    "yaw_id_regret_reduction_mm": 13.175,
+    "yaw_ci95_mm": [
+      11.667,
+      14.683
+    ],
+    "combined_ood_success_pct": 1.56,
+    "oracle_success_pct": 100
+  },
+  "tables": [
+    {
+      "section": "5. Main results",
+      "columns": [
+        "Model",
+        "ID off-center +.024 goal success",
+        "geometry OOD",
+        "combined OOD"
+      ],
+      "rows": [
+        [
+          "Full balanced MLP",
+          "100%",
+          "100%",
+          "96.875%"
+        ],
+        [
+          "Full paired MLP",
+          "100%",
+          "100%",
+          "91.667%"
+        ],
+        [
+          "Global width mask (paired MLP)",
+          "27.083%",
+          "0.521%",
+          "10.938%"
+        ],
+        [
+          "Exact menu oracle",
+          "100%",
+          "100%",
+          "100%"
+        ]
+      ]
+    },
+    {
+      "section": "6. Independent supplementary study: hidden asymmetric mass",
+      "columns": [
+        "Comparator",
+        "ID mean regret (mm-equiv)",
+        "ID success",
+        "OOD regret",
+        "OOD success"
+      ],
+      "rows": [
+        [
+          "Angular masked MLP",
+          "15.471",
+          "29.69%",
+          "36.860",
+          "0%"
+        ],
+        [
+          "Full angular MLP",
+          "2.296",
+          "89.58%",
+          "31.446",
+          "1.56%"
+        ],
+        [
+          "Angular MLP, joint reflection",
+          "1.681",
+          "93.23%",
+          "30.324",
+          "0.52%"
+        ],
+        [
+          "Angular ridge",
+          "12.074",
+          "44.79%",
+          "172.711",
+          "1.04%"
+        ],
+        [
+          "Frozen symmetric predictor",
+          "15.420",
+          "26.56%",
+          "33.761",
+          "3.65%"
+        ],
+        [
+          "Frozen symmetric action reflection",
+          "15.459",
+          "24.48%",
+          "33.761",
+          "3.65%"
+        ],
+        [
+          "Exact oracle",
+          "0",
+          "100%",
+          "0",
+          "100%"
+        ]
+      ]
+    }
+  ]
+}

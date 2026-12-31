@@ -1,0 +1,22 @@
+{
+  "study": "ContextWorld actual-data pair-centred response pilot",
+  "upstream_code": "7eb848164657b0e643c4e6f452eda2e04f08ed39",
+  "dataset_revision": "7333a70f44bbe96ed84ac8dfb565e65766cd2194",
+  "data_protocol": "one lexicographically first verified training fragment per task, complete pairs only; official full Development and Test tables; freeze on Development before Test; no mode, state, IDs, goal or future target used as predictor inputs",
+  "tasks": [
+    "contact_friction",
+    "action_strength",
+    "motion_damping"
+  ],
+  "methods": [
+    "persistence",
+    "query_only_ridge",
+    "history_ridge",
+    "pair_centered"
+  ],
+  "encoder": "fixed RGB object/pusher segmentation and moment features, common across all methods; no state labels used to fit model; if threshold mask has fewer than 3 pixels, use fixed 0.5 position and a missingness indicator, no examples dropped; corrected after training-only initial segmentation error before any Test scoring.",
+  "method": "shared query-conditioned pair mean, and separate within-pair feature-difference response regression; predict expected pair-mean response features from query alone; apply residual to individual observed history. No alternative history supplied at inference.",
+  "selection": "single regularization alpha per method from [0.01,0.1,1,10,100] minimizing Development NRE plus mean normalized endpoint error; ties smaller alpha; report all Test metrics and all tasks completed; no test tuning",
+  "primary": "matching history accuracy, history win rate and normalized response error, original public scorer definitions; within-encoder comparisons only; no claim directly comparing to published latent metrics from different encoders",
+  "limits": "new small supervised latent predictor using actual publisher data, not native LeWM or LeM\u00e9moire reproduction; contrastive decomposition is not itself new; no multi-action planning because each public pair fixes one continuation"
+}

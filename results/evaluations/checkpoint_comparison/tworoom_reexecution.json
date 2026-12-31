@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "cases": 50,
+  "arms": 4,
+  "reexecuted_controls": 20000,
+  "max_position_difference_px": 0.0
+}

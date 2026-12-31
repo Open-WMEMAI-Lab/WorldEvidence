@@ -1,0 +1,12 @@
+{
+  "endpoint": {
+    "score": "endpoint"
+  },
+  "joint": {
+    "score": "joint"
+  },
+  "phase": {
+    "score": "joint",
+    "phase": true
+  }
+}

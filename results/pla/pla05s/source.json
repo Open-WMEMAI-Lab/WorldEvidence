@@ -1,0 +1,60 @@
+[
+  {
+    "archive": "WorldEvidence_PLA05S_TwoRoom_Reproduction.zip",
+    "sha256": "9cb99f6c7f34d2db8e36114ef8c8682903be4bcca592031990e9ccc46f490782",
+    "files": {
+      "checkpoints/lolwm.json": {
+        "member": "fourth_lol/results/summary.json",
+        "sha256": "515099720b4edd156098872aef0e19cd11978db4aaf99c58c9f22e214ff9f613"
+      },
+      "checkpoints/gawm.json": {
+        "member": "fourth_models/GAWM_summary.json",
+        "sha256": "356db1c947d1a20454884ed46f86f85b4a1f169a5a599067d586e21850528a8f"
+      },
+      "checkpoints/lewm.json": {
+        "member": "fourth_models/LeWM_summary.json",
+        "sha256": "71bd95a7618b39db01981b1125d28ba2924dc5b41979d0bc5747c1c5bdf888dc"
+      },
+      "route_memory.json": {
+        "member": "fourth_tworoom/route_memory_summary.json",
+        "sha256": "d5c06e67a0b730a1bee0716380222ee9ef592825da5cd3732a88116b1ce32586"
+      },
+      "checkpoints/golewm.json": {
+        "member": "pla05s_golewm/scores.json",
+        "sha256": "b659ba96e19f1a8e3973e527a1cdbe793ae6c3310e29ec9b8b96422cdf8c2afd"
+      },
+      "checkpoints/intact.json": {
+        "member": "pla05s_intact/summary.json",
+        "sha256": "83cf9021d591f43c0b8998c2b7dc0cfb9275d6addb6b8252433391937954f416"
+      }
+    }
+  },
+  {
+    "archive": "WorldEvidence_LeWAM_TwoRoom_2C_Recovery50_Complete_Audited.zip",
+    "sha256": "4bcd49fbecd0dfd3007bad46e32a1331116789dba114b53a8f30f67404e0be9d",
+    "files": {
+      "lewam/paired.json": {
+        "member": "lewam_compare/tworoom/simple_glass_sweep/PAIRED_SUMMARY.json",
+        "sha256": "81e5ff0c1381cea82b852bd87629a822009b49374bfe3c1f8dcf54d84078b330"
+      },
+      "lewam/fallback.json": {
+        "member": "lewam_fallback_full_simple_glass/audit_full.json",
+        "sha256": "76c4141b84bfed88370911c766f2a250e6c9efaa0aa781e04ce79a0c8f1af42f"
+      }
+    }
+  },
+  {
+    "archive": "WorldEvidence_TwoRoom_Sparse_Boundary_60_Prospective.zip",
+    "sha256": "f26261f6bf0ab0af7f41ae7b2882e4c4acc1290b6ae9db2cf9e8fe4ba1117dd7",
+    "files": {
+      "sparse.json": {
+        "member": "sparse_tw/audit_sparse.json",
+        "sha256": "7401bb65e9dfc93236dcc45ac6a5560251d486846e2dd248ae7392c5190207eb"
+      },
+      "scaling.json": {
+        "member": "scaling_tw/audit_old.json",
+        "sha256": "835588b7867c3c3bca47a5b95dcd33c14a796541b5e4bfc1b6fd8d067340def8"
+      }
+    }
+  }
+]

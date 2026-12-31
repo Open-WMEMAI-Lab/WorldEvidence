@@ -1,0 +1,9 @@
+{
+  "archive": "worldevidence-empirical-v3.zip",
+  "sha256": "2722f5375727759b16f4e55ad5334077c2afa7b23ebbfdfff747c14c3545e48e",
+  "members": {
+    "summary.json": "49cacf256ab9c9fea5ad9baeb5ff4a22e3124e7109b998df06f02cd9b676c02b",
+    "settings.json": "a76b05c005b02f3120335d9ad0e7a43447af9d8ec24ef45f3d2c41a18295560f"
+  },
+  "source_path": "config/reproduction/reports/worldevidence-empirical-v3.zip"
+}

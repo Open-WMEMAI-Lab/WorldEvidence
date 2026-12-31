@@ -1,0 +1,32 @@
+{
+  "model": "LeWM",
+  "checkpoint_sha256": "566f223624ea4bfb39dbfe6ae731198dd6ea73b7b8919fed6b1ecafca810f7dd",
+  "frozen_state_sha256": "2cdefafb2a772b0de994d7105b380367ed91f21317cd6633056826bc400c63d3",
+  "branch_sha256": "8007ba39652843a24bc8a5c5104b66c5ec644346ecaca22befbe8b24c4f21b52",
+  "source_units": "Euclidean terminal position error px, criterion <16px; no hardware or full CEM claim",
+  "methods": {
+    "native_latent": {
+      "terminal_error_source_units": 89.35921211507738,
+      "regret_source_units": 16.19559854581132,
+      "oracle_error_source_units": 73.16361356926606,
+      "spearman_rho": 0.401011701614594,
+      "success_count_lt16px": 0
+    },
+    "observed_gain_latent": {
+      "terminal_error_source_units": 89.35921211507738,
+      "regret_source_units": 16.19559854581132,
+      "oracle_error_source_units": 73.16361356926606,
+      "spearman_rho": 0.4056151470585131,
+      "success_count_lt16px": 0
+    }
+  },
+  "paired_regret_reduction_latent": {
+    "mean": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "improved": 0,
+    "worsened": 0
+  }
+}

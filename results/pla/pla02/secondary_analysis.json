@@ -1,0 +1,245 @@
+[
+  {
+    "stage": "stage2",
+    "branch": "return",
+    "design": "sparse",
+    "contrast": "reset minus component_memory",
+    "mean": 0.003184193450166461,
+    "ci95": [
+      0.0028500547753305934,
+      0.003529115715519809
+    ],
+    "n_contexts": 1024
+  },
+  {
+    "stage": "stage2",
+    "branch": "return",
+    "design": "sparse",
+    "contrast": "placebo_component minus component_memory",
+    "mean": 0.005092053994041549,
+    "ci95": [
+      0.004513458154156486,
+      0.005685882465421971
+    ],
+    "n_contexts": 1024
+  },
+  {
+    "stage": "stage2",
+    "branch": "return",
+    "design": "balanced",
+    "contrast": "reset minus component_memory",
+    "mean": 0.0003577726711670518,
+    "ci95": [
+      0.00032352607854370044,
+      0.0003930144209021392
+    ],
+    "n_contexts": 1024
+  },
+  {
+    "stage": "stage2",
+    "branch": "return",
+    "design": "balanced",
+    "contrast": "placebo_component minus component_memory",
+    "mean": 0.00048657859099816245,
+    "ci95": [
+      0.00043221600498205174,
+      0.0005403196058360484
+    ],
+    "n_contexts": 1024
+  },
+  {
+    "stage": "stage2",
+    "branch": "return",
+    "design": "both",
+    "contrast": "reset minus component_memory",
+    "mean": 0.0017709830606667564,
+    "ci95": [
+      0.001601655884624377,
+      0.001941197760149026
+    ],
+    "n_contexts": 1024
+  },
+  {
+    "stage": "stage2",
+    "branch": "return",
+    "design": "both",
+    "contrast": "placebo_component minus component_memory",
+    "mean": 0.0027893162925198556,
+    "ci95": [
+      0.002503400015259264,
+      0.003092712222680556
+    ],
+    "n_contexts": 1024
+  },
+  {
+    "stage": "stage2",
+    "branch": "alternate",
+    "design": "sparse",
+    "contrast": "reset minus component_memory",
+    "mean": -0.003921208541469478,
+    "ci95": [
+      -0.004410444506811814,
+      -0.0034606127408860782
+    ],
+    "n_contexts": 1024
+  },
+  {
+    "stage": "stage2",
+    "branch": "alternate",
+    "design": "sparse",
+    "contrast": "placebo_component minus component_memory",
+    "mean": -0.0018754426714888508,
+    "ci95": [
+      -0.0025134980802662046,
+      -0.0012001904587432386
+    ],
+    "n_contexts": 1024
+  },
+  {
+    "stage": "stage2",
+    "branch": "alternate",
+    "design": "balanced",
+    "contrast": "reset minus component_memory",
+    "mean": 1.0011435831615722e-05,
+    "ci95": [
+      -2.7883112765643456e-05,
+      4.727599214455645e-05
+    ],
+    "n_contexts": 1024
+  },
+  {
+    "stage": "stage2",
+    "branch": "alternate",
+    "design": "balanced",
+    "contrast": "placebo_component minus component_memory",
+    "mean": 0.00012590881315357,
+    "ci95": [
+      6.923786193330899e-05,
+      0.00018528061168663409
+    ],
+    "n_contexts": 1024
+  },
+  {
+    "stage": "stage2",
+    "branch": "alternate",
+    "design": "both",
+    "contrast": "reset minus component_memory",
+    "mean": -0.0019555985528189306,
+    "ci95": [
+      -0.0021977310487776586,
+      -0.0017190905454041825
+    ],
+    "n_contexts": 1024
+  },
+  {
+    "stage": "stage2",
+    "branch": "alternate",
+    "design": "both",
+    "contrast": "placebo_component minus component_memory",
+    "mean": -0.0008747669291676405,
+    "ci95": [
+      -0.0012154989507312866,
+      -0.0005423725579764207
+    ],
+    "n_contexts": 1024
+  },
+  {
+    "stage": "stage1",
+    "group": "changed",
+    "contrast": "reset minus recent",
+    "mean": -0.004231654959446551,
+    "ci95": [
+      -0.004528289293895091,
+      -0.003930908508717956
+    ],
+    "n_contexts": 1024
+  },
+  {
+    "stage": "stage1",
+    "group": "preserved",
+    "contrast": "reset minus recent",
+    "mean": 0.0005823512736409528,
+    "ci95": [
+      0.0005071124002528858,
+      0.0006615278191845098
+    ],
+    "n_contexts": 1024
+  },
+  {
+    "stage": "stage1",
+    "group": "preserved_minus_changed",
+    "contrast": "reset minus recent",
+    "mean": 0.004814006233087503,
+    "ci95": [
+      0.004508767892818358,
+      0.005120775582402427
+    ],
+    "n_contexts": 1024
+  },
+  {
+    "stage": "stage1",
+    "group": "changed",
+    "contrast": "reset minus component_memory",
+    "mean": -0.0005386779032486657,
+    "ci95": [
+      -0.000603260248353274,
+      -0.0004773679875297392
+    ],
+    "n_contexts": 1024
+  },
+  {
+    "stage": "stage1",
+    "group": "preserved",
+    "contrast": "reset minus component_memory",
+    "mean": 0.0004868647462658636,
+    "ci95": [
+      0.000430800136841205,
+      0.0005431529759966262
+    ],
+    "n_contexts": 1024
+  },
+  {
+    "stage": "stage1",
+    "group": "preserved_minus_changed",
+    "contrast": "reset minus component_memory",
+    "mean": 0.0010255426495145293,
+    "ci95": [
+      0.0009406622256526692,
+      0.0011107580795104953
+    ],
+    "n_contexts": 1024
+  },
+  {
+    "stage": "stage1",
+    "group": "changed",
+    "contrast": "joint_memory minus component_memory",
+    "mean": 0.00024262916334308806,
+    "ci95": [
+      0.00020493086800250042,
+      0.00028087648886659304
+    ],
+    "n_contexts": 1024
+  },
+  {
+    "stage": "stage1",
+    "group": "preserved",
+    "contrast": "joint_memory minus component_memory",
+    "mean": 0.00023947962021705815,
+    "ci95": [
+      0.0002010924555051722,
+      0.00028009090807279186
+    ],
+    "n_contexts": 1024
+  },
+  {
+    "stage": "stage1",
+    "group": "preserved_minus_changed",
+    "contrast": "joint_memory minus component_memory",
+    "mean": -3.1495431260298783e-06,
+    "ci95": [
+      -6.368615221409536e-05,
+      5.47987174415996e-05
+    ],
+    "n_contexts": 1024
+  }
+]

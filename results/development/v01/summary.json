@@ -1,0 +1,9 @@
+{
+  "contexts": 12,
+  "pilot": true,
+  "contexts_with_physical_difference": 12,
+  "contexts_with_robot_object_contact": 12,
+  "contexts_with_nonzero_initial_utility_gap": 0,
+  "contexts_with_cube_movement_ge_3cm": 12,
+  "note": "Diagnostic counts only. Inspect per-context results, contact coverage, policy library and intervals before committing to the full study."
+}

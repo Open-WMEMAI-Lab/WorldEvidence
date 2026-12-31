@@ -1,0 +1,20 @@
+{
+  "completed_episodes": 2,
+  "frozen_tensor_hash_match": true,
+  "metrics": {
+    "2.0x_native_hierarchy": {
+      "mean_final_rad": 2.9130945225050304,
+      "mean_minimum_rad": 2.6027287016391267,
+      "ever_0p15": 0,
+      "terminal_0p15": 0,
+      "high_level_replans": 1
+    },
+    "2.0x_low_level_only": {
+      "mean_final_rad": 3.0082859755552134,
+      "mean_minimum_rad": 2.5590595262806164,
+      "ever_0p15": 0,
+      "terminal_0p15": 0,
+      "high_level_replans": 0
+    }
+  }
+}

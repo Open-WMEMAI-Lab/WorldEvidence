@@ -1,0 +1,16 @@
+{
+  "training_transitions": 9600,
+  "dev": {
+    "records": 96,
+    "record_metrics": 864,
+    "aggregate_fields": 756,
+    "receipt_sha256": "6a2bf8d94a5de5850c04b39a7807adc268079ecd66f1e3d360bf030eea4e95d8"
+  },
+  "test": {
+    "records": 576,
+    "record_metrics": 5184,
+    "aggregate_fields": 756,
+    "receipt_sha256": "4aaeb4dd70416df557a2a58e356edc9824d67262f3cbb331d687ebefde08496e"
+  },
+  "status": "PASS"
+}

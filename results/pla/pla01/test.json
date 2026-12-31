@@ -1,0 +1,1904 @@
+{
+  "split": "test",
+  "primary": {
+    "noise": 0.01,
+    "duration": 0.2,
+    "method": "ridge_residual",
+    "contrast": "redundant minus informative",
+    "mean": 0.10722710056371038,
+    "ci95": [
+      0.10499371636379604,
+      0.10949294031713049
+    ],
+    "n_contexts": 1024
+  },
+  "contrasts": [
+    {
+      "noise": 0.0,
+      "duration": 0.2,
+      "method": "population",
+      "contrast": "redundant minus informative",
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.2,
+      "method": "population",
+      "contrast": "crossed minus informative",
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.2,
+      "method": "population",
+      "contrast": "none minus informative",
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.2,
+      "method": "population",
+      "contrast": "none minus crossed",
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.2,
+      "method": "mean_residual",
+      "contrast": "redundant minus informative",
+      "mean": 6.708500942254059e-19,
+      "ci95": [
+        -5.219417020980998e-19,
+        1.958509580641394e-18
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.2,
+      "method": "mean_residual",
+      "contrast": "crossed minus informative",
+      "mean": 5.353248226647178e-19,
+      "ci95": [
+        -7.386127300057499e-19,
+        1.8295911660692887e-18
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.2,
+      "method": "mean_residual",
+      "contrast": "none minus informative",
+      "mean": 2.371692252312041e-19,
+      "ci95": [
+        -9.41900637346782e-19,
+        1.4365678785432934e-18
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.2,
+      "method": "mean_residual",
+      "contrast": "none minus crossed",
+      "mean": -2.981555974335137e-19,
+      "ci95": [
+        -1.3823577699190182e-18,
+        8.065447723755454e-19
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.2,
+      "method": "ridge_residual",
+      "contrast": "redundant minus informative",
+      "mean": 0.10760908264387697,
+      "ci95": [
+        0.10532322962153401,
+        0.10994546883183871
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.2,
+      "method": "ridge_residual",
+      "contrast": "crossed minus informative",
+      "mean": 6.729346805475257,
+      "ci95": [
+        6.6547326824564434,
+        6.804854901035631
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.2,
+      "method": "ridge_residual",
+      "contrast": "none minus informative",
+      "mean": 0.10760908264387697,
+      "ci95": [
+        0.10529638901418234,
+        0.1097903250812713
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.2,
+      "method": "ridge_residual",
+      "contrast": "none minus crossed",
+      "mean": -6.62173772283138,
+      "ci95": [
+        -6.696581696080297,
+        -6.548792810906482
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.2,
+      "method": "memory_kernel",
+      "contrast": "redundant minus informative",
+      "mean": 0.08759585928934185,
+      "ci95": [
+        0.08575444420072602,
+        0.08949989024830735
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.2,
+      "method": "memory_kernel",
+      "contrast": "crossed minus informative",
+      "mean": 5.34281909577455,
+      "ci95": [
+        5.284351336989447,
+        5.40183606506493
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.2,
+      "method": "memory_kernel",
+      "contrast": "none minus informative",
+      "mean": 0.08759585928934185,
+      "ci95": [
+        0.08574774031564206,
+        0.08946906882156967
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.2,
+      "method": "memory_kernel",
+      "contrast": "none minus crossed",
+      "mean": -5.255223236485207,
+      "ci95": [
+        -5.314970081634263,
+        -5.192498933020152
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.2,
+      "method": "local_ls",
+      "contrast": "redundant minus informative",
+      "mean": 0.1076292795437726,
+      "ci95": [
+        0.10534346395482848,
+        0.10990459525174506
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.2,
+      "method": "local_ls",
+      "contrast": "crossed minus informative",
+      "mean": 6.911770010634942,
+      "ci95": [
+        6.837585242897771,
+        6.9852359673451705
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.2,
+      "method": "local_ls",
+      "contrast": "none minus informative",
+      "mean": 0.1076292795437726,
+      "ci95": [
+        0.10532652172741465,
+        0.1098857721463699
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.2,
+      "method": "local_ls",
+      "contrast": "none minus crossed",
+      "mean": -6.804140731091169,
+      "ci95": [
+        -6.876685830898528,
+        -6.728626772340376
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.4,
+      "method": "population",
+      "contrast": "redundant minus informative",
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.4,
+      "method": "population",
+      "contrast": "crossed minus informative",
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.4,
+      "method": "population",
+      "contrast": "none minus informative",
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.4,
+      "method": "population",
+      "contrast": "none minus crossed",
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.4,
+      "method": "mean_residual",
+      "contrast": "redundant minus informative",
+      "mean": 1.5077186461126546e-19,
+      "ci95": [
+        -7.335305323222241e-19,
+        1.0215217343886862e-18
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.4,
+      "method": "mean_residual",
+      "contrast": "crossed minus informative",
+      "mean": 4.946672411965114e-19,
+      "ci95": [
+        -2.373386318206549e-19,
+        1.2332799712022613e-18
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.4,
+      "method": "mean_residual",
+      "contrast": "none minus informative",
+      "mean": 1.7618285302889447e-19,
+      "ci95": [
+        -4.2707401200561817e-19,
+        8.199278929421627e-19
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.4,
+      "method": "mean_residual",
+      "contrast": "none minus crossed",
+      "mean": -3.1848438816761693e-19,
+      "ci95": [
+        -1.0708190519188863e-18,
+        4.336808689942018e-19
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.4,
+      "method": "ridge_residual",
+      "contrast": "redundant minus informative",
+      "mean": 0.09657588597799832,
+      "ci95": [
+        0.09430062603301628,
+        0.09889655203019121
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.4,
+      "method": "ridge_residual",
+      "contrast": "crossed minus informative",
+      "mean": 6.709063257541924,
+      "ci95": [
+        6.635297114139128,
+        6.783795752209067
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.4,
+      "method": "ridge_residual",
+      "contrast": "none minus informative",
+      "mean": 0.09657588597799832,
+      "ci95": [
+        0.09429349031963688,
+        0.09886970322944805
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.4,
+      "method": "ridge_residual",
+      "contrast": "none minus crossed",
+      "mean": -6.612487371563926,
+      "ci95": [
+        -6.686700993602064,
+        -6.536722162283964
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.4,
+      "method": "memory_kernel",
+      "contrast": "redundant minus informative",
+      "mean": 0.07872727399138216,
+      "ci95": [
+        0.07679333337824373,
+        0.08058865980185102
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.4,
+      "method": "memory_kernel",
+      "contrast": "crossed minus informative",
+      "mean": 5.32651499276256,
+      "ci95": [
+        5.268108471693098,
+        5.385567990915817
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.4,
+      "method": "memory_kernel",
+      "contrast": "none minus informative",
+      "mean": 0.07872727399138216,
+      "ci95": [
+        0.07689155584373171,
+        0.08059441072251469
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.4,
+      "method": "memory_kernel",
+      "contrast": "none minus crossed",
+      "mean": -5.247787718771178,
+      "ci95": [
+        -5.307079777132075,
+        -5.191533222102215
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.4,
+      "method": "local_ls",
+      "contrast": "redundant minus informative",
+      "mean": 0.0964428440353123,
+      "ci95": [
+        0.09416402450182232,
+        0.098676928885548
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.4,
+      "method": "local_ls",
+      "contrast": "crossed minus informative",
+      "mean": 6.89120474675809,
+      "ci95": [
+        6.816623237163988,
+        6.9671590954310725
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.4,
+      "method": "local_ls",
+      "contrast": "none minus informative",
+      "mean": 0.0964428440353123,
+      "ci95": [
+        0.09413970746286383,
+        0.09875304045105403
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.0,
+      "duration": 0.4,
+      "method": "local_ls",
+      "contrast": "none minus crossed",
+      "mean": -6.794761902722778,
+      "ci95": [
+        -6.868772947971274,
+        -6.7197569009402525
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.2,
+      "method": "population",
+      "contrast": "redundant minus informative",
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.2,
+      "method": "population",
+      "contrast": "crossed minus informative",
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.2,
+      "method": "population",
+      "contrast": "none minus informative",
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.2,
+      "method": "population",
+      "contrast": "none minus crossed",
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.2,
+      "method": "mean_residual",
+      "contrast": "redundant minus informative",
+      "mean": 4.811147140404426e-19,
+      "ci95": [
+        -8.539786174217855e-19,
+        1.9178519991731874e-18
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.2,
+      "method": "mean_residual",
+      "contrast": "crossed minus informative",
+      "mean": -1.0164395367051604e-19,
+      "ci95": [
+        -1.3623677923638165e-18,
+        1.179069862577986e-18
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.2,
+      "method": "mean_residual",
+      "contrast": "none minus informative",
+      "mean": -4.87890977618477e-19,
+      "ci95": [
+        -1.6534083130403943e-18,
+        7.32005873017167e-19
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.2,
+      "method": "mean_residual",
+      "contrast": "none minus crossed",
+      "mean": -3.8624702394796095e-19,
+      "ci95": [
+        -1.6468014560518106e-18,
+        8.809142651444724e-19
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.2,
+      "method": "ridge_residual",
+      "contrast": "redundant minus informative",
+      "mean": 0.10722710056371038,
+      "ci95": [
+        0.10499371636379604,
+        0.10949294031713049
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.2,
+      "method": "ridge_residual",
+      "contrast": "crossed minus informative",
+      "mean": 6.734018617117058,
+      "ci95": [
+        6.6597657261341565,
+        6.810228030541353
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.2,
+      "method": "ridge_residual",
+      "contrast": "none minus informative",
+      "mean": 0.10722710056371038,
+      "ci95": [
+        0.10490420312638382,
+        0.10942967490670648
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.2,
+      "method": "ridge_residual",
+      "contrast": "none minus crossed",
+      "mean": -6.626791516553348,
+      "ci95": [
+        -6.703130768016779,
+        -6.553852042972125
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.2,
+      "method": "memory_kernel",
+      "contrast": "redundant minus informative",
+      "mean": 0.0872917695543764,
+      "ci95": [
+        0.0853634618492014,
+        0.08917776644858148
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.2,
+      "method": "memory_kernel",
+      "contrast": "crossed minus informative",
+      "mean": 5.346523202302377,
+      "ci95": [
+        5.285703769272977,
+        5.4053909869325665
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.2,
+      "method": "memory_kernel",
+      "contrast": "none minus informative",
+      "mean": 0.0872917695543764,
+      "ci95": [
+        0.08544311694737937,
+        0.08915680950262513
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.2,
+      "method": "memory_kernel",
+      "contrast": "none minus crossed",
+      "mean": -5.259231432748001,
+      "ci95": [
+        -5.319275884314344,
+        -5.200415968358078
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.2,
+      "method": "local_ls",
+      "contrast": "redundant minus informative",
+      "mean": 0.10723803210114066,
+      "ci95": [
+        0.1048874471824119,
+        0.10949257166797571
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.2,
+      "method": "local_ls",
+      "contrast": "crossed minus informative",
+      "mean": 6.9165753338919576,
+      "ci95": [
+        6.839296703155992,
+        6.989565682311793
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.2,
+      "method": "local_ls",
+      "contrast": "none minus informative",
+      "mean": 0.10723803210114066,
+      "ci95": [
+        0.10487698212978808,
+        0.10955471337362392
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.2,
+      "method": "local_ls",
+      "contrast": "none minus crossed",
+      "mean": -6.8093373017908165,
+      "ci95": [
+        -6.88504405818983,
+        -6.7335126585778555
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.4,
+      "method": "population",
+      "contrast": "redundant minus informative",
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.4,
+      "method": "population",
+      "contrast": "crossed minus informative",
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.4,
+      "method": "population",
+      "contrast": "none minus informative",
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.4,
+      "method": "population",
+      "contrast": "none minus crossed",
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.4,
+      "method": "mean_residual",
+      "contrast": "redundant minus informative",
+      "mean": -5.454892180317694e-19,
+      "ci95": [
+        -1.3621136824796403e-18,
+        2.710505431213761e-19
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.4,
+      "method": "mean_residual",
+      "contrast": "crossed minus informative",
+      "mean": 4.912791094074942e-19,
+      "ci95": [
+        -1.8973538018496328e-19,
+        1.2197274440461925e-18
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.4,
+      "method": "mean_residual",
+      "contrast": "none minus informative",
+      "mean": -3.1001405869507392e-19,
+      "ci95": [
+        -1.0367683274392636e-18,
+        3.7608262858090935e-19
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.4,
+      "method": "mean_residual",
+      "contrast": "none minus crossed",
+      "mean": -8.012931681025681e-19,
+      "ci95": [
+        -1.5789117653293785e-18,
+        -6.941435002748976e-20
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.4,
+      "method": "ridge_residual",
+      "contrast": "redundant minus informative",
+      "mean": 0.09624933722143003,
+      "ci95": [
+        0.09397120853386269,
+        0.09863922845681443
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.4,
+      "method": "ridge_residual",
+      "contrast": "crossed minus informative",
+      "mean": 6.713845935830922,
+      "ci95": [
+        6.638180568971007,
+        6.785828124289249
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.4,
+      "method": "ridge_residual",
+      "contrast": "none minus informative",
+      "mean": 0.09624933722143002,
+      "ci95": [
+        0.09403313739476313,
+        0.0985807452745989
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.4,
+      "method": "ridge_residual",
+      "contrast": "none minus crossed",
+      "mean": -6.6175965986094925,
+      "ci95": [
+        -6.688792465679616,
+        -6.545577748982702
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.4,
+      "method": "memory_kernel",
+      "contrast": "redundant minus informative",
+      "mean": 0.07846774207348174,
+      "ci95": [
+        0.07663615507592082,
+        0.08023293372404973
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.4,
+      "method": "memory_kernel",
+      "contrast": "crossed minus informative",
+      "mean": 5.330308214924519,
+      "ci95": [
+        5.274413066861742,
+        5.388981912575418
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.4,
+      "method": "memory_kernel",
+      "contrast": "none minus informative",
+      "mean": 0.07846774207348174,
+      "ci95": [
+        0.07670035447979376,
+        0.08027775717838506
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.4,
+      "method": "memory_kernel",
+      "contrast": "none minus crossed",
+      "mean": -5.251840472851038,
+      "ci95": [
+        -5.31055062118892,
+        -5.195100881825825
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.4,
+      "method": "local_ls",
+      "contrast": "redundant minus informative",
+      "mean": 0.09610779982355086,
+      "ci95": [
+        0.09375915327896037,
+        0.09842929273434632
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.4,
+      "method": "local_ls",
+      "contrast": "crossed minus informative",
+      "mean": 6.896122476476846,
+      "ci95": [
+        6.820472326055012,
+        6.971640199493825
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.4,
+      "method": "local_ls",
+      "contrast": "none minus informative",
+      "mean": 0.09610779982355086,
+      "ci95": [
+        0.09378020996582193,
+        0.09836032000248641
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.01,
+      "duration": 0.4,
+      "method": "local_ls",
+      "contrast": "none minus crossed",
+      "mean": -6.800014676653295,
+      "ci95": [
+        -6.876032411948501,
+        -6.726377987782604
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.2,
+      "method": "population",
+      "contrast": "redundant minus informative",
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.2,
+      "method": "population",
+      "contrast": "crossed minus informative",
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.2,
+      "method": "population",
+      "contrast": "none minus informative",
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.2,
+      "method": "population",
+      "contrast": "none minus crossed",
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.2,
+      "method": "mean_residual",
+      "contrast": "redundant minus informative",
+      "mean": 1.3010426069826053e-18,
+      "ci95": [
+        -3.3881317890172014e-20,
+        2.690176640479658e-18
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.2,
+      "method": "mean_residual",
+      "contrast": "crossed minus informative",
+      "mean": 1.0232158002831948e-18,
+      "ci95": [
+        -3.1848438816761693e-19,
+        2.4326786245143506e-18
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.2,
+      "method": "mean_residual",
+      "contrast": "none minus informative",
+      "mean": 7.995991022080595e-19,
+      "ci95": [
+        -3.7964016695937735e-19,
+        2.0057740190981832e-18
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.2,
+      "method": "mean_residual",
+      "contrast": "none minus crossed",
+      "mean": -2.236166980751353e-19,
+      "ci95": [
+        -1.4299610215547097e-18,
+        9.690056916589196e-19
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.2,
+      "method": "ridge_residual",
+      "contrast": "redundant minus informative",
+      "mean": 0.10417952588440099,
+      "ci95": [
+        0.10188762869020329,
+        0.10646048008990563
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.2,
+      "method": "ridge_residual",
+      "contrast": "crossed minus informative",
+      "mean": 6.743362240400661,
+      "ci95": [
+        6.666706878870651,
+        6.817727195845187
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.2,
+      "method": "ridge_residual",
+      "contrast": "none minus informative",
+      "mean": 0.10417952588440099,
+      "ci95": [
+        0.10197529689747836,
+        0.10646619864917285
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.2,
+      "method": "ridge_residual",
+      "contrast": "none minus crossed",
+      "mean": -6.63918271451626,
+      "ci95": [
+        -6.712351811614496,
+        -6.564012261006582
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.2,
+      "method": "memory_kernel",
+      "contrast": "redundant minus informative",
+      "mean": 0.08487196612794402,
+      "ci95": [
+        0.08304200363441157,
+        0.08680182202906797
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.2,
+      "method": "memory_kernel",
+      "contrast": "crossed minus informative",
+      "mean": 5.353931415358035,
+      "ci95": [
+        5.292892998378719,
+        5.414050369269338
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.2,
+      "method": "memory_kernel",
+      "contrast": "none minus informative",
+      "mean": 0.08487196612794402,
+      "ci95": [
+        0.08300795553856496,
+        0.08674134926465164
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.2,
+      "method": "memory_kernel",
+      "contrast": "none minus crossed",
+      "mean": -5.269059449230091,
+      "ci95": [
+        -5.329096114338582,
+        -5.206645393803546
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.2,
+      "method": "local_ls",
+      "contrast": "redundant minus informative",
+      "mean": 0.10410805256008511,
+      "ci95": [
+        0.101730101960502,
+        0.10635496135451791
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.2,
+      "method": "local_ls",
+      "contrast": "crossed minus informative",
+      "mean": 6.926185980405988,
+      "ci95": [
+        6.846572570029212,
+        7.003920986614554
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.2,
+      "method": "local_ls",
+      "contrast": "none minus informative",
+      "mean": 0.10410805256008511,
+      "ci95": [
+        0.10189855320058576,
+        0.10637311529019902
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.2,
+      "method": "local_ls",
+      "contrast": "none minus crossed",
+      "mean": -6.822077927845902,
+      "ci95": [
+        -6.899163455722434,
+        -6.74255585283854
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.4,
+      "method": "population",
+      "contrast": "redundant minus informative",
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.4,
+      "method": "population",
+      "contrast": "crossed minus informative",
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.4,
+      "method": "population",
+      "contrast": "none minus informative",
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.4,
+      "method": "population",
+      "contrast": "none minus crossed",
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.4,
+      "method": "mean_residual",
+      "contrast": "redundant minus informative",
+      "mean": -2.981555974335137e-19,
+      "ci95": [
+        -1.1655173354219173e-18,
+        5.421010862427522e-19
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.4,
+      "method": "mean_residual",
+      "contrast": "crossed minus informative",
+      "mean": 1.5246593050577406e-19,
+      "ci95": [
+        -6.031721617397872e-19,
+        9.352090770634733e-19
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.4,
+      "method": "mean_residual",
+      "contrast": "none minus informative",
+      "mean": -3.3881317890172014e-21,
+      "ci95": [
+        -7.555533889508359e-19,
+        7.386974333004756e-19
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.4,
+      "method": "mean_residual",
+      "contrast": "none minus crossed",
+      "mean": -1.5585406229479126e-19,
+      "ci95": [
+        -9.148802863293697e-19,
+        6.201128206848736e-19
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.4,
+      "method": "ridge_residual",
+      "contrast": "redundant minus informative",
+      "mean": 0.09331262918931725,
+      "ci95": [
+        0.09098836405363159,
+        0.0955051664358219
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.4,
+      "method": "ridge_residual",
+      "contrast": "crossed minus informative",
+      "mean": 6.723411292408919,
+      "ci95": [
+        6.649569779568616,
+        6.799438698899444
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.4,
+      "method": "ridge_residual",
+      "contrast": "none minus informative",
+      "mean": 0.09331262918931725,
+      "ci95": [
+        0.09098114850993162,
+        0.09554794530324454
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.4,
+      "method": "ridge_residual",
+      "contrast": "none minus crossed",
+      "mean": -6.6300986632196,
+      "ci95": [
+        -6.705274681646054,
+        -6.553459525441993
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.4,
+      "method": "memory_kernel",
+      "contrast": "redundant minus informative",
+      "mean": 0.07613705428117948,
+      "ci95": [
+        0.0743309106389892,
+        0.07795168770358167
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.4,
+      "method": "memory_kernel",
+      "contrast": "crossed minus informative",
+      "mean": 5.337894659248437,
+      "ci95": [
+        5.276596523803869,
+        5.39770084024942
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.4,
+      "method": "memory_kernel",
+      "contrast": "none minus informative",
+      "mean": 0.07613705428117948,
+      "ci95": [
+        0.07431353795405876,
+        0.07797359187964557
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.4,
+      "method": "memory_kernel",
+      "contrast": "none minus crossed",
+      "mean": -5.261757604967257,
+      "ci95": [
+        -5.3215250621150645,
+        -5.203517330182416
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.4,
+      "method": "local_ls",
+      "contrast": "redundant minus informative",
+      "mean": 0.09309022674423631,
+      "ci95": [
+        0.09074635942962159,
+        0.09545464240889408
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.4,
+      "method": "local_ls",
+      "contrast": "crossed minus informative",
+      "mean": 6.905957935914359,
+      "ci95": [
+        6.831293851910915,
+        6.982477258610958
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.4,
+      "method": "local_ls",
+      "contrast": "none minus informative",
+      "mean": 0.09309022674423631,
+      "ci95": [
+        0.09077069377390053,
+        0.09543579977880422
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.03,
+      "duration": 0.4,
+      "method": "local_ls",
+      "contrast": "none minus crossed",
+      "mean": -6.812867709170122,
+      "ci95": [
+        -6.889644678246222,
+        -6.734444007832989
+      ],
+      "n_contexts": 1024
+    }
+  ],
+  "diagnostics": [
+    {
+      "domain": "sliding_coulomb",
+      "noise": 0.0,
+      "duration": 0.2,
+      "floor": 0.09657731734402397,
+      "min_nonzero_query_gap": 0.18148873471323546,
+      "support_n": 8,
+      "sum_force_offsets": 0.0,
+      "total_abs_force_offset_N": 12.0,
+      "redundant_abs_force_offset_N": 0.0,
+      "min_query_offset_gap_N": 0.75
+    },
+    {
+      "domain": "sliding_coulomb",
+      "noise": 0.0,
+      "duration": 0.4,
+      "floor": 0.09657731734402397,
+      "min_nonzero_query_gap": 0.181488734713236,
+      "support_n": 8,
+      "sum_force_offsets": 0.0,
+      "total_abs_force_offset_N": 12.0,
+      "redundant_abs_force_offset_N": 0.0,
+      "min_query_offset_gap_N": 0.75
+    },
+    {
+      "domain": "sliding_coulomb",
+      "noise": 0.01,
+      "duration": 0.2,
+      "floor": 0.09657731734402397,
+      "min_nonzero_query_gap": 0.18148873471323546,
+      "support_n": 8,
+      "sum_force_offsets": 0.0,
+      "total_abs_force_offset_N": 12.0,
+      "redundant_abs_force_offset_N": 0.0,
+      "min_query_offset_gap_N": 0.75
+    },
+    {
+      "domain": "sliding_coulomb",
+      "noise": 0.01,
+      "duration": 0.4,
+      "floor": 0.09657731734402397,
+      "min_nonzero_query_gap": 0.181488734713236,
+      "support_n": 8,
+      "sum_force_offsets": 0.0,
+      "total_abs_force_offset_N": 12.0,
+      "redundant_abs_force_offset_N": 0.0,
+      "min_query_offset_gap_N": 0.75
+    },
+    {
+      "domain": "sliding_coulomb",
+      "noise": 0.03,
+      "duration": 0.2,
+      "floor": 0.09657731734402397,
+      "min_nonzero_query_gap": 0.18148873471323546,
+      "support_n": 8,
+      "sum_force_offsets": 0.0,
+      "total_abs_force_offset_N": 12.0,
+      "redundant_abs_force_offset_N": 0.0,
+      "min_query_offset_gap_N": 0.75
+    },
+    {
+      "domain": "sliding_coulomb",
+      "noise": 0.03,
+      "duration": 0.4,
+      "floor": 0.09657731734402397,
+      "min_nonzero_query_gap": 0.181488734713236,
+      "support_n": 8,
+      "sum_force_offsets": 0.0,
+      "total_abs_force_offset_N": 12.0,
+      "redundant_abs_force_offset_N": 0.0,
+      "min_query_offset_gap_N": 0.75
+    },
+    {
+      "domain": "spring_mass",
+      "noise": 0.0,
+      "duration": 0.2,
+      "floor": 0.08958245576417694,
+      "min_nonzero_query_gap": 0.15985796252133128,
+      "support_n": 8,
+      "sum_force_offsets": 0.0,
+      "total_abs_force_offset_N": 12.0,
+      "redundant_abs_force_offset_N": 0.0,
+      "min_query_offset_gap_N": 0.75
+    },
+    {
+      "domain": "spring_mass",
+      "noise": 0.0,
+      "duration": 0.4,
+      "floor": 0.07157142736334085,
+      "min_nonzero_query_gap": 0.09322459486172896,
+      "support_n": 8,
+      "sum_force_offsets": 0.0,
+      "total_abs_force_offset_N": 12.0,
+      "redundant_abs_force_offset_N": 0.0,
+      "min_query_offset_gap_N": 0.75
+    },
+    {
+      "domain": "spring_mass",
+      "noise": 0.01,
+      "duration": 0.2,
+      "floor": 0.08958245576417694,
+      "min_nonzero_query_gap": 0.15985796252133128,
+      "support_n": 8,
+      "sum_force_offsets": 0.0,
+      "total_abs_force_offset_N": 12.0,
+      "redundant_abs_force_offset_N": 0.0,
+      "min_query_offset_gap_N": 0.75
+    },
+    {
+      "domain": "spring_mass",
+      "noise": 0.01,
+      "duration": 0.4,
+      "floor": 0.07157142736334085,
+      "min_nonzero_query_gap": 0.09322459486172896,
+      "support_n": 8,
+      "sum_force_offsets": 0.0,
+      "total_abs_force_offset_N": 12.0,
+      "redundant_abs_force_offset_N": 0.0,
+      "min_query_offset_gap_N": 0.75
+    },
+    {
+      "domain": "spring_mass",
+      "noise": 0.03,
+      "duration": 0.2,
+      "floor": 0.08958245576417694,
+      "min_nonzero_query_gap": 0.15985796252133128,
+      "support_n": 8,
+      "sum_force_offsets": 0.0,
+      "total_abs_force_offset_N": 12.0,
+      "redundant_abs_force_offset_N": 0.0,
+      "min_query_offset_gap_N": 0.75
+    },
+    {
+      "domain": "spring_mass",
+      "noise": 0.03,
+      "duration": 0.4,
+      "floor": 0.07157142736334085,
+      "min_nonzero_query_gap": 0.09322459486172896,
+      "support_n": 8,
+      "sum_force_offsets": 0.0,
+      "total_abs_force_offset_N": 12.0,
+      "redundant_abs_force_offset_N": 0.0,
+      "min_query_offset_gap_N": 0.75
+    }
+  ],
+  "example_pairs": [
+    {
+      "domain": "sliding_coulomb",
+      "arm": "none",
+      "pred": [
+        [
+          -1.3909239696033417,
+          -0.2307420985853758,
+          0.34934883692360724,
+          0.9294397724325902,
+          2.089621643450556
+        ],
+        [
+          -1.3909239696033417,
+          -0.2307420985853758,
+          0.34934883692360724,
+          0.9294397724325902,
+          2.089621643450556
+        ]
+      ],
+      "truth": [
+        [
+          -1.8280071005282887,
+          -0.4368902700603261,
+          0.2586681451736561,
+          0.9542265604076372,
+          2.3453433908756005
+        ],
+        [
+          -1.094237360728807,
+          -0.19230035679383195,
+          0.2586681451736561,
+          0.709636647141143,
+          1.611573651076118
+        ]
+      ]
+    },
+    {
+      "domain": "sliding_coulomb",
+      "arm": "redundant",
+      "pred": [
+        [
+          -1.4630579452464947,
+          -0.3028760742285288,
+          0.27721486128045425,
+          0.8573057967894372,
+          2.017487667807403
+        ],
+        [
+          -1.4630579452464947,
+          -0.3028760742285288,
+          0.27721486128045425,
+          0.8573057967894372,
+          2.017487667807403
+        ]
+      ],
+      "truth": [
+        [
+          -1.8280071005282887,
+          -0.4368902700603261,
+          0.2586681451736561,
+          0.9542265604076372,
+          2.3453433908756005
+        ],
+        [
+          -1.094237360728807,
+          -0.19230035679383195,
+          0.2586681451736561,
+          0.709636647141143,
+          1.611573651076118
+        ]
+      ]
+    },
+    {
+      "domain": "sliding_coulomb",
+      "arm": "informative",
+      "pred": [
+        [
+          -1.8169757375664186,
+          -0.4208486716685035,
+          0.27721486128045414,
+          0.9752783942294118,
+          2.3714054601273267
+        ],
+        [
+          -1.093257638038162,
+          -0.1796093051590846,
+          0.27721486128045414,
+          0.7340390277199929,
+          1.64768736059907
+        ]
+      ],
+      "truth": [
+        [
+          -1.8280071005282887,
+          -0.4368902700603261,
+          0.2586681451736561,
+          0.9542265604076372,
+          2.3453433908756005
+        ],
+        [
+          -1.094237360728807,
+          -0.19230035679383195,
+          0.2586681451736561,
+          0.709636647141143,
+          1.611573651076118
+        ]
+      ]
+    },
+    {
+      "domain": "sliding_coulomb",
+      "arm": "crossed",
+      "pred": [
+        [
+          2.3237267530991916,
+          0.9593854918867,
+          0.2772148612804542,
+          -0.4049557693257917,
+          -1.7692970305382838
+        ],
+        [
+          1.6000086535709348,
+          0.718146125377281,
+          0.27721486128045414,
+          -0.16371640281637267,
+          -1.0455789310100267
+        ]
+      ],
+      "truth": [
+        [
+          -1.8280071005282887,
+          -0.4368902700603261,
+          0.2586681451736561,
+          0.9542265604076372,
+          2.3453433908756005
+        ],
+        [
+          -1.094237360728807,
+          -0.19230035679383195,
+          0.2586681451736561,
+          0.709636647141143,
+          1.611573651076118
+        ]
+      ]
+    },
+    {
+      "domain": "spring_mass",
+      "arm": "none",
+      "pred": [
+        [
+          -1.6815689678509038,
+          -0.5605229892836346,
+          3.103167691559091e-17,
+          0.5605229892836346,
+          1.6815689678509038
+        ],
+        [
+          -1.6815689678509038,
+          -0.5605229892836346,
+          3.103167691559091e-17,
+          0.5605229892836346,
+          1.6815689678509038
+        ]
+      ],
+      "truth": [
+        [
+          -1.5403828617035353,
+          -0.5134609539011783,
+          0.0,
+          0.5134609539011783,
+          1.5403828617035353
+        ],
+        [
+          -2.0789491863905853,
+          -0.6929830621301949,
+          0.0,
+          0.6929830621301949,
+          2.0789491863905853
+        ]
+      ]
+    },
+    {
+      "domain": "spring_mass",
+      "arm": "redundant",
+      "pred": [
+        [
+          -1.6720710522900395,
+          -0.5510250737227703,
+          0.009497915560864342,
+          0.570020904844499,
+          1.6910668834117681
+        ],
+        [
+          -1.6720710522900395,
+          -0.5510250737227703,
+          0.009497915560864342,
+          0.570020904844499,
+          1.6910668834117681
+        ]
+      ],
+      "truth": [
+        [
+          -1.5403828617035353,
+          -0.5134609539011783,
+          0.0,
+          0.5134609539011783,
+          1.5403828617035353
+        ],
+        [
+          -2.0789491863905853,
+          -0.6929830621301949,
+          0.0,
+          0.6929830621301949,
+          2.0789491863905853
+        ]
+      ]
+    },
+    {
+      "domain": "spring_mass",
+      "arm": "informative",
+      "pred": [
+        [
+          -1.5204146576927238,
+          -0.5004729421903318,
+          0.009497915560864321,
+          0.5194687733120603,
+          1.5394104888144524
+        ],
+        [
+          -2.0516033614936497,
+          -0.6775358434573071,
+          0.009497915560864378,
+          0.6965316745790358,
+          2.0705991926153784
+        ]
+      ],
+      "truth": [
+        [
+          -1.5403828617035353,
+          -0.5134609539011783,
+          0.0,
+          0.5134609539011783,
+          1.5403828617035353
+        ],
+        [
+          -2.0789491863905853,
+          -0.6929830621301949,
+          0.0,
+          0.6929830621301949,
+          2.0789491863905853
+        ]
+      ]
+    },
+    {
+      "domain": "spring_mass",
+      "arm": "crossed",
+      "pred": [
+        [
+          1.4933401061336058,
+          0.5041119790851115,
+          0.00949791556086433,
+          -0.48511614796338287,
+          -1.4743442750118771
+        ],
+        [
+          2.024528809934532,
+          0.6811748803520868,
+          0.009497915560864401,
+          -0.6621790492303582,
+          -2.0055329788128033
+        ]
+      ],
+      "truth": [
+        [
+          -1.5403828617035353,
+          -0.5134609539011783,
+          0.0,
+          0.5134609539011783,
+          1.5403828617035353
+        ],
+        [
+          -2.0789491863905853,
+          -0.6929830621301949,
+          0.0,
+          0.6929830621301949,
+          2.0789491863905853
+        ]
+      ]
+    }
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "counts": {
+    "independent_contexts_per_domain": 512,
+    "hidden_worlds_per_context": 2,
+    "support_transitions_per_arm_per_world": 8,
+    "queries_per_duration_per_world": 5
+  }
+}

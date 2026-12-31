@@ -1,0 +1,74 @@
+{
+  "tworoom_lewm": {
+    "archive_member": "fourth_models/LeWM_summary.json",
+    "sha256": "71bd95a7618b39db01981b1125d28ba2924dc5b41979d0bc5747c1c5bdf888dc"
+  },
+  "tworoom_gawm": {
+    "archive_member": "fourth_models/GAWM_summary.json",
+    "sha256": "356db1c947d1a20454884ed46f86f85b4a1f169a5a599067d586e21850528a8f"
+  },
+  "tworoom_golewm": {
+    "archive_member": "pla05s_golewm/scores.json",
+    "sha256": "b659ba96e19f1a8e3973e527a1cdbe793ae6c3310e29ec9b8b96422cdf8c2afd"
+  },
+  "tworoom_intact": {
+    "archive_member": "pla05s_intact/summary.json",
+    "sha256": "83cf9021d591f43c0b8998c2b7dc0cfb9275d6addb6b8252433391937954f416"
+  },
+  "tworoom_lol": {
+    "archive_member": "fourth_lol/results/summary.json",
+    "sha256": "515099720b4edd156098872aef0e19cd11978db4aaf99c58c9f22e214ff9f613"
+  },
+  "tworoom_routes": {
+    "archive_member": "fourth_tworoom/route_memory_summary.json",
+    "sha256": "d5c06e67a0b730a1bee0716380222ee9ef592825da5cd3732a88116b1ce32586"
+  },
+  "tworoom_reexecution": {
+    "archive_member": "fourth_tworoom/route_reexecution.json",
+    "sha256": "270701b7de1a6c225d484d92493c6c69c2c7e38c4baa3e4e1e77b8659b722581"
+  },
+  "reacher_lewm": {
+    "archive_member": "v1_figure_review/analysis/LeWM_summary.json",
+    "sha256": "9894e135f994a180ff4c1259527d205cacab2b9bbe4466e17729e51c4d1e46aa"
+  },
+  "reacher_gawm": {
+    "archive_member": "v1_figure_review/analysis/GAWM_summary.json",
+    "sha256": "81920096b7f28d41c81e35579ecd342b37774b4a583e0cc28b10694df1547332"
+  },
+  "reacher_intact": {
+    "archive_member": "v1_figure_review/analysis/pla05r_intact_summary.json",
+    "sha256": "2552921c7183e873e08487d28d5e8951c5ad42eda52b026aa1c0246c9c12fb6c"
+  },
+  "reacher_lol": {
+    "archive_member": "v1_figure_review/analysis/pla05r_lolwm_single_summary.json",
+    "sha256": "719192ecd57529bbf3453ab56a209a612838b5ed7837c038b64d77a62326c2e5"
+  },
+  "reacher_lewm_q": {
+    "archive_member": "v1_figure_review/analysis/pla05q_native_damping.json",
+    "sha256": "e5204d1c0187645dcec4afa3912bcde8539ab0e08d395b6dd3e1f9562bd86050"
+  },
+  "cube_golewm": {
+    "archive_member": "v1_figure_review/analysis/pla05r_golewm_test.json",
+    "sha256": "b0b85cc43fa5f9ea1d4da5c3cf16e274ba88c36e769595d8e74930e079f9d1ea"
+  },
+  "cube_control": {
+    "archive_member": "v1_figure_review/analysis/pla05q_cube_summary.json",
+    "sha256": "72c707e66cf844e6d3249d10566faaa5017d518520d5b0a3fb156308ecf8e140"
+  },
+  "reacher_control": {
+    "archive_member": "v1_figure_review/analysis/pla05q_reacher_control.json",
+    "sha256": "1f49651bcbe9ffc5abfcb3074b3dff1cad518caa2805d7df714619458e8ad00e"
+  },
+  "pusht_integrity": {
+    "archive_member": "v1_figure_review/analysis/pla05q_pusht_integrity.json",
+    "sha256": "c921c043e0d1f88627246cbb730dcce065a99a4574b05a7cbf4474f329255841"
+  },
+  "reacher_gawm_state": {
+    "archive_member": "v1_figure_review/analysis/pla05r_gawm_exploratory_state.json",
+    "sha256": "3bcde2d044b454fe6648888fe4381dea40e48695ee94f11240aff5273c54d755"
+  },
+  "pusht_vqbet": {
+    "archive_member": "v1_figure_review/analysis/analysis.json",
+    "sha256": "10c4651df0e506f7964cc34eb982e4b9a2f7a15ccad3edfca62cdea2f6609f63"
+  }
+}

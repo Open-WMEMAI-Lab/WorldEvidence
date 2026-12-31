@@ -1,0 +1,73 @@
+{
+  "train_pairs": 512,
+  "dev_pairs": 256,
+  "metrics": {
+    "query_kernel": {
+      "accuracy": 0.5,
+      "history_win": 0.0,
+      "nre": 1.0,
+      "endpoint_ratio": 0.2381120317028768,
+      "pairs": 256,
+      "target_separated": 256,
+      "official": null,
+      "width": 0.3,
+      "reg": 0.01
+    },
+    "history_kernel": {
+      "accuracy": 0.619140625,
+      "history_win": 0.6328125,
+      "nre": 0.6970729900884788,
+      "endpoint_ratio": 0.1470757880563866,
+      "pairs": 256,
+      "target_separated": 256,
+      "official": null,
+      "width": 1.0,
+      "reg": 0.001
+    },
+    "paired_kernel": {
+      "accuracy": 0.5546875,
+      "history_win": 0.599609375,
+      "nre": 0.5224101217972164,
+      "endpoint_ratio": 0.2585204257370222,
+      "pairs": 256,
+      "target_separated": 256,
+      "official": null,
+      "width": 1.0,
+      "reg": 0.01
+    }
+  },
+  "source_manifest": [
+    {
+      "bytes": 182669701,
+      "component": "robot_arm_mass",
+      "path": "components/reacher-arm-mass/training/data/000001010101010110101000ff6f1a46e3b92c59e36bebe49e.lance",
+      "role": "dataset_payload",
+      "sha256": "57522c334a768523e3338c5906c3e74c688ab66e43197f9d75a4d68c37298566",
+      "split": "training"
+    },
+    {
+      "bytes": 703,
+      "component": "robot_arm_mass",
+      "path": "components/reacher-arm-mass/development/_transactions/0-5ec98a6d-6742-4430-80dd-167aff099cb0.txn",
+      "role": "dataset_payload",
+      "sha256": "dc902b6b12a236a5af8aa0c41d1fd385fca36d4fb261eefaa7ebc5f984b92376",
+      "split": "development"
+    },
+    {
+      "bytes": 1482,
+      "component": "robot_arm_mass",
+      "path": "components/reacher-arm-mass/development/_versions/18446744073709551614.manifest",
+      "role": "dataset_payload",
+      "sha256": "5c87f1be9bf9fa19eaac29104fd4de1f608a529609ab7e6d58f8c49a946b441d",
+      "split": "development"
+    },
+    {
+      "bytes": 91188895,
+      "component": "robot_arm_mass",
+      "path": "components/reacher-arm-mass/development/data/011011100100000000010011fda8c94acc9d7e4c8819090598.lance",
+      "role": "dataset_payload",
+      "sha256": "dceab25a65e0fc98e943c5792c678a80e3a9b2eb5d8b6aa9e59635fa5a9fa3c8",
+      "split": "development"
+    }
+  ]
+}

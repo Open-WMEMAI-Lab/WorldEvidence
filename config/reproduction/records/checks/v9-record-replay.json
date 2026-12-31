@@ -1,0 +1,82 @@
+{
+  "status": "independent_uploaded_v9_record_and_boundary_replay",
+  "archives": {
+    "data": {
+      "bytes": 110017405,
+      "sha256": "02ee7dc780762ffef4f571fc75f41318b8a5cfbdc5a460b7de6a917bbcba2d25"
+    },
+    "results": {
+      "bytes": 68543636,
+      "sha256": "58191ec4f735fb2c54e79922bf3b35c7cc5b93632d7266a1483269eba1a8d242"
+    },
+    "checkpoint": {
+      "bytes": 68543636,
+      "sha256": "58191ec4f735fb2c54e79922bf3b35c7cc5b93632d7266a1483269eba1a8d242"
+    }
+  },
+  "transitions": 2410084,
+  "episodes": 3200,
+  "windows": 99200,
+  "robot_episode_counts": {
+    "1": 680,
+    "3": 688,
+    "5": 648,
+    "7": 592,
+    "8": 592
+  },
+  "episode_length_histogram": {
+    "752": 800,
+    "753": 1286,
+    "754": 955,
+    "755": 150,
+    "756": 8,
+    "758": 1
+  },
+  "excluded": 0,
+  "unmarked_tail": 0,
+  "records": 60800,
+  "horizon_prediction_rows": 5654400,
+  "fits": 270,
+  "max_episode_error_delta_m": 0,
+  "robot_macro_error_mm": {
+    "persistence": [
+      6.005145329982042,
+      8.188968058675528,
+      10.553114488720894
+    ],
+    "random": [
+      6.846915557980537,
+      8.63886745646596,
+      11.083116382360458
+    ],
+    "context": [
+      7.874827738851309,
+      9.905035980045795,
+      13.10415305197239
+    ],
+    "marginal": [
+      7.959909830242395,
+      10.1163599640131,
+      12.925092875957489
+    ],
+    "conditional": [
+      8.17226842045784,
+      10.29360517859459,
+      13.183194398880005
+    ],
+    "full": [
+      6.750110723078251,
+      8.557084109634161,
+      10.936835780739784
+    ],
+    "blind": [
+      6.512896995991468,
+      8.309998456388712,
+      10.79825684428215
+    ]
+  },
+  "conditional_minus_random_m": 0.002100078740339276,
+  "all_five_worse": true,
+  "local_original_archives_crc_passed": 13,
+  "limitations": "This pass recomputed every episode error from saved predictions and independently checked splits, budgets, hashes, shapes and boundary windows; no fresh LMDB download, coefficient re-inference, raw RGB or hardware deployment. Earlier coefficient replay separately recorded. V10 Lift remains unevaluated."
+}

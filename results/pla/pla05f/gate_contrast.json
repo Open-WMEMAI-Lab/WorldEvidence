@@ -1,0 +1,1946 @@
+[
+  {
+    "seed": 12201,
+    "condition": "nominal",
+    "method": "early",
+    "t": 35,
+    "original": 0.0023595144717008174,
+    "darkened": 0.023851999929140093,
+    "observed_original_physics_delayed_utility": -0.1654795250896552
+  },
+  {
+    "seed": 12201,
+    "condition": "nominal",
+    "method": "early",
+    "t": 105,
+    "original": 0.016717555277536367,
+    "darkened": 0.040303244706334056,
+    "observed_original_physics_delayed_utility": 0.020185150975016275
+  },
+  {
+    "seed": 12201,
+    "condition": "nominal",
+    "method": "early",
+    "t": 170,
+    "original": 0.0061218548737166575,
+    "darkened": 0.022612732414474198,
+    "observed_original_physics_delayed_utility": -0.044853948497554974
+  },
+  {
+    "seed": 12201,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 35,
+    "original": 0.003119106200867265,
+    "darkened": 0.05704914873844044,
+    "observed_original_physics_delayed_utility": -0.1654795250896552
+  },
+  {
+    "seed": 12201,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 105,
+    "original": -0.012897353112784027,
+    "darkened": 0.05145615427924602,
+    "observed_original_physics_delayed_utility": 0.020185150975016275
+  },
+  {
+    "seed": 12201,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 170,
+    "original": -0.007120978852920995,
+    "darkened": 0.05834506201192662,
+    "observed_original_physics_delayed_utility": -0.044853948497554974
+  },
+  {
+    "seed": 12201,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 35,
+    "original": 0.006924156161938859,
+    "darkened": 0.006924156161938859,
+    "observed_original_physics_delayed_utility": -0.1654795250896552
+  },
+  {
+    "seed": 12201,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 105,
+    "original": -0.010385165387064481,
+    "darkened": -0.010385165387064481,
+    "observed_original_physics_delayed_utility": 0.020185150975016275
+  },
+  {
+    "seed": 12201,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 170,
+    "original": 0.004606674239938353,
+    "darkened": 0.004606674239938353,
+    "observed_original_physics_delayed_utility": -0.044853948497554974
+  },
+  {
+    "seed": 12201,
+    "condition": "ood",
+    "method": "early",
+    "t": 35,
+    "original": 0.009634882698660285,
+    "darkened": 0.02725602672618733,
+    "observed_original_physics_delayed_utility": 0.03523589164528815
+  },
+  {
+    "seed": 12201,
+    "condition": "ood",
+    "method": "early",
+    "t": 105,
+    "original": 0.0395192715666744,
+    "darkened": 0.03797120895241528,
+    "observed_original_physics_delayed_utility": 0.03954375646228747
+  },
+  {
+    "seed": 12201,
+    "condition": "ood",
+    "method": "early",
+    "t": 170,
+    "original": 0.011074279158097234,
+    "darkened": 0.028954292605129647,
+    "observed_original_physics_delayed_utility": 0.015316511106733044
+  },
+  {
+    "seed": 12201,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 35,
+    "original": 0.007491962699802057,
+    "darkened": 0.05979274135148404,
+    "observed_original_physics_delayed_utility": 0.03523589164528815
+  },
+  {
+    "seed": 12201,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 105,
+    "original": -0.014551688807766973,
+    "darkened": 0.051162015309656465,
+    "observed_original_physics_delayed_utility": 0.03954375646228747
+  },
+  {
+    "seed": 12201,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 170,
+    "original": 0.018148025547041213,
+    "darkened": 0.062192141095621496,
+    "observed_original_physics_delayed_utility": 0.015316511106733044
+  },
+  {
+    "seed": 12201,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 35,
+    "original": 0.014088971509873155,
+    "darkened": 0.014088971509873155,
+    "observed_original_physics_delayed_utility": 0.03523589164528815
+  },
+  {
+    "seed": 12201,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 105,
+    "original": -0.009816975934138229,
+    "darkened": -0.009816975934138229,
+    "observed_original_physics_delayed_utility": 0.03954375646228747
+  },
+  {
+    "seed": 12201,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 170,
+    "original": 0.02262655507549091,
+    "darkened": 0.02262655507549091,
+    "observed_original_physics_delayed_utility": 0.015316511106733044
+  },
+  {
+    "seed": 12202,
+    "condition": "nominal",
+    "method": "early",
+    "t": 35,
+    "original": 0.0041601330186413965,
+    "darkened": 0.023891867432647897,
+    "observed_original_physics_delayed_utility": -0.06462054371547571
+  },
+  {
+    "seed": 12202,
+    "condition": "nominal",
+    "method": "early",
+    "t": 105,
+    "original": 0.003071945777933975,
+    "darkened": 0.025865008818895308,
+    "observed_original_physics_delayed_utility": -0.00012489067034016088
+  },
+  {
+    "seed": 12202,
+    "condition": "nominal",
+    "method": "early",
+    "t": 170,
+    "original": 0.0018790627670430278,
+    "darkened": 0.022105638782156295,
+    "observed_original_physics_delayed_utility": 0.025295239616936027
+  },
+  {
+    "seed": 12202,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 35,
+    "original": 0.015212418816891275,
+    "darkened": 0.06059233649548428,
+    "observed_original_physics_delayed_utility": -0.06462054371547571
+  },
+  {
+    "seed": 12202,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 105,
+    "original": 0.0038324612303920324,
+    "darkened": 0.05918809780220666,
+    "observed_original_physics_delayed_utility": -0.00012489067034016088
+  },
+  {
+    "seed": 12202,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 170,
+    "original": -0.008967655469744132,
+    "darkened": 0.056756168088755415,
+    "observed_original_physics_delayed_utility": 0.025295239616936027
+  },
+  {
+    "seed": 12202,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 35,
+    "original": 0.00898381593363433,
+    "darkened": 0.00898381593363433,
+    "observed_original_physics_delayed_utility": -0.06462054371547571
+  },
+  {
+    "seed": 12202,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 105,
+    "original": 0.0069512368490946864,
+    "darkened": 0.0069512368490946864,
+    "observed_original_physics_delayed_utility": -0.00012489067034016088
+  },
+  {
+    "seed": 12202,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 170,
+    "original": 5.748937810742512e-05,
+    "darkened": 5.748937810742512e-05,
+    "observed_original_physics_delayed_utility": 0.025295239616936027
+  },
+  {
+    "seed": 12202,
+    "condition": "ood",
+    "method": "early",
+    "t": 35,
+    "original": -0.0007237955658283206,
+    "darkened": 0.023555429809516623,
+    "observed_original_physics_delayed_utility": 0.22332288668448466
+  },
+  {
+    "seed": 12202,
+    "condition": "ood",
+    "method": "early",
+    "t": 105,
+    "original": 0.032350547824820976,
+    "darkened": 0.03273709927551696,
+    "observed_original_physics_delayed_utility": -0.023789091710134935
+  },
+  {
+    "seed": 12202,
+    "condition": "ood",
+    "method": "early",
+    "t": 170,
+    "original": 0.005376751516488992,
+    "darkened": 0.02262860052934274,
+    "observed_original_physics_delayed_utility": 0.03419430947133159
+  },
+  {
+    "seed": 12202,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 35,
+    "original": 0.012969619512953686,
+    "darkened": 0.060999350066885234,
+    "observed_original_physics_delayed_utility": 0.22332288668448466
+  },
+  {
+    "seed": 12202,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 105,
+    "original": -0.011069296644508132,
+    "darkened": 0.05032318430602244,
+    "observed_original_physics_delayed_utility": -0.023789091710134935
+  },
+  {
+    "seed": 12202,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 170,
+    "original": 0.0018166593569183167,
+    "darkened": 0.05756687253834289,
+    "observed_original_physics_delayed_utility": 0.03419430947133159
+  },
+  {
+    "seed": 12202,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 35,
+    "original": 0.009515274641888559,
+    "darkened": 0.009515274641888559,
+    "observed_original_physics_delayed_utility": 0.22332288668448466
+  },
+  {
+    "seed": 12202,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 105,
+    "original": -0.01453650667638831,
+    "darkened": -0.01453650667638831,
+    "observed_original_physics_delayed_utility": -0.023789091710134935
+  },
+  {
+    "seed": 12202,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 170,
+    "original": 0.0028698872439424233,
+    "darkened": 0.0028698872439424233,
+    "observed_original_physics_delayed_utility": 0.03419430947133159
+  },
+  {
+    "seed": 12203,
+    "condition": "nominal",
+    "method": "early",
+    "t": 35,
+    "original": 0.006230787767309818,
+    "darkened": 0.02327950792188704,
+    "observed_original_physics_delayed_utility": 0.005969722037300673
+  },
+  {
+    "seed": 12203,
+    "condition": "nominal",
+    "method": "early",
+    "t": 105,
+    "original": 0.0009967513223435715,
+    "darkened": 0.01820639099182286,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12203,
+    "condition": "nominal",
+    "method": "early",
+    "t": 170,
+    "original": -0.0032955021676119634,
+    "darkened": 0.022388833448441562,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12203,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 35,
+    "original": 0.018079340752195944,
+    "darkened": 0.05887159038870631,
+    "observed_original_physics_delayed_utility": 0.005969722037300673
+  },
+  {
+    "seed": 12203,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 105,
+    "original": 0.0007114100973211289,
+    "darkened": 0.054135056424635446,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12203,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 170,
+    "original": -0.002323792215375191,
+    "darkened": 0.056218713698992145,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12203,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 35,
+    "original": 0.01909401722079794,
+    "darkened": 0.01909401722079794,
+    "observed_original_physics_delayed_utility": 0.005969722037300673
+  },
+  {
+    "seed": 12203,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 105,
+    "original": -0.0011924335104407501,
+    "darkened": -0.0011924335104407501,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12203,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 170,
+    "original": -0.010664285701341267,
+    "darkened": -0.010664285701341267,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12203,
+    "condition": "ood",
+    "method": "early",
+    "t": 35,
+    "original": 0.006442302987523182,
+    "darkened": 0.02321886996963537,
+    "observed_original_physics_delayed_utility": 0.04048101855702124
+  },
+  {
+    "seed": 12203,
+    "condition": "ood",
+    "method": "early",
+    "t": 105,
+    "original": -0.0006191378010658065,
+    "darkened": 0.01522547385549262,
+    "observed_original_physics_delayed_utility": 0.012578044756577422
+  },
+  {
+    "seed": 12203,
+    "condition": "ood",
+    "method": "early",
+    "t": 170,
+    "original": 0.007036868315023103,
+    "darkened": 0.02332708590919079,
+    "observed_original_physics_delayed_utility": 0.01773553165383221
+  },
+  {
+    "seed": 12203,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 35,
+    "original": 0.01338159093791654,
+    "darkened": 0.058086826682852734,
+    "observed_original_physics_delayed_utility": 0.04048101855702124
+  },
+  {
+    "seed": 12203,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 105,
+    "original": 0.020771998226009437,
+    "darkened": 0.05999052281716586,
+    "observed_original_physics_delayed_utility": 0.012578044756577422
+  },
+  {
+    "seed": 12203,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 170,
+    "original": -0.011431624281995718,
+    "darkened": 0.050079641803631524,
+    "observed_original_physics_delayed_utility": 0.01773553165383221
+  },
+  {
+    "seed": 12203,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 35,
+    "original": 0.014754880602597458,
+    "darkened": 0.014754880602597458,
+    "observed_original_physics_delayed_utility": 0.04048101855702124
+  },
+  {
+    "seed": 12203,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 105,
+    "original": 0.030336940878871028,
+    "darkened": 0.030336940878871028,
+    "observed_original_physics_delayed_utility": 0.012578044756577422
+  },
+  {
+    "seed": 12203,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 170,
+    "original": -0.022013322079452325,
+    "darkened": -0.022013322079452325,
+    "observed_original_physics_delayed_utility": 0.01773553165383221
+  },
+  {
+    "seed": 12204,
+    "condition": "nominal",
+    "method": "early",
+    "t": 35,
+    "original": 0.0310425793318919,
+    "darkened": 0.039354429019316566,
+    "observed_original_physics_delayed_utility": 0.013766039359732585
+  },
+  {
+    "seed": 12204,
+    "condition": "nominal",
+    "method": "early",
+    "t": 105,
+    "original": 0.006540102332515968,
+    "darkened": 0.025163086525179765,
+    "observed_original_physics_delayed_utility": -0.013054897703770663
+  },
+  {
+    "seed": 12204,
+    "condition": "nominal",
+    "method": "early",
+    "t": 170,
+    "original": -0.004516931443103317,
+    "darkened": 0.014387575625325175,
+    "observed_original_physics_delayed_utility": 0.051327049671476055
+  },
+  {
+    "seed": 12204,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 35,
+    "original": -0.009078387146019296,
+    "darkened": 0.04985156238957945,
+    "observed_original_physics_delayed_utility": 0.013766039359732585
+  },
+  {
+    "seed": 12204,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 105,
+    "original": 0.006527440026716881,
+    "darkened": 0.06075433242453732,
+    "observed_original_physics_delayed_utility": -0.013054897703770663
+  },
+  {
+    "seed": 12204,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 170,
+    "original": 0.0016514427288442507,
+    "darkened": 0.05366884788349872,
+    "observed_original_physics_delayed_utility": 0.051327049671476055
+  },
+  {
+    "seed": 12204,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 35,
+    "original": -0.013075066247760713,
+    "darkened": -0.013075066247760713,
+    "observed_original_physics_delayed_utility": 0.013766039359732585
+  },
+  {
+    "seed": 12204,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 105,
+    "original": 0.009528959170813424,
+    "darkened": 0.009528959170813424,
+    "observed_original_physics_delayed_utility": -0.013054897703770663
+  },
+  {
+    "seed": 12204,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 170,
+    "original": -0.0032958868174990906,
+    "darkened": -0.0032958868174990906,
+    "observed_original_physics_delayed_utility": 0.051327049671476055
+  },
+  {
+    "seed": 12204,
+    "condition": "ood",
+    "method": "early",
+    "t": 35,
+    "original": 0.03078237020663102,
+    "darkened": 0.03959587602768947,
+    "observed_original_physics_delayed_utility": 0.0025593867784935442
+  },
+  {
+    "seed": 12204,
+    "condition": "ood",
+    "method": "early",
+    "t": 105,
+    "original": -0.0007745204476523382,
+    "darkened": 0.01355562536073023,
+    "observed_original_physics_delayed_utility": 0.060579129243131746
+  },
+  {
+    "seed": 12204,
+    "condition": "ood",
+    "method": "early",
+    "t": 170,
+    "original": 0.0002833198373062882,
+    "darkened": 0.016135154208318542,
+    "observed_original_physics_delayed_utility": -0.269648069189074
+  },
+  {
+    "seed": 12204,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 35,
+    "original": -0.006163609629309171,
+    "darkened": 0.05094689999748426,
+    "observed_original_physics_delayed_utility": 0.0025593867784935442
+  },
+  {
+    "seed": 12204,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 105,
+    "original": 0.003624540417907192,
+    "darkened": 0.05828251364582523,
+    "observed_original_physics_delayed_utility": 0.060579129243131746
+  },
+  {
+    "seed": 12204,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 170,
+    "original": 0.008894282608524522,
+    "darkened": 0.05329525599674955,
+    "observed_original_physics_delayed_utility": -0.269648069189074
+  },
+  {
+    "seed": 12204,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 35,
+    "original": -0.0073903929079975695,
+    "darkened": -0.0073903929079975695,
+    "observed_original_physics_delayed_utility": 0.0025593867784935442
+  },
+  {
+    "seed": 12204,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 105,
+    "original": 0.004657612603821276,
+    "darkened": 0.004657612603821276,
+    "observed_original_physics_delayed_utility": 0.060579129243131746
+  },
+  {
+    "seed": 12204,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 170,
+    "original": 0.00825705020982597,
+    "darkened": 0.00825705020982597,
+    "observed_original_physics_delayed_utility": -0.269648069189074
+  },
+  {
+    "seed": 12205,
+    "condition": "nominal",
+    "method": "early",
+    "t": 35,
+    "original": 0.011466928022613794,
+    "darkened": 0.024114650351727707,
+    "observed_original_physics_delayed_utility": 0.008746570129696374
+  },
+  {
+    "seed": 12205,
+    "condition": "nominal",
+    "method": "early",
+    "t": 105,
+    "original": -0.004430991229846334,
+    "darkened": 0.023699390143424478,
+    "observed_original_physics_delayed_utility": -0.000611442001721807
+  },
+  {
+    "seed": 12205,
+    "condition": "nominal",
+    "method": "early",
+    "t": 170,
+    "original": 0.01961321541838514,
+    "darkened": 0.03758360489959195,
+    "observed_original_physics_delayed_utility": 0.23112905004110196
+  },
+  {
+    "seed": 12205,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 35,
+    "original": 0.004065725821335753,
+    "darkened": 0.05923638813245271,
+    "observed_original_physics_delayed_utility": 0.008746570129696374
+  },
+  {
+    "seed": 12205,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 105,
+    "original": -0.0018644619795568067,
+    "darkened": 0.05605512934460144,
+    "observed_original_physics_delayed_utility": -0.000611442001721807
+  },
+  {
+    "seed": 12205,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 170,
+    "original": -0.013811512610158123,
+    "darkened": 0.051044103620235544,
+    "observed_original_physics_delayed_utility": 0.23112905004110196
+  },
+  {
+    "seed": 12205,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 35,
+    "original": -0.003208696759287311,
+    "darkened": -0.003208696759287311,
+    "observed_original_physics_delayed_utility": 0.008746570129696374
+  },
+  {
+    "seed": 12205,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 105,
+    "original": -0.010034971731274578,
+    "darkened": -0.010034971731274578,
+    "observed_original_physics_delayed_utility": -0.000611442001721807
+  },
+  {
+    "seed": 12205,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 170,
+    "original": -0.014382164100871023,
+    "darkened": -0.014382164100871023,
+    "observed_original_physics_delayed_utility": 0.23112905004110196
+  },
+  {
+    "seed": 12205,
+    "condition": "ood",
+    "method": "early",
+    "t": 35,
+    "original": 0.003299573657746257,
+    "darkened": 0.01577949186538688,
+    "observed_original_physics_delayed_utility": -0.008298310122766661
+  },
+  {
+    "seed": 12205,
+    "condition": "ood",
+    "method": "early",
+    "t": 105,
+    "original": -0.002948945489426055,
+    "darkened": 0.015584701606095383,
+    "observed_original_physics_delayed_utility": -4.714692715573898e-05
+  },
+  {
+    "seed": 12205,
+    "condition": "ood",
+    "method": "early",
+    "t": 170,
+    "original": 0.01390925652405615,
+    "darkened": 0.03612093045286455,
+    "observed_original_physics_delayed_utility": 0.0273587271472516
+  },
+  {
+    "seed": 12205,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 35,
+    "original": 0.00592421174280152,
+    "darkened": 0.059350477036136974,
+    "observed_original_physics_delayed_utility": -0.008298310122766661
+  },
+  {
+    "seed": 12205,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 105,
+    "original": 0.012867256215365996,
+    "darkened": 0.05850911406425696,
+    "observed_original_physics_delayed_utility": -4.714692715573898e-05
+  },
+  {
+    "seed": 12205,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 170,
+    "original": -0.01229501496883787,
+    "darkened": 0.05127024929468078,
+    "observed_original_physics_delayed_utility": 0.0273587271472516
+  },
+  {
+    "seed": 12205,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 35,
+    "original": 0.004848067732066495,
+    "darkened": 0.004848067732066495,
+    "observed_original_physics_delayed_utility": -0.008298310122766661
+  },
+  {
+    "seed": 12205,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 105,
+    "original": 0.009682761137179282,
+    "darkened": 0.009682761137179282,
+    "observed_original_physics_delayed_utility": -4.714692715573898e-05
+  },
+  {
+    "seed": 12205,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 170,
+    "original": -0.009313056852032367,
+    "darkened": -0.009313056852032367,
+    "observed_original_physics_delayed_utility": 0.0273587271472516
+  },
+  {
+    "seed": 12206,
+    "condition": "nominal",
+    "method": "early",
+    "t": 35,
+    "original": 0.045366182339938506,
+    "darkened": 0.041519137679719154,
+    "observed_original_physics_delayed_utility": -0.007396685048831397
+  },
+  {
+    "seed": 12206,
+    "condition": "nominal",
+    "method": "early",
+    "t": 105,
+    "original": -0.007673927336712315,
+    "darkened": 0.021814679300525493,
+    "observed_original_physics_delayed_utility": -0.058462991977373036
+  },
+  {
+    "seed": 12206,
+    "condition": "nominal",
+    "method": "early",
+    "t": 170,
+    "original": -0.0015712239439659376,
+    "darkened": 0.022409019615170365,
+    "observed_original_physics_delayed_utility": -0.030357815952987033
+  },
+  {
+    "seed": 12206,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 35,
+    "original": -0.014443743481388147,
+    "darkened": 0.05090500099231513,
+    "observed_original_physics_delayed_utility": -0.007396685048831397
+  },
+  {
+    "seed": 12206,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 105,
+    "original": -0.008634453385013294,
+    "darkened": 0.05205194233069214,
+    "observed_original_physics_delayed_utility": -0.058462991977373036
+  },
+  {
+    "seed": 12206,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 170,
+    "original": -0.0034968464443721303,
+    "darkened": 0.05610509127188624,
+    "observed_original_physics_delayed_utility": -0.030357815952987033
+  },
+  {
+    "seed": 12206,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 35,
+    "original": -0.011307352484207056,
+    "darkened": -0.011307352484207056,
+    "observed_original_physics_delayed_utility": -0.007396685048831397
+  },
+  {
+    "seed": 12206,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 105,
+    "original": -0.01317975949005266,
+    "darkened": -0.01317975949005266,
+    "observed_original_physics_delayed_utility": -0.058462991977373036
+  },
+  {
+    "seed": 12206,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 170,
+    "original": -0.0006073032598817237,
+    "darkened": -0.0006073032598817237,
+    "observed_original_physics_delayed_utility": -0.030357815952987033
+  },
+  {
+    "seed": 12206,
+    "condition": "ood",
+    "method": "early",
+    "t": 35,
+    "original": 0.04541061007542019,
+    "darkened": 0.041272010445214315,
+    "observed_original_physics_delayed_utility": 0.030214517510375738
+  },
+  {
+    "seed": 12206,
+    "condition": "ood",
+    "method": "early",
+    "t": 105,
+    "original": 0.011002728404540724,
+    "darkened": 0.03253473900451285,
+    "observed_original_physics_delayed_utility": -0.03667872743244649
+  },
+  {
+    "seed": 12206,
+    "condition": "ood",
+    "method": "early",
+    "t": 170,
+    "original": 0.03223576714231488,
+    "darkened": 0.03803233949404422,
+    "observed_original_physics_delayed_utility": -0.17669061433760913
+  },
+  {
+    "seed": 12206,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 35,
+    "original": -0.014469010438997884,
+    "darkened": 0.051549860373088265,
+    "observed_original_physics_delayed_utility": 0.030214517510375738
+  },
+  {
+    "seed": 12206,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 105,
+    "original": -0.012070788725215489,
+    "darkened": 0.04978327913228905,
+    "observed_original_physics_delayed_utility": -0.03667872743244649
+  },
+  {
+    "seed": 12206,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 170,
+    "original": -0.011226216322283137,
+    "darkened": 0.050586625021175974,
+    "observed_original_physics_delayed_utility": -0.17669061433760913
+  },
+  {
+    "seed": 12206,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 35,
+    "original": -0.008741068074329873,
+    "darkened": -0.008741068074329873,
+    "observed_original_physics_delayed_utility": 0.030214517510375738
+  },
+  {
+    "seed": 12206,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 105,
+    "original": -0.013772846404298197,
+    "darkened": -0.013772846404298197,
+    "observed_original_physics_delayed_utility": -0.03667872743244649
+  },
+  {
+    "seed": 12206,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 170,
+    "original": -0.013450325309643782,
+    "darkened": -0.013450325309643782,
+    "observed_original_physics_delayed_utility": -0.17669061433760913
+  },
+  {
+    "seed": 12207,
+    "condition": "nominal",
+    "method": "early",
+    "t": 35,
+    "original": 0.028174982329816523,
+    "darkened": 0.03866767211711601,
+    "observed_original_physics_delayed_utility": 0.005027948864356674
+  },
+  {
+    "seed": 12207,
+    "condition": "nominal",
+    "method": "early",
+    "t": 105,
+    "original": 0.04298740054924363,
+    "darkened": 0.041036593030673835,
+    "observed_original_physics_delayed_utility": -0.014639756605898946
+  },
+  {
+    "seed": 12207,
+    "condition": "nominal",
+    "method": "early",
+    "t": 170,
+    "original": 0.0029556044088766505,
+    "darkened": 0.023246254299786422,
+    "observed_original_physics_delayed_utility": 0.0009372966672412941
+  },
+  {
+    "seed": 12207,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 35,
+    "original": -0.005398385363126886,
+    "darkened": 0.051166953402930176,
+    "observed_original_physics_delayed_utility": 0.005027948864356674
+  },
+  {
+    "seed": 12207,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 105,
+    "original": -0.014413548789452538,
+    "darkened": 0.049769513367306756,
+    "observed_original_physics_delayed_utility": -0.014639756605898946
+  },
+  {
+    "seed": 12207,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 170,
+    "original": 0.004488716869453761,
+    "darkened": 0.05677747230598098,
+    "observed_original_physics_delayed_utility": 0.0009372966672412941
+  },
+  {
+    "seed": 12207,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 35,
+    "original": -0.010485088962767,
+    "darkened": -0.010485088962767,
+    "observed_original_physics_delayed_utility": 0.005027948864356674
+  },
+  {
+    "seed": 12207,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 105,
+    "original": -0.019771304161967113,
+    "darkened": -0.019771304161967113,
+    "observed_original_physics_delayed_utility": -0.014639756605898946
+  },
+  {
+    "seed": 12207,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 170,
+    "original": 0.00659997918462354,
+    "darkened": 0.00659997918462354,
+    "observed_original_physics_delayed_utility": 0.0009372966672412941
+  },
+  {
+    "seed": 12207,
+    "condition": "ood",
+    "method": "early",
+    "t": 35,
+    "original": 0.029055644901553435,
+    "darkened": 0.0394963715880039,
+    "observed_original_physics_delayed_utility": 0.04708716283094949
+  },
+  {
+    "seed": 12207,
+    "condition": "ood",
+    "method": "early",
+    "t": 105,
+    "original": 0.030281971031735532,
+    "darkened": 0.04045696606079246,
+    "observed_original_physics_delayed_utility": -0.015521610934604108
+  },
+  {
+    "seed": 12207,
+    "condition": "ood",
+    "method": "early",
+    "t": 170,
+    "original": -0.005320254207895762,
+    "darkened": 0.013394543641367504,
+    "observed_original_physics_delayed_utility": -0.14649709812075762
+  },
+  {
+    "seed": 12207,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 35,
+    "original": -0.006995273862944823,
+    "darkened": 0.05073136881511614,
+    "observed_original_physics_delayed_utility": 0.04708716283094949
+  },
+  {
+    "seed": 12207,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 105,
+    "original": -0.01677806706463333,
+    "darkened": 0.05063502645667977,
+    "observed_original_physics_delayed_utility": -0.015521610934604108
+  },
+  {
+    "seed": 12207,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 170,
+    "original": -0.0030987923671232224,
+    "darkened": 0.05576089818082546,
+    "observed_original_physics_delayed_utility": -0.14649709812075762
+  },
+  {
+    "seed": 12207,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 35,
+    "original": -0.01081372345453307,
+    "darkened": -0.01081372345453307,
+    "observed_original_physics_delayed_utility": 0.04708716283094949
+  },
+  {
+    "seed": 12207,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 105,
+    "original": -0.011477553553596836,
+    "darkened": -0.011477553553596836,
+    "observed_original_physics_delayed_utility": -0.015521610934604108
+  },
+  {
+    "seed": 12207,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 170,
+    "original": 0.0001754872595930462,
+    "darkened": 0.0001754872595930462,
+    "observed_original_physics_delayed_utility": -0.14649709812075762
+  },
+  {
+    "seed": 12208,
+    "condition": "nominal",
+    "method": "early",
+    "t": 35,
+    "original": 0.003366458892488823,
+    "darkened": 0.022137589545497435,
+    "observed_original_physics_delayed_utility": 0.0030889482583829064
+  },
+  {
+    "seed": 12208,
+    "condition": "nominal",
+    "method": "early",
+    "t": 105,
+    "original": -0.0039444179866131475,
+    "darkened": 0.022783332270853274,
+    "observed_original_physics_delayed_utility": -0.0025868557535568826
+  },
+  {
+    "seed": 12208,
+    "condition": "nominal",
+    "method": "early",
+    "t": 170,
+    "original": 0.001135726506593517,
+    "darkened": 0.022235794364699923,
+    "observed_original_physics_delayed_utility": -0.03892329127112293
+  },
+  {
+    "seed": 12208,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 35,
+    "original": 0.003037170153131412,
+    "darkened": 0.05600028688231981,
+    "observed_original_physics_delayed_utility": 0.0030889482583829064
+  },
+  {
+    "seed": 12208,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 105,
+    "original": -0.008380421983206545,
+    "darkened": 0.05123448410537191,
+    "observed_original_physics_delayed_utility": -0.0025868557535568826
+  },
+  {
+    "seed": 12208,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 170,
+    "original": 0.0035632257747997315,
+    "darkened": 0.057301013715893336,
+    "observed_original_physics_delayed_utility": -0.03892329127112293
+  },
+  {
+    "seed": 12208,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 35,
+    "original": -0.00303700627864763,
+    "darkened": -0.00303700627864763,
+    "observed_original_physics_delayed_utility": 0.0030889482583829064
+  },
+  {
+    "seed": 12208,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 105,
+    "original": -0.015172650579000925,
+    "darkened": -0.015172650579000925,
+    "observed_original_physics_delayed_utility": -0.0025868557535568826
+  },
+  {
+    "seed": 12208,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 170,
+    "original": 0.004852937410602903,
+    "darkened": 0.004852937410602903,
+    "observed_original_physics_delayed_utility": -0.03892329127112293
+  },
+  {
+    "seed": 12208,
+    "condition": "ood",
+    "method": "early",
+    "t": 35,
+    "original": 0.005365129777510788,
+    "darkened": 0.02177748822988745,
+    "observed_original_physics_delayed_utility": 0.18651918641761855
+  },
+  {
+    "seed": 12208,
+    "condition": "ood",
+    "method": "early",
+    "t": 105,
+    "original": 0.006075611685701501,
+    "darkened": 0.022479866547650714,
+    "observed_original_physics_delayed_utility": 0.03557625645500051
+  },
+  {
+    "seed": 12208,
+    "condition": "ood",
+    "method": "early",
+    "t": 170,
+    "original": 0.006168271785083342,
+    "darkened": 0.024977108193364794,
+    "observed_original_physics_delayed_utility": -0.0876277654090879
+  },
+  {
+    "seed": 12208,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 35,
+    "original": 0.0035773661800948303,
+    "darkened": 0.05652498765804484,
+    "observed_original_physics_delayed_utility": 0.18651918641761855
+  },
+  {
+    "seed": 12208,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 105,
+    "original": 0.008734181122305557,
+    "darkened": 0.05876517921479632,
+    "observed_original_physics_delayed_utility": 0.03557625645500051
+  },
+  {
+    "seed": 12208,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 170,
+    "original": -0.006032845386028682,
+    "darkened": 0.05114080783798943,
+    "observed_original_physics_delayed_utility": -0.0876277654090879
+  },
+  {
+    "seed": 12208,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 35,
+    "original": -0.0030226560711868466,
+    "darkened": -0.0030226560711868466,
+    "observed_original_physics_delayed_utility": 0.18651918641761855
+  },
+  {
+    "seed": 12208,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 105,
+    "original": 0.01440081076485806,
+    "darkened": 0.01440081076485806,
+    "observed_original_physics_delayed_utility": 0.03557625645500051
+  },
+  {
+    "seed": 12208,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 170,
+    "original": -0.017429085660189924,
+    "darkened": -0.017429085660189924,
+    "observed_original_physics_delayed_utility": -0.0876277654090879
+  },
+  {
+    "seed": 12209,
+    "condition": "nominal",
+    "method": "early",
+    "t": 35,
+    "original": 0.01647970239506177,
+    "darkened": 0.02920448632875695,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12209,
+    "condition": "nominal",
+    "method": "early",
+    "t": 105,
+    "original": -0.0009682118798404192,
+    "darkened": 0.016891569888740337,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12209,
+    "condition": "nominal",
+    "method": "early",
+    "t": 170,
+    "original": -0.00035270177703770905,
+    "darkened": 0.01623190756115006,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12209,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 35,
+    "original": 0.02461366947598206,
+    "darkened": 0.0656974702628441,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12209,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 105,
+    "original": 0.0035928901650297096,
+    "darkened": 0.056060405112601554,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12209,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 170,
+    "original": 0.002421544986280445,
+    "darkened": 0.055971549442174064,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12209,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 35,
+    "original": 0.040274974594747694,
+    "darkened": 0.040274974594747694,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12209,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 105,
+    "original": -0.005569461868595269,
+    "darkened": -0.005569461868595269,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12209,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 170,
+    "original": -0.0024983654273982824,
+    "darkened": -0.0024983654273982824,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12209,
+    "condition": "ood",
+    "method": "early",
+    "t": 35,
+    "original": 0.019542114979192473,
+    "darkened": 0.028513781283863032,
+    "observed_original_physics_delayed_utility": -4.9842865205498854e-05
+  },
+  {
+    "seed": 12209,
+    "condition": "ood",
+    "method": "early",
+    "t": 105,
+    "original": -0.013502126362455317,
+    "darkened": 0.0034067519654089034,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12209,
+    "condition": "ood",
+    "method": "early",
+    "t": 170,
+    "original": -0.001472815759429023,
+    "darkened": 0.015073527602942373,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12209,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 35,
+    "original": 0.027991665027583507,
+    "darkened": 0.0656896975082861,
+    "observed_original_physics_delayed_utility": -4.9842865205498854e-05
+  },
+  {
+    "seed": 12209,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 105,
+    "original": 0.0054943845122570195,
+    "darkened": 0.05623112720694093,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12209,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 170,
+    "original": 0.0007910366198766519,
+    "darkened": 0.05559507988395048,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12209,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 35,
+    "original": 0.04535458568205245,
+    "darkened": 0.04535458568205245,
+    "observed_original_physics_delayed_utility": -4.9842865205498854e-05
+  },
+  {
+    "seed": 12209,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 105,
+    "original": -0.005506201508100887,
+    "darkened": -0.005506201508100887,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12209,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 170,
+    "original": -0.007637215083897906,
+    "darkened": -0.007637215083897906,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12210,
+    "condition": "nominal",
+    "method": "early",
+    "t": 35,
+    "original": 0.022029225071141644,
+    "darkened": 0.04297524111623463,
+    "observed_original_physics_delayed_utility": 0.04793804223182041
+  },
+  {
+    "seed": 12210,
+    "condition": "nominal",
+    "method": "early",
+    "t": 105,
+    "original": 0.00860869800811658,
+    "darkened": 0.026745977779023333,
+    "observed_original_physics_delayed_utility": -0.001080152531230394
+  },
+  {
+    "seed": 12210,
+    "condition": "nominal",
+    "method": "early",
+    "t": 170,
+    "original": 0.011907759882333302,
+    "darkened": 0.02543937609829813,
+    "observed_original_physics_delayed_utility": 0.0042883094079311235
+  },
+  {
+    "seed": 12210,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 35,
+    "original": 0.028711839566731432,
+    "darkened": 0.08456373329755573,
+    "observed_original_physics_delayed_utility": 0.04793804223182041
+  },
+  {
+    "seed": 12210,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 105,
+    "original": 0.00502909745621133,
+    "darkened": 0.061639083388407095,
+    "observed_original_physics_delayed_utility": -0.001080152531230394
+  },
+  {
+    "seed": 12210,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 170,
+    "original": 0.0027162243270297923,
+    "darkened": 0.058610303657487095,
+    "observed_original_physics_delayed_utility": 0.0042883094079311235
+  },
+  {
+    "seed": 12210,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 35,
+    "original": 0.06418060509848533,
+    "darkened": 0.06418060509848533,
+    "observed_original_physics_delayed_utility": 0.04793804223182041
+  },
+  {
+    "seed": 12210,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 105,
+    "original": 0.015201272832171311,
+    "darkened": 0.015201272832171311,
+    "observed_original_physics_delayed_utility": -0.001080152531230394
+  },
+  {
+    "seed": 12210,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 170,
+    "original": 0.006396375240549374,
+    "darkened": 0.006396375240549374,
+    "observed_original_physics_delayed_utility": 0.0042883094079311235
+  },
+  {
+    "seed": 12210,
+    "condition": "ood",
+    "method": "early",
+    "t": 35,
+    "original": 0.019369131578672625,
+    "darkened": 0.039626773995377305,
+    "observed_original_physics_delayed_utility": 0.11802896527529846
+  },
+  {
+    "seed": 12210,
+    "condition": "ood",
+    "method": "early",
+    "t": 105,
+    "original": 0.006625553262099241,
+    "darkened": 0.023973377600442724,
+    "observed_original_physics_delayed_utility": 0.12238672392336714
+  },
+  {
+    "seed": 12210,
+    "condition": "ood",
+    "method": "early",
+    "t": 170,
+    "original": -0.0025164575122842317,
+    "darkened": 0.022394801502195413,
+    "observed_original_physics_delayed_utility": -0.023283760258608566
+  },
+  {
+    "seed": 12210,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 35,
+    "original": 0.02362043590508035,
+    "darkened": 0.0802659536040171,
+    "observed_original_physics_delayed_utility": 0.11802896527529846
+  },
+  {
+    "seed": 12210,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 105,
+    "original": 0.009565874957130627,
+    "darkened": 0.058319541310716295,
+    "observed_original_physics_delayed_utility": 0.12238672392336714
+  },
+  {
+    "seed": 12210,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 170,
+    "original": -0.0027541653066485527,
+    "darkened": 0.05349572433489189,
+    "observed_original_physics_delayed_utility": -0.023283760258608566
+  },
+  {
+    "seed": 12210,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 35,
+    "original": 0.052398249582337776,
+    "darkened": 0.052398249582337776,
+    "observed_original_physics_delayed_utility": 0.11802896527529846
+  },
+  {
+    "seed": 12210,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 105,
+    "original": 0.012859283939925623,
+    "darkened": 0.012859283939925623,
+    "observed_original_physics_delayed_utility": 0.12238672392336714
+  },
+  {
+    "seed": 12210,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 170,
+    "original": -0.009685245587986224,
+    "darkened": -0.009685245587986224,
+    "observed_original_physics_delayed_utility": -0.023283760258608566
+  },
+  {
+    "seed": 12211,
+    "condition": "nominal",
+    "method": "early",
+    "t": 35,
+    "original": 0.023011153254788735,
+    "darkened": 0.042848654416225034,
+    "observed_original_physics_delayed_utility": -0.015798783717628228
+  },
+  {
+    "seed": 12211,
+    "condition": "nominal",
+    "method": "early",
+    "t": 105,
+    "original": -0.0035797985207604564,
+    "darkened": 0.02246955089158721,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12211,
+    "condition": "nominal",
+    "method": "early",
+    "t": 170,
+    "original": -0.0035797985207604564,
+    "darkened": 0.02246955089158721,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12211,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 35,
+    "original": 0.018764693624808756,
+    "darkened": 0.07813236217558021,
+    "observed_original_physics_delayed_utility": -0.015798783717628228
+  },
+  {
+    "seed": 12211,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 105,
+    "original": 0.007253492434375152,
+    "darkened": 0.058421212398168686,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12211,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 170,
+    "original": 0.007253492434375152,
+    "darkened": 0.058421212398168686,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12211,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 35,
+    "original": 0.06432970452145356,
+    "darkened": 0.06432970452145356,
+    "observed_original_physics_delayed_utility": -0.015798783717628228
+  },
+  {
+    "seed": 12211,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 105,
+    "original": -9.606492198793982e-05,
+    "darkened": -9.606492198793982e-05,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12211,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 170,
+    "original": -0.0010253105933548357,
+    "darkened": -0.0010253105933548357,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12211,
+    "condition": "ood",
+    "method": "early",
+    "t": 35,
+    "original": 0.022131249279410157,
+    "darkened": 0.041835506919749584,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12211,
+    "condition": "ood",
+    "method": "early",
+    "t": 105,
+    "original": 0.027066207307402695,
+    "darkened": 0.043656033177771024,
+    "observed_original_physics_delayed_utility": -0.02748952843902175
+  },
+  {
+    "seed": 12211,
+    "condition": "ood",
+    "method": "early",
+    "t": 170,
+    "original": 0.009576370862159232,
+    "darkened": 0.023777101185548755,
+    "observed_original_physics_delayed_utility": 0.017388160152408405
+  },
+  {
+    "seed": 12211,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 35,
+    "original": 0.017580212672091207,
+    "darkened": 0.07813236217558021,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12211,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 105,
+    "original": -0.013180556364886587,
+    "darkened": 0.05132803780815782,
+    "observed_original_physics_delayed_utility": -0.02748952843902175
+  },
+  {
+    "seed": 12211,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 170,
+    "original": 0.012829825822561152,
+    "darkened": 0.06003399663925346,
+    "observed_original_physics_delayed_utility": 0.017388160152408405
+  },
+  {
+    "seed": 12211,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 35,
+    "original": 0.06068861216112014,
+    "darkened": 0.06068861216112014,
+    "observed_original_physics_delayed_utility": 0.0
+  },
+  {
+    "seed": 12211,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 105,
+    "original": -0.009757236879183392,
+    "darkened": -0.009757236879183392,
+    "observed_original_physics_delayed_utility": -0.02748952843902175
+  },
+  {
+    "seed": 12211,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 170,
+    "original": 0.015437846613987725,
+    "darkened": 0.015437846613987725,
+    "observed_original_physics_delayed_utility": 0.017388160152408405
+  },
+  {
+    "seed": 12212,
+    "condition": "nominal",
+    "method": "early",
+    "t": 35,
+    "original": -0.005018629318978293,
+    "darkened": 0.014526865972451326,
+    "observed_original_physics_delayed_utility": 0.13705151451391012
+  },
+  {
+    "seed": 12212,
+    "condition": "nominal",
+    "method": "early",
+    "t": 105,
+    "original": -0.0013813778497140418,
+    "darkened": 0.023598435580466356,
+    "observed_original_physics_delayed_utility": 8.680299814966587e-05
+  },
+  {
+    "seed": 12212,
+    "condition": "nominal",
+    "method": "early",
+    "t": 170,
+    "original": -0.003515439482753954,
+    "darkened": 0.01425096237733333,
+    "observed_original_physics_delayed_utility": -0.004747004906963226
+  },
+  {
+    "seed": 12212,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 35,
+    "original": 0.004265180279241523,
+    "darkened": 0.05490114665544097,
+    "observed_original_physics_delayed_utility": 0.13705151451391012
+  },
+  {
+    "seed": 12212,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 105,
+    "original": -0.012645340618614559,
+    "darkened": 0.050452201076656954,
+    "observed_original_physics_delayed_utility": 8.680299814966587e-05
+  },
+  {
+    "seed": 12212,
+    "condition": "nominal",
+    "method": "delayed",
+    "t": 170,
+    "original": -0.0008731780280966362,
+    "darkened": 0.054599859892919524,
+    "observed_original_physics_delayed_utility": -0.004747004906963226
+  },
+  {
+    "seed": 12212,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 35,
+    "original": -0.004836427494252982,
+    "darkened": -0.004836427494252982,
+    "observed_original_physics_delayed_utility": 0.13705151451391012
+  },
+  {
+    "seed": 12212,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 105,
+    "original": -0.01671467947286756,
+    "darkened": -0.01671467947286756,
+    "observed_original_physics_delayed_utility": 8.680299814966587e-05
+  },
+  {
+    "seed": 12212,
+    "condition": "nominal",
+    "method": "delayed_state",
+    "t": 170,
+    "original": 0.0007823976548438444,
+    "darkened": 0.0007823976548438444,
+    "observed_original_physics_delayed_utility": -0.004747004906963226
+  },
+  {
+    "seed": 12212,
+    "condition": "ood",
+    "method": "early",
+    "t": 35,
+    "original": -0.002756796965420083,
+    "darkened": 0.012813507647540606,
+    "observed_original_physics_delayed_utility": 0.010360656332224962
+  },
+  {
+    "seed": 12212,
+    "condition": "ood",
+    "method": "early",
+    "t": 105,
+    "original": 0.004870547263335283,
+    "darkened": 0.016739279478340044,
+    "observed_original_physics_delayed_utility": 0.06430812020849425
+  },
+  {
+    "seed": 12212,
+    "condition": "ood",
+    "method": "early",
+    "t": 170,
+    "original": 0.015257555710435064,
+    "darkened": 0.02418586960124613,
+    "observed_original_physics_delayed_utility": 0.010518008593530914
+  },
+  {
+    "seed": 12212,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 35,
+    "original": 0.005937500638895819,
+    "darkened": 0.05581225774100282,
+    "observed_original_physics_delayed_utility": 0.010360656332224962
+  },
+  {
+    "seed": 12212,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 105,
+    "original": 0.009993691075583051,
+    "darkened": 0.05957072771305711,
+    "observed_original_physics_delayed_utility": 0.06430812020849425
+  },
+  {
+    "seed": 12212,
+    "condition": "ood",
+    "method": "delayed",
+    "t": 170,
+    "original": 0.005425062743691029,
+    "darkened": 0.05777054968381934,
+    "observed_original_physics_delayed_utility": 0.010518008593530914
+  },
+  {
+    "seed": 12212,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 35,
+    "original": -0.006389743934837229,
+    "darkened": -0.006389743934837229,
+    "observed_original_physics_delayed_utility": 0.010360656332224962
+  },
+  {
+    "seed": 12212,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 105,
+    "original": 0.026393728292331813,
+    "darkened": 0.026393728292331813,
+    "observed_original_physics_delayed_utility": 0.06430812020849425
+  },
+  {
+    "seed": 12212,
+    "condition": "ood",
+    "method": "delayed_state",
+    "t": 170,
+    "original": 0.0008452675818561343,
+    "darkened": 0.0008452675818561343,
+    "observed_original_physics_delayed_utility": 0.010518008593530914
+  }
+]

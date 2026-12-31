@@ -1,0 +1,38 @@
+{
+  "raw_pairs": 128,
+  "excluded_overlap": 0,
+  "metrics": {
+    "history_kernel": {
+      "accuracy": 0.9140625,
+      "history_win": 0.94921875,
+      "nre": 0.15178935776706978,
+      "endpoint_ratio": 0.024786066133617887,
+      "pairs": 128,
+      "target_separated": 128
+    },
+    "paired_kernel": {
+      "accuracy": 0.5234375,
+      "history_win": 0.52734375,
+      "nre": 0.04335230515374427,
+      "endpoint_ratio": 0.7758213004795093,
+      "pairs": 128,
+      "target_separated": 128
+    },
+    "legacy_pair_centered": {
+      "accuracy": 0.51171875,
+      "history_win": 0.51171875,
+      "nre": 0.08192680857580194,
+      "endpoint_ratio": 1.4302098710158873,
+      "pairs": 128,
+      "target_separated": 128
+    },
+    "contrast_residual": {
+      "accuracy": 0.91015625,
+      "history_win": 0.95703125,
+      "nre": 0.15852100959712614,
+      "endpoint_ratio": 0.025052329132620326,
+      "pairs": 128,
+      "target_separated": 128
+    }
+  }
+}

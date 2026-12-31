@@ -1,0 +1,21 @@
+{
+  "protocol":"PLA-03A native checkpoint controlled replay pilot",
+  "upstream":"https://github.com/agentic-learning-ai-lab/adajepa",
+  "commit":"51d8665b7978824bd218decab9e05ddb6eb1f47b",
+  "checkpoint_sha256":"6a0a75a94eefa4ca1e261cd1010c2c886e1465ce77035ec8a802eb75db3ead95",
+  "checkpoint_origin":"AdaJEPA PushObj publisher checkpoint, pinned SHA-256.",
+  "seeds":{"smoke":303901,"dev":303902,"test":303903,"bootstrap":303904},
+  "contexts":{"dev":3,"test":8},
+  "frameskip":5,
+  "support_chunks":3,
+  "query_prefix_chunks":2,
+  "probe_raw_action_amplitude":0.16,
+  "query_raw_action_amplitude":0.24,
+  "shape":"I",
+  "mechanisms":{"A":{"mass_scale":1.0,"damping":0.65},"B":{"mass_scale":4.0,"damping":0.65},"R":{"mass_scale":1.0,"damping":0.65},"D":{"mass_scale":1.0,"damping":0.08}},
+  "arms":["frozen","current","history_replay","crossed_history","persistent_weights","three_step_current","default_encoder_current"],
+  "adaptation":{"lr":0.0005,"encoder_lr":0.00001,"steps":1,"optimizer_name":"adam","last_layer_only":true},
+  "primary":{"contrast":"current minus history_replay","metric":"held-out fixed-encoder visual+proprio latent MSE","aggregation":"mean across candidates and R/D branches, then paired context bootstrap","n_bootstrap":4000},
+  "secondary":["return-vs-alternate contrast","physical finite menu regret","action-outcome identification accuracy","contact counts and physical effect difference","energy and compute receipts","crossed history","weight carry-over"],
+  "scope":"Official native AdaJEPATrainer and VWorldModel with recovered pretrained checkpoint; diagnostic scripted trajectories, no native full MPC, no external learned memory checkpoint. CPU pilot. Internal protocol, not public preregistration."
+}

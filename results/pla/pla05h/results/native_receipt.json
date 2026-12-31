@@ -1,0 +1,8 @@
+{
+  "mujoco": "3.3.0",
+  "numpy": "2.5.5",
+  "protocol_sha256": "e5170f4ef98b7481f213ceb9e50593d4fc4867549b10a1ffa3579b7d962cd65f",
+  "rollout_sha256": "4b4c8efa022e880743b9bdf672c023ae2c0c79dc855482451d5124516274d3f5",
+  "states": "full mjSTATE_INTEGRATION",
+  "exact_restore": true
+}

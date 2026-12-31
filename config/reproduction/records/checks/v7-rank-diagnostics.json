@@ -1,0 +1,72 @@
+{
+  "train_frames": 192,
+  "selection": "first 32 train episodes/task, steps 0,56,112",
+  "results": {
+    "context1-seed11": {
+      "encoder_rank_and_top_fraction": [
+        1.0013525030999626,
+        0.9998855544494688
+      ],
+      "projector_rank_and_top_fraction": [
+        1.0002321981505637,
+        0.9999823730346572
+      ],
+      "decoder_operator_norm_m_per_latent": 71.73793569201659
+    },
+    "context1-seed22": {
+      "encoder_rank_and_top_fraction": [
+        1.0005145525974088,
+        0.9999586256411516
+      ],
+      "projector_rank_and_top_fraction": [
+        1.0000899599880066,
+        0.9999933766952083
+      ],
+      "decoder_operator_norm_m_per_latent": 118.3295061572948
+    },
+    "context1-seed33": {
+      "encoder_rank_and_top_fraction": [
+        1.0009404675850853,
+        0.9999248688584355
+      ],
+      "projector_rank_and_top_fraction": [
+        1.0001186578301382,
+        0.999991599183896
+      ],
+      "decoder_operator_norm_m_per_latent": 102.06361890101965
+    },
+    "context3-seed11": {
+      "encoder_rank_and_top_fraction": [
+        1.0021606542929544,
+        0.9998110557549098
+      ],
+      "projector_rank_and_top_fraction": [
+        1.0002572704925237,
+        0.9999811446424227
+      ],
+      "decoder_operator_norm_m_per_latent": 75.69159676432315
+    },
+    "context3-seed22": {
+      "encoder_rank_and_top_fraction": [
+        1.0003591882362195,
+        0.9999735947473082
+      ],
+      "projector_rank_and_top_fraction": [
+        1.0000695972679772,
+        0.9999951582968962
+      ],
+      "decoder_operator_norm_m_per_latent": 126.00219483300658
+    },
+    "context3-seed33": {
+      "encoder_rank_and_top_fraction": [
+        1.0011184492171814,
+        0.9999076793307263
+      ],
+      "projector_rank_and_top_fraction": [
+        1.0002066630212438,
+        0.9999845760712531
+      ],
+      "decoder_operator_norm_m_per_latent": 90.46227401903005
+    }
+  }
+}

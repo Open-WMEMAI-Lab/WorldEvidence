@@ -1,0 +1,34 @@
+{
+  "archive": "worldevidence-learned-v3.zip",
+  "sha256": "403c4a32de7917ea74af9bb9752de2dd65d47c501bfe85ee2fcd316375f80f57",
+  "files": {
+    "summary.json": {
+      "member": "scientific_analysis.json",
+      "sha256": "4b832dc154d77083de7d1fdcc2d1ad075913d20ec0e821ec63b661c2de5cd4f7"
+    },
+    "training/blind_11.json": {
+      "member": "blind-11.json",
+      "sha256": "67c7eab980a1679409748c93685e591c1e2aa4e547d63c6529aee5d6e80c2852"
+    },
+    "training/blind_22.json": {
+      "member": "blind-22.json",
+      "sha256": "38d13fb2de4170d9aced0a160e9a97901f4d2e87aa70b52a7fc349901e766289"
+    },
+    "training/blind_33.json": {
+      "member": "blind-33.json",
+      "sha256": "1ab5fd6baf9b2da6c0c8924979d12fb13e0725d72a2dd1e90a0b2db7aaa97ac8"
+    },
+    "training/history_11.json": {
+      "member": "history-11.json",
+      "sha256": "931f5956444b1f0ccba73f79fba4c62bdb31a8835ed3be2d656fa274b8e05275"
+    },
+    "training/history_22.json": {
+      "member": "history-22.json",
+      "sha256": "1481ac4409e52737c02a3fa43cdc8bbbf8eba8e83983043a49d67359b0946203"
+    },
+    "training/history_33.json": {
+      "member": "history-33.json",
+      "sha256": "9285bec9ba024e2cf532fb53a09846dca235088093bc06cb08b5a97837edb1d6"
+    }
+  }
+}

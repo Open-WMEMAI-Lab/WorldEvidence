@@ -1,0 +1,198 @@
+{
+  "source_report": "WorldEvidence_PLA04D_Experiment_Report.md",
+  "source_kind": "original experiment report",
+  "primary": {
+    "geometry_error_mm": [
+      40.19,
+      22.64
+    ],
+    "compound_error_mm": [
+      49.2,
+      32.1
+    ]
+  },
+  "tables": [
+    {
+      "section": "5. Primary study and controls",
+      "columns": [
+        "Model / policy",
+        "ID loss",
+        "ID success",
+        "Combined shift loss",
+        "Shift success"
+      ],
+      "rows": [
+        [
+          "kNN no probe",
+          "27.23",
+          "19.5%",
+          "40.71",
+          "10.8%"
+        ],
+        [
+          "kNN stale",
+          "31.83",
+          "29.2%",
+          "51.68",
+          "10.7%"
+        ],
+        [
+          "kNN entropy",
+          "46.38",
+          "2.9%",
+          "68.88",
+          "2.9%"
+        ],
+        [
+          "kNN fixed weak",
+          "22.70",
+          "44.5%",
+          "33.65",
+          "16.8%"
+        ],
+        [
+          "kNN task",
+          "22.77",
+          "43.8%",
+          "34.29",
+          "16.8%"
+        ],
+        [
+          "MLP no probe",
+          "28.43",
+          "20.4%",
+          "46.62",
+          "4.9%"
+        ],
+        [
+          "MLP entropy",
+          "46.99",
+          "2.9%",
+          "76.03",
+          "2.8%"
+        ],
+        [
+          "MLP fixed weak",
+          "23.80",
+          "41.5%",
+          "45.38",
+          "4.3%"
+        ],
+        [
+          "MLP task",
+          "24.08",
+          "40.2%",
+          "51.08",
+          "7.5%"
+        ],
+        [
+          "Privileged exact task",
+          "18.78",
+          "59.2%",
+          "19.93",
+          "54.8%"
+        ]
+      ]
+    },
+    {
+      "section": "6. Same-probe negative control and crossed diagnosis",
+      "columns": [
+        "Bank",
+        "ID",
+        "Shift"
+      ],
+      "rows": [
+        [
+          "Privileged exact",
+          "+6.235 [5.796,6.674]",
+          "+9.433 [9.115,9.752]"
+        ],
+        [
+          "kNN",
+          "+3.652 [3.089,4.214]",
+          "+1.852 [1.352,2.351]"
+        ],
+        [
+          "MLP",
+          "+2.866 [2.057,3.675]",
+          "−3.094 [−4.684,−1.504]"
+        ]
+      ]
+    },
+    {
+      "section": "6. Same-probe negative control and crossed diagnosis",
+      "columns": [
+        "Observation likelihood",
+        "Consequence cost",
+        "Shift loss"
+      ],
+      "rows": [
+        [
+          "Learned",
+          "Learned",
+          "51.085"
+        ],
+        [
+          "Exact",
+          "Learned",
+          "47.584"
+        ],
+        [
+          "Learned",
+          "Exact",
+          "35.409"
+        ],
+        [
+          "Exact",
+          "Exact",
+          "27.521"
+        ],
+        [
+          "No update",
+          "Learned",
+          "47.991"
+        ]
+      ]
+    },
+    {
+      "section": "8. Independent conventional repair: nuisance mask",
+      "columns": [
+        "Test cell",
+        "Original MLP task loss",
+        "Masked MLP task loss",
+        "Original success",
+        "Masked success"
+      ],
+      "rows": [
+        [
+          "00 ID",
+          "22.60",
+          "22.64",
+          "40.43%",
+          "44.84%"
+        ],
+        [
+          "01 physics shift",
+          "34.72",
+          "32.10",
+          "18.85%",
+          "20.33%"
+        ],
+        [
+          "10 geometry-only",
+          "40.19",
+          "22.64",
+          "8.49%",
+          "44.84%"
+        ],
+        [
+          "11 both",
+          "49.20",
+          "32.10",
+          "7.31%",
+          "20.33%"
+        ]
+      ]
+    }
+  ]
+}

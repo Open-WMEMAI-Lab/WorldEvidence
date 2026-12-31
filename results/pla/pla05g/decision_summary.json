@@ -1,0 +1,1802 @@
+[
+  {
+    "context": 4644,
+    "task": 0,
+    "mode": "replay",
+    "goal_sample": 52218,
+    "chosen_sample": 15925,
+    "regret_mm": 3.8511967640350684,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 4644,
+    "task": 0,
+    "mode": "replay",
+    "goal_sample": 16422,
+    "chosen_sample": 15925,
+    "regret_mm": 0.24672519243207233,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 4644,
+    "task": 0,
+    "mode": "replay",
+    "goal_sample": 15925,
+    "chosen_sample": 15925,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 4644,
+    "task": 0,
+    "mode": "replay_refresh",
+    "goal_sample": 52218,
+    "chosen_sample": 52218,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 4644,
+    "task": 0,
+    "mode": "replay_refresh",
+    "goal_sample": 16422,
+    "chosen_sample": 16422,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 4644,
+    "task": 0,
+    "mode": "replay_refresh",
+    "goal_sample": 15925,
+    "chosen_sample": 16422,
+    "regret_mm": 0.24672519243207233,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 2613,
+    "task": 0,
+    "mode": "replay",
+    "goal_sample": 37914,
+    "chosen_sample": 37914,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 2613,
+    "task": 0,
+    "mode": "replay",
+    "goal_sample": 35648,
+    "chosen_sample": 32746,
+    "regret_mm": 0.07554470116791617,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 2613,
+    "task": 0,
+    "mode": "replay",
+    "goal_sample": 32746,
+    "chosen_sample": 32746,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 2613,
+    "task": 0,
+    "mode": "replay_refresh",
+    "goal_sample": 37914,
+    "chosen_sample": 37914,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 2613,
+    "task": 0,
+    "mode": "replay_refresh",
+    "goal_sample": 35648,
+    "chosen_sample": 35648,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 2613,
+    "task": 0,
+    "mode": "replay_refresh",
+    "goal_sample": 32746,
+    "chosen_sample": 32746,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 1834,
+    "task": 0,
+    "mode": "replay",
+    "goal_sample": 34081,
+    "chosen_sample": 34081,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 1834,
+    "task": 0,
+    "mode": "replay",
+    "goal_sample": 8030,
+    "chosen_sample": 8030,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 1834,
+    "task": 0,
+    "mode": "replay",
+    "goal_sample": 52088,
+    "chosen_sample": 52088,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 1834,
+    "task": 0,
+    "mode": "replay_refresh",
+    "goal_sample": 34081,
+    "chosen_sample": 34081,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 1834,
+    "task": 0,
+    "mode": "replay_refresh",
+    "goal_sample": 8030,
+    "chosen_sample": 8030,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 1834,
+    "task": 0,
+    "mode": "replay_refresh",
+    "goal_sample": 52088,
+    "chosen_sample": 52088,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 5114,
+    "task": 1,
+    "mode": "replay",
+    "goal_sample": 52032,
+    "chosen_sample": 25330,
+    "regret_mm": 7.822668295088516,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 5114,
+    "task": 1,
+    "mode": "replay",
+    "goal_sample": 25330,
+    "chosen_sample": 25330,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 5114,
+    "task": 1,
+    "mode": "replay",
+    "goal_sample": 1950,
+    "chosen_sample": 25330,
+    "regret_mm": 0.12221503373034763,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 5114,
+    "task": 1,
+    "mode": "replay_refresh",
+    "goal_sample": 52032,
+    "chosen_sample": 52032,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 5114,
+    "task": 1,
+    "mode": "replay_refresh",
+    "goal_sample": 25330,
+    "chosen_sample": 52032,
+    "regret_mm": 7.822668295088516,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 5114,
+    "task": 1,
+    "mode": "replay_refresh",
+    "goal_sample": 1950,
+    "chosen_sample": 52032,
+    "regret_mm": 7.898534554305351,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 5604,
+    "task": 1,
+    "mode": "replay",
+    "goal_sample": 23628,
+    "chosen_sample": 23628,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 5604,
+    "task": 1,
+    "mode": "replay",
+    "goal_sample": 61949,
+    "chosen_sample": 61949,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 5604,
+    "task": 1,
+    "mode": "replay",
+    "goal_sample": 46539,
+    "chosen_sample": 46539,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 5604,
+    "task": 1,
+    "mode": "replay_refresh",
+    "goal_sample": 23628,
+    "chosen_sample": 23628,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 5604,
+    "task": 1,
+    "mode": "replay_refresh",
+    "goal_sample": 61949,
+    "chosen_sample": 61949,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 5604,
+    "task": 1,
+    "mode": "replay_refresh",
+    "goal_sample": 46539,
+    "chosen_sample": 46539,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 8371,
+    "task": 1,
+    "mode": "replay",
+    "goal_sample": 44804,
+    "chosen_sample": 44804,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 8371,
+    "task": 1,
+    "mode": "replay",
+    "goal_sample": 19829,
+    "chosen_sample": 19829,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 8371,
+    "task": 1,
+    "mode": "replay",
+    "goal_sample": 50152,
+    "chosen_sample": 44804,
+    "regret_mm": 59.39349703067925,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 8371,
+    "task": 1,
+    "mode": "replay_refresh",
+    "goal_sample": 44804,
+    "chosen_sample": 50152,
+    "regret_mm": 59.39349703067925,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 8371,
+    "task": 1,
+    "mode": "replay_refresh",
+    "goal_sample": 19829,
+    "chosen_sample": 19829,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 8371,
+    "task": 1,
+    "mode": "replay_refresh",
+    "goal_sample": 50152,
+    "chosen_sample": 50152,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 8382,
+    "task": 2,
+    "mode": "replay",
+    "goal_sample": 33021,
+    "chosen_sample": 33021,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 8382,
+    "task": 2,
+    "mode": "replay",
+    "goal_sample": 39339,
+    "chosen_sample": 39339,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 8382,
+    "task": 2,
+    "mode": "replay",
+    "goal_sample": 53845,
+    "chosen_sample": 53845,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 8382,
+    "task": 2,
+    "mode": "replay_refresh",
+    "goal_sample": 33021,
+    "chosen_sample": 33021,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 8382,
+    "task": 2,
+    "mode": "replay_refresh",
+    "goal_sample": 39339,
+    "chosen_sample": 39339,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 8382,
+    "task": 2,
+    "mode": "replay_refresh",
+    "goal_sample": 53845,
+    "chosen_sample": 53845,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 959,
+    "task": 2,
+    "mode": "replay",
+    "goal_sample": 42198,
+    "chosen_sample": 42198,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 959,
+    "task": 2,
+    "mode": "replay",
+    "goal_sample": 63995,
+    "chosen_sample": 2066,
+    "regret_mm": 0.004956853968913203,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 959,
+    "task": 2,
+    "mode": "replay",
+    "goal_sample": 2066,
+    "chosen_sample": 2066,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 959,
+    "task": 2,
+    "mode": "replay_refresh",
+    "goal_sample": 42198,
+    "chosen_sample": 42198,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 959,
+    "task": 2,
+    "mode": "replay_refresh",
+    "goal_sample": 63995,
+    "chosen_sample": 2066,
+    "regret_mm": 0.004956853968913203,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 959,
+    "task": 2,
+    "mode": "replay_refresh",
+    "goal_sample": 2066,
+    "chosen_sample": 2066,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 590,
+    "task": 2,
+    "mode": "replay",
+    "goal_sample": 24383,
+    "chosen_sample": 24383,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 590,
+    "task": 2,
+    "mode": "replay",
+    "goal_sample": 51557,
+    "chosen_sample": 51557,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 590,
+    "task": 2,
+    "mode": "replay",
+    "goal_sample": 36915,
+    "chosen_sample": 36915,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 590,
+    "task": 2,
+    "mode": "replay_refresh",
+    "goal_sample": 24383,
+    "chosen_sample": 24383,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 590,
+    "task": 2,
+    "mode": "replay_refresh",
+    "goal_sample": 51557,
+    "chosen_sample": 51557,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 590,
+    "task": 2,
+    "mode": "replay_refresh",
+    "goal_sample": 36915,
+    "chosen_sample": 36915,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 1355,
+    "task": 3,
+    "mode": "replay",
+    "goal_sample": 16600,
+    "chosen_sample": 16600,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 1355,
+    "task": 3,
+    "mode": "replay",
+    "goal_sample": 16517,
+    "chosen_sample": 16517,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 1355,
+    "task": 3,
+    "mode": "replay",
+    "goal_sample": 10692,
+    "chosen_sample": 16600,
+    "regret_mm": 0.20371429549656908,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 1355,
+    "task": 3,
+    "mode": "replay_refresh",
+    "goal_sample": 16600,
+    "chosen_sample": 10692,
+    "regret_mm": 0.20371429549656908,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 1355,
+    "task": 3,
+    "mode": "replay_refresh",
+    "goal_sample": 16517,
+    "chosen_sample": 16517,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 1355,
+    "task": 3,
+    "mode": "replay_refresh",
+    "goal_sample": 10692,
+    "chosen_sample": 10692,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 7360,
+    "task": 3,
+    "mode": "replay",
+    "goal_sample": 51271,
+    "chosen_sample": 51271,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 7360,
+    "task": 3,
+    "mode": "replay",
+    "goal_sample": 35842,
+    "chosen_sample": 51271,
+    "regret_mm": 0.010800340663103246,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 7360,
+    "task": 3,
+    "mode": "replay",
+    "goal_sample": 40802,
+    "chosen_sample": 40802,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 7360,
+    "task": 3,
+    "mode": "replay_refresh",
+    "goal_sample": 51271,
+    "chosen_sample": 35842,
+    "regret_mm": 0.010800340663103246,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 7360,
+    "task": 3,
+    "mode": "replay_refresh",
+    "goal_sample": 35842,
+    "chosen_sample": 35842,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 7360,
+    "task": 3,
+    "mode": "replay_refresh",
+    "goal_sample": 40802,
+    "chosen_sample": 40802,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 7058,
+    "task": 3,
+    "mode": "replay",
+    "goal_sample": 8915,
+    "chosen_sample": 8915,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 7058,
+    "task": 3,
+    "mode": "replay",
+    "goal_sample": 22465,
+    "chosen_sample": 8915,
+    "regret_mm": 0.7057085428439203,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 7058,
+    "task": 3,
+    "mode": "replay",
+    "goal_sample": 57632,
+    "chosen_sample": 22465,
+    "regret_mm": 73.72927175249337,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 7058,
+    "task": 3,
+    "mode": "replay_refresh",
+    "goal_sample": 8915,
+    "chosen_sample": 22465,
+    "regret_mm": 0.7057085428439203,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 7058,
+    "task": 3,
+    "mode": "replay_refresh",
+    "goal_sample": 22465,
+    "chosen_sample": 22465,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 7058,
+    "task": 3,
+    "mode": "replay_refresh",
+    "goal_sample": 57632,
+    "chosen_sample": 57632,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 5261,
+    "task": 4,
+    "mode": "replay",
+    "goal_sample": 61786,
+    "chosen_sample": 61786,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 5261,
+    "task": 4,
+    "mode": "replay",
+    "goal_sample": 3392,
+    "chosen_sample": 3392,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 5261,
+    "task": 4,
+    "mode": "replay",
+    "goal_sample": 45867,
+    "chosen_sample": 3392,
+    "regret_mm": 0.14513762950053125,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 5261,
+    "task": 4,
+    "mode": "replay_refresh",
+    "goal_sample": 61786,
+    "chosen_sample": 61786,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 5261,
+    "task": 4,
+    "mode": "replay_refresh",
+    "goal_sample": 3392,
+    "chosen_sample": 3392,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 5261,
+    "task": 4,
+    "mode": "replay_refresh",
+    "goal_sample": 45867,
+    "chosen_sample": 45867,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 1457,
+    "task": 4,
+    "mode": "replay",
+    "goal_sample": 32913,
+    "chosen_sample": 32913,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 1457,
+    "task": 4,
+    "mode": "replay",
+    "goal_sample": 47708,
+    "chosen_sample": 47708,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 1457,
+    "task": 4,
+    "mode": "replay",
+    "goal_sample": 45458,
+    "chosen_sample": 32913,
+    "regret_mm": 59.26896874713445,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 1457,
+    "task": 4,
+    "mode": "replay_refresh",
+    "goal_sample": 32913,
+    "chosen_sample": 32913,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 1457,
+    "task": 4,
+    "mode": "replay_refresh",
+    "goal_sample": 47708,
+    "chosen_sample": 47708,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 1457,
+    "task": 4,
+    "mode": "replay_refresh",
+    "goal_sample": 45458,
+    "chosen_sample": 45458,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 8657,
+    "task": 4,
+    "mode": "replay",
+    "goal_sample": 34328,
+    "chosen_sample": 34328,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 8657,
+    "task": 4,
+    "mode": "replay",
+    "goal_sample": 11201,
+    "chosen_sample": 11201,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 8657,
+    "task": 4,
+    "mode": "replay",
+    "goal_sample": 27910,
+    "chosen_sample": 27910,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 8657,
+    "task": 4,
+    "mode": "replay_refresh",
+    "goal_sample": 34328,
+    "chosen_sample": 34328,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 8657,
+    "task": 4,
+    "mode": "replay_refresh",
+    "goal_sample": 11201,
+    "chosen_sample": 11201,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 8657,
+    "task": 4,
+    "mode": "replay_refresh",
+    "goal_sample": 27910,
+    "chosen_sample": 27910,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 5166,
+    "task": 5,
+    "mode": "replay",
+    "goal_sample": 46369,
+    "chosen_sample": 46369,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 5166,
+    "task": 5,
+    "mode": "replay",
+    "goal_sample": 3983,
+    "chosen_sample": 3983,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 5166,
+    "task": 5,
+    "mode": "replay",
+    "goal_sample": 35862,
+    "chosen_sample": 35862,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 5166,
+    "task": 5,
+    "mode": "replay_refresh",
+    "goal_sample": 46369,
+    "chosen_sample": 46369,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 5166,
+    "task": 5,
+    "mode": "replay_refresh",
+    "goal_sample": 3983,
+    "chosen_sample": 3983,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 5166,
+    "task": 5,
+    "mode": "replay_refresh",
+    "goal_sample": 35862,
+    "chosen_sample": 35862,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 854,
+    "task": 5,
+    "mode": "replay",
+    "goal_sample": 59558,
+    "chosen_sample": 59558,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 854,
+    "task": 5,
+    "mode": "replay",
+    "goal_sample": 42267,
+    "chosen_sample": 42267,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 854,
+    "task": 5,
+    "mode": "replay",
+    "goal_sample": 45621,
+    "chosen_sample": 42267,
+    "regret_mm": 2.8178334486236754,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 854,
+    "task": 5,
+    "mode": "replay_refresh",
+    "goal_sample": 59558,
+    "chosen_sample": 59558,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 854,
+    "task": 5,
+    "mode": "replay_refresh",
+    "goal_sample": 42267,
+    "chosen_sample": 42267,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 854,
+    "task": 5,
+    "mode": "replay_refresh",
+    "goal_sample": 45621,
+    "chosen_sample": 45621,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 5283,
+    "task": 5,
+    "mode": "replay",
+    "goal_sample": 37946,
+    "chosen_sample": 56176,
+    "regret_mm": 14.494011052110842,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 5283,
+    "task": 5,
+    "mode": "replay",
+    "goal_sample": 56176,
+    "chosen_sample": 56176,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 5283,
+    "task": 5,
+    "mode": "replay",
+    "goal_sample": 16757,
+    "chosen_sample": 37946,
+    "regret_mm": 20.899571836498495,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 5283,
+    "task": 5,
+    "mode": "replay_refresh",
+    "goal_sample": 37946,
+    "chosen_sample": 37946,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 5283,
+    "task": 5,
+    "mode": "replay_refresh",
+    "goal_sample": 56176,
+    "chosen_sample": 56176,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 5283,
+    "task": 5,
+    "mode": "replay_refresh",
+    "goal_sample": 16757,
+    "chosen_sample": 16757,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 6699,
+    "task": 6,
+    "mode": "replay",
+    "goal_sample": 46577,
+    "chosen_sample": 46577,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 6699,
+    "task": 6,
+    "mode": "replay",
+    "goal_sample": 42656,
+    "chosen_sample": 46577,
+    "regret_mm": 7.98451816280228,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 6699,
+    "task": 6,
+    "mode": "replay",
+    "goal_sample": 41438,
+    "chosen_sample": 46577,
+    "regret_mm": 7.735658945582046,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 6699,
+    "task": 6,
+    "mode": "replay_refresh",
+    "goal_sample": 46577,
+    "chosen_sample": 46577,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 6699,
+    "task": 6,
+    "mode": "replay_refresh",
+    "goal_sample": 42656,
+    "chosen_sample": 41438,
+    "regret_mm": 0.2639164937881183,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 6699,
+    "task": 6,
+    "mode": "replay_refresh",
+    "goal_sample": 41438,
+    "chosen_sample": 42656,
+    "regret_mm": 0.2639164937881183,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 6030,
+    "task": 6,
+    "mode": "replay",
+    "goal_sample": 43813,
+    "chosen_sample": 61330,
+    "regret_mm": 11.702232052845494,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 6030,
+    "task": 6,
+    "mode": "replay",
+    "goal_sample": 50470,
+    "chosen_sample": 61330,
+    "regret_mm": 2.559096868685515,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 6030,
+    "task": 6,
+    "mode": "replay",
+    "goal_sample": 61330,
+    "chosen_sample": 61330,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 6030,
+    "task": 6,
+    "mode": "replay_refresh",
+    "goal_sample": 43813,
+    "chosen_sample": 43813,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 6030,
+    "task": 6,
+    "mode": "replay_refresh",
+    "goal_sample": 50470,
+    "chosen_sample": 50470,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 6030,
+    "task": 6,
+    "mode": "replay_refresh",
+    "goal_sample": 61330,
+    "chosen_sample": 61330,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 3477,
+    "task": 6,
+    "mode": "replay",
+    "goal_sample": 50027,
+    "chosen_sample": 50027,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 3477,
+    "task": 6,
+    "mode": "replay",
+    "goal_sample": 41200,
+    "chosen_sample": 41200,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 3477,
+    "task": 6,
+    "mode": "replay",
+    "goal_sample": 40204,
+    "chosen_sample": 40204,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 3477,
+    "task": 6,
+    "mode": "replay_refresh",
+    "goal_sample": 50027,
+    "chosen_sample": 50027,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 3477,
+    "task": 6,
+    "mode": "replay_refresh",
+    "goal_sample": 41200,
+    "chosen_sample": 41200,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 3477,
+    "task": 6,
+    "mode": "replay_refresh",
+    "goal_sample": 40204,
+    "chosen_sample": 40204,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 5608,
+    "task": 7,
+    "mode": "replay",
+    "goal_sample": 53692,
+    "chosen_sample": 53692,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 5608,
+    "task": 7,
+    "mode": "replay",
+    "goal_sample": 10667,
+    "chosen_sample": 23797,
+    "regret_mm": 1.3286327391511958,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 5608,
+    "task": 7,
+    "mode": "replay",
+    "goal_sample": 23797,
+    "chosen_sample": 23797,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 5608,
+    "task": 7,
+    "mode": "replay_refresh",
+    "goal_sample": 53692,
+    "chosen_sample": 53692,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 5608,
+    "task": 7,
+    "mode": "replay_refresh",
+    "goal_sample": 10667,
+    "chosen_sample": 23797,
+    "regret_mm": 1.3286327391511958,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 5608,
+    "task": 7,
+    "mode": "replay_refresh",
+    "goal_sample": 23797,
+    "chosen_sample": 23797,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 4638,
+    "task": 7,
+    "mode": "replay",
+    "goal_sample": 8422,
+    "chosen_sample": 8422,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 4638,
+    "task": 7,
+    "mode": "replay",
+    "goal_sample": 13522,
+    "chosen_sample": 13522,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 4638,
+    "task": 7,
+    "mode": "replay",
+    "goal_sample": 17736,
+    "chosen_sample": 17736,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 4638,
+    "task": 7,
+    "mode": "replay_refresh",
+    "goal_sample": 8422,
+    "chosen_sample": 8422,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 4638,
+    "task": 7,
+    "mode": "replay_refresh",
+    "goal_sample": 13522,
+    "chosen_sample": 13522,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 4638,
+    "task": 7,
+    "mode": "replay_refresh",
+    "goal_sample": 17736,
+    "chosen_sample": 17736,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 5370,
+    "task": 7,
+    "mode": "replay",
+    "goal_sample": 8440,
+    "chosen_sample": 8440,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 5370,
+    "task": 7,
+    "mode": "replay",
+    "goal_sample": 43352,
+    "chosen_sample": 46200,
+    "regret_mm": 0.42116745727437005,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 5370,
+    "task": 7,
+    "mode": "replay",
+    "goal_sample": 46200,
+    "chosen_sample": 46200,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 5370,
+    "task": 7,
+    "mode": "replay_refresh",
+    "goal_sample": 8440,
+    "chosen_sample": 8440,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 5370,
+    "task": 7,
+    "mode": "replay_refresh",
+    "goal_sample": 43352,
+    "chosen_sample": 43352,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 5370,
+    "task": 7,
+    "mode": "replay_refresh",
+    "goal_sample": 46200,
+    "chosen_sample": 43352,
+    "regret_mm": 0.42116745727437005,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 1568,
+    "task": 8,
+    "mode": "replay",
+    "goal_sample": 19505,
+    "chosen_sample": 61064,
+    "regret_mm": 61.9220504133431,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 1568,
+    "task": 8,
+    "mode": "replay",
+    "goal_sample": 58519,
+    "chosen_sample": 61064,
+    "regret_mm": 62.81600303547566,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 1568,
+    "task": 8,
+    "mode": "replay",
+    "goal_sample": 61064,
+    "chosen_sample": 19505,
+    "regret_mm": 61.9220504133431,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 1568,
+    "task": 8,
+    "mode": "replay_refresh",
+    "goal_sample": 19505,
+    "chosen_sample": 19505,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 1568,
+    "task": 8,
+    "mode": "replay_refresh",
+    "goal_sample": 58519,
+    "chosen_sample": 19505,
+    "regret_mm": 1.3400975382707916,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 1568,
+    "task": 8,
+    "mode": "replay_refresh",
+    "goal_sample": 61064,
+    "chosen_sample": 58519,
+    "regret_mm": 62.81600303547566,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 5662,
+    "task": 8,
+    "mode": "replay",
+    "goal_sample": 48850,
+    "chosen_sample": 54421,
+    "regret_mm": 336.1410190721971,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 5662,
+    "task": 8,
+    "mode": "replay",
+    "goal_sample": 54421,
+    "chosen_sample": 54421,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 5662,
+    "task": 8,
+    "mode": "replay",
+    "goal_sample": 16077,
+    "chosen_sample": 16077,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 5662,
+    "task": 8,
+    "mode": "replay_refresh",
+    "goal_sample": 48850,
+    "chosen_sample": 54421,
+    "regret_mm": 336.1410190721971,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 5662,
+    "task": 8,
+    "mode": "replay_refresh",
+    "goal_sample": 54421,
+    "chosen_sample": 54421,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 5662,
+    "task": 8,
+    "mode": "replay_refresh",
+    "goal_sample": 16077,
+    "chosen_sample": 16077,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 7552,
+    "task": 8,
+    "mode": "replay",
+    "goal_sample": 29569,
+    "chosen_sample": 29569,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 7552,
+    "task": 8,
+    "mode": "replay",
+    "goal_sample": 31651,
+    "chosen_sample": 29569,
+    "regret_mm": 0.015486373647675508,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 7552,
+    "task": 8,
+    "mode": "replay",
+    "goal_sample": 1117,
+    "chosen_sample": 1117,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 7552,
+    "task": 8,
+    "mode": "replay_refresh",
+    "goal_sample": 29569,
+    "chosen_sample": 29569,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 7552,
+    "task": 8,
+    "mode": "replay_refresh",
+    "goal_sample": 31651,
+    "chosen_sample": 29569,
+    "regret_mm": 0.015486373647675508,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 7552,
+    "task": 8,
+    "mode": "replay_refresh",
+    "goal_sample": 1117,
+    "chosen_sample": 1117,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 6507,
+    "task": 9,
+    "mode": "replay",
+    "goal_sample": 52387,
+    "chosen_sample": 52387,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 6507,
+    "task": 9,
+    "mode": "replay",
+    "goal_sample": 484,
+    "chosen_sample": 30758,
+    "regret_mm": 37.278866175486975,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 6507,
+    "task": 9,
+    "mode": "replay",
+    "goal_sample": 30758,
+    "chosen_sample": 30758,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 6507,
+    "task": 9,
+    "mode": "replay_refresh",
+    "goal_sample": 52387,
+    "chosen_sample": 52387,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 6507,
+    "task": 9,
+    "mode": "replay_refresh",
+    "goal_sample": 484,
+    "chosen_sample": 30758,
+    "regret_mm": 37.278866175486975,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 6507,
+    "task": 9,
+    "mode": "replay_refresh",
+    "goal_sample": 30758,
+    "chosen_sample": 30758,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 7010,
+    "task": 9,
+    "mode": "replay",
+    "goal_sample": 7649,
+    "chosen_sample": 7649,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 7010,
+    "task": 9,
+    "mode": "replay",
+    "goal_sample": 3799,
+    "chosen_sample": 3799,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 7010,
+    "task": 9,
+    "mode": "replay",
+    "goal_sample": 39765,
+    "chosen_sample": 39765,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 7010,
+    "task": 9,
+    "mode": "replay_refresh",
+    "goal_sample": 7649,
+    "chosen_sample": 39765,
+    "regret_mm": 127.87448741266297,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 7010,
+    "task": 9,
+    "mode": "replay_refresh",
+    "goal_sample": 3799,
+    "chosen_sample": 3799,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 7010,
+    "task": 9,
+    "mode": "replay_refresh",
+    "goal_sample": 39765,
+    "chosen_sample": 39765,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 489,
+    "task": 9,
+    "mode": "replay",
+    "goal_sample": 54438,
+    "chosen_sample": 54438,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 489,
+    "task": 9,
+    "mode": "replay",
+    "goal_sample": 14904,
+    "chosen_sample": 14904,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 489,
+    "task": 9,
+    "mode": "replay",
+    "goal_sample": 26111,
+    "chosen_sample": 26111,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 489,
+    "task": 9,
+    "mode": "replay_refresh",
+    "goal_sample": 54438,
+    "chosen_sample": 54438,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": true
+  },
+  {
+    "context": 489,
+    "task": 9,
+    "mode": "replay_refresh",
+    "goal_sample": 14904,
+    "chosen_sample": 26111,
+    "regret_mm": 1.6059260018269024,
+    "nonoptimal": true,
+    "retrospective_certificate": false
+  },
+  {
+    "context": 489,
+    "task": 9,
+    "mode": "replay_refresh",
+    "goal_sample": 26111,
+    "chosen_sample": 26111,
+    "regret_mm": 0.0,
+    "nonoptimal": false,
+    "retrospective_certificate": false
+  }
+]

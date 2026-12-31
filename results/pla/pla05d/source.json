@@ -1,0 +1,30 @@
+{
+  "archive": "WorldEvidence_PLA05D_CPU_Complete.zip",
+  "sha256": "e4cde0ea7fb92f9c15ef19f3698693eed1c4867914fb033eb111798889f83839",
+  "files": {
+    "adaptive_vq.json": {
+      "member": "WorldEvidence_PLA05D/adaptive_vq/summary.json",
+      "sha256": "03de52bcdb900ba8a81199c18be953d97eb1bc412e6afa88632ad319a86ffede"
+    },
+    "lewm.json": {
+      "member": "WorldEvidence_PLA05D/lewm_summary.json",
+      "sha256": "4dcce8515a31bc28d5d8881636eb5caf4cfb5b93146722181dc9092f0d848a73"
+    },
+    "metaworld.json": {
+      "member": "WorldEvidence_PLA05D/mw_summary.json",
+      "sha256": "a3dc10be240822c8641e998a6f79f9b93458369ce127d52c5060a1b4d4223e32"
+    },
+    "metaworld_sequential.json": {
+      "member": "WorldEvidence_PLA05D/mw_sequential_summary.json",
+      "sha256": "29ef562e3abb595a1e33b0219499260fc97a50b3bdce9cb7a616918e287f6e03"
+    },
+    "vq_extension.json": {
+      "member": "WorldEvidence_PLA05D/vq_extension/summary.json",
+      "sha256": "c3e3b1dc308a011efea2a9a8820da6365c793893387eb2d8b7b8280402fd97f7"
+    },
+    "vqbet.json": {
+      "member": "WorldEvidence_PLA05D/vq_results/summary.json",
+      "sha256": "37e1af80253c3b5c8cbb582ace63199dbfb409149fabc42920b1bd321f5a46e2"
+    }
+  }
+}

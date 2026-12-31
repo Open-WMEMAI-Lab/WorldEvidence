@@ -1,0 +1,17 @@
+{
+  "eligible": [
+    "robust060",
+    "adaptive_robust"
+  ],
+  "ranked": [
+    "adaptive_robust",
+    "robust060"
+  ],
+  "selected": "adaptive_robust",
+  "confirmed_arms": [
+    "endpoint",
+    "phase",
+    "adaptive_robust"
+  ],
+  "test_untouched": true
+}

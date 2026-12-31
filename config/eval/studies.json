@@ -1,0 +1,3318 @@
+{
+  "schema_version": 1,
+  "studies": [
+    {
+      "id": "V1",
+      "title": "Initial physical evidence",
+      "sources": [
+        "experiments/development/v01/collect.py",
+        "experiments/development/v01/analyze.py"
+      ],
+      "archives": [
+        "b88d5488fb966477575a4b4d7da249d3363edca3ca574974714a3a1cc2a5e42e"
+      ],
+      "records": [],
+      "environment_files": [
+        "requirements.txt"
+      ],
+      "results": [
+        "results/development/v01"
+      ],
+      "execution_stages": [
+        [
+          "python",
+          "-m",
+          "worldevidence.collect",
+          "--out",
+          "runs/v01",
+          "--contexts",
+          "2"
+        ],
+        [
+          "python",
+          "-m",
+          "worldevidence.analyze",
+          "--out",
+          "runs/v01"
+        ]
+      ],
+      "reader_workflow": {
+        "stage_cwd": [
+          "workspace",
+          "workspace"
+        ],
+        "prerequisites": [
+          "Root FetchPush environment; two contexts in each of six original splits (12 total)."
+        ]
+      }
+    },
+    {
+      "id": "V2",
+      "title": "Calibration",
+      "sources": [
+        "experiments/development/v02/calibrate.py",
+        "experiments/development/v02/calibration_v2.py"
+      ],
+      "archives": [
+        "737f22f6504ceede88ac0a380182ec993c703bf7f911cc0c943837f1e34623a5"
+      ],
+      "records": [],
+      "results": [
+        "results/development/v02"
+      ],
+      "environment_files": [
+        "requirements.txt"
+      ],
+      "source_file_hashes": {
+        "experiments/development/v02/calibration_v2.py": "fb3b1483491850eaa5ebcd3021ca72ce1bcb7c6d57d5ababa3452a4f7c196772"
+      },
+      "execution_stages": [
+        [
+          "cp",
+          "experiments/development/v02/calibration_v2.py",
+          "runs/reproduction/worldevidence/calibrate_v2.py"
+        ],
+        [
+          "python",
+          "-m",
+          "worldevidence.calibrate_v2",
+          "--out",
+          "runs/v02"
+        ]
+      ],
+      "reader_workflow": {
+        "stage_cwd": [
+          "repository",
+          "workspace"
+        ],
+        "prerequisites": [
+          "Prepare the historical execution workspace before copying the archived V2 calibration module. Use the root requirements."
+        ]
+      }
+    },
+    {
+      "id": "V3",
+      "title": "Reset-matched evidence and learning",
+      "sources": [
+        "experiments/development/v03/benchmark.py",
+        "experiments/development/v03/learn.py",
+        "experiments/development/v03/restore.py"
+      ],
+      "archives": [
+        "403c4a32de7917ea74af9bb9752de2dd65d47c501bfe85ee2fcd316375f80f57",
+        "ce5d8c8ef2aa42e7d957c0ca9706cd00f22430839830d48689e43da5e2ae6623",
+        "2722f5375727759b16f4e55ad5334077c2afa7b23ebbfdfff747c14c3545e48e"
+      ],
+      "records": [],
+      "results": [
+        "results/development/v03"
+      ],
+      "environment_files": [
+        "requirements.txt",
+        "config/env/v03.txt"
+      ],
+      "training_runtime": {
+        "torch": "2.11.0+cu130",
+        "numpy": "2.1.3",
+        "device": "cuda",
+        "gpu": "Tesla T4",
+        "epochs": 30,
+        "seeds": [
+          11,
+          22,
+          33
+        ],
+        "archive_sha256": "403c4a32de7917ea74af9bb9752de2dd65d47c501bfe85ee2fcd316375f80f57",
+        "data_manifest_sha256": "de2ca3e483a15873e6da945beaa535bcfeaa3e2106fdb9ee78f4d4943dab74cb"
+      },
+      "execution_stages": [
+        [
+          "python",
+          "-m",
+          "worldevidence.benchmark",
+          "--out",
+          "runs/benchmark"
+        ],
+        [
+          "python",
+          "-m",
+          "worldevidence.learn",
+          "--data",
+          "runs/benchmark",
+          "--out",
+          "runs/learn",
+          "--device",
+          "cuda"
+        ]
+      ],
+      "reader_workflow": {
+        "stage_cwd": [
+          "workspace",
+          "workspace"
+        ],
+        "prerequisites": [
+          "Run benchmark in root FetchPush environment, then activate the pinned V3 CUDA environment before training."
+        ],
+        "alternative_stages": [
+          {
+            "scope": "Validate the original V3 inputs before using the frozen benchmark.",
+            "cwd": "repository",
+            "argv": [
+              "python",
+              "eval.py",
+              "archives",
+              "runs/archives",
+              "--id",
+              "V3"
+            ]
+          },
+          {
+            "scope": "Extract the pinned original benchmark rather than recollecting native trajectories.",
+            "cwd": "repository",
+            "argv": [
+              "python",
+              "-m",
+              "zipfile",
+              "-e",
+              "runs/archives/worldevidence-frozen-v3.zip",
+              "runs/reproduction/runs/benchmark"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "V4",
+      "title": "Confirmatory evaluation",
+      "sources": [
+        "experiments/development/v04/confirm.py",
+        "experiments/development/v04/confirm_eval.py",
+        "experiments/development/v04/finish.py"
+      ],
+      "archives": [
+        "3941738b670537a4945ad8665dd24d1ee17c0de654cd5b689d90d19402b8f9f0",
+        "ce5d8c8ef2aa42e7d957c0ca9706cd00f22430839830d48689e43da5e2ae6623",
+        "403c4a32de7917ea74af9bb9752de2dd65d47c501bfe85ee2fcd316375f80f57"
+      ],
+      "records": [],
+      "results": [
+        "results/development/v04"
+      ],
+      "environment_files": [
+        "config/env/v04.txt"
+      ],
+      "execution_stages": [
+        [
+          "python",
+          "-m",
+          "worldevidence.confirm_eval",
+          "--reference",
+          "runs/v04/reference",
+          "--data",
+          "runs/v04/data",
+          "--learned",
+          "runs/v04/learned",
+          "--out",
+          "runs/v04/eval",
+          "--device",
+          "cpu"
+        ],
+        [
+          "python",
+          "-m",
+          "worldevidence.audit_confirm_eval",
+          "--data",
+          "runs/v04/data",
+          "--out",
+          "runs/v04/eval"
+        ]
+      ],
+      "evaluation_runtime": {
+        "python": "3.11.14",
+        "torch": "2.11.0+cpu",
+        "numpy": "2.1.3",
+        "device": "cpu",
+        "contexts": 192,
+        "cohorts": 6,
+        "frozen_models": 6
+      },
+      "reader_workflow": {
+        "prerequisites": [
+          "Prepare the execution workspace. Acquire all three checksum-pinned V4 archives under runs/archives; install the CPU evaluation environment."
+        ],
+        "setup": [
+          {
+            "cwd": "repository",
+            "argv": [
+              "python",
+              "eval.py",
+              "archives",
+              "runs/archives",
+              "--id",
+              "V4"
+            ]
+          },
+          {
+            "cwd": "repository",
+            "argv": [
+              "python",
+              "-m",
+              "zipfile",
+              "-e",
+              "runs/archives/worldevidence-frozen-v3.zip",
+              "runs/reproduction/runs/v04/reference"
+            ]
+          },
+          {
+            "cwd": "repository",
+            "argv": [
+              "python",
+              "-m",
+              "zipfile",
+              "-e",
+              "runs/archives/worldevidence-confirm-v4.zip",
+              "runs/reproduction/runs/v04/data"
+            ]
+          },
+          {
+            "cwd": "repository",
+            "argv": [
+              "python",
+              "-m",
+              "zipfile",
+              "-e",
+              "runs/archives/worldevidence-learned-v3.zip",
+              "runs/reproduction/runs/v04/learned"
+            ]
+          }
+        ]
+      },
+      "design": {
+        "contexts": 192,
+        "contexts_per_cohort": 32,
+        "seed_ranges": "810000–860031, disjoint from V3",
+        "worlds_per_context": 4,
+        "macro_action_plans": 33,
+        "horizon_steps": 72,
+        "trajectories": 25344,
+        "transitions": 1824768,
+        "checkpoints": 6,
+        "primary_budget_steps": 40,
+        "bootstrap_draws": 5000,
+        "information_resolution_mm": [
+          2,
+          8,
+          32
+        ],
+        "information_ablation_budget_steps": 28,
+        "evaluation": "Frozen V3 checkpoints; no V4 fitting. Context-level paired bootstrap; pointwise intervals."
+      }
+    },
+    {
+      "id": "V5",
+      "title": "Live probe-then-act",
+      "sources": [
+        "experiments/development/v05/live.py",
+        "experiments/development/v05/live_eval.py",
+        "experiments/development/v05/live_rgb.py",
+        "experiments/development/v05/rgb_control.py"
+      ],
+      "archives": [
+        "f689b0d580a50c63761e834499774c49f8d75339b7a919d722d357c6dccc8b65",
+        "41e435ce3b1e8592f0f6b2580212e68d3b5dbf1e52ab14b93554d6511de0b0ca"
+      ],
+      "records": [],
+      "results": [
+        "results/development/v05"
+      ],
+      "execution_stages": [
+        [
+          "python",
+          "-m",
+          "worldevidence.live",
+          "--out",
+          "runs/v05/physical",
+          "--archive",
+          "runs/v05/physical.zip",
+          "--limit",
+          "112",
+          "--workers",
+          "2"
+        ],
+        [
+          "python",
+          "-m",
+          "worldevidence.live_eval",
+          "--data",
+          "runs/v05/physical",
+          "--out",
+          "runs/v05/eval"
+        ]
+      ],
+      "reader_workflow": {
+        "stage_cwd": [
+          "workspace",
+          "workspace"
+        ],
+        "prerequisites": [
+          "Root FetchPush environment; 112 contexts across seven splits."
+        ],
+        "alternative_stages": [
+          {
+            "scope": "Extract the original physical archive for saved-data evaluation.",
+            "cwd": "repository",
+            "argv": [
+              "python",
+              "-m",
+              "zipfile",
+              "-e",
+              "runs/archives/worldevidence-live-v5.zip",
+              "runs/reproduction/runs/v05/physical"
+            ]
+          },
+          {
+            "scope": "Run the original numerical evaluator on those saved physical contexts.",
+            "cwd": "workspace",
+            "argv": [
+              "python",
+              "-m",
+              "worldevidence.live_eval",
+              "--data",
+              "runs/v05/physical",
+              "--out",
+              "runs/v05/eval"
+            ]
+          }
+        ]
+      },
+      "environment_files": [
+        "requirements.txt"
+      ]
+    },
+    {
+      "id": "V6",
+      "title": "Continuous dynamics",
+      "sources": [
+        "experiments/development/v06/continuous.py",
+        "experiments/development/v06/continuous_model.py",
+        "experiments/development/v06/continuous_rgb.py",
+        "experiments/development/v06"
+      ],
+      "archives": [
+        "2ae993baf4d5f64e46aa30c9311f248a93d32e8599dc5694846f3830aa32763e",
+        "22154d5914408685f14e863c3d7095c8c3befd0ee228dc7fa308cf5e0098cbdd",
+        "e016fbdc6dd5d415907a019c6c96ef95a70043cec9fe6b9e372cfd0d9b7d24db",
+        "3edb9a3e39e3275a529e3b4120dccb552415c6773bb80af7a72573259847b0dc",
+        "a648672eed2414f262a588ef87175a2cd4afc8b8a4ddaf7ff32a020ce2b7843c"
+      ],
+      "records": [],
+      "results": [
+        "results/development/v06"
+      ],
+      "execution_stages": [
+        [
+          "python",
+          "-m",
+          "worldevidence.continuous",
+          "--out",
+          "runs/v06/physical",
+          "--stage",
+          "collect"
+        ],
+        [
+          "python",
+          "-m",
+          "worldevidence.continuous",
+          "--out",
+          "runs/v06/physical",
+          "--stage",
+          "fit"
+        ],
+        [
+          "python",
+          "-m",
+          "worldevidence.continuous",
+          "--out",
+          "runs/v06/physical",
+          "--stage",
+          "evaluate"
+        ],
+        [
+          "python",
+          "-m",
+          "worldevidence.continuous",
+          "--out",
+          "runs/v06/physical",
+          "--stage",
+          "summary"
+        ],
+        [
+          "python",
+          "-m",
+          "worldevidence.continuous_rgb",
+          "--data",
+          "runs/v06/physical",
+          "--out",
+          "runs/v06/rgb",
+          "--limit",
+          "2560"
+        ]
+      ],
+      "reader_workflow": {
+        "stage_cwd": [
+          "workspace",
+          "workspace",
+          "workspace",
+          "workspace",
+          "workspace"
+        ],
+        "prerequisites": [
+          "Root simulator environment; reconstruct 1,280 training/validation episodes and 1,280 held-out episodes. Use EGL for rendering."
+        ],
+        "environment_variables": {
+          "MUJOCO_GL": "egl",
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1"
+        }
+      },
+      "environment_files": [
+        "requirements.txt"
+      ]
+    },
+    {
+      "id": "V7",
+      "title": "Visual prediction",
+      "sources": [
+        "experiments/development/v07/visual_dynamics.py"
+      ],
+      "archives": [
+        "72e7b34746d4f73245398c5953fb4212f412df68e5fc65a0f1d72398debaa7ee",
+        "e14ed3bf069460a0acef52c8a8cfc9d7732e9bc0020e0bea20f8a5040f0f9fe7",
+        "22154d5914408685f14e863c3d7095c8c3befd0ee228dc7fa308cf5e0098cbdd",
+        "a648672eed2414f262a588ef87175a2cd4afc8b8a4ddaf7ff32a020ce2b7843c"
+      ],
+      "records": [],
+      "results": [
+        "results/development/v07"
+      ],
+      "environment_files": [
+        "config/env/v07.txt"
+      ],
+      "training_runtime": {
+        "torch": "2.11.0+cu130",
+        "numpy": "2.1.3",
+        "device": "cuda:0",
+        "gpu": "Tesla T4",
+        "reader_python": "3.11.14",
+        "reader_einops": "0.8.1",
+        "epochs_per_model": 8,
+        "seeds": [
+          11,
+          22,
+          33
+        ],
+        "contexts": [
+          1,
+          3
+        ],
+        "upstream_revision": "8edfeb336732b5f3ce7b8b210d0ba370a09e2cac",
+        "prepared_data_sha256": "7cbed075766c1c1943156c9b9366a3bacba2dd0e486613aefc997f7c58817396"
+      },
+      "execution_stages": [
+        [
+          "python",
+          "-m",
+          "worldevidence.visual_dynamics",
+          "--stage",
+          "prepare",
+          "--data",
+          "runs/v07/data",
+          "--physical",
+          "runs/v07/physical",
+          "--rgb",
+          "runs/v07/rgb"
+        ],
+        [
+          "python",
+          "-m",
+          "worldevidence.visual_dynamics",
+          "--stage",
+          "train",
+          "--data",
+          "runs/v07/data",
+          "--upstream",
+          "runs/v07/le-wm",
+          "--out",
+          "runs/v07/fresh",
+          "--max-new-epochs",
+          "48"
+        ],
+        [
+          "python",
+          "-m",
+          "worldevidence.visual_dynamics",
+          "--stage",
+          "evaluate",
+          "--data",
+          "runs/v07/data",
+          "--upstream",
+          "runs/v07/le-wm",
+          "--out",
+          "runs/v07/fresh"
+        ]
+      ],
+      "reader_workflow": {
+        "prerequisites": [
+          "Acquire and verify the recorded V6 physical and RGB archive inputs; install the V7 CUDA environment and check out pinned LeWM source into runs/v07/le-wm in the execution workspace. The registered commands retrain and evaluate the six models."
+        ],
+        "depends_on": [
+          "V6"
+        ],
+        "setup": [
+          {
+            "cwd": "repository",
+            "argv": [
+              "python",
+              "eval.py",
+              "archives",
+              "runs/archives",
+              "--id",
+              "V7"
+            ]
+          },
+          {
+            "cwd": "repository",
+            "argv": [
+              "python",
+              "-m",
+              "zipfile",
+              "-e",
+              "runs/archives/worldevidence-continuous-v6.zip",
+              "runs/reproduction/runs/v07/physical"
+            ]
+          },
+          {
+            "cwd": "repository",
+            "argv": [
+              "python",
+              "-m",
+              "zipfile",
+              "-e",
+              "runs/archives/worldevidence-continuous-v6-rgb.zip",
+              "runs/reproduction/runs/v07/rgb"
+            ]
+          },
+          {
+            "cwd": "workspace",
+            "argv": [
+              "git",
+              "clone",
+              "https://github.com/lucas-maes/le-wm.git",
+              "runs/v07/le-wm"
+            ]
+          },
+          {
+            "cwd": "workspace",
+            "argv": [
+              "git",
+              "-C",
+              "runs/v07/le-wm",
+              "checkout",
+              "8edfeb336732b5f3ce7b8b210d0ba370a09e2cac"
+            ]
+          }
+        ],
+        "alternative_stages": [
+          {
+            "scope": "After preparing the original data, stage the six original checkpoints instead of retraining.",
+            "cwd": "repository",
+            "argv": [
+              "python",
+              "scripts/verification/v07.py",
+              "stage",
+              "--archive",
+              "runs/archives/worldevidence-visual-v7.zip",
+              "--reference",
+              "runs/reproduction/runs/v07/reference",
+              "--fresh",
+              "runs/reproduction/runs/v07/frozen"
+            ]
+          },
+          {
+            "scope": "Evaluate the six frozen models; no training.",
+            "cwd": "workspace",
+            "argv": [
+              "python",
+              "-m",
+              "worldevidence.visual_dynamics",
+              "--stage",
+              "evaluate",
+              "--data",
+              "runs/v07/data",
+              "--upstream",
+              "runs/v07/le-wm",
+              "--out",
+              "runs/v07/frozen"
+            ]
+          },
+          {
+            "scope": "Compare all forecast rows and aggregate statistics against the original.",
+            "cwd": "repository",
+            "argv": [
+              "python",
+              "scripts/verification/v07.py",
+              "compare",
+              "--reference",
+              "runs/reproduction/runs/v07/reference",
+              "--fresh",
+              "runs/reproduction/runs/v07/frozen",
+              "--out",
+              "runs/v07/verification"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "V8",
+      "title": "Executed visual interventions",
+      "sources": [
+        "experiments/development/v08",
+        "scripts/verification/v08.py"
+      ],
+      "archives": [
+        "07bdb341ad13721ead50553cb7ed6c2e9516ca972389a8e6ed73565901267b2f",
+        "5d4d3f01aa2048a09bb2c52c54525b46d94b1f45d4e1b6eb5949852a188310e5",
+        "a3fc6cdc4d06fc2806e0913dcba0fca1d4be81d63a2792b18b8ee7055c2f30aa",
+        "5c4c52cd810bbf5675dd37174652f88d2c608d7c9b64110115d2895e6567b2df",
+        "e14ed3bf069460a0acef52c8a8cfc9d7732e9bc0020e0bea20f8a5040f0f9fe7"
+      ],
+      "records": [],
+      "environment_files": [
+        "config/env/v08.txt"
+      ],
+      "results": [
+        "results/development/v08"
+      ],
+      "execution_stages": [
+        [
+          "python",
+          "-m",
+          "worldevidence.branch_model_v8",
+          "--stage",
+          "prepare",
+          "--data",
+          "runs/v08/features",
+          "--physical",
+          "runs/v08/physical",
+          "--cache",
+          "runs/v08/hf"
+        ],
+        [
+          "python",
+          "scripts/verification/v08.py",
+          "features",
+          "runs/reproduction/runs/v08/reference_features",
+          "runs/reproduction/runs/v08/features",
+          "runs/reproduction/runs/v08/features_comparison.json"
+        ],
+        [
+          "python",
+          "-m",
+          "worldevidence.branch_model_v8",
+          "--stage",
+          "fit",
+          "--data",
+          "runs/v08/features",
+          "--out",
+          "runs/v08/fresh",
+          "--limit",
+          "18"
+        ],
+        [
+          "python",
+          "scripts/verification/v08.py",
+          "fits",
+          "runs/reproduction/runs/v08/reference_results",
+          "runs/reproduction/runs/v08/fresh",
+          "runs/reproduction/runs/v08/fit_comparison.json"
+        ],
+        [
+          "python",
+          "-m",
+          "worldevidence.branch_model_v8",
+          "--stage",
+          "evaluate",
+          "--data",
+          "runs/v08/features",
+          "--out",
+          "runs/v08/fresh",
+          "--v7",
+          "runs/v08/v7",
+          "--upstream",
+          "runs/v08/le-wm"
+        ],
+        [
+          "python",
+          "scripts/verification/v08.py",
+          "evaluation",
+          "runs/reproduction/runs/v08/reference_results",
+          "runs/reproduction/runs/v08/fresh",
+          "runs/reproduction/runs/v08/evaluation_comparison.json"
+        ]
+      ],
+      "reader_workflow": {
+        "stage_cwd": [
+          "workspace",
+          "repository",
+          "workspace",
+          "repository",
+          "workspace",
+          "repository"
+        ],
+        "prerequisites": [
+          "Python 3.12.12, CUDA-capable NVIDIA T4, pinned V8 requirements. Obtain the checksum-pinned input archives and allow publisher DINOv2 download. Fresh feature, weight and forecast comparisons are separate."
+        ],
+        "depends_on": [
+          "V7"
+        ],
+        "setup": [
+          {
+            "cwd": "repository",
+            "argv": [
+              "python",
+              "eval.py",
+              "archives",
+              "runs/archives",
+              "--id",
+              "V8"
+            ]
+          },
+          {
+            "cwd": "repository",
+            "argv": [
+              "python",
+              "-m",
+              "zipfile",
+              "-e",
+              "runs/archives/worldevidence-interventions-v8.zip",
+              "runs/reproduction/runs/v08/physical"
+            ]
+          },
+          {
+            "cwd": "repository",
+            "argv": [
+              "python",
+              "-m",
+              "zipfile",
+              "-e",
+              "runs/archives/worldevidence-v8-features.zip",
+              "runs/reproduction/runs/v08/reference_features"
+            ]
+          },
+          {
+            "cwd": "repository",
+            "argv": [
+              "python",
+              "-m",
+              "zipfile",
+              "-e",
+              "runs/archives/worldevidence-v8-results.zip",
+              "runs/reproduction/runs/v08/reference_results"
+            ]
+          },
+          {
+            "cwd": "workspace",
+            "argv": [
+              "git",
+              "clone",
+              "https://github.com/lucas-maes/le-wm.git",
+              "runs/v08/le-wm"
+            ]
+          },
+          {
+            "cwd": "workspace",
+            "argv": [
+              "git",
+              "-C",
+              "runs/v08/le-wm",
+              "checkout",
+              "8edfeb336732b5f3ce7b8b210d0ba370a09e2cac"
+            ]
+          },
+          {
+            "cwd": "workspace",
+            "argv": [
+              "python",
+              "-m",
+              "worldevidence.restore_v8",
+              "--input",
+              "{repository}/runs/archives",
+              "--out",
+              "runs/v08/v7"
+            ]
+          }
+        ]
+      },
+      "training_runtime": {
+        "python": "3.12.12",
+        "torch": "2.11.0+cu130",
+        "numpy": "2.5.5",
+        "gpu": "Tesla T4",
+        "epochs_per_model": 40,
+        "seeds": [
+          11,
+          22,
+          33
+        ],
+        "runs": 18,
+        "publisher_revision": "ed25f3a31f01632728cabb09d1542f84ab7b0056"
+      }
+    },
+    {
+      "id": "V9",
+      "title": "Recorded physical acquisition",
+      "sources": [
+        "experiments/development/v09",
+        "worldevidence/trifinger_episodes.py",
+        "scripts/data/trifinger.py"
+      ],
+      "archives": [
+        "58191ec4f735fb2c54e79922bf3b35c7cc5b93632d7266a1483269eba1a8d242",
+        "02ee7dc780762ffef4f571fc75f41318b8a5cfbdc5a460b7de6a917bbcba2d25",
+        "51bc931a86e24cd5419d8cccf2003a27d357a43f97941c45bad5246e0ddff5bf",
+        "5152b5af4cba706fca178220a1318cedaf299498b98ba417a718a5799808d724"
+      ],
+      "records": [],
+      "environment_files": [
+        "config/env/trifinger.txt"
+      ],
+      "results": [
+        "results/development/v09"
+      ],
+      "protocol_files": [
+        "README.md"
+      ],
+      "dataset_preparation": "python scripts/data/trifinger.py --study V9",
+      "execution_stages": [
+        [
+          "python",
+          "-m",
+          "worldevidence.real_v9",
+          "--stage",
+          "prepare",
+          "--source",
+          "data/trifinger/push-mixed",
+          "--data",
+          "runs/v09/data"
+        ],
+        [
+          "python",
+          "-m",
+          "worldevidence.real_v9",
+          "--stage",
+          "evaluate",
+          "--data",
+          "runs/v09/data",
+          "--out",
+          "runs/v09/eval",
+          "--limit",
+          "5"
+        ]
+      ],
+      "reader_workflow": {
+        "stage_cwd": [
+          "workspace",
+          "workspace"
+        ],
+        "prerequisites": [
+          "Separate Python 3.11 TriFinger environment. Download the study-specific publisher variants before execution."
+        ],
+        "setup": [
+          {
+            "cwd": "repository",
+            "argv": [
+              "python",
+              "scripts/data/trifinger.py",
+              "--study",
+              "V9",
+              "--output",
+              "runs/reproduction/data/trifinger"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "V10",
+      "title": "Acquisition and transfer",
+      "sources": [
+        "experiments/development/v10",
+        "experiments/development/v09/trifinger_push.py",
+        "worldevidence/trifinger_episodes.py",
+        "scripts/data/trifinger.py"
+      ],
+      "archives": [
+        "d2b55a8528cf38b6f5e31233c4f4ec98e2323fc311736d792f400c6599c979a6",
+        "5e18d522419545a26f91229e65ea7a20994da8eadf75e8fd479a99682c732348",
+        "1ca9e632e6b86fb0815d6ddeb9e3f340aad8caaa60b45766d1c17b7b5942bb5c"
+      ],
+      "records": [],
+      "results": [
+        "results/development/v10"
+      ],
+      "environment_files": [
+        "config/env/trifinger.txt"
+      ],
+      "protocol_files": [
+        "README.md"
+      ],
+      "dataset_preparation": "python scripts/data/trifinger.py --study V10",
+      "execution_stages": [
+        [
+          "python",
+          "-m",
+          "worldevidence.real_v10",
+          "--stage",
+          "prepare",
+          "--source",
+          "data/trifinger/lift-mixed",
+          "--out",
+          "runs/v10/data"
+        ],
+        [
+          "python",
+          "-m",
+          "worldevidence.real_v10",
+          "--stage",
+          "evaluate",
+          "--push",
+          "runs/v09/data",
+          "--lift",
+          "runs/v10/data",
+          "--out",
+          "runs/v10/eval",
+          "--limit",
+          "10"
+        ]
+      ],
+      "reader_workflow": {
+        "stage_cwd": [
+          "workspace",
+          "workspace"
+        ],
+        "prerequisites": [
+          "Separate Python 3.11 TriFinger environment. Download the study-specific publisher variants before execution."
+        ],
+        "setup": [
+          {
+            "cwd": "repository",
+            "argv": [
+              "python",
+              "scripts/data/trifinger.py",
+              "--study",
+              "V10",
+              "--output",
+              "runs/reproduction/data/trifinger"
+            ]
+          }
+        ],
+        "depends_on": [
+          "V9"
+        ]
+      }
+    },
+    {
+      "id": "V11",
+      "title": "Sensor evidence",
+      "sources": [
+        "experiments/development/v11",
+        "experiments/development/v09/trifinger_push.py",
+        "worldevidence/trifinger_episodes.py",
+        "experiments/development/v10/trifinger_lift.py",
+        "scripts/data/trifinger.py"
+      ],
+      "archives": [
+        "e5f41009825c0ff55c72d642c29b3150e9db8593d88a5858ce2b8ea19dbf3bf2",
+        "797c47ce1e610324f27c79d333454e2ff4e287d64ae5d1d70cfb5742e7524069",
+        "d63bab14bb4524ef8e9bb3d11d41540037989c97db8d03ecf046a5e7bb93c24a",
+        "b0001e8a97857f69043821f18bd4b57f187604d1fc02d1deef350ebd9c62ee0a",
+        "185d1b57d6b7b81bf98fe79d5f2e14cd5fd38d467adf74420d5169f16153d06a"
+      ],
+      "records": [],
+      "results": [
+        "results/development/v11"
+      ],
+      "environment_files": [
+        "config/env/trifinger.txt"
+      ],
+      "protocol_files": [
+        "README.md"
+      ],
+      "dataset_preparation": "python scripts/data/trifinger.py --study V11",
+      "execution_stages": [
+        [
+          "python",
+          "-m",
+          "worldevidence.real_v11",
+          "--stage",
+          "prepare",
+          "--cohort",
+          "weak-n-expert",
+          "--source",
+          "data/trifinger/lift-weak-n-expert",
+          "--out",
+          "runs/v11/weak-n-expert"
+        ],
+        [
+          "python",
+          "-m",
+          "worldevidence.real_v11",
+          "--stage",
+          "prepare",
+          "--cohort",
+          "smooth-expert",
+          "--source",
+          "data/trifinger/lift-smooth-expert",
+          "--out",
+          "runs/v11/smooth-expert"
+        ],
+        [
+          "python",
+          "-m",
+          "worldevidence.real_v11",
+          "--stage",
+          "evaluate",
+          "--weak",
+          "runs/v11/weak-n-expert",
+          "--smooth",
+          "runs/v11/smooth-expert",
+          "--out",
+          "runs/v11/eval",
+          "--limit",
+          "100"
+        ]
+      ],
+      "reader_workflow": {
+        "stage_cwd": [
+          "workspace",
+          "workspace",
+          "workspace"
+        ],
+        "prerequisites": [
+          "Separate Python 3.11 TriFinger environment. Download the study-specific publisher variants before execution."
+        ],
+        "setup": [
+          {
+            "cwd": "repository",
+            "argv": [
+              "python",
+              "scripts/data/trifinger.py",
+              "--study",
+              "V11",
+              "--output",
+              "runs/reproduction/data/trifinger"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "V12",
+      "title": "Factual action reliability",
+      "sources": [
+        "experiments/development/v12",
+        "worldevidence/droid.py",
+        "experiments/development/v09/trifinger_push.py",
+        "worldevidence/trifinger_episodes.py",
+        "experiments/development/v10/trifinger_lift.py",
+        "experiments/development/v11/motion_coverage.py",
+        "scripts/data/trifinger.py"
+      ],
+      "archives": [
+        "eaf33705c54d44aa99d06e0fdeab9296089791352a1a053adf5a639fd390c89f",
+        "f5e3f99e9c8cbf9f53dc7983c782e2518b102f7057b3e04f3ddfb80d5103a2d1",
+        "7e78b67014d9d6a04acaefa34f23e44cf6702bb2d2912531b3ba140c26ab640f",
+        "591cdb21a252f94c3af26182e86f35f45bc45709582f77c7ef4e1a0fe60203e0",
+        "89632b3b6d31adaed31d67dac20bcf91613fcdc20777baded67a1ad60ba6518f",
+        "e1fd094157fcbd6be6548113d1211988ce11a0adf83dfbafb5add006309bda29",
+        "c20ff69999bca956a67aa87b146df05831fb43eb31160c4353750582da701a66"
+      ],
+      "records": [
+        "results/trajectories/droid/NOTICE"
+      ],
+      "environment_files": [
+        "config/env/droid.txt",
+        "config/env/trifinger.txt"
+      ],
+      "results": [
+        "results/development/v12",
+        "results/benchmarks/droid",
+        "results/benchmarks/lewm/tworoom"
+      ],
+      "protocol_files": [
+        "README.md"
+      ],
+      "dataset_preparation": "python scripts/data/trifinger.py --study V12",
+      "execution_stages": [
+        [
+          "python",
+          "-m",
+          "worldevidence.real_v12",
+          "--stage",
+          "prepare",
+          "--task",
+          "push",
+          "--source",
+          "data/trifinger/push-expert",
+          "--out",
+          "runs/v12/push"
+        ],
+        [
+          "python",
+          "-m",
+          "worldevidence.real_v12",
+          "--stage",
+          "prepare",
+          "--task",
+          "lift",
+          "--source",
+          "data/trifinger/lift-expert",
+          "--out",
+          "runs/v12/lift"
+        ],
+        [
+          "python",
+          "-m",
+          "worldevidence.real_v12",
+          "--stage",
+          "evaluate",
+          "--push",
+          "runs/v12/push",
+          "--lift",
+          "runs/v12/lift",
+          "--out",
+          "runs/v12/eval",
+          "--limit",
+          "100"
+        ]
+      ],
+      "reader_workflow": {
+        "stage_cwd": [
+          "workspace",
+          "workspace",
+          "workspace"
+        ],
+        "prerequisites": [
+          "Separate Python 3.11 TriFinger environment. Download the study-specific publisher variants before execution."
+        ],
+        "setup": [
+          {
+            "cwd": "repository",
+            "argv": [
+              "python",
+              "scripts/data/trifinger.py",
+              "--study",
+              "V12",
+              "--output",
+              "runs/reproduction/data/trifinger"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "V13",
+      "title": "Sequential simulator goals",
+      "sources": [
+        "experiments/development/v13"
+      ],
+      "archives": [
+        "10482487bcaf37633c5ea94e1100254a97e2a43d5168185bcb3eeeb85a4e8b95",
+        "3d21d24271a795aee0e1929c8815e8a54d1c6cf137678e362575d41587eb7caf",
+        "c65b732ace75ba34eb02447bdae6013132b78e0adb7b6c22230a7efb29bfdb58",
+        "812673bd1714f65dd37975e1d16930a793d2890dc4ffb9db1661e8cc16a1ab2a",
+        "098d6dadfaea84e663f01a9a71f3ab70bc1306a3696c62654d7dfe59e7972f18"
+      ],
+      "records": [],
+      "results": [
+        "results/development/v13"
+      ],
+      "environment_files": [
+        "requirements.txt"
+      ],
+      "execution_stages": [
+        [
+          "python",
+          "-m",
+          "worldevidence.sequential_v13",
+          "--stage",
+          "collect",
+          "--root",
+          "runs/v13",
+          "--limit",
+          "320"
+        ],
+        [
+          "python",
+          "-m",
+          "worldevidence.sequential_v13",
+          "--stage",
+          "fit",
+          "--root",
+          "runs/v13"
+        ],
+        [
+          "python",
+          "-m",
+          "worldevidence.sequential_v13",
+          "--stage",
+          "evaluate",
+          "--root",
+          "runs/v13",
+          "--limit",
+          "480"
+        ],
+        [
+          "python",
+          "-m",
+          "worldevidence.sequential_v13",
+          "--stage",
+          "audit",
+          "--root",
+          "runs/v13"
+        ],
+        [
+          "python",
+          "-m",
+          "worldevidence.paired_v13",
+          "--root",
+          "runs/v13",
+          "--out",
+          "runs/v13/paired-outcomes.json"
+        ]
+      ],
+      "reader_workflow": {
+        "prerequisites": [
+          "Prepare the historical workspace and install the root requirements."
+        ],
+        "environment_variables": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "MUJOCO_GL": "egl"
+        }
+      }
+    },
+    {
+      "id": "V14",
+      "title": "Matched decision history",
+      "sources": [
+        "experiments/development/v14"
+      ],
+      "archives": [
+        "f4c87b1c76e15cca6137daf4f2d9f4ded81efe3a20fbf8126a65daa197ec59f9",
+        "4fcdfccd4a0b6d61de32db4de578d9cdf4ed64a7fa20ccecd800778a4ff5277c"
+      ],
+      "records": [],
+      "results": [
+        "results/development/v14"
+      ],
+      "environment_files": [
+        "requirements.txt"
+      ],
+      "execution_stages": [
+        [
+          "python",
+          "-m",
+          "worldevidence.matched_history_v14",
+          "--root",
+          "runs/v13",
+          "--out",
+          "runs/v14",
+          "--stage",
+          "collect",
+          "--limit",
+          "96"
+        ],
+        [
+          "python",
+          "-m",
+          "worldevidence.matched_history_v14",
+          "--root",
+          "runs/v13",
+          "--out",
+          "runs/v14",
+          "--stage",
+          "audit"
+        ]
+      ],
+      "reader_workflow": {
+        "prerequisites": [
+          "Complete the V13 collection, fitting and evaluation in the same workspace, preserving runs/v13."
+        ],
+        "depends_on": [
+          "V13"
+        ],
+        "environment_variables": {
+          "OPENBLAS_NUM_THREADS": "1",
+          "OMP_NUM_THREADS": "1",
+          "MKL_NUM_THREADS": "1",
+          "MUJOCO_GL": "egl"
+        }
+      }
+    },
+    {
+      "id": "V15",
+      "title": "ALOHA state and camera views",
+      "sources": [
+        "experiments/development/v15"
+      ],
+      "archives": [
+        "b477025c7207be79712c6ec7a0692202d07abbd3a0b0b6655cb20ddcfe81052b",
+        "391b522cbd45a14240226b666fccf57ea50e83e573f3bfc49f330a3fd2cd3fec"
+      ],
+      "records": [],
+      "results": [
+        "results/development/v15"
+      ],
+      "execution_stages": [
+        [
+          "python",
+          "-m",
+          "worldevidence.aloha_v15",
+          "--root",
+          "runs/v15",
+          "--stage",
+          "prepare"
+        ],
+        [
+          "python",
+          "-m",
+          "worldevidence.aloha_v15",
+          "--root",
+          "runs/v15",
+          "--stage",
+          "evaluate"
+        ],
+        [
+          "python",
+          "-m",
+          "worldevidence.aloha_v15",
+          "--root",
+          "runs/v15",
+          "--stage",
+          "audit"
+        ]
+      ],
+      "runtime_requirements": {
+        "gpu_for_preparation": true,
+        "ffmpeg_decoder": "libdav1d",
+        "dataset_revision": "4a8678a8ea4ea78891eada9babc1138eac01018f",
+        "encoder_revision": "8c0210022ead0e9012784aecff426ff6613bf835",
+        "platform": "linux-x86_64",
+        "python": "3.11",
+        "decoder_sha256": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99",
+        "decoder_package": "imageio-ffmpeg==0.6.0",
+        "torch": "2.6.0+cu124",
+        "numpy": "1.26.4",
+        "transformers": "4.51.3",
+        "pyarrow": "20.0.0",
+        "huggingface_hub": "0.36.0"
+      },
+      "environment_files": [
+        "config/env/v15.txt"
+      ],
+      "reader_workflow": {
+        "prerequisites": [
+          "Use Linux x86-64, Python 3.11 and a CUDA-capable GPU for the recorded feature preparation. Install config/env/v15.txt; use the pinned Mobile ALOHA and DINOv2 releases."
+        ],
+        "setup": [
+          {
+            "cwd": "workspace",
+            "argv": [
+              "python",
+              "-c",
+              "import torch; assert torch.cuda.is_available(); print(torch.__version__, torch.cuda.get_device_name(0))"
+            ]
+          },
+          {
+            "cwd": "workspace",
+            "argv": [
+              "python",
+              "-c",
+              "import hashlib; from pathlib import Path; from worldevidence.aloha_v15 import decoder; p=Path(decoder()); assert hashlib.sha256(p.read_bytes()).hexdigest()=='e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99'; print(p)"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PLA01",
+      "title": "Evidence correspondence",
+      "sources": [
+        "experiments/pla/pla01"
+      ],
+      "archives": [
+        "9356145a0b77a4334ceb8d183c21c032b42b181536bd684d289425abae332134"
+      ],
+      "records": [],
+      "protocol_files": [
+        "experiments/pla/pla01/protocol.json"
+      ],
+      "results": [
+        "results/pla/pla01"
+      ],
+      "execution_stages": [
+        [
+          "python",
+          "experiments/pla/pla01/pla01.py",
+          "--split",
+          "dev",
+          "--out",
+          "runs/pla01"
+        ],
+        [
+          "python",
+          "experiments/pla/pla01/pla01.py",
+          "--split",
+          "test",
+          "--out",
+          "runs/pla01"
+        ]
+      ],
+      "reader_workflow": {
+        "stage_cwd": [
+          "repository",
+          "repository"
+        ],
+        "prerequisites": [
+          "Python and NumPy CPU; run both original development and test splits."
+        ]
+      }
+    },
+    {
+      "id": "PLA02",
+      "title": "Evidence retention",
+      "sources": [
+        "experiments/pla/pla02"
+      ],
+      "archives": [
+        "ee75e4480d0a0354d5ab5204f4437cd530228d26496dc467b3a03356940bfae1"
+      ],
+      "records": [],
+      "protocol_files": [
+        "experiments/pla/pla02/protocol.json"
+      ],
+      "results": [
+        "results/pla/pla02"
+      ],
+      "execution_stages": [
+        [
+          "python",
+          "experiments/pla/pla02/pla02.py",
+          "--split",
+          "dev",
+          "--out",
+          "runs/pla02"
+        ],
+        [
+          "python",
+          "experiments/pla/pla02/pla02.py",
+          "--split",
+          "test",
+          "--out",
+          "runs/pla02"
+        ],
+        [
+          "python",
+          "experiments/pla/pla02/analyze.py",
+          "--results",
+          "runs/pla02"
+        ]
+      ],
+      "reader_workflow": {
+        "stage_cwd": [
+          "repository",
+          "repository",
+          "repository"
+        ],
+        "prerequisites": [
+          "Python and NumPy CPU; run both original development and test splits."
+        ]
+      }
+    },
+    {
+      "id": "PLA03A",
+      "title": "Physical readout",
+      "sources": [
+        "experiments/pla/pla03a"
+      ],
+      "archives": [
+        "40574a4d63a71a352d15e333c62a799f468f3b00bfeb56e33e7ca55e2310453a"
+      ],
+      "records": [],
+      "protocol_files": [
+        "experiments/pla/pla03a/protocol.json",
+        "experiments/pla/pla03a/readout_protocol.json"
+      ],
+      "results": [
+        "results/pla/pla03a"
+      ],
+      "reader_workflow": {
+        "manual_workflows": [
+          {
+            "title": "PushObj CPU evaluation",
+            "working_directory": "Extracted study archive; separate working copy",
+            "inputs": "Download the pinned publisher assets, restore the training configuration, then follow the study commands.",
+            "protocol": "README.md#pla03a"
+          }
+        ]
+      },
+      "environment_files": [
+        "config/env/pushobj-cpu.txt"
+      ]
+    },
+    {
+      "id": "PLA03B",
+      "title": "Memory and candidate menus",
+      "sources": [
+        "experiments/pla/pla03b"
+      ],
+      "archives": [
+        "b6b6014a112240fe37a05e08a7a26b165a1960c4e7ec99008a0a15df23c5b5b5"
+      ],
+      "records": [],
+      "protocol_files": [
+        "experiments/pla/pla03b/memory_protocol.json",
+        "experiments/pla/pla03b/oracle_menu_protocol.json",
+        "experiments/pla/pla03b/oracle_rescue_protocol.json",
+        "experiments/pla/pla03b/paired_goal_protocol.json",
+        "experiments/pla/pla03b/protocol.json"
+      ],
+      "results": [
+        "results/pla/pla03b"
+      ],
+      "reader_workflow": {
+        "manual_workflows": [
+          {
+            "title": "PushObj CPU evaluation",
+            "working_directory": "Extracted study archive; separate working copy",
+            "inputs": "Download the pinned publisher assets, restore the training configuration, then follow the study commands.",
+            "protocol": "README.md#pla03b"
+          }
+        ]
+      },
+      "environment_files": [
+        "config/env/pushobj-cpu.txt"
+      ]
+    },
+    {
+      "id": "PLA03C",
+      "title": "Paired goal interventions",
+      "sources": [
+        "experiments/pla/pla03c"
+      ],
+      "archives": [
+        "63a23e7127ec5379922134c5313b28e3ce87f78d79016e6ca37866198913d411"
+      ],
+      "records": [],
+      "protocol_files": [
+        "experiments/pla/pla03c/followup_protocol.json",
+        "experiments/pla/pla03c/paired_goal_protocol.json",
+        "experiments/pla/pla03c/protocol.json"
+      ],
+      "results": [
+        "results/pla/pla03c"
+      ],
+      "reader_workflow": {
+        "manual_workflows": [
+          {
+            "title": "PushObj CPU evaluation",
+            "working_directory": "Extracted study archive; separate working copy",
+            "inputs": "Download the pinned publisher assets, restore the training configuration, then follow the study commands.",
+            "protocol": "README.md#pla03c"
+          }
+        ]
+      },
+      "environment_files": [
+        "config/env/pushobj-cpu.txt"
+      ]
+    },
+    {
+      "id": "PLA03D",
+      "title": "Friction and prior factors",
+      "sources": [
+        "experiments/pla/pla03d"
+      ],
+      "archives": [
+        "446d69c732d3b70e4333704e547db911b600445eaa2ec4931c459666008ab8f3"
+      ],
+      "records": [],
+      "protocol_files": [
+        "experiments/pla/pla03d/friction_extension/protocol.json",
+        "experiments/pla/pla03d/protocol.json"
+      ],
+      "results": [
+        "results/pla/pla03d"
+      ],
+      "reader_workflow": {
+        "manual_workflows": [
+          {
+            "title": "PushObj CPU evaluation",
+            "working_directory": "Extracted study archive; separate working copy",
+            "inputs": "Download the pinned publisher assets, restore the training configuration, then follow the study commands.",
+            "protocol": "README.md#pla03d"
+          }
+        ]
+      },
+      "environment_files": [
+        "config/env/pushobj-cpu.txt"
+      ]
+    },
+    {
+      "id": "PLA03E",
+      "title": "Calibration and probe sensitivity",
+      "sources": [
+        "experiments/pla/pla03e"
+      ],
+      "archives": [
+        "ad466a2d6a547106a660b7d43cd069ccbe2d046b9c57e45363351bae13478f6a"
+      ],
+      "records": [],
+      "protocol_files": [
+        "experiments/pla/pla03e/calibration_extension/protocol.json",
+        "experiments/pla/pla03e/mujoco_physics/protocol.json",
+        "experiments/pla/pla03e/protocol.json"
+      ],
+      "results": [
+        "results/pla/pla03e"
+      ],
+      "reader_workflow": {
+        "manual_workflows": [
+          {
+            "title": "PushObj CPU evaluation",
+            "working_directory": "Extracted study archive; separate working copy",
+            "inputs": "Download the pinned publisher assets, restore the training configuration, then follow the study commands.",
+            "protocol": "README.md#pla03e"
+          }
+        ]
+      },
+      "environment_files": [
+        "config/env/pushobj-cpu.txt"
+      ]
+    },
+    {
+      "id": "PLA04A",
+      "title": "Native planning",
+      "sources": [
+        "experiments/pla/pla04a"
+      ],
+      "archives": [
+        "043c05715fefdc211cddad6b1104fee073a20080ed93467c2d229b87d0cbe83e"
+      ],
+      "records": [],
+      "protocol_files": [
+        "experiments/pla/pla04a/native_planning_continuation/protocol.json",
+        "experiments/pla/pla04a/protocol.json"
+      ],
+      "results": [
+        "results/pla/pla04a"
+      ],
+      "reader_workflow": {
+        "manual_workflows": [
+          {
+            "title": "Physical evidence learning",
+            "working_directory": "Extracted original PLA04A archive root",
+            "inputs": "Exact PLA04A archive; protocol_frozen.sha256 and original config; MuJoCo 3.3.7. Native learned planning uses native_mpc.py, a pinned upstream source and checkpoint as specified in the protocol.",
+            "commands": [
+              [
+                "python",
+                "physics.py",
+                "--split",
+                "train"
+              ],
+              [
+                "python",
+                "physics.py",
+                "--split",
+                "development"
+              ],
+              [
+                "python",
+                "physics.py",
+                "--split",
+                "test"
+              ],
+              [
+                "python",
+                "select_probes.py"
+              ],
+              [
+                "python",
+                "train.py"
+              ],
+              [
+                "python",
+                "evaluate.py"
+              ],
+              [
+                "python",
+                "verify.py"
+              ]
+            ]
+          },
+          {
+            "title": "Restore original publisher planning inputs",
+            "working_directory": "Repository root; separate extracted study workspace",
+            "inputs": "Use the pinned AdaJEPA publisher assets and exact segment selection.",
+            "protocol": "README.md#pushobj-planning-inputs"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PLA04B",
+      "title": "Reachability",
+      "sources": [
+        "experiments/pla/pla04b/baseline",
+        "experiments/pla/pla04b/reachability"
+      ],
+      "archives": [
+        "0b21daf7353bb99deaf38d4f4b347ed836c4908d8e1f9a1d06b53058a0a74a33",
+        "49864c87d5f1d25f28c612a2c108079c9d7364f78dbccd22e0b4703ec4eac24f"
+      ],
+      "records": [],
+      "protocol_files": [
+        "experiments/pla/pla04b/baseline/protocol.json",
+        "experiments/pla/pla04b/reachability/repair/protocol.json"
+      ],
+      "results": [
+        "results/pla/pla04b"
+      ],
+      "reader_workflow": {
+        "manual_workflows": [
+          {
+            "title": "Baseline and reachability repair",
+            "working_directory": "Each extracted original baseline or reachability archive root",
+            "inputs": "Run separately in each corresponding checksum-pinned archive layout; preserve original data and configuration.",
+            "commands": [
+              [
+                "python",
+                "simulation.py",
+                "--split",
+                "train"
+              ],
+              [
+                "python",
+                "simulation.py",
+                "--split",
+                "development"
+              ],
+              [
+                "python",
+                "simulation.py",
+                "--split",
+                "test"
+              ],
+              [
+                "python",
+                "learners.py"
+              ],
+              [
+                "python",
+                "evaluate.py"
+              ],
+              [
+                "python",
+                "verify.py"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PLA04C",
+      "title": "Physical identification",
+      "sources": [
+        "experiments/pla/pla04c/baseline",
+        "experiments/pla/pla04c/reachability"
+      ],
+      "archives": [
+        "d958420360977c5828fa5b11b740ade4a968c51c8d67177fb12797e8618ed09d",
+        "5c222a7840b1aa0ec75bffc42d1371f2ddb5f09be145619c5016d8ed4b1a4746"
+      ],
+      "records": [],
+      "protocol_files": [
+        "experiments/pla/pla04c/baseline/protocol.json",
+        "experiments/pla/pla04c/reachability/protocol.json",
+        "experiments/pla/pla04c/reachability/stress_protocol.json"
+      ],
+      "results": [
+        "results/pla/pla04c"
+      ],
+      "reader_workflow": {
+        "manual_workflows": [
+          {
+            "title": "Baseline and reachability repair",
+            "working_directory": "Each extracted original baseline or reachability archive root",
+            "inputs": "Run separately in each corresponding checksum-pinned archive layout; preserve original data and configuration.",
+            "commands": [
+              [
+                "python",
+                "simulation.py",
+                "--split",
+                "train"
+              ],
+              [
+                "python",
+                "simulation.py",
+                "--split",
+                "development"
+              ],
+              [
+                "python",
+                "simulation.py",
+                "--split",
+                "test"
+              ],
+              [
+                "python",
+                "learners.py"
+              ],
+              [
+                "python",
+                "physical_id.py"
+              ],
+              [
+                "python",
+                "evaluate.py"
+              ],
+              [
+                "python",
+                "verify.py"
+              ]
+            ]
+          },
+          {
+            "title": "Reachability stress test",
+            "working_directory": "Extracted reachability archive root",
+            "inputs": "Complete the reachability evaluation first.",
+            "commands": [
+              [
+                "python",
+                "stress.py"
+              ],
+              [
+                "python",
+                "verify_stress.py"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PLA04D",
+      "title": "Contact replay and masked evidence",
+      "sources": [
+        "experiments/pla/pla04d/core",
+        "experiments/pla/pla04d/extensions"
+      ],
+      "archives": [
+        "a0db96cf4ca231ce9849d3a6bb70cbbb7967b25813026b7162dac6f11c6accd8",
+        "235df4a017b4de5af95bbac234afb282f4e627bf2ab014c4dff38171917face5"
+      ],
+      "records": [],
+      "protocol_files": [
+        "experiments/pla/pla04d/core/blind_protocol.json",
+        "experiments/pla/pla04d/core/crossed_diagnostic_protocol.json",
+        "experiments/pla/pla04d/core/neural_protocol.json",
+        "experiments/pla/pla04d/core/protocol.json",
+        "experiments/pla/pla04d/extensions/factorial_protocol.json",
+        "experiments/pla/pla04d/extensions/mask_repair/protocol.json"
+      ],
+      "results": [
+        "results/pla/pla04d"
+      ],
+      "reader_workflow": {
+        "manual_workflows": [
+          {
+            "title": "Core physical-ID evaluation",
+            "working_directory": "Extracted original core archive root",
+            "inputs": "Retain original protocol and physical-model configuration.",
+            "commands": [
+              [
+                "python",
+                "generate.py",
+                "train"
+              ],
+              [
+                "python",
+                "generate.py",
+                "development"
+              ],
+              [
+                "python",
+                "generate.py",
+                "test_ID"
+              ],
+              [
+                "python",
+                "generate.py",
+                "test_shift"
+              ],
+              [
+                "python",
+                "fit.py"
+              ],
+              [
+                "python",
+                "evaluate.py"
+              ],
+              [
+                "python",
+                "direct_replay.py"
+              ],
+              [
+                "python",
+                "verify.py"
+              ],
+              [
+                "python",
+                "blind.py"
+              ],
+              [
+                "python",
+                "crossed.py"
+              ]
+            ]
+          },
+          {
+            "title": "Factorial and masked-evidence extensions",
+            "working_directory": "Extracted original extension layout with the core files and fitted banks",
+            "inputs": "Restore the original colocated core/extension source and protocol files from the two checksum-pinned archives.",
+            "commands": [
+              [
+                "python",
+                "factorial.py",
+                "generate"
+              ],
+              [
+                "python",
+                "factorial.py",
+                "eval"
+              ],
+              [
+                "python",
+                "factorial_verify.py"
+              ],
+              [
+                "python",
+                "mask_repair.py",
+                "fit"
+              ],
+              [
+                "python",
+                "mask_repair.py",
+                "generate"
+              ],
+              [
+                "python",
+                "mask_repair.py",
+                "eval"
+              ],
+              [
+                "python",
+                "mask_verify.py"
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "PLA04E",
+      "title": "Reflection and asymmetry",
+      "sources": [
+        "experiments/pla/pla04e"
+      ],
+      "archives": [
+        "85b5a6701d1da5a02f08d6a7994b398b705133d61bef411e5bad03e463273f53"
+      ],
+      "records": [],
+      "environment_files": [
+        "experiments/pla/pla04e/requirements.txt"
+      ],
+      "protocol_files": [
+        "experiments/pla/pla04e/asymmetry/protocol.json",
+        "experiments/pla/pla04e/protocol.json",
+        "experiments/pla/pla04e/reflection_protocol.json"
+      ],
+      "results": [
+        "results/pla/pla04e"
+      ],
+      "reader_workflow": {
+        "prerequisites": [
+          "Install the recorded CPU requirements and checksum-verify the original PLA04E measurement archive. The README gives the numeric verification and native replay commands."
+        ],
+        "manual_workflows": [
+          {
+            "title": "Original numerical and native replay evaluation",
+            "working_directory": "Repository root",
+            "inputs": "Exact CPU archive and Python 3.12 environment. Follow the README sequence; the separate original learned fits use the supplied protocols.",
+            "protocol": "README.md#pla04e-numerical-verification-and-native-replays"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PLA05A",
+      "title": "Sequential physical evidence",
+      "sources": [
+        "experiments/pla/pla05a/independent_replication",
+        "experiments/pla/pla05a/sequential_control",
+        "experiments/pla/pla05a/decision_evidence_extension"
+      ],
+      "archives": [
+        "574b7b40612c5e0836ce0467684dbc68b74c6ac2e78526575ec3b59d8157f8b2",
+        "54f62a6ec460affafa042d0393f08c7bc4f95fa26cf8b83451538bc81d6b1eb0",
+        "a63b81937ac79b7d1f4a1165545ba7ef21341b3487c104acdee1657b64e8b3c9",
+        "291075f6e54322b4367d56f854905abafae1608f3969d1c10afc28e82c7da843",
+        "d3766ab2426247f0c21b67e90cbd8c534c0cd16efc73c3ef439bc8309b0cf6f0",
+        "e768db835e7bcdfd4acaded6b4a0775717de124ab6dad36d4c35d901af6d2c19",
+        "4bfd4a0bd9a41631883b59e0d514d9e5c902d76d20a31886fb663aad5d1db64d",
+        "0423b77dee6a96ebb7d60274612491b4d8296f09e5469775e1cd92ba8c3b22d5",
+        "3820d8e7909ef68d1a423c43d4fb1f88c32f10caf5b4aa0ca2da75d8095891ea",
+        "77227152e741cb9b16c1d22abf2772629d6b718ac3d6cb12bf9c9b89eb095f4a",
+        "1a073f574b51fbb570afb75013a65b7beabe8cb8a79ee1db07ac6b097825c6a0",
+        "310628a60930b66e4374b5f6002d47c642d14a550712cc780ea61f008aba8c7e",
+        "7a303f8412047fb4a30e49be694a54ebc73679a11279406144dd1947b5940227",
+        "4257e65e6d6eb9aedd3a3d6ae3fc8343f0c05dedd00399636791707390989c6b",
+        "7ed87a3617c0efec54296953048bc54104610dd076338ca30cbb619c2b0abd56",
+        "f991dc9f80454322913046c43b6e480b8154660506e8f73a0119c67a8a1bff0b",
+        "13264863d655910a5d49ed34ec4d6e9629f77f10eba644672ae466f455875f5d",
+        "4461ba258760b5c7960acb6a1e3a388416e624e60121256956d62785825d223e",
+        "8103360c51923a8c3434c8bc26b81108b9ce449d6ac7440d35559a6ca4870f69",
+        "e016af4cdf286a345d61710c155659b6074f3e82fcb8cca4051f2cc1841e35c3",
+        "7d101ccb205b839b8c811875a119f56c6af91ff30dd39711e2a187dc667f04ae",
+        "c8c8233866845eaaac6178924cfe01d54ced5dd6fba10bca06f84e68a37a9c43",
+        "234d1e517364b9528d3677329cdacaa777bd872f5bb3f4e79ee96e4f92ae3ad2",
+        "a0052e9b83820efca9e041d105300208867272b24a0eaf7e1531ab54ad52afc4",
+        "c38870013e754dbf83f97ac9e4eeca82b081c977d6b8a6044578d74de65f463c",
+        "450585e0f412ec29b493a6e4108799f35570948746ae22d39cd0ae3e1868b3a3",
+        "b0549cfe23a339f31f120fdb45c7cf269e896cbd6e4e0f43b574c63866649e47",
+        "ce0e35f4e1e1a936040988b48c24cff45d76ccdef2d96db2f33db00c36d9c2b1",
+        "eee9aa428b90feda5e2aa9d1724234e30d6a122a0088a574a2b5cc1992d30591",
+        "42708aba90f09060c2a48babdf38742579e8eac9782cd9ce7102f38fc4ba8138",
+        "f9864bc6fb15cd82186ac210e7626e0c875241d1c93ca8c78264d26a7f528c6c",
+        "fb9168c6c4b039d7eeba274b1a164ac36a8cc352d2cf00589790630b7eac88d1",
+        "563a2daaf424b9511312803bd376d950ae2bd5ce9b636b12ee316f073b1386d0",
+        "3026a3a8d57c4f79cea1c1d2143f130c48c9b199272b25df38c6214ee2c32451",
+        "4b88b76776e0a565ea487e60a818d4a3f14d96c275dd4652301b543060079f45",
+        "be27f7f07abfb24c236e8dba4cbf1b2d517d8311ffd4cae545b21fc89122ec66"
+      ],
+      "records": [],
+      "environment_files": [
+        "experiments/pla/pla05a/decision_evidence_extension/learned_reacher_transfer/requirements.txt",
+        "experiments/pla/pla05a/decision_evidence_extension/published_reacher_transfer/requirements.txt",
+        "experiments/pla/pla05a/decision_evidence_extension/requirements.txt",
+        "experiments/pla/pla05a/independent_replication/requirements.txt",
+        "experiments/pla/pla05a/sequential_control/requirements.txt"
+      ],
+      "protocol_files": [
+        "experiments/pla/pla05a/decision_evidence_extension/branch_protocol.json",
+        "experiments/pla/pla05a/decision_evidence_extension/compound_protocol.json",
+        "experiments/pla/pla05a/decision_evidence_extension/learned_reacher_transfer/protocol.json",
+        "experiments/pla/pla05a/decision_evidence_extension/pause_protocol.json",
+        "experiments/pla/pla05a/decision_evidence_extension/protocol.json",
+        "experiments/pla/pla05a/decision_evidence_extension/published_reacher_transfer/protocol.json",
+        "experiments/pla/pla05a/decision_evidence_extension/published_reacher_transfer/source_protocol.json",
+        "experiments/pla/pla05a/decision_evidence_extension/safety_protocol.json",
+        "experiments/pla/pla05a/decision_evidence_extension/settling_protocol.json",
+        "experiments/pla/pla05a/independent_replication/deadline_study/protocol.json",
+        "experiments/pla/pla05a/independent_replication/depth_study/POSTERIOR_PROTOCOL.json",
+        "experiments/pla/pla05a/independent_replication/depth_study/PROTOCOL.json",
+        "experiments/pla/pla05a/independent_replication/depth_study/SHIELD_PROTOCOL.json",
+        "experiments/pla/pla05a/independent_replication/depth_study/ablation_extra/PROTOCOL.json",
+        "experiments/pla/pla05a/independent_replication/memory_study/calibration_gate_protocol.json",
+        "experiments/pla/pla05a/independent_replication/memory_study/protocol.json",
+        "experiments/pla/pla05a/independent_replication/physical_id/protocol.json",
+        "experiments/pla/pla05a/independent_replication/physical_id/protocol_v1.json",
+        "experiments/pla/pla05a/independent_replication/protocol.json",
+        "experiments/pla/pla05a/independent_replication/scaling_study/protocol.json",
+        "experiments/pla/pla05a/sequential_control/pause_protocol.json",
+        "experiments/pla/pla05a/sequential_control/hold_scoring.json",
+        "experiments/pla/pla05a/sequential_control/protocol.json",
+        "README.md"
+      ],
+      "results": [
+        "results/pla/pla05a",
+        "results/evaluations/physical_control"
+      ],
+      "reader_workflow": {
+        "manual_workflows": [
+          {
+            "title": "Sequential physical evidence",
+            "working_directory": "Prepared experiment workspace",
+            "inputs": "Use the complete original sequence in README with Python 3.12 and C compiler.",
+            "protocol": "README.md#pla05a-sequential-physical-evidence"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PLA05B",
+      "title": "Risk and recovery",
+      "sources": [
+        "experiments/pla/pla05b"
+      ],
+      "archives": [
+        "86a9addd7614dd097f28e3dfb9e66df5eea5caa0019effc404567fb9ceea5654",
+        "2e4b98504a7f8556223f550e6c8098a952a749ca83c517763e1214bf2431d948",
+        "ae55f1171968ee113a3e8f75a65a3baa720c3a9262b44344c8772bdac70f913f",
+        "e6b868fea320c376497b05b7a2a830685a7299dbfcbd2fb851a56812dcfb8abc",
+        "6250dff52e823bc706b06021583ed3a0b86816ef7eb1659d0eb717ce4a9c7008"
+      ],
+      "records": [],
+      "environment_files": [
+        "config/env/pla05bc.txt"
+      ],
+      "protocol_files": [
+        "experiments/pla/pla05b/extension_protocol.json",
+        "experiments/pla/pla05b/nontrivial_protocol.json",
+        "experiments/pla/pla05b/protocol.json",
+        "experiments/pla/pla05b/sequential_extension_protocol.json"
+      ],
+      "results": [
+        "results/pla/pla05b"
+      ]
+    },
+    {
+      "id": "PLA05C",
+      "title": "Retention and allocation",
+      "sources": [
+        "experiments/pla/pla05c"
+      ],
+      "archives": [
+        "8a82a802a1229551ac9aeb46241a21310bae0954db14164acb0523a199a9adcf",
+        "a6eb794766adcf558edd1ab6ea32fcda3630f6047f4838ebce71df594b183529",
+        "d5d91483986fecbd2d0afa43a96aff58a883ccb0c1bfd89f0f92ab768d67f22e"
+      ],
+      "records": [],
+      "environment_files": [
+        "config/env/pla05bc.txt"
+      ],
+      "protocol_files": [
+        "experiments/pla/pla05c/allocation_protocol.json",
+        "experiments/pla/pla05c/bank_protocol.json",
+        "experiments/pla/pla05c/protocol.json"
+      ],
+      "results": [
+        "results/pla/pla05c"
+      ]
+    },
+    {
+      "id": "PLA05D",
+      "title": "Native policy adaptation",
+      "sources": [
+        "experiments/pla/pla05d",
+        "scripts/data/pusht.py",
+        "scripts/data/checkpoints.py",
+        "scripts/data/restore_policy_assets.py"
+      ],
+      "archives": [
+        "e4cde0ea7fb92f9c15ef19f3698693eed1c4867914fb033eb111798889f83839"
+      ],
+      "records": [],
+      "protocol_files": [
+        "experiments/pla/pla05d/adaptive_protocol.json",
+        "experiments/pla/pla05d/lewm_probe_protocol.json",
+        "experiments/pla/pla05d/mw_sequential_protocol.json",
+        "experiments/pla/pla05d/protocol.json",
+        "experiments/pla/pla05d/vq_extension_protocol.json"
+      ],
+      "results": [
+        "results/pla/pla05d"
+      ],
+      "reader_workflow": {
+        "manual_workflows": [
+          {
+            "title": "Original CPU policy and simulator evaluation",
+            "working_directory": "Extracted PLA05D archive root",
+            "inputs": "Restore pinned PushT parquet/video, VQ-BeT config/processors and LeWM config, pinned publisher weights and upstream sources; MetaWorld 3.0.0 and MuJoCo 3.3.7. fetch_native_weights.py retrieves weights; configs, processors and data are separate publisher inputs.",
+            "commands": [
+              [
+                "python",
+                "fetch_native_weights.py"
+              ],
+              [
+                "python",
+                "data_audit.py"
+              ],
+              [
+                "python",
+                "metaworld_eval.py"
+              ],
+              [
+                "python",
+                "mw_sequential.py"
+              ],
+              [
+                "python",
+                "vq_eval.py"
+              ],
+              [
+                "python",
+                "vq_extension.py"
+              ],
+              [
+                "python",
+                "lewm_probe.py"
+              ],
+              [
+                "python",
+                "adaptive_vq.py"
+              ],
+              [
+                "python",
+                "verify.py"
+              ],
+              [
+                "python",
+                "verify_adaptive.py"
+              ]
+            ]
+          }
+        ],
+        "prerequisites": [
+          "Use the pinned CPU inference environment; retrieve official LeRobot PushT and policy assets with the downloaders documented in README.",
+          "For the compact archive, execute python scripts/data/restore_policy_assets.py --directory PATH_TO_EXTRACTED_STUDY from the repository root."
+        ]
+      },
+      "environment_files": [
+        "config/env/pusht-policy-cpu.txt"
+      ]
+    },
+    {
+      "id": "PLA05E",
+      "title": "Intervention timing",
+      "sources": [
+        "experiments/pla/pla05e",
+        "scripts/data/pusht.py",
+        "scripts/data/checkpoints.py",
+        "scripts/data/restore_policy_assets.py"
+      ],
+      "archives": [
+        "d89572dbc703be842eddb00ef94ff0803f43b14a5d4630a8892123964f0294ea"
+      ],
+      "records": [],
+      "protocol_files": [
+        "experiments/pla/pla05e/pla07/branch_protocol.json",
+        "experiments/pla/pla05e/pla07/deploy_protocol.json",
+        "experiments/pla/pla05e/pla07/protocol.json",
+        "experiments/pla/pla05e/pla07/vla_full_protocol.json"
+      ],
+      "results": [
+        "results/pla/pla05e"
+      ],
+      "reader_workflow": {
+        "manual_workflows": [
+          {
+            "title": "Original ACT and VQ-BeT evaluation",
+            "working_directory": "pla07/ in extracted PLA05E archive",
+            "inputs": "Original PLA05D-derived pla06/data_features.npz, original CPU protocol, exact publisher policy weights/configs, LeRobot 0.4.4.",
+            "commands": [
+              [
+                "python",
+                "get_ckpt.py"
+              ],
+              [
+                "python",
+                "get_vq.py"
+              ],
+              [
+                "python",
+                "native_budget.py",
+                "--model",
+                "act",
+                "--device",
+                "cpu"
+              ],
+              [
+                "python",
+                "native_budget.py",
+                "--model",
+                "vqbet",
+                "--device",
+                "cpu"
+              ],
+              [
+                "python",
+                "verify_budget.py"
+              ],
+              [
+                "python",
+                "branches.py"
+              ],
+              [
+                "python",
+                "verify_branches.py"
+              ],
+              [
+                "python",
+                "analyze_branches.py"
+              ],
+              [
+                "python",
+                "deploy_gate.py"
+              ],
+              [
+                "python",
+                "verify_deploy.py"
+              ]
+            ]
+          },
+          {
+            "title": "Original SmolVLA evaluation",
+            "working_directory": "pla07/ in extracted PLA05E archive",
+            "inputs": "Separate LeRobot 0.6.1 environment and exact publisher tokenizer/configuration.",
+            "commands": [
+              [
+                "python",
+                "get_vla.py"
+              ],
+              [
+                "python",
+                "native_vla_full.py",
+                "--seeds",
+                "11401",
+                "11402",
+                "11403",
+                "11404",
+                "--device",
+                "cpu"
+              ],
+              [
+                "python",
+                "verify_vla_full.py"
+              ]
+            ]
+          }
+        ],
+        "prerequisites": [
+          "Use the pinned CPU inference environment; retrieve official LeRobot PushT and policy assets with the downloaders documented in README.",
+          "For the compact archive, execute python scripts/data/restore_policy_assets.py --directory PATH_TO_EXTRACTED_STUDY from the repository root."
+        ]
+      },
+      "environment_files": [
+        "config/env/pusht-policy-cpu.txt",
+        "config/env/smolvla-overlay.txt"
+      ]
+    },
+    {
+      "id": "PLA05F",
+      "title": "Branch labels and PushT overlap",
+      "sources": [
+        "experiments/pla/pla05f",
+        "scripts/data/pusht.py",
+        "scripts/data/checkpoints.py",
+        "scripts/data/restore_policy_assets.py"
+      ],
+      "archives": [
+        "724775b06c9b413f0db67223b7bfc78dbcd8d9883b6295c27fe977d0021615fd"
+      ],
+      "records": [],
+      "environment_files": [
+        "experiments/pla/pla05f/pla08/AnyRank_local/pyproject.toml",
+        "config/env/pusht-policy-cpu.txt"
+      ],
+      "protocol_files": [
+        "experiments/pla/pla05f/pla07/protocol.json",
+        "experiments/pla/pla05f/pla08/protocol.json"
+      ],
+      "results": [
+        "results/pla/pla05f"
+      ],
+      "reader_workflow": {
+        "manual_workflows": [
+          {
+            "title": "Original branch and policy-deployment evaluation",
+            "working_directory": "Extracted PLA05F archive root",
+            "inputs": "Exact CPU archive layout including original branch inputs, fitted gates, VQ-BeT weights/configs and PLA05D-derived source features.",
+            "commands": [
+              [
+                "python",
+                "pla07/get_vq.py"
+              ],
+              [
+                "python",
+                "pla08/experiment.py",
+                "branch",
+                "--device",
+                "cpu"
+              ],
+              [
+                "python",
+                "pla08/experiment.py",
+                "fit"
+              ],
+              [
+                "python",
+                "pla08/experiment.py",
+                "execute",
+                "--device",
+                "cpu"
+              ],
+              [
+                "python",
+                "pla08/verify_analyze.py",
+                "analyze"
+              ],
+              [
+                "python",
+                "pla08/verify_analyze.py",
+                "verify"
+              ],
+              [
+                "python",
+                "pla08/physical_qualification.py"
+              ]
+            ]
+          }
+        ],
+        "prerequisites": [
+          "Use the pinned CPU inference environment; retrieve official LeRobot PushT and policy assets with the downloaders documented in README.",
+          "For the compact archive, execute python scripts/data/restore_policy_assets.py --directory PATH_TO_EXTRACTED_STUDY from the repository root."
+        ]
+      }
+    },
+    {
+      "id": "PLA05G",
+      "title": "LIBERO replay and reconstruction",
+      "sources": [
+        "experiments/pla/pla05g",
+        "scripts/data/restore_study_assets.py"
+      ],
+      "archives": [
+        "77e8a414638c85bf8d6ee3e20094d8d817128999e91af2d15ef289c71d156ab9",
+        "4a797a5773c966709db306480eba3cfd53fb4bd3f3e40791bcfdf5863a66f688",
+        "23a0ea92a9eb3b2ae49c1801dbe0385b95f4f6ab167616a80a2afad3cf7aa534",
+        "80951b6c0e5be810ed8c2f50a63ac94e682d1cd56db9ad5b92fbe6e01db83640",
+        "4d4e099f3cd1e23d55e9ff4e70934948a6728fc67becbecfc58a60b35ad48781",
+        "27904b515a37ff2f5193eeebd51cefeb55594bc226cc139a6a452f7324f76335",
+        "259f60f12db9ca8e0a38d986eaa732ddb8816537ae5c928b86ddc9571b8494df",
+        "24da9f896c8bb516e55659d0f700cbf6997c874b703b4b037f2646f190c84016"
+      ],
+      "records": [],
+      "protocol_files": [
+        "experiments/pla/pla05g/full_repair_protocol.json",
+        "experiments/pla/pla05g/learning_protocol.json",
+        "experiments/pla/pla05g/protocol.json",
+        "experiments/pla/pla05g/restore_protocol.json"
+      ],
+      "results": [
+        "results/pla/pla05g"
+      ],
+      "environment_files": [
+        "config/env/libero.txt"
+      ],
+      "reader_workflow": {
+        "manual_workflows": [
+          {
+            "title": "Original LIBERO acquisition, native replay and learning",
+            "working_directory": "Repository root",
+            "inputs": "Pinned official LIBERO source files, simulator and original label arrays; execute the documented reader sequence.",
+            "protocol": "README.md#contextworld-and-libero-preparation"
+          }
+        ],
+        "prerequisites": [
+          "For the compact archive, restore pinned publisher inputs with python scripts/data/restore_study_assets.py --directory PATH_TO_EXTRACTED_STUDY."
+        ]
+      }
+    },
+    {
+      "id": "PLA05H",
+      "title": "Actuator initialization and replay",
+      "sources": [
+        "experiments/pla/pla05h",
+        "scripts/data/restore_study_assets.py"
+      ],
+      "archives": [
+        "6ae45ee9c11de1be08098f5133806281b4e58670b2139abc1b119339a48a02aa"
+      ],
+      "records": [],
+      "environment_files": [
+        "experiments/pla/pla05h/requirements.txt"
+      ],
+      "protocol_files": [
+        "experiments/pla/pla05h/protocol.json"
+      ],
+      "results": [
+        "results/pla/pla05h"
+      ],
+      "reader_workflow": {
+        "prerequisites": [
+          "For the compact archive, restore pinned publisher inputs with python scripts/data/restore_study_assets.py --directory PATH_TO_EXTRACTED_STUDY."
+        ]
+      }
+    },
+    {
+      "id": "PLA05I",
+      "title": "Paired action outcomes",
+      "sources": [
+        "experiments/pla/pla05i"
+      ],
+      "archives": [
+        "f0ed2f69b4ac500a3d863159ebd94aee4c2460d5499cecee716e6ac1d326391b"
+      ],
+      "records": [],
+      "environment_files": [
+        "experiments/pla/pla05i/requirements.txt"
+      ],
+      "protocol_files": [
+        "experiments/pla/pla05i/pair_protocol.json",
+        "experiments/pla/pla05i/remedy/observer_protocol.json",
+        "experiments/pla/pla05i/remedy/protocol.json"
+      ],
+      "results": [
+        "results/pla/pla05i"
+      ],
+      "reader_workflow": {
+        "manual_workflows": [
+          {
+            "title": "ContextWorld learning and adaptation",
+            "working_directory": "Repository root",
+            "inputs": "Download pinned publisher fragments and use original study protocol train/development/test splits.",
+            "protocol": "README.md#contextworld-and-libero-preparation"
+          }
+        ],
+        "prerequisites": [
+          "For the compact archive, restore the exact ContextWorld source with python scripts/data/contextworld_source.py --output PATH_TO_EXTRACTED_STUDY/pla05i/upstream."
+        ]
+      }
+    },
+    {
+      "id": "PLA05J",
+      "title": "Held-out physical evidence",
+      "sources": [
+        "experiments/pla/pla05j-k"
+      ],
+      "archives": [
+        "f0ed2f69b4ac500a3d863159ebd94aee4c2460d5499cecee716e6ac1d326391b"
+      ],
+      "records": [],
+      "environment_files": [
+        "experiments/pla/pla05j-k/requirements_context.txt",
+        "experiments/pla/pla05j-k/requirements_native.txt"
+      ],
+      "protocol_files": [
+        "experiments/pla/pla05j-k/closed_loop_protocol.json",
+        "experiments/pla/pla05j-k/context_protocol.json",
+        "experiments/pla/pla05j-k/menu_protocol.json",
+        "experiments/pla/pla05j-k/ood_protocol.json",
+        "experiments/pla/pla05j-k/ood_support_protocol.json",
+        "experiments/pla/pla05j-k/protocol.json",
+        "experiments/pla/pla05j-k/residual_protocol.json"
+      ],
+      "results": [
+        "results/pla/pla05j",
+        "results/pla/pla05k/summary.json"
+      ],
+      "reader_workflow": {
+        "manual_workflows": [
+          {
+            "title": "ContextWorld visual adaptation",
+            "working_directory": "Repository root",
+            "inputs": "Use the original ContextWorld and PLA05J/K sources, official source splits and native planner route.",
+            "protocol": "README.md#contextworld-and-libero-preparation"
+          }
+        ],
+        "prerequisites": [
+          "For the compact archive, restore the exact ContextWorld source with python scripts/data/contextworld_source.py --output PATH_TO_EXTRACTED_STUDY/pla05i/upstream."
+        ]
+      }
+    },
+    {
+      "id": "PLA05K",
+      "title": "Diverse candidate proposals",
+      "sources": [
+        "experiments/pla/pla05j-k"
+      ],
+      "archives": [
+        "f0ed2f69b4ac500a3d863159ebd94aee4c2460d5499cecee716e6ac1d326391b"
+      ],
+      "records": [],
+      "environment_files": [
+        "experiments/pla/pla05j-k/requirements_context.txt",
+        "experiments/pla/pla05j-k/requirements_native.txt"
+      ],
+      "protocol_files": [
+        "experiments/pla/pla05j-k/closed_loop_protocol.json",
+        "experiments/pla/pla05j-k/context_protocol.json",
+        "experiments/pla/pla05j-k/menu_protocol.json",
+        "experiments/pla/pla05j-k/ood_protocol.json",
+        "experiments/pla/pla05j-k/ood_support_protocol.json",
+        "experiments/pla/pla05j-k/protocol.json",
+        "experiments/pla/pla05j-k/residual_protocol.json"
+      ],
+      "results": [
+        "results/pla/pla05k",
+        "results/pla/pla05j/results/closed_loop.json"
+      ],
+      "reader_workflow": {
+        "manual_workflows": [
+          {
+            "title": "ContextWorld finite-menu evidence",
+            "working_directory": "Repository root",
+            "inputs": "Use the original PLA05J/K source and protocol, not newly sampled conditions.",
+            "protocol": "README.md#contextworld-and-libero-preparation"
+          }
+        ],
+        "prerequisites": [
+          "For the compact archive, restore the exact ContextWorld source with python scripts/data/contextworld_source.py --output PATH_TO_EXTRACTED_STUDY/pla05i/upstream."
+        ]
+      }
+    },
+    {
+      "id": "PLA05L",
+      "title": "Appearance shift",
+      "sources": [
+        "experiments/pla/pla05l",
+        "scripts/data/restore_study_assets.py"
+      ],
+      "archives": [
+        "2edc3d641e9c885b9c4ae844bffbdfdb735347440fe7c8e62b93cf27a45b7be2"
+      ],
+      "records": [],
+      "environment_files": [
+        "experiments/pla/pla05l/requirements.txt"
+      ],
+      "protocol_files": [
+        "experiments/pla/pla05l/results/cube_gripper_carry/harder_appearance/protocol.json",
+        "README.md"
+      ],
+      "results": [
+        "results/pla/pla05l"
+      ],
+      "reader_workflow": {
+        "manual_workflows": [
+          {
+            "title": "Appearance and prediction studies",
+            "working_directory": "Extracted original PLA05L–P archive layout",
+            "inputs": "Before fitting restore IJK archive and pinned ContextWorld training/development; acquire held-out Test only after fit, using original protocol.",
+            "protocol": "README.md#pla05l-contextworld-paired-response",
+            "commands": [
+              [
+                "python",
+                "run.py",
+                "--task",
+                "robot_arm_mass",
+                "--stage",
+                "fit"
+              ],
+              [
+                "python",
+                "run.py",
+                "--task",
+                "cube_gripper_carry",
+                "--stage",
+                "fit"
+              ],
+              [
+                "python",
+                "run.py",
+                "--task",
+                "robot_arm_mass",
+                "--stage",
+                "test"
+              ],
+              [
+                "python",
+                "run.py",
+                "--task",
+                "cube_gripper_carry",
+                "--stage",
+                "test"
+              ],
+              [
+                "python",
+                "brightness.py",
+                "fit"
+              ],
+              [
+                "python",
+                "brightness.py",
+                "eval"
+              ],
+              [
+                "python",
+                "verify.py"
+              ],
+              [
+                "python",
+                "ratio_ci.py"
+              ],
+              [
+                "python",
+                "verify_brightness.py"
+              ],
+              [
+                "python",
+                "harder_appearance.py"
+              ],
+              [
+                "python",
+                "verify_harder.py"
+              ]
+            ]
+          }
+        ],
+        "prerequisites": [
+          "For the compact archive, restore pinned publisher inputs with python scripts/data/restore_study_assets.py --directory PATH_TO_EXTRACTED_STUDY."
+        ]
+      }
+    },
+    {
+      "id": "PLA05M",
+      "title": "Sequential goals",
+      "sources": [
+        "experiments/pla/pla05m",
+        "scripts/data/restore_study_assets.py"
+      ],
+      "archives": [
+        "2edc3d641e9c885b9c4ae844bffbdfdb735347440fe7c8e62b93cf27a45b7be2"
+      ],
+      "records": [],
+      "protocol_files": [
+        "experiments/pla/pla05m/protocol.json"
+      ],
+      "results": [
+        "results/pla/pla05m"
+      ],
+      "reader_workflow": {
+        "prerequisites": [
+          "For the compact archive, restore pinned publisher inputs with python scripts/data/restore_study_assets.py --directory PATH_TO_EXTRACTED_STUDY."
+        ]
+      }
+    },
+    {
+      "id": "PLA05N",
+      "title": "Reacher checkpoint calibration",
+      "sources": [
+        "experiments/pla/pla05n",
+        "scripts/data/restore_study_assets.py"
+      ],
+      "archives": [
+        "2edc3d641e9c885b9c4ae844bffbdfdb735347440fe7c8e62b93cf27a45b7be2"
+      ],
+      "records": [],
+      "results": [
+        "results/pla/pla05n"
+      ],
+      "reader_workflow": {
+        "manual_workflows": [
+          {
+            "title": "Frozen LeWM Reacher scoring and scalar gain",
+            "working_directory": "Extracted original PLA05L–P archive layout",
+            "inputs": "Retain original Test64 prefix and copy its recorded output before resuming Test256; restore original L/IJK paths, pinned StableWM and LeWM Reacher weights.",
+            "protocol": "README.md#pla05n-lewm-reacher",
+            "commands": [
+              [
+                "python",
+                "run_native.py",
+                "--count",
+                "64",
+                "--threads",
+                "4",
+                "--batchpairs",
+                "4"
+              ],
+              [
+                "python",
+                "run_native.py",
+                "--count",
+                "256",
+                "--resume",
+                "--threads",
+                "4",
+                "--batchpairs",
+                "4"
+              ],
+              [
+                "python",
+                "run_native.py",
+                "--split",
+                "development",
+                "--count",
+                "64",
+                "--threads",
+                "3",
+                "--batchpairs",
+                "4"
+              ],
+              [
+                "python",
+                "gain_repair.py",
+                "fit"
+              ],
+              [
+                "python",
+                "gain_repair.py",
+                "evaluate"
+              ]
+            ]
+          }
+        ],
+        "prerequisites": [
+          "For the compact archive, restore pinned publisher inputs with python scripts/data/restore_study_assets.py --directory PATH_TO_EXTRACTED_STUDY."
+        ]
+      }
+    },
+    {
+      "id": "PLA05O",
+      "title": "Memory estimation",
+      "sources": [
+        "experiments/pla/pla05o",
+        "experiments/evaluations/memory_audited/WorldEvidence_Reacher_Geometry_Matched_Recurrence_Kaggle.ipynb",
+        "experiments/evaluations/memory_audited/collect_confirmatory.py",
+        "experiments/evaluations/memory_audited/run_geometry_matched_memory.py",
+        "experiments/evaluations/memory_audited/run_recurrence.py",
+        "experiments/evaluations/memory_audited/run_topology.py",
+        "experiments/evaluations/memory_audited/verify_manuscript_memory_archive.py",
+        "scripts/data/restore_study_assets.py"
+      ],
+      "archives": [
+        "2edc3d641e9c885b9c4ae844bffbdfdb735347440fe7c8e62b93cf27a45b7be2"
+      ],
+      "records": [],
+      "protocol_files": [
+        "experiments/pla/pla05o/protocol.json"
+      ],
+      "results": [
+        "results/pla/pla05o",
+        "results/evaluations/reacher_memory"
+      ],
+      "reader_workflow": {
+        "prerequisites": [
+          "For the compact archive, restore pinned publisher inputs with python scripts/data/restore_study_assets.py --directory PATH_TO_EXTRACTED_STUDY."
+        ]
+      }
+    },
+    {
+      "id": "PLA05P",
+      "title": "Deadline scoring",
+      "sources": [
+        "experiments/pla/pla05p",
+        "scripts/data/restore_study_assets.py"
+      ],
+      "archives": [
+        "2edc3d641e9c885b9c4ae844bffbdfdb735347440fe7c8e62b93cf27a45b7be2"
+      ],
+      "records": [],
+      "protocol_files": [
+        "experiments/pla/pla05p/protocol.json"
+      ],
+      "results": [
+        "results/pla/pla05p"
+      ],
+      "reader_workflow": {
+        "prerequisites": [
+          "For the compact archive, restore pinned publisher inputs with python scripts/data/restore_study_assets.py --directory PATH_TO_EXTRACTED_STUDY."
+        ]
+      }
+    },
+    {
+      "id": "PLA05Q",
+      "title": "Physical OOD and state feedback",
+      "sources": [
+        "experiments/pla/pla05q/checkpoints",
+        "experiments/pla/pla05q/cube_control",
+        "experiments/pla/pla05q/measurement_checks",
+        "experiments/pla/pla05q/reacher_control",
+        "experiments/evaluations/reacher_audited/WorldEvidence_INTACT_Reacher_RGB_Proprio_Remedy.ipynb",
+        "experiments/evaluations/reacher_audited/WorldEvidence_Reacher_Remedy_Independent_Archive_Audit_V2.ipynb",
+        "experiments/evaluations/reacher_audited/WorldEvidence_Reacher_Remedy_Independent_Archive_Audit_V3_Style.ipynb",
+        "scripts/data/restore_study_assets.py"
+      ],
+      "archives": [
+        "627261a1a4092016f2880608201914bd48635253cc97e6c69be9945df8a6edd7",
+        "1992c86376bb7af98f466ca5ee01daae8d18d060e3d6085f527d4843c912b4fb",
+        "0ec2639d52a8a43c0186665e6a8d2bd17038efe2791583138658942e5c949196",
+        "87d4865dbee8a93e42671467c7839abe597ff59db13486e5392a5d439dc29997"
+      ],
+      "records": [],
+      "environment_files": [
+        "experiments/pla/pla05q/cube_control/requirements.txt"
+      ],
+      "protocol_files": [
+        "experiments/pla/pla05q/measurement_checks/probe_protocol.json",
+        "README.md"
+      ],
+      "results": [
+        "results/pla/pla05q",
+        "results/evaluations/reacher_recovery",
+        "results/evaluations/checkpoint_comparison/cube_control.json",
+        "results/evaluations/checkpoint_comparison/reacher_control.json"
+      ],
+      "reader_workflow": {
+        "manual_workflows": [
+          {
+            "title": "Cube benchmark",
+            "working_directory": "Original extracted study layout",
+            "inputs": "Use exact pinned publisher checkpoints, PreplayWM suite, StableWM and OGBench revisions matching this protocol.",
+            "protocol": "README.md#pla05q-cube"
+          },
+          {
+            "title": "Measurement checks",
+            "working_directory": "Original extracted study layout",
+            "inputs": "Use exact pinned publisher checkpoints, PreplayWM suite, StableWM and OGBench revisions matching this protocol.",
+            "protocol": "README.md#pla05q-source-suite-checks"
+          },
+          {
+            "title": "Native Reacher evaluation",
+            "working_directory": "Original extracted study layout",
+            "inputs": "Use exact pinned publisher checkpoints, PreplayWM suite, StableWM and OGBench revisions matching this protocol.",
+            "protocol": "README.md#pla05q-reacher"
+          },
+          {
+            "title": "Released checkpoint scoring",
+            "working_directory": "Original extracted study layout",
+            "inputs": "Use exact pinned publisher checkpoints, PreplayWM suite, StableWM and OGBench revisions matching this protocol.",
+            "protocol": "README.md#pla05q-checkpoint-evaluation"
+          },
+          {
+            "title": "INTACT Reacher numeric and control verification",
+            "working_directory": "Notebook environment",
+            "inputs": "Use the original INTACT Reacher ZIP listed in PLA05Q; checks 300 recorded episodes and 30,000 commands without fresh model inference.",
+            "notebook": "experiments/evaluations/reacher_audited/WorldEvidence_Reacher_Remedy_Independent_Archive_Audit_V2.ipynb"
+          }
+        ],
+        "prerequisites": [
+          "For the compact archive, restore pinned publisher inputs with python scripts/data/restore_study_assets.py --directory PATH_TO_EXTRACTED_STUDY."
+        ]
+      }
+    },
+    {
+      "id": "PLA05R",
+      "title": "Competitor checkpoints",
+      "sources": [
+        "experiments/pla/pla05r/checkpoints",
+        "experiments/pla/pla05r/comparison",
+        "experiments/pla/pla05r/gawm",
+        "experiments/pla/pla05r/intact_jepa",
+        "scripts/evaluation/pusht.py",
+        "experiments/pla/pla05r/pusht",
+        "experiments/evaluations/checkpoint_comparison/build_checkpoint_table.py",
+        "experiments/evaluations/full_source_pusht/ORIGINAL_AGGREGATOR.py",
+        "experiments/evaluations/full_source_pusht/verify_pose_block.py",
+        "experiments/evaluations/full_source_pusht/verify_push_table.py",
+        "scripts/data/restore_study_assets.py"
+      ],
+      "archives": [
+        "289951cbb6343b14556647198bcb54d6cac285b96f9ce6c1770288afaf28bf07",
+        "ef9081c6276731d923eb44ebbbb1d410f98f754bc233c11531a3c5472751fe55",
+        "c2e1ba02b8716654fade4a6814c39d813caac400e87b9aff32565cbcdb6031c9",
+        "83348144a14d7310c3d1248c694820c38686091b3108accdfa2d2b0f30cf9337",
+        "ace976e70aae453f342477b213a943ef2daddebda61f7e7671e8dcb333f1a45e",
+        "1118d93f885def66ee0a8443f629dca7c346428366418bfeef7c0db218812bdc",
+        "bf9e56bf31d512cb3c366d0fab58f43fb7b2c9e408358d608392e68408afb391",
+        "73c907d941c2de2a5fc3dd2eed9345ed47e01dc4239b0415c9d7d015ada17082"
+      ],
+      "records": [],
+      "protocol_files": [
+        "experiments/pla/pla05r/pusht/native_pusht_invisible_bar_full/protocol.json",
+        "experiments/pla/pla05r/pusht/native_pusht_invisible_bar_gawm/protocol.json",
+        "experiments/pla/pla05r/pusht/native_pusht_invisible_bar_intact/protocol.json",
+        "experiments/pla/pla05r/pusht/lewam_compare/invisible_bar/PROTOCOL.json",
+        "README.md"
+      ],
+      "results": [
+        "results/pla/pla05r",
+        "results/evaluations/pusht",
+        "results/evaluations/checkpoint_comparison"
+      ],
+      "table_archives": [
+        "1118d93f885def66ee0a8443f629dca7c346428366418bfeef7c0db218812bdc",
+        "ace976e70aae453f342477b213a943ef2daddebda61f7e7671e8dcb333f1a45e",
+        "c2e1ba02b8716654fade4a6814c39d813caac400e87b9aff32565cbcdb6031c9",
+        "83348144a14d7310c3d1248c694820c38686091b3108accdfa2d2b0f30cf9337",
+        "bf9e56bf31d512cb3c366d0fab58f43fb7b2c9e408358d608392e68408afb391"
+      ],
+      "source_file_hashes": {
+        "experiments/pla/pla05r/pusht/matched_pusht/run_pusht.py": "3d4ba7821093dff9392a08cd1c7a52af37df81b0e0f3ffd5be6e45b415d8fe3b",
+        "experiments/pla/pla05r/pusht/matched_pusht/preplay_reacher/data/action_scalers_and_stats.json": "9f2dd4f5758b160435fcb344dd35c7657bc1ebef4b08b2ba720168c25daaa87d",
+        "experiments/pla/pla05r/pusht/native_pusht_invisible_bar_full/run.py": "f53dca3c9148ae14af9be08a34a6fc4ee0f33a92d2c5588a7413fbd314b50754",
+        "experiments/pla/pla05r/pusht/native_pusht_invisible_bar_full/verify.py": "d7c592f3f1fb2518335936e120bf52a297b313a4f006636e412b842c28c31f48",
+        "experiments/pla/pla05r/pusht/native_pusht_invisible_bar_full/protocol.json": "ef13a710f1b29e0e658d35db30cd815a0d7444621dd92347477d2b69d9b684a8",
+        "experiments/pla/pla05r/pusht/native_pusht_invisible_bar_gawm/run.py": "49c0f623d8d750b7ec00f5032f862aeace9d1297c42fd63db8aecddf049b09d0",
+        "experiments/pla/pla05r/pusht/native_pusht_invisible_bar_gawm/verify.py": "ae6a80c4289d51cb80d1ad79e80f57dafe408766d7af7e55557778ef2581382c",
+        "experiments/pla/pla05r/pusht/native_pusht_invisible_bar_gawm/protocol.json": "b9f4ff87da6226cae839e02ab7803f34492615d79449bce3249511feeb5060e4",
+        "experiments/pla/pla05r/pusht/native_pusht_invisible_bar_gawm/gawm_source_sha256.json": "9a74f901b5170f0a74c147823528cad74e4feb503e4c1b6bd8bc01337b570afc",
+        "experiments/pla/pla05r/pusht/native_pusht_invisible_bar_intact/run.py": "583305f40de7bc98510e8d2320ae1b9cdd8893197591bf7bf989d36fff92e7d4",
+        "experiments/pla/pla05r/pusht/native_pusht_invisible_bar_intact/verify.py": "d93ddc37b4c3f1badbb8dcb22cf7f5b30ab82fba1cd19e3dc829b97bdc70b433",
+        "experiments/pla/pla05r/pusht/native_pusht_invisible_bar_intact/protocol.json": "5131b21f976b7bf90b86afeec7520f16da2eeb03bbc4ebd6ddc9b2ca353daf6c",
+        "experiments/pla/pla05r/pusht/native_pusht_invisible_bar_intact/source_sha256.json": "f28d417c08514a8867233b2cbb3ef24ea327352543ff420d4b46eb54982ad07d",
+        "experiments/pla/pla05r/pusht/lewam_compare/invisible_bar/run.py": "653fa4a5a71f31d39a71f8b75436d0b72f87c99ebdab99aca2c55e217fb4c4b9",
+        "experiments/pla/pla05r/pusht/lewam_compare/invisible_bar/verify.py": "21d82b99477f7fffd3cb601b42d877168c902d62e3ca37132569f9cd62cf15be",
+        "experiments/pla/pla05r/pusht/lewam_compare/invisible_bar/summarise.py": "2c4c853551df60f442c73f1a92dc938e5d78515c67489e2ba6ddf6b6ba7d7993",
+        "experiments/pla/pla05r/pusht/lewam_compare/invisible_bar/PROTOCOL.json": "8a150baafccab5fdfd04d8945dc22c1bf9c033ffce44982cfc62dcc6965f67f7"
+      },
+      "pusht_runtime": {
+        "python": "3.12",
+        "torch": "2.7.1+cpu",
+        "torchvision": "0.22.1+cpu",
+        "transformers": "4.57.6",
+        "tokenizers": "0.22.2",
+        "gymnasium": "1.1.1",
+        "pygame": "2.6.1",
+        "pymunk": "7.4.0",
+        "opencv_python_headless": "5.1.0.95",
+        "shapely": "2.2.0",
+        "numpy": "2.5.5",
+        "stable_worldmodel_source": "https://github.com/galilai-group/stable-worldmodel/tree/21446f1ede6d5284e981bd7b47f432b994e6d812"
+      },
+      "environment_files": [
+        "config/env/golewm-cube.txt"
+      ],
+      "reader_workflow": {
+        "prerequisites": [
+          "GOLeWM Cube: use config/env/golewm-cube.txt and scripts/data/golewm_cube.py; follow the fit/test/verify sequence in README.",
+          "For the compact archive, restore pinned publisher inputs with python scripts/data/restore_study_assets.py --directory PATH_TO_EXTRACTED_STUDY."
+        ],
+        "manual_workflows": [
+          {
+            "title": "GOLeWM Cube checkpoint evaluation",
+            "working_directory": "Repository root",
+            "inputs": "Exact released checkpoint and selected ContextWorld fragments, using pinned downloader and source revision.",
+            "protocol": "README.md#pla05r-golewm-cube-checkpoint-evaluation"
+          }
+        ]
+      }
+    },
+    {
+      "id": "PLA05S",
+      "title": "TwoRoom recovery and checkpoint evaluations",
+      "sources": [
+        "experiments/pla/pla05s/tworoom",
+        "experiments/pla/pla05s/checkpoint_scoring",
+        "experiments/pla/pla05s/lolwm",
+        "experiments/pla/pla05s/golewm",
+        "experiments/pla/pla05s/intact_jepa",
+        "experiments/evaluations/tworoom_audited/WorldEvidence_LeWAM_TwoRoom_RGB_Goal_Remedy_Archive_Audit_Reader.ipynb",
+        "scripts/data/restore_study_assets.py"
+      ],
+      "archives": [
+        "4bcd49fbecd0dfd3007bad46e32a1331116789dba114b53a8f30f67404e0be9d",
+        "9cb99f6c7f34d2db8e36114ef8c8682903be4bcca592031990e9ccc46f490782",
+        "f26261f6bf0ab0af7f41ae7b2882e4c4acc1290b6ae9db2cf9e8fe4ba1117dd7"
+      ],
+      "records": [
+        "results/trajectories/comparison/source.json",
+        "results/evaluations/tworoom_recovery/paired_summary.json"
+      ],
+      "results": [
+        "results/pla/pla05s",
+        "results/evaluations/tworoom",
+        "results/evaluations/tworoom_recovery"
+      ],
+      "reader_workflow": {
+        "manual_workflows": [
+          {
+            "title": "TwoRoom shared native routes",
+            "working_directory": "fourth_tworoom/ in the extracted archive",
+            "inputs": "Restore exact original branch cases, sibling figure_q and figure_r layout and simulator inputs.",
+            "commands": [
+              [
+                "python",
+                "generate_common.py"
+              ],
+              [
+                "python",
+                "route_memory.py"
+              ],
+              [
+                "python",
+                "reexecute_routes.py"
+              ],
+              [
+                "python",
+                "verify_and_plot.py"
+              ]
+            ]
+          },
+          {
+            "title": "Native checkpoint scoring",
+            "working_directory": "fourth_models/ in original extracted archive",
+            "inputs": "Original common branch arrays and exact publisher checkpoints/config.",
+            "commands": [
+              [
+                "python",
+                "score_tworoom.py",
+                "LeWM",
+                "--branches",
+                "../fourth_tworoom/shared_branches.npz"
+              ],
+              [
+                "python",
+                "score_tworoom.py",
+                "GAWM",
+                "--branches",
+                "../fourth_tworoom/shared_branches.npz"
+              ]
+            ]
+          },
+          {
+            "title": "GOLeWM native scoring",
+            "working_directory": "pla05s_golewm/ in original archive",
+            "inputs": "Original GOLeWM checkpoint and shared native branch arrays.",
+            "commands": [
+              [
+                "python",
+                "run_shared.py",
+                "../fourth_tworoom/shared_branches.npz"
+              ],
+              [
+                "python",
+                "verify.py"
+              ]
+            ]
+          },
+          {
+            "title": "INTACT native scoring",
+            "working_directory": "pla05s_intact/ in original archive",
+            "inputs": "Original INTACT checkpoint and four fixed cases.",
+            "commands": [
+              [
+                "python",
+                "run_intact_tworoom.py"
+              ],
+              [
+                "python",
+                "verify_and_plot.py"
+              ]
+            ]
+          },
+          {
+            "title": "LoL-WM original matched pair",
+            "working_directory": "fourth_lol/ in original extracted archive",
+            "inputs": "Original checkpoint tar, pinned source, wrapper, action scaler and suite. Exact fixed cases.",
+            "commands": [
+              [
+                "python",
+                "run_tworoom_pair.py",
+                "--cases",
+                "2",
+                "--steps",
+                "100",
+                "--candidates",
+                "8",
+                "--iterations",
+                "1"
+              ],
+              [
+                "python",
+                "audit_tworoom_pair.py",
+                "results"
+              ]
+            ]
+          },
+          {
+            "title": "LeWAM TwoRoom raw archive evaluation",
+            "working_directory": "Notebook environment",
+            "inputs": "Checksum-pinned original TwoRoom raw archive and exact source case list.",
+            "notebook": "experiments/evaluations/tworoom_audited/WorldEvidence_LeWAM_TwoRoom_RGB_Goal_Remedy_Archive_Audit_Reader.ipynb"
+          }
+        ],
+        "prerequisites": [
+          "For the compact archive, restore pinned publisher inputs with python scripts/data/restore_study_assets.py --directory PATH_TO_EXTRACTED_STUDY."
+        ]
+      }
+    }
+  ],
+  "supporting_studies": [
+    {
+      "id": "DECISION_EVIDENCE",
+      "title": "Decision-relevant physical evidence",
+      "sources": [
+        "experiments/supporting/decision_evidence"
+      ],
+      "archives": [
+        "52266ff1d6ef9def400f1b9cab9fae2853825dfdf0d2dcdf3d187feb088a763d"
+      ],
+      "records": [
+        "results/supporting/decision_evidence/source.json"
+      ],
+      "results": [
+        "results/supporting/decision_evidence"
+      ],
+      "protocol_files": [
+        "experiments/supporting/decision_evidence/protocol.json",
+        "experiments/supporting/decision_evidence/decision_protocol.json"
+      ],
+      "reader_workflow": {
+        "manual_workflows": [
+          {
+            "title": "Independent physical decision-evidence study",
+            "working_directory": "Original extracted DecisionEvidence archive",
+            "inputs": "Python 3.12, MuJoCo 3.3.7, NumPy, SciPy, Matplotlib.",
+            "commands": [
+              [
+                "python",
+                "decision_evidence.py"
+              ],
+              [
+                "python",
+                "verify.py"
+              ]
+            ]
+          },
+          {
+            "title": "Restore original publisher planning inputs",
+            "working_directory": "Repository root; separate extracted study workspace",
+            "inputs": "Use the pinned AdaJEPA publisher assets and exact segment selection.",
+            "protocol": "README.md#pushobj-planning-inputs"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CONFIRMATORY",
+      "title": "Native confirmatory and recorded-data evaluations",
+      "sources": [
+        "experiments/supporting/confirmatory"
+      ],
+      "archives": [
+        "0bf23918f647670ad7ec43584b589e3f694f3e33f41795738e34c96a5c01f151"
+      ],
+      "records": [
+        "results/supporting/confirmatory/source.json"
+      ],
+      "results": [
+        "results/supporting/confirmatory"
+      ],
+      "protocol_files": [
+        "experiments/supporting/confirmatory/correspondence/protocol.json",
+        "experiments/supporting/confirmatory/planning/protocol.json"
+      ],
+      "reader_workflow": {
+        "manual_workflows": [
+          {
+            "title": "Original confirmatory study protocols",
+            "working_directory": "Original extracted Confirmatory archive",
+            "inputs": "Use the original released DROID, Bridge and PushObj input data and supplied protocol; keep recorded-data and fresh model execution separate.",
+            "protocol": "README.md#pla05bc-and-supporting-studies"
+          },
+          {
+            "title": "Restore original publisher planning inputs",
+            "working_directory": "Repository root; separate extracted study workspace",
+            "inputs": "Use the pinned AdaJEPA publisher assets and exact segment selection.",
+            "protocol": "README.md#pushobj-planning-inputs"
+          }
+        ]
+      }
+    }
+  ]
+}

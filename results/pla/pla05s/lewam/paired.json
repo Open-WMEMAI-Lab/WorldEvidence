@@ -1,0 +1,126 @@
+{
+  "scope": "Paired identical start/goal RGB, 100 low-level controls each; fixed source cases are not pristine holdout. Bootstrap descriptive over this fixed source-family cohort. First-hit mean is conditional on success; paired first-hit only common successes.",
+  "paired_cases": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49
+  ],
+  "unpaired_records": 0,
+  "paired": {
+    "terminal_success": {
+      "nominal_mean": 1.0,
+      "ood_mean": 0.2,
+      "ood_minus_nominal": -0.8,
+      "pair_bootstrap95": [
+        -0.9,
+        -0.68
+      ],
+      "pairs": 50
+    },
+    "ever_success": {
+      "nominal_mean": 1.0,
+      "ood_mean": 0.2,
+      "ood_minus_nominal": -0.8,
+      "pair_bootstrap95": [
+        -0.9,
+        -0.68
+      ],
+      "pairs": 50
+    },
+    "sustained_final10": {
+      "nominal_mean": 0.74,
+      "ood_mean": 0.06,
+      "ood_minus_nominal": -0.68,
+      "pair_bootstrap95": [
+        -0.8,
+        -0.56
+      ],
+      "pairs": 50
+    },
+    "terminal_px": {
+      "nominal_mean": 13.131732050143553,
+      "ood_mean": 60.92380476632983,
+      "ood_minus_nominal": 47.79207271618628,
+      "pair_bootstrap95": [
+        39.53542419489532,
+        55.299202186822654
+      ],
+      "pairs": 50
+    },
+    "barrier_hits": {
+      "nominal_mean": 0.0,
+      "ood_mean": 38.56,
+      "ood_minus_nominal": 38.56,
+      "pair_bootstrap95": [
+        35.1,
+        41.7
+      ],
+      "pairs": 50
+    }
+  },
+  "terminal_transitions": {
+    "(False, False)": 0,
+    "(False, True)": 0,
+    "(True, False)": 40,
+    "(True, True)": 10
+  },
+  "first_hit_common": {
+    "n": 10,
+    "ood_minus_nominal": 25.8
+  },
+  "False": {
+    "mean_planning_seconds": 4.40777806023998,
+    "mean_first_hit_success_only": 70.96
+  },
+  "True": {
+    "mean_planning_seconds": 4.634808318160212,
+    "mean_first_hit_success_only": 90.4
+  }
+}

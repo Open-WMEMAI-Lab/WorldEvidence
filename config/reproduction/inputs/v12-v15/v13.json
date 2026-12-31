@@ -1,0 +1,22 @@
+{
+  "worldevidence-v13-checkpoint.zip": {
+    "bytes": 186470739,
+    "sha256": "10482487bcaf37633c5ea94e1100254a97e2a43d5168185bcb3eeeb85a4e8b95"
+  },
+  "worldevidence-v13-fitted.zip": {
+    "bytes": 31817564,
+    "sha256": "3d21d24271a795aee0e1929c8815e8a54d1c6cf137678e362575d41587eb7caf"
+  },
+  "worldevidence-v13-media.zip": {
+    "bytes": 6495227,
+    "sha256": "c65b732ace75ba34eb02447bdae6013132b78e0adb7b6c22230a7efb29bfdb58"
+  },
+  "worldevidence-v13-results.zip": {
+    "bytes": 186494518,
+    "sha256": "812673bd1714f65dd37975e1d16930a793d2890dc4ffb9db1661e8cc16a1ab2a"
+  },
+  "worldevidence-v13-source.zip": {
+    "bytes": 31424885,
+    "sha256": "098d6dadfaea84e663f01a9a71f3ab70bc1306a3696c62654d7dfe59e7972f18"
+  }
+}

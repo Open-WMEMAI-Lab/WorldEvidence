@@ -1,0 +1,164 @@
+{
+  "native": {
+    "slot_readout": {
+      "accuracy": 0.5,
+      "history_win": 0.484375,
+      "nre": 1.0014777183532715,
+      "endpoint_ratio": 2.506697177886963,
+      "pairs": 32,
+      "target_separated": 32
+    },
+    "global_pred": {
+      "accuracy": 0.5,
+      "history_win": 0.578125,
+      "nre": 0.9991347193717957,
+      "endpoint_ratio": 1.059838056564331,
+      "pairs": 32,
+      "target_separated": 32
+    },
+    "slot_readout_swapped": {
+      "accuracy": 0.5,
+      "history_win": 0.515625,
+      "nre": 0.9989981651306152,
+      "endpoint_ratio": 2.505963087081909,
+      "pairs": 32,
+      "target_separated": 32
+    },
+    "global_pred_swapped": {
+      "accuracy": 0.5,
+      "history_win": 0.421875,
+      "nre": 1.001189947128296,
+      "endpoint_ratio": 1.0604463815689087,
+      "pairs": 32,
+      "target_separated": 32
+    },
+    "slot_readout_no_evidence": {
+      "accuracy": 0.5,
+      "history_win": 0.0,
+      "nre": 1.0,
+      "endpoint_ratio": 2.4940974712371826,
+      "pairs": 32,
+      "target_separated": 32
+    },
+    "global_pred_no_evidence": {
+      "accuracy": 0.5,
+      "history_win": 0.0,
+      "nre": 1.0,
+      "endpoint_ratio": 1.0603665113449097,
+      "pairs": 32,
+      "target_separated": 32
+    },
+    "slot_pred": {
+      "accuracy": 0.5,
+      "history_win": 0.59375,
+      "nre": 0.9980823397636414,
+      "endpoint_ratio": 7.630936145782471,
+      "pairs": 32,
+      "target_separated": 32
+    },
+    "slot_pred_swapped": {
+      "accuracy": 0.5,
+      "history_win": 0.40625,
+      "nre": 1.002922773361206,
+      "endpoint_ratio": 7.633082389831543,
+      "pairs": 32,
+      "target_separated": 32
+    }
+  },
+  "selected": {
+    "direct_residual": {
+      "accuracy": 0.546875,
+      "history_win": 0.640625,
+      "nre": 1.0041209634961459,
+      "endpoint_ratio": 2.3418267672320376,
+      "pairs": 32,
+      "target_separated": 32,
+      "reg": 100.0,
+      "grid": [
+        {
+          "accuracy": 0.59375,
+          "history_win": 0.625,
+          "nre": 3.093025400551403,
+          "endpoint_ratio": 6.114341352706957,
+          "pairs": 32,
+          "target_separated": 32,
+          "reg": 0.1
+        },
+        {
+          "accuracy": 0.625,
+          "history_win": 0.625,
+          "nre": 2.5060481256767546,
+          "endpoint_ratio": 5.127062635821401,
+          "pairs": 32,
+          "target_separated": 32,
+          "reg": 1.0
+        },
+        {
+          "accuracy": 0.609375,
+          "history_win": 0.578125,
+          "nre": 1.353919717053416,
+          "endpoint_ratio": 3.1530848713844004,
+          "pairs": 32,
+          "target_separated": 32,
+          "reg": 10.0
+        },
+        {
+          "accuracy": 0.546875,
+          "history_win": 0.640625,
+          "nre": 1.0041209634961459,
+          "endpoint_ratio": 2.3418267672320376,
+          "pairs": 32,
+          "target_separated": 32,
+          "reg": 100.0
+        }
+      ]
+    },
+    "paired_residual": {
+      "accuracy": 0.578125,
+      "history_win": 0.578125,
+      "nre": 1.047701725942486,
+      "endpoint_ratio": 2.5128914620434584,
+      "pairs": 32,
+      "target_separated": 32,
+      "reg": 100.0,
+      "grid": [
+        {
+          "accuracy": 0.59375,
+          "history_win": 0.609375,
+          "nre": 3.1593966782172584,
+          "endpoint_ratio": 6.223755130080092,
+          "pairs": 32,
+          "target_separated": 32,
+          "reg": 0.1
+        },
+        {
+          "accuracy": 0.625,
+          "history_win": 0.625,
+          "nre": 2.8946178025414997,
+          "endpoint_ratio": 5.779314785383455,
+          "pairs": 32,
+          "target_separated": 32,
+          "reg": 1.0
+        },
+        {
+          "accuracy": 0.609375,
+          "history_win": 0.625,
+          "nre": 1.8644749192527257,
+          "endpoint_ratio": 4.011809120006967,
+          "pairs": 32,
+          "target_separated": 32,
+          "reg": 10.0
+        },
+        {
+          "accuracy": 0.578125,
+          "history_win": 0.578125,
+          "nre": 1.047701725942486,
+          "endpoint_ratio": 2.5128914620434584,
+          "pairs": 32,
+          "target_separated": 32,
+          "reg": 100.0
+        }
+      ]
+    }
+  }
+}

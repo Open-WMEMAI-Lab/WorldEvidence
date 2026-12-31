@@ -1,0 +1,610 @@
+[
+  {
+    "seed": 10001,
+    "condition": "nominal",
+    "steps": 96,
+    "elapsed_s": 1.251403458000027,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9586385746621403,
+    "final_coverage": 0.9586385746621403,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10001,
+    "condition": "brightness",
+    "steps": 200,
+    "elapsed_s": 2.2784622599999693,
+    "success": false,
+    "max_reward": 0.9870869971774686,
+    "max_coverage": 0.9377326473185952,
+    "final_coverage": 0.8539683026370993,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10001,
+    "condition": "mass",
+    "steps": 96,
+    "elapsed_s": 1.1232753909999929,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9586385746621403,
+    "final_coverage": 0.9586385746621403,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      2.0,
+      6000.0
+    ]
+  },
+  {
+    "seed": 10001,
+    "condition": "pause",
+    "steps": 200,
+    "elapsed_s": 2.3264072099999566,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9521975761452575,
+    "final_coverage": 0.9521975761452575,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10002,
+    "condition": "nominal",
+    "steps": 118,
+    "elapsed_s": 1.5220083990000148,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9554651891083924,
+    "final_coverage": 0.9554651891083924,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10002,
+    "condition": "brightness",
+    "steps": 200,
+    "elapsed_s": 2.4589068100000304,
+    "success": false,
+    "max_reward": 0.8675409122540674,
+    "max_coverage": 0.824163866641364,
+    "final_coverage": 0.8008979504853581,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10002,
+    "condition": "mass",
+    "steps": 118,
+    "elapsed_s": 1.535335441999905,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9554651891083924,
+    "final_coverage": 0.9554651891083924,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      2.0,
+      6000.0
+    ]
+  },
+  {
+    "seed": 10002,
+    "condition": "pause",
+    "steps": 187,
+    "elapsed_s": 2.5185620360000485,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9596591659193178,
+    "final_coverage": 0.9596591659193178,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10003,
+    "condition": "nominal",
+    "steps": 128,
+    "elapsed_s": 1.6355261779999637,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9502477306724965,
+    "final_coverage": 0.9502477306724965,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10003,
+    "condition": "brightness",
+    "steps": 200,
+    "elapsed_s": 2.8555900690000726,
+    "success": false,
+    "max_reward": 0.5702295187815654,
+    "max_coverage": 0.541718042842487,
+    "final_coverage": 0.541718042842487,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10003,
+    "condition": "mass",
+    "steps": 128,
+    "elapsed_s": 1.7741362000000436,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9502477306724965,
+    "final_coverage": 0.9502477306724965,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      2.0,
+      6000.0
+    ]
+  },
+  {
+    "seed": 10003,
+    "condition": "pause",
+    "steps": 164,
+    "elapsed_s": 2.125824821999913,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9597621337493226,
+    "final_coverage": 0.9597621337493226,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10004,
+    "condition": "nominal",
+    "steps": 200,
+    "elapsed_s": 2.2601372340000125,
+    "success": false,
+    "max_reward": 0.648180027716293,
+    "max_coverage": 0.6157710263304783,
+    "final_coverage": 0.6157710263304783,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10004,
+    "condition": "brightness",
+    "steps": 200,
+    "elapsed_s": 2.08914277100007,
+    "success": false,
+    "max_reward": 0.6698385390178554,
+    "max_coverage": 0.6363466120669626,
+    "final_coverage": 0.6089228902154886,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10004,
+    "condition": "mass",
+    "steps": 200,
+    "elapsed_s": 2.3411406509999324,
+    "success": false,
+    "max_reward": 0.648180027716293,
+    "max_coverage": 0.6157710263304783,
+    "final_coverage": 0.6157710263304783,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      2.0,
+      6000.0
+    ]
+  },
+  {
+    "seed": 10004,
+    "condition": "pause",
+    "steps": 200,
+    "elapsed_s": 2.180279541999994,
+    "success": false,
+    "max_reward": 0.692918021593574,
+    "max_coverage": 0.6582721205138953,
+    "final_coverage": 0.6582721205138953,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10005,
+    "condition": "nominal",
+    "steps": 200,
+    "elapsed_s": 2.570221163000042,
+    "success": false,
+    "max_reward": 0.9690480506254054,
+    "max_coverage": 0.9205956480941351,
+    "final_coverage": 0.9205956480941351,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10005,
+    "condition": "brightness",
+    "steps": 200,
+    "elapsed_s": 2.4810153030000492,
+    "success": false,
+    "max_reward": 0.4955120691222662,
+    "max_coverage": 0.47073646566615285,
+    "final_coverage": 0.0,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10005,
+    "condition": "mass",
+    "steps": 200,
+    "elapsed_s": 2.432113804000096,
+    "success": false,
+    "max_reward": 0.9690480506254054,
+    "max_coverage": 0.9205956480941351,
+    "final_coverage": 0.9205956480941351,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      2.0,
+      6000.0
+    ]
+  },
+  {
+    "seed": 10005,
+    "condition": "pause",
+    "steps": 200,
+    "elapsed_s": 2.496403317000045,
+    "success": false,
+    "max_reward": 0.46030416286409515,
+    "max_coverage": 0.43728895472089035,
+    "final_coverage": 0.0,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10006,
+    "condition": "nominal",
+    "steps": 105,
+    "elapsed_s": 1.2699710659999255,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9787333639901871,
+    "final_coverage": 0.9787333639901871,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10006,
+    "condition": "brightness",
+    "steps": 200,
+    "elapsed_s": 2.617755458999909,
+    "success": false,
+    "max_reward": 0.9776949097827534,
+    "max_coverage": 0.9288101642936157,
+    "final_coverage": 0.8911133866405644,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10006,
+    "condition": "mass",
+    "steps": 105,
+    "elapsed_s": 1.3544043990000318,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9787333639901871,
+    "final_coverage": 0.9787333639901871,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      2.0,
+      6000.0
+    ]
+  },
+  {
+    "seed": 10006,
+    "condition": "pause",
+    "steps": 124,
+    "elapsed_s": 1.304806785999972,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9692106027698335,
+    "final_coverage": 0.9692106027698335,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10007,
+    "condition": "nominal",
+    "steps": 128,
+    "elapsed_s": 1.5092605190000086,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9757183801705034,
+    "final_coverage": 0.9757183801705034,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10007,
+    "condition": "brightness",
+    "steps": 137,
+    "elapsed_s": 1.600028059000124,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9540353790077377,
+    "final_coverage": 0.9540353790077377,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10007,
+    "condition": "mass",
+    "steps": 128,
+    "elapsed_s": 1.4447966769998857,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9757183801705034,
+    "final_coverage": 0.9757183801705034,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      2.0,
+      6000.0
+    ]
+  },
+  {
+    "seed": 10007,
+    "condition": "pause",
+    "steps": 174,
+    "elapsed_s": 1.5345476210000015,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9685208885049887,
+    "final_coverage": 0.9685208885049887,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10008,
+    "condition": "nominal",
+    "steps": 200,
+    "elapsed_s": 2.310866054999906,
+    "success": false,
+    "max_reward": 0.9864409945002777,
+    "max_coverage": 0.9371189447752637,
+    "final_coverage": 0.9037993673515283,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10008,
+    "condition": "brightness",
+    "steps": 107,
+    "elapsed_s": 1.3169958159999169,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9664456761494823,
+    "final_coverage": 0.9664456761494823,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10008,
+    "condition": "mass",
+    "steps": 200,
+    "elapsed_s": 2.5110545689999526,
+    "success": false,
+    "max_reward": 0.9864409945002777,
+    "max_coverage": 0.9371189447752637,
+    "final_coverage": 0.9037993673515283,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      2.0,
+      6000.0
+    ]
+  },
+  {
+    "seed": 10008,
+    "condition": "pause",
+    "steps": 109,
+    "elapsed_s": 1.2193463810001504,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9509482542264613,
+    "final_coverage": 0.9509482542264613,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  }
+]

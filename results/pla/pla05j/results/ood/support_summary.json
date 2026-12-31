@@ -1,0 +1,92 @@
+{
+  "contact_friction": {
+    "support_pairs": 32,
+    "test_pairs": 512,
+    "metrics": {
+      "zero_shot": {
+        "accuracy": 0.4951171875,
+        "history_win": 0.4951171875,
+        "nre": 1.1893267430443892,
+        "endpoint_ratio": 0.9137796276216652,
+        "pairs": 512,
+        "target_separated": 512
+      },
+      "support_only": {
+        "accuracy": 0.9423828125,
+        "history_win": 0.8994140625,
+        "nre": 0.20782493532288326,
+        "endpoint_ratio": 0.007336331582775428,
+        "pairs": 512,
+        "target_separated": 512
+      },
+      "source_plus_residual": {
+        "accuracy": 0.90625,
+        "history_win": 0.869140625,
+        "nre": 0.2219579956462975,
+        "endpoint_ratio": 0.008434782127933972,
+        "pairs": 512,
+        "target_separated": 512
+      }
+    }
+  },
+  "action_strength": {
+    "support_pairs": 32,
+    "test_pairs": 64,
+    "metrics": {
+      "zero_shot": {
+        "accuracy": 0.5,
+        "history_win": 0.421875,
+        "nre": 1.0043797369802827,
+        "endpoint_ratio": 0.9246326092326624,
+        "pairs": 64,
+        "target_separated": 64
+      },
+      "support_only": {
+        "accuracy": 0.6796875,
+        "history_win": 0.7421875,
+        "nre": 1.28646968234176,
+        "endpoint_ratio": 0.6394361325670985,
+        "pairs": 64,
+        "target_separated": 64
+      },
+      "source_plus_residual": {
+        "accuracy": 0.703125,
+        "history_win": 0.7421875,
+        "nre": 1.2569476771159374,
+        "endpoint_ratio": 0.5901699709540238,
+        "pairs": 64,
+        "target_separated": 64
+      }
+    }
+  },
+  "motion_damping": {
+    "support_pairs": 32,
+    "test_pairs": 128,
+    "metrics": {
+      "zero_shot": {
+        "accuracy": 0.44140625,
+        "history_win": 0.41015625,
+        "nre": 3.7883091589674533,
+        "endpoint_ratio": 3.092118434438449,
+        "pairs": 128,
+        "target_separated": 128
+      },
+      "support_only": {
+        "accuracy": 0.75,
+        "history_win": 0.8046875,
+        "nre": 0.25897080192857913,
+        "endpoint_ratio": 0.08310301650271079,
+        "pairs": 128,
+        "target_separated": 128
+      },
+      "source_plus_residual": {
+        "accuracy": 0.625,
+        "history_win": 0.62109375,
+        "nre": 1.2997996061945358,
+        "endpoint_ratio": 0.334408042093423,
+        "pairs": 128,
+        "target_separated": 128
+      }
+    }
+  }
+}

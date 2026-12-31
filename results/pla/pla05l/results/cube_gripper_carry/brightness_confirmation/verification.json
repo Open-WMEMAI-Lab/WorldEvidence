@@ -1,0 +1,66 @@
+{
+  "metrics_verified": 4,
+  "query_hash_overlap": {
+    "training": 0,
+    "development": 0,
+    "public_test": 0
+  },
+  "pair_id_overlap": {
+    "training": 0,
+    "development": 0,
+    "public_test": 0
+  },
+  "unique_fresh_pairs": 256,
+  "source": {
+    "bytes": 20375108,
+    "component": "cube_gripper_carry",
+    "path": "components/cube-gripper-carry/training/data/0001000010010010111001103028a84833ae935c05b459e61d.lance",
+    "role": "dataset_payload",
+    "sha256": "c9e31550498a471e6a25800423c54cb6530802b723ae05ea323c59f97345c915",
+    "split": "training"
+  },
+  "comparisons": {
+    "clean": {
+      "accuracy_difference_pp": -0.390625,
+      "paired_bootstrap_95ci_pp": [
+        -1.3671875,
+        0.5859375
+      ],
+      "nre": {
+        "difference": 0.0017252957403651444,
+        "paired_bootstrap_95ci": [
+          0.0006452257431605881,
+          0.002850436953160763
+        ]
+      },
+      "endpoint_ratio": {
+        "difference": -0.001502848687071751,
+        "paired_bootstrap_95ci": [
+          -0.004187872641457636,
+          0.0012042965893406326
+        ]
+      }
+    },
+    "dark_history": {
+      "accuracy_difference_pp": 2.1484375,
+      "paired_bootstrap_95ci_pp": [
+        0.390625,
+        4.1015625
+      ],
+      "nre": {
+        "difference": -0.005589390039239914,
+        "paired_bootstrap_95ci": [
+          -0.008410328593264271,
+          -0.0030146102144101286
+        ]
+      },
+      "endpoint_ratio": {
+        "difference": -0.038975869548574835,
+        "paired_bootstrap_95ci": [
+          -0.05004045937794144,
+          -0.0289204597892462
+        ]
+      }
+    }
+  }
+}

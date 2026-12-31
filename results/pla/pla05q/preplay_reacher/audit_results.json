@@ -1,0 +1,36 @@
+{
+  "suite": "reacher_2b_ood_invisible_arc",
+  "suite_sha256": "a90b082555d631b61d23b9d263fc0b4f250c146fdd3821142c336323363d1c0c",
+  "source_suite_revision": "cd14112f9adcca4af9fe2e5caf6893c565f4214d",
+  "preplay_commit": "9ed4ab2ad5a4ee11cbf6ea4ae3beda4a3e47ca48",
+  "stablewm_commit": "21446f1ede6d5284e981bd7b47f432b994e6d812",
+  "tasks": 50,
+  "steps_per_task": 60,
+  "n_steps": 3000,
+  "hits": 2623,
+  "tasks_with_hits": 50,
+  "probe": "privileged deterministic PD torque to source goal; same physical action stream, not a learned planner",
+  "hit_obs_mismatch_count_gt_1e-6": 2623,
+  "hit_qpos_mismatch_count_gt_1e-6": 2623,
+  "hit_mean_qpos_error_rad": 0.07366470937167999,
+  "hit_max_qpos_error_rad": 0.2686618642506494,
+  "hit_mean_observation_error_L2": 2.1313642600179854,
+  "nohit_obs_mismatch_count_gt_1e-6": 0,
+  "corrected_qpos_error_max": 0.0,
+  "corrected_obs_error_max": 0.0,
+  "example": {
+    "task": 0,
+    "step": 5,
+    "pixel_MAE": 1.8745947597789117,
+    "pixel_fraction_changed": 0.023278061224489797,
+    "returned_qpos": [
+      1.5920733486056915,
+      0.29439887849466984
+    ],
+    "actual_qpos": [
+      1.4835866349227926,
+      0.16845832792848014
+    ],
+    "note": "The returned numeric observation is stale; explicit render() AFTER wrapper rollback is correct. The stale-state image is diagnostic render of the coordinate values in returned info, NOT a claim that wrapper returns RGB."
+  }
+}

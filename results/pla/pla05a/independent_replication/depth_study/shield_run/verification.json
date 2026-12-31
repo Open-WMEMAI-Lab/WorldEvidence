@@ -1,0 +1,9 @@
+{
+  "episodes": 48,
+  "macros": 13824,
+  "microsteps": 414720,
+  "python_macro_checks": 768,
+  "exact_trajectory_and_metric_checks": true,
+  "matched_reset_pairs": 24,
+  "results_sha256": "fd254380329dc837a3f680d03dedca0fdb913c0e770e64a8477af49d613f7540"
+}

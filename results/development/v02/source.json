@@ -1,0 +1,10 @@
+{
+  "archive": "worldevidence-calibration-v2.zip",
+  "sha256": "737f22f6504ceede88ac0a380182ec993c703bf7f911cc0c943837f1e34623a5",
+  "files": {
+    "summary.json": {
+      "member": "summary.json",
+      "sha256": "035e2b53d369631333b4fd89719a6c1af64cd40e36b076af1843a0ba9862e250"
+    }
+  }
+}

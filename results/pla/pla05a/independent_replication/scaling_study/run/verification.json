@@ -1,0 +1,7 @@
+{
+  "episode_replays": 384,
+  "macros": 116736,
+  "microsteps": 3502080,
+  "python_macro_cross_checks": 6144,
+  "exact_trajectory_and_metric_replays": true
+}

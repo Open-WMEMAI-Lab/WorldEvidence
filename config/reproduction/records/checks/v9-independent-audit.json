@@ -1,0 +1,91 @@
+{
+  "status": "independent_stored_v9_audit_passed",
+  "archives": {
+    "worldevidence-real-v9-data.zip": {
+      "bytes": 110017405,
+      "sha256": "02ee7dc780762ffef4f571fc75f41318b8a5cfbdc5a460b7de6a917bbcba2d25"
+    },
+    "worldevidence-real-v9-checkpoint.zip": {
+      "bytes": 68543636,
+      "sha256": "58191ec4f735fb2c54e79922bf3b35c7cc5b93632d7266a1483269eba1a8d242"
+    },
+    "worldevidence-real-v9-results.zip": {
+      "bytes": 68543636,
+      "sha256": "58191ec4f735fb2c54e79922bf3b35c7cc5b93632d7266a1483269eba1a8d242"
+    }
+  },
+  "crc_passed": 3,
+  "earlier_v6_v8_crc_and_sha_passed": 10,
+  "checkpoint_identical_to_final": true,
+  "source_sha": "8de34f27cd0314e5e5de7568fbc72d1036d611bcbfb8ea1184bd10d1f144bd5c",
+  "original_code_sha": "245ced4d7426bbaee17ad732dc1a5c642b3e26ffde3ab50f9bb63cb976c54e6b",
+  "transitions": 2410084,
+  "episodes": 3200,
+  "windows": 99200,
+  "excluded": 0,
+  "robots": {
+    "1": 680,
+    "3": 688,
+    "5": 648,
+    "7": 592,
+    "8": 592
+  },
+  "length_histogram": {
+    "752": 800,
+    "753": 1286,
+    "754": 955,
+    "755": 150,
+    "756": 8,
+    "758": 1
+  },
+  "records_recomputed": 60800,
+  "replayed_horizon_predictions": 5356800,
+  "max_cpu_prediction_delta_m": 1.043081283569336e-7,
+  "robot_macro_error_mm": {
+    "persistence": [
+      6.005145329982042,
+      8.188968058675528,
+      10.553114488720894
+    ],
+    "random": [
+      6.846915557980537,
+      8.63886745646596,
+      11.083116382360458
+    ],
+    "context": [
+      7.874827738851309,
+      9.905035980045795,
+      13.10415305197239
+    ],
+    "marginal": [
+      7.959909830242395,
+      10.1163599640131,
+      12.925092875957489
+    ],
+    "conditional": [
+      8.17226842045784,
+      10.29360517859459,
+      13.183194398880005
+    ],
+    "full": [
+      6.750110723078251,
+      8.557084109634161,
+      10.936835780739784
+    ],
+    "blind": [
+      6.512896995991468,
+      8.309998456388712,
+      10.79825684428215
+    ]
+  },
+  "primary_mean_conditional_minus_random_m": 0.002100078740339276,
+  "primary_mean_conditional_minus_marginal_m": 0.00025809841782652024,
+  "primary_mean_conditional_minus_context_m": 0.0000790361373759426,
+  "primary_supported": false,
+  "motion_tail": {
+    "median_mm": 5.20906481,
+    "p99_mm": 90.595946,
+    "top_1pct_squared_energy_fraction": 0.6396217
+  },
+  "limitations": "Verified saved predictions, exact stored partitions, per-episode records and label counts; no independent raw publisher re-download or hardware interventions. No binary transfer to GitHub. Source tracked-position tails not established as sensor errors."
+}

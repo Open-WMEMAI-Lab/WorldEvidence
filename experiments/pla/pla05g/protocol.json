@@ -1,0 +1,10 @@
+{
+"date":"2026-12-22","study":"PLA-05G native data qualification and sustained-goal audit",
+"dataset_revision":"c1f915a37d868dbb008d13b5621a38ec8c2eb373",
+"cohort_seed":52122026,"contexts_per_task":3,"branches_per_context":3,
+"sampling":"Uniformly sample three contexts per task having at least three branches, distinct parent ids within each task. Uniformly sample three branches per context without looking at outcomes.",
+"primary":"Native replay qualification: compare full recorded observation.state against physically replayed native proprioception; report error by dimension and task. Only claim exact source replay if maximum absolute continuous state error <= 0.001 and discrete fields match after documented native semantics. Do not change thresholds after viewing test outcomes.",
+"secondary":"Native symbolic goals: first achievement vs final achievement, retention of achieved predicates, and repeated interruption of sustained success. Evaluate every step on uninterrupted 128-action recorded segments (no reset within segment). These are short published counterfactual segments, not autonomous multigoal planning. If source replay qualification fails, classify any computed physical predicates as new rollouts, not source labels.",
+"analysis":"Report task and parent clustering. Exploratory only; public dataset train split, no independent source OOD claim. Pair nested at context; no within-frame pseudo-replication.",
+"provenance":"Public indices, sample IDs, hashes, byte ranges and output arrays specify the CPU evaluation; publisher weights are obtained separately."
+}

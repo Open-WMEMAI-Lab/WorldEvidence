@@ -1,0 +1,32 @@
+{
+  "study": "Native learned Reacher transfer",
+  "training_transitions": 9600,
+  "development_episodes": 96,
+  "test_episodes": 576,
+  "archives": [
+    {
+      "name": "WorldEvidence_LearnedTransfer_training_development.zip",
+      "bytes": 17851602,
+      "sha256": "7d101ccb205b839b8c811875a119f56c6af91ff30dd39711e2a187dc667f04ae",
+      "members": 111
+    },
+    {
+      "name": "WorldEvidence_LearnedTransfer_test_1.zip",
+      "bytes": 34002707,
+      "sha256": "4461ba258760b5c7960acb6a1e3a388416e624e60121256956d62785825d223e",
+      "members": 192
+    },
+    {
+      "name": "WorldEvidence_LearnedTransfer_test_2.zip",
+      "bytes": 34400011,
+      "sha256": "8103360c51923a8c3434c8bc26b81108b9ce449d6ac7440d35559a6ca4870f69",
+      "members": 192
+    },
+    {
+      "name": "WorldEvidence_LearnedTransfer_test_3.zip",
+      "bytes": 33757487,
+      "sha256": "e016af4cdf286a345d61710c155659b6074f3e82fcb8cca4051f2cc1841e35c3",
+      "members": 192
+    }
+  ]
+}

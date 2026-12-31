@@ -1,0 +1,285 @@
+{
+  "pusht": {
+    "archive": "WorldEvidence_PushT_Frozen_RGB_Pose_Skill_Publisher_Bar_200_Episodes.zip",
+    "archive_sha256": "ef9081c6276731d923eb44ebbbb1d410f98f754bc233c11531a3c5472751fe55",
+    "members": {
+      "native_pusht_bar_pose_skill/results/invisible_bar_11_position_only_contact_skill.npz": "5585081288a904859ba57fb49e0d530b88b75f5a17ad16ff29d01a1b95176cc2",
+      "native_pusht_bar_pose_skill/results/invisible_bar_11_pose_aware_contact_skill.npz": "57ca492fb9e1feab67fcd3cfef841869e534d287af0f60da4dc7faf087c382ec",
+      "native_pusht_bar_pose_skill/results/invisible_bar_11_position_only_contact_skill.json": "fab3fda4de06893f6c035a3fa5efcd993dcd370441929afa53497fe7d84f6ac1",
+      "native_pusht_bar_pose_skill/results/invisible_bar_11_pose_aware_contact_skill.json": "8a8e9f2acca345ef43a61bdb2ea59a6a581cd4b617ee670633bc092e7118c669",
+      "native_pusht_bar_pose_skill/results/invisible_bar_00_position_only_contact_skill.json": "065e54673227ef354f75eb5ddedbf9b2b5ce3c6a5de272f7354bd53f773d7e9d",
+      "native_pusht_bar_pose_skill/results/invisible_bar_01_position_only_contact_skill.json": "4c93306c1f63fca43b35e907bd6f8c3eb684d755478e9a904b0e00df505959e5",
+      "native_pusht_bar_pose_skill/results/invisible_bar_02_position_only_contact_skill.json": "3a932e088f34ceb3ac9da1f4746b5dabef234827da97a8ddd439f32adbb58711",
+      "native_pusht_bar_pose_skill/results/invisible_bar_03_position_only_contact_skill.json": "981ca60562b9039630fa7d535d1f63e226ad3d4d0a7020ff698d913a3d932e00",
+      "native_pusht_bar_pose_skill/results/invisible_bar_04_position_only_contact_skill.json": "ecaef5bba90dd54cbb920dfe141a509944b9f04db2e9598fecf01d082ca54f90",
+      "native_pusht_bar_pose_skill/results/invisible_bar_05_position_only_contact_skill.json": "3b20aec0f875ca6b0cdea981421ea029744c6db314bb84490e59db38a76cb2dc",
+      "native_pusht_bar_pose_skill/results/invisible_bar_06_position_only_contact_skill.json": "cafd17dd42c1b067a3b53f2366ec570caed6a0460f7a5058088c8172595ff35c",
+      "native_pusht_bar_pose_skill/results/invisible_bar_07_position_only_contact_skill.json": "d939998318b3ff793d1b96b414dc9a3ff8c03628509b0fe92521f7687cd6effb",
+      "native_pusht_bar_pose_skill/results/invisible_bar_08_position_only_contact_skill.json": "ed4f60a0d2508e71e086e13ccfcc33913b9223c04a1eccf3944f04877d5dc48b",
+      "native_pusht_bar_pose_skill/results/invisible_bar_09_position_only_contact_skill.json": "8c1637f6039763b5e56808f5b668fe01295c57b1c3a157c2985373aa502c1db0",
+      "native_pusht_bar_pose_skill/results/invisible_bar_10_position_only_contact_skill.json": "58a334db1fc5af1fb8e2ce8a76842573973073434b9980d8908a3f2a45325d79",
+      "native_pusht_bar_pose_skill/results/invisible_bar_12_position_only_contact_skill.json": "efba5f55ac6677e705b980352cd7549ba1757ff21fc14a804b402d4138e4bb39",
+      "native_pusht_bar_pose_skill/results/invisible_bar_13_position_only_contact_skill.json": "ce43e796db96604590dbb076a04ca6b7827b74431aaea7ec01669fb7b0a081ec",
+      "native_pusht_bar_pose_skill/results/invisible_bar_14_position_only_contact_skill.json": "61b5ef3a7523e5b2c54d067d4ecda318600ac1bb719b3b381ea7f83ffcb6d99c",
+      "native_pusht_bar_pose_skill/results/invisible_bar_15_position_only_contact_skill.json": "bad9471b380f61eccb42cf1010a26f95eb40b0f690f6e395710d6854b6431ab7",
+      "native_pusht_bar_pose_skill/results/invisible_bar_16_position_only_contact_skill.json": "8e722c9b4d432c859309cb96ea0c7169cc4584b03f2b49bdcb534e5db9a0c151",
+      "native_pusht_bar_pose_skill/results/invisible_bar_17_position_only_contact_skill.json": "2cd61b26527487bff8fc832fda30fcb53d4e9e99124a728e9019634516a28a22",
+      "native_pusht_bar_pose_skill/results/invisible_bar_18_position_only_contact_skill.json": "66ebd2a559770b85bed9d75900ac02aa2452afe4f6900285058e5976dd5d744d",
+      "native_pusht_bar_pose_skill/results/invisible_bar_19_position_only_contact_skill.json": "e16b4223ed53ceb01a56d913551f3bf739e1265095aac0d3575f9bbe1f807877",
+      "native_pusht_bar_pose_skill/results/invisible_bar_20_position_only_contact_skill.json": "a071f60c7d42b005fa0dc56d5773c7b60043d9f0a031c0e93013919538fb27bd",
+      "native_pusht_bar_pose_skill/results/invisible_bar_21_position_only_contact_skill.json": "66dafb8635da7c94e91706c6ae550a8203fcd80af6e2b95efaa25c08825f3e23",
+      "native_pusht_bar_pose_skill/results/invisible_bar_22_position_only_contact_skill.json": "d264ef3103da4ce94d98faf2255f7fc16f5a6c313cc5b35cc003c5162ee3266a",
+      "native_pusht_bar_pose_skill/results/invisible_bar_23_position_only_contact_skill.json": "0d92fcc2a671232e40503df4b7a6462c01857338c63dd790fdf9d19fd813a45d",
+      "native_pusht_bar_pose_skill/results/invisible_bar_24_position_only_contact_skill.json": "0dd32d28385837ec5975ed1d0990306632b3f24bc4e6d811c008f1827b78728c",
+      "native_pusht_bar_pose_skill/results/invisible_bar_25_position_only_contact_skill.json": "e673a46263dce3c3a30eff9dd11db71965110f4302644d8c82a1a7d9c95105ab",
+      "native_pusht_bar_pose_skill/results/invisible_bar_26_position_only_contact_skill.json": "5f4c369f9074f930dc0181cae1432def358f70442d178c426836f90e2b1e155b",
+      "native_pusht_bar_pose_skill/results/invisible_bar_27_position_only_contact_skill.json": "18611b939d5ae8ffefe3a28dc27cb7bd019c6834145e014329d89ae94f281ef2",
+      "native_pusht_bar_pose_skill/results/invisible_bar_28_position_only_contact_skill.json": "b3711482c19c2cd99dfd882e177134d202703f07046eb928336e48e074c8f821",
+      "native_pusht_bar_pose_skill/results/invisible_bar_29_position_only_contact_skill.json": "b97c643fac366c049a87576ed0793a03495449c4792181baf61146a646c342a0",
+      "native_pusht_bar_pose_skill/results/invisible_bar_30_position_only_contact_skill.json": "4bdcf4efa7ce78dff08bb9db2832e03632c25454e7d380c3947c4e148b6ef980",
+      "native_pusht_bar_pose_skill/results/invisible_bar_31_position_only_contact_skill.json": "4026641d26369a04625a6737a7c90e319a43160d6e903ead0512d92bd7aa51b4",
+      "native_pusht_bar_pose_skill/results/invisible_bar_32_position_only_contact_skill.json": "eb1cb5643ff446f930966b97aa518c78e56e0701ab9b65515ff84f17ad7a5ba0",
+      "native_pusht_bar_pose_skill/results/invisible_bar_33_position_only_contact_skill.json": "bd9294d7c4d48b470f92fbc1cb2ce2b4f60750cf9250731d93c388cfd197bc8d",
+      "native_pusht_bar_pose_skill/results/invisible_bar_34_position_only_contact_skill.json": "a9b90a4a0e6bc8418de54ee3d7dc1d849d887d7d7f4b8cc6c8a0f38b38870cba",
+      "native_pusht_bar_pose_skill/results/invisible_bar_35_position_only_contact_skill.json": "6498aba6195902670cf45f4158c7ed6b2486c984993ce85e7566f5433f36d0bb",
+      "native_pusht_bar_pose_skill/results/invisible_bar_36_position_only_contact_skill.json": "cfe5d008c58df428307bdab3d927091c150a45603b172fb3908983850e4fc805",
+      "native_pusht_bar_pose_skill/results/invisible_bar_37_position_only_contact_skill.json": "5e9d501257cc83911a2aadda8b74d5f18c68a8a1a16b4fff7c710e1c062169bd",
+      "native_pusht_bar_pose_skill/results/invisible_bar_38_position_only_contact_skill.json": "0950beae5c658e019ba8db08f1c8cc0ab153d7f7bc684d3edac11712d286bdc3",
+      "native_pusht_bar_pose_skill/results/invisible_bar_39_position_only_contact_skill.json": "d1d8995eeaa7b1f672a31602f020c8bb5f4bbcff9791a2e8ef162841aeaaf3d5",
+      "native_pusht_bar_pose_skill/results/invisible_bar_40_position_only_contact_skill.json": "6ee86beae60eca5cd513465b0dcbe62de43de03e6ecd2816e824b2a684abe5d8",
+      "native_pusht_bar_pose_skill/results/invisible_bar_41_position_only_contact_skill.json": "bb4f62904814bd735e680be3d42765bbd835d296f509e12a65b8502acec07926",
+      "native_pusht_bar_pose_skill/results/invisible_bar_42_position_only_contact_skill.json": "5b470321b1a04d0ba39606ac32fa4a256cd56fc047f1b5a0fb2d66bb64a72309",
+      "native_pusht_bar_pose_skill/results/invisible_bar_43_position_only_contact_skill.json": "e6ba8515c3b4922a339b9e72f31c535abc92305efa8c31fbc20a7d5bdab0d95e",
+      "native_pusht_bar_pose_skill/results/invisible_bar_44_position_only_contact_skill.json": "4b147b53d2dcea202679128a413b130a8322c77d53ba5651c66e41f5dd14d281",
+      "native_pusht_bar_pose_skill/results/invisible_bar_45_position_only_contact_skill.json": "2dc1e8a7f7df95dba25b8678e9ab4f5a4e2d97eec75b873189f6a752bde92040",
+      "native_pusht_bar_pose_skill/results/invisible_bar_46_position_only_contact_skill.json": "bcd735eae3eb541268acd39cf0e2eb7a829d16b20cc88c7d9316fa4fe5d8c70b",
+      "native_pusht_bar_pose_skill/results/invisible_bar_47_position_only_contact_skill.json": "fbde26254cd9450b50c50514f165de14a7991aad59b9e41334c643f96e8f0b2a",
+      "native_pusht_bar_pose_skill/results/invisible_bar_48_position_only_contact_skill.json": "c0b7900c9451643f68fafaafa3d4f78cefc9fd787b217e62a10aabb1fffe0461",
+      "native_pusht_bar_pose_skill/results/invisible_bar_49_position_only_contact_skill.json": "350096342e83418aadd205a5ea38a73ea0adeeaa2b88bbbf664d92b2f3dfbc28",
+      "native_pusht_bar_pose_skill/results/invisible_bar_00_pose_aware_contact_skill.json": "a0d8a82dcb83bd8fc64f6e1851d3a897b22bc43f4ef8f5936d882ae9d816a580",
+      "native_pusht_bar_pose_skill/results/invisible_bar_01_pose_aware_contact_skill.json": "67dd1592441ecfb0fde093526402fa2d867e6fa2437c4910ac475f8e3199b924",
+      "native_pusht_bar_pose_skill/results/invisible_bar_02_pose_aware_contact_skill.json": "e794d28de8f6e8de2924e6817ab0a9fe6eff4e05ca8d4bb53cdb4406aefda5b8",
+      "native_pusht_bar_pose_skill/results/invisible_bar_03_pose_aware_contact_skill.json": "c57f4f477f9c63adfdebc520fd1e7dbe59ba04f35bd8c08bda2dfd10d6741795",
+      "native_pusht_bar_pose_skill/results/invisible_bar_04_pose_aware_contact_skill.json": "fe725d38566515c07b0913fafd53150279a6e0ad9bfb8a2156cefc4e7c40ca07",
+      "native_pusht_bar_pose_skill/results/invisible_bar_05_pose_aware_contact_skill.json": "1363b894b27f97716febbe4fea56b99742af9b40b64eb6d4c6c820707321c0a7",
+      "native_pusht_bar_pose_skill/results/invisible_bar_06_pose_aware_contact_skill.json": "3e50d1e0f80576dd159747dfc0930b3ce4b9a933ab4176c3400e66dd26a3341a",
+      "native_pusht_bar_pose_skill/results/invisible_bar_07_pose_aware_contact_skill.json": "a0c72d375e54854c925395763c0adcbf2857a98160dfe59a0db0ca86ab6a8185",
+      "native_pusht_bar_pose_skill/results/invisible_bar_08_pose_aware_contact_skill.json": "1c757ca312acc54bbb97367d760f56681a7f816ce948977038047afc0d13bcea",
+      "native_pusht_bar_pose_skill/results/invisible_bar_09_pose_aware_contact_skill.json": "48c8f7952064bf696b367921a60fd4a093bee5f9c06f9168c392147cdde7598c",
+      "native_pusht_bar_pose_skill/results/invisible_bar_10_pose_aware_contact_skill.json": "4af94dcc8eca799c87527b9b0de5e9fddc5ffecaf9978615d09985ed155c0121",
+      "native_pusht_bar_pose_skill/results/invisible_bar_12_pose_aware_contact_skill.json": "b716b3dc2865c4d209c0679b227c11890f389285023692f8a40b2a192ba6caa0",
+      "native_pusht_bar_pose_skill/results/invisible_bar_13_pose_aware_contact_skill.json": "7111d9d4af7cdc28d51d349643c0a61e8b7f3c4599bfc5639488a6f94db6e52c",
+      "native_pusht_bar_pose_skill/results/invisible_bar_14_pose_aware_contact_skill.json": "4344138e7a166e7ef1645fb2c87139eed382a891fcde217ab42a001b6ec6c1dc",
+      "native_pusht_bar_pose_skill/results/invisible_bar_15_pose_aware_contact_skill.json": "693756d7716669d9b51ffbd644aea7d1e88a014b53864a7c4d396e9000d8e0a9",
+      "native_pusht_bar_pose_skill/results/invisible_bar_16_pose_aware_contact_skill.json": "c492ea21f51f1839d49cb050f31de915ab37a99ae8e960414f75e265ef569f6a",
+      "native_pusht_bar_pose_skill/results/invisible_bar_17_pose_aware_contact_skill.json": "442abab0275754e53f0d38b256fb5b9e15c7df759784f66ab5a4cb3b534d03b2",
+      "native_pusht_bar_pose_skill/results/invisible_bar_18_pose_aware_contact_skill.json": "3db056f364c6fe82f97e48e65c2eb51072fe93158aa7639d3c31ce3a9c71751e",
+      "native_pusht_bar_pose_skill/results/invisible_bar_19_pose_aware_contact_skill.json": "d270afaf4114a273efddf559da11c1a2f9591dba6a5d9d8e122dd823dd6e7645",
+      "native_pusht_bar_pose_skill/results/invisible_bar_20_pose_aware_contact_skill.json": "42a2f82a9592edb5cac0e29dc90fd8e9c40a464de194cc4b00dc3617fa8d1f7d",
+      "native_pusht_bar_pose_skill/results/invisible_bar_21_pose_aware_contact_skill.json": "6b23c09db8df3720158e5378600cc2835fec4101f40097dcc7be169222a5941f",
+      "native_pusht_bar_pose_skill/results/invisible_bar_22_pose_aware_contact_skill.json": "47802e5ea703a7ac0914aa832855f62c0128d6da7c6dfc1573e176f29912befc",
+      "native_pusht_bar_pose_skill/results/invisible_bar_23_pose_aware_contact_skill.json": "c7d7f2a4e18f6494ed5c6ae36c0c6241e2da2887db90f88e428dea9766650552",
+      "native_pusht_bar_pose_skill/results/invisible_bar_24_pose_aware_contact_skill.json": "44cf72f43be8b925149aea09548336447fee59fce27f4b546916b17f4e332642",
+      "native_pusht_bar_pose_skill/results/invisible_bar_25_pose_aware_contact_skill.json": "7af4762c80c17d9b68060014d25e70238eb6a8023cae6d9a0c1ebfa1b2b94265",
+      "native_pusht_bar_pose_skill/results/invisible_bar_26_pose_aware_contact_skill.json": "a85b1a89dfb8eb3549f14bd4ec4f87d4efe80196c704ddb22fa36abcb56da354",
+      "native_pusht_bar_pose_skill/results/invisible_bar_27_pose_aware_contact_skill.json": "9cb8af62d74101d3e5bceda0fbb548a5add3ecc72b6bd4a1072d1a6ce20a114f",
+      "native_pusht_bar_pose_skill/results/invisible_bar_28_pose_aware_contact_skill.json": "0bdf4268dc6a2d457ff23e7c6d3dba8ed57e180cde90bc2ffa081c8bad7ff7c3",
+      "native_pusht_bar_pose_skill/results/invisible_bar_29_pose_aware_contact_skill.json": "7a30cd1eaf39fdb4d80e5ac377269dbf2ac9e04cad803ab3224f0b77fbae29e8",
+      "native_pusht_bar_pose_skill/results/invisible_bar_30_pose_aware_contact_skill.json": "0e297416de9dfda2692c24c82a0e2626b2136257e28bfc5f72706f708b68c212",
+      "native_pusht_bar_pose_skill/results/invisible_bar_31_pose_aware_contact_skill.json": "fb9ea7fb822637dbc1d65a2abcfeb6d898e6073c80e115b792b5ea9119521f92",
+      "native_pusht_bar_pose_skill/results/invisible_bar_32_pose_aware_contact_skill.json": "36723a090273eb04c489fc82ce2daa5d1fb456a748d8c15804fc0af1302a4fc2",
+      "native_pusht_bar_pose_skill/results/invisible_bar_33_pose_aware_contact_skill.json": "1934eed1f14eddaa1af6af15fcced1be67eb4a2051c34a138645a2d1890b6220",
+      "native_pusht_bar_pose_skill/results/invisible_bar_34_pose_aware_contact_skill.json": "90e641a462c3445788469a293b3b0291e02dd3597a1cf8eea32230ac19a04104",
+      "native_pusht_bar_pose_skill/results/invisible_bar_35_pose_aware_contact_skill.json": "0afea0b4ce24725e06d24d67600c11de7d20067940dd22e4ea6f37e5624c03bb",
+      "native_pusht_bar_pose_skill/results/invisible_bar_36_pose_aware_contact_skill.json": "e1a30a0c605275b9ecc49a1e4de68701627b0a0fa2d20d353ef8eef00ca7a2a9",
+      "native_pusht_bar_pose_skill/results/invisible_bar_37_pose_aware_contact_skill.json": "6dcf8a1b59c1886c1619b7f32cfc54eb4862798e84d2becb9be8db76a06d20b8",
+      "native_pusht_bar_pose_skill/results/invisible_bar_38_pose_aware_contact_skill.json": "5043fb83a2a04a977a90ba825dbd9abc83c7935c3e9cc832868bff75757e91a8",
+      "native_pusht_bar_pose_skill/results/invisible_bar_39_pose_aware_contact_skill.json": "978f677fd67815c716020a4de35950cea6f3d53228f867ee677a096660acca85",
+      "native_pusht_bar_pose_skill/results/invisible_bar_40_pose_aware_contact_skill.json": "0a6d36dc44b57284e424fe944d9988d9cc89ccccbd7ecf58bba6ad8deaa5b597",
+      "native_pusht_bar_pose_skill/results/invisible_bar_41_pose_aware_contact_skill.json": "4c39f6cd7b84b367c57353373242b78dde13ed3f4e85b249aa53a70e8a67b003",
+      "native_pusht_bar_pose_skill/results/invisible_bar_42_pose_aware_contact_skill.json": "f6fdb391f5595de7597fa478129cdc11812831f72973cdfa0025dbd7bc19176e",
+      "native_pusht_bar_pose_skill/results/invisible_bar_43_pose_aware_contact_skill.json": "9c0f69a8c90cfc39535f4ce594f4ac1b6b3efcae9e6f765525bed1941a88f746",
+      "native_pusht_bar_pose_skill/results/invisible_bar_44_pose_aware_contact_skill.json": "9fc30a9911ee2465c43a754121a33e5f731a76cfc543d055c39a0a592c704824",
+      "native_pusht_bar_pose_skill/results/invisible_bar_45_pose_aware_contact_skill.json": "8cf476af8a7e9c37e9bba816df9aca70487e103fb3ed606bd5d193bbe07b9084",
+      "native_pusht_bar_pose_skill/results/invisible_bar_46_pose_aware_contact_skill.json": "49b1aee7031626d3e18240b03ccd27a35c6b75eb2850f2d1a7c1caff0181b68a",
+      "native_pusht_bar_pose_skill/results/invisible_bar_47_pose_aware_contact_skill.json": "5e730bfcb0775a0776da1fa840dcc075de188b8b17b7ab6a9d13cf465e7a2066",
+      "native_pusht_bar_pose_skill/results/invisible_bar_48_pose_aware_contact_skill.json": "85ce2e84ebc6e3808515aedf4406006697869873cbda180e9dccd94ed2ee82dd",
+      "native_pusht_bar_pose_skill/results/invisible_bar_49_pose_aware_contact_skill.json": "73243d90cca9bfcd01dc34c94157e1fc42b9b7521eb48dd1cc4bc2fb420049c1"
+    },
+    "case": 11,
+    "methods": [
+      "position_only_contact_skill",
+      "pose_aware_contact_skill"
+    ],
+    "terminal_error_px": [
+      58.05902545307196,
+      8.366365903736662
+    ],
+    "terminal_success": [
+      false,
+      true
+    ],
+    "aggregate_success": [
+      4,
+      16
+    ],
+    "n": 50,
+    "paired_rgb_npz_sha256": "421c1b6575cae1e16711b5bd37e322627458b78364f42775c0cbf218da78e974"
+  },
+  "cube": {
+    "archive": "WorldEvidence_PLA05Q_Reproduction.zip",
+    "archive_sha256": "627261a1a4092016f2880608201914bd48635253cc97e6c69be9945df8a6edd7",
+    "members": {
+      "pla05q_cube/figures/wall_drop_plan_replay_frames.npz": "3ad06762a33fbbeb8f276e2cd72b3b43c8e171eaa7aa66a62b535ed418dadc1b",
+      "pla05q_cube/figures/wall_detour_replay_frames.npz": "6992b9a30bc746042a2d59ba003b071bc9bbc44bc8511d500b0f1c5b70efe8a5",
+      "pla05q_cube/ablation_results/00_drop_plan.json": "d0e8400f9fc92d1f25adcd9ded344b536f5a94d92d1480ca8e4bec7619fd1196",
+      "pla05q_cube/results/00_detour_wall1.json": "65e4b1646aa60f2bebed22bd377c518d19f16666b76e75fcd3f4f4e634a86c32",
+      "pla05q_cube/verified_summary.json": "72c707e66cf844e6d3249d10566faaa5017d518520d5b0a3fb156308ecf8e140"
+    },
+    "case": 0,
+    "methods": [
+      "drop_plan",
+      "detour"
+    ],
+    "first_success": [
+      -1,
+      63
+    ],
+    "hits": [
+      157,
+      3
+    ],
+    "success": [
+      false,
+      true
+    ],
+    "aggregate_success": [
+      4,
+      34
+    ],
+    "n": 50,
+    "paired_rgb_npz_sha256": "c12fd1436ff8aac7a818ef06ef3328dffb1d9c21df0ae9c453018b87368eaa83"
+  },
+  "reacher": {
+    "archive": "WorldEvidence_PLA05Q_Reproduction.zip",
+    "archive_sha256": "627261a1a4092016f2880608201914bd48635253cc97e6c69be9945df8a6edd7",
+    "members": {
+      "preplay_reacher/state_detour_frames.npz": "30902900e41a9a2ca2b9957ae995f640a62e17f4d09dc64cc66298fc9914f8f6",
+      "preplay_reacher/state_detour_episodes.json": "715e83728fe1418bb611ffa44035850924b196e87ef5a377f8c15467776e8c83",
+      "preplay_reacher/state_detour_summary.json": "1f49651bcbe9ffc5abfcb3074b3dff1cad518caa2805d7df714619458e8ad00e"
+    },
+    "case": 0,
+    "methods": [
+      "direct",
+      "stall_reverse"
+    ],
+    "terminal_error_rad": [
+      1.1369737507613702,
+      0.1817799878662645
+    ],
+    "ever_success": [
+      false,
+      true
+    ],
+    "terminal_success": [
+      false,
+      false
+    ],
+    "aggregate_ever_success": [
+      0,
+      35
+    ],
+    "aggregate_terminal_success": [
+      0,
+      12
+    ],
+    "n": 50,
+    "paired_rgb_npz_sha256": "7fc1b1eb6770c2729e42fe64ea522d1b08fffe7eb743185876e842a912743f6e"
+  },
+  "tworoom": {
+    "archive": "WorldEvidence_TwoRoom_Sparse_Boundary_60_Prospective.zip",
+    "archive_sha256": "f26261f6bf0ab0af7f41ae7b2882e4c4acc1290b6ae9db2cf9e8fe4ba1117dd7",
+    "members": {
+      "sparse_tw/results/generated_compound_04_edge.npz": "6f14df3cbf46553f06f7f0926284d14e08679f9dcd877e36546d283c39256061",
+      "sparse_tw/results/generated_compound_04_interval3.npz": "336499c651f740f6a840141c90d17c4b3becd102017119311bee4ec1b4e95b3d",
+      "sparse_tw/results/generated_compound_04_edge.json": "e9c6ccc7919cf161658a1397359d1bf4ac8aa8e5a44a3ebe27a1b1d5dc3f65ab",
+      "sparse_tw/results/generated_compound_04_interval3.json": "028db7d1af304d150c05251ee0c58f00b1016693d766386efc298fe215071500",
+      "sparse_tw/audit_sparse.json": "7401bb65e9dfc93236dcc45ac6a5560251d486846e2dd248ae7392c5190207eb"
+    },
+    "case": 4,
+    "methods": [
+      "edge",
+      "interval3"
+    ],
+    "first_hit": [
+      null,
+      72
+    ],
+    "hits": [
+      12,
+      1
+    ],
+    "terminal_success": [
+      false,
+      true
+    ],
+    "aggregate_sustained": [
+      4,
+      10
+    ],
+    "n": 10,
+    "paired_rgb_npz_sha256": "46c44d42e0045e74815ece4675670ea726cbab492262232aaea19b5894eb2591",
+    "radius_px": 16,
+    "terminal_distance_px": [
+      19.47230377529306,
+      9.70264486840018
+    ],
+    "trace_sha256": "95fea06774856e0fdbcf5a338f87dc85525751020b7aa54515fa7834a238f3ac",
+    "center_distance_check": {
+      "frames": 202,
+      "max_rgb_center_error_px": [
+        0.18589400541087145,
+        0.19171553255837717
+      ],
+      "terminal_distance_px": [
+        19.47230377529306,
+        9.70264486840018
+      ],
+      "first_hit": [
+        null,
+        72
+      ],
+      "sustained_success": [
+        false,
+        true
+      ]
+    }
+  },
+  "presentation": {
+    "duration_seconds": 38.4,
+    "mp4_resolution": [
+      1920,
+      1080
+    ],
+    "mp4_fps": 30,
+    "gif_resolution": [
+      1440,
+      810
+    ],
+    "gif_fps": 15,
+    "source_observations": "Exact archived native RGB arrays. Control indexing uses the most recent recorded observation, with no interpolation or extrapolation. A completed trajectory retains its last recorded observation. DROID is the original dataset recording, used only in the introductory scene.",
+    "droid_source_sha256": "dfd80c226330ed60b49b2332feb61b68dbb651f1c81e9f6dc821912004b3b7c2",
+    "goal_cube_source": "results/trajectories/cube/goal.png (same publisher source case, independently rendered reference; see results/trajectories/cube/provenance.json)",
+    "mp4_sha256": "2eecbe6bdfebff98d34033cbd2198c87c6fe1a4e399a513c27735f768eb26342",
+    "gif_sha256": "c40e60e65df1477859a0daf4b16b07f2841fc179e0a80567d58807f3091895ac",
+    "tworoom_overlay": "Circle: 16-pixel center-distance threshold. Dot and connecting segment show the exact native agent center and its distance to the goal. The 202 RGB observation centers were independently verified against the native positions; maximum discrepancies were 0.1859 px (baseline) and 0.1918 px (correction). RGB observations are unchanged except for the presentation overlays and scene fades.",
+    "opening_seconds": 5,
+    "framework_seconds": 8.25,
+    "comparison_seconds_per_environment": 3.8,
+    "transition": "Progressive diagram elements and arrows, compact diagram morph, native rollout panels revealed in place, and measured-cohort success bars. The depicted candidate-ranking flow is schematic; native observation frames and goal coordinates are unchanged.",
+    "audio": "none",
+    "framework_morph_seconds": 1.45,
+    "summary_start_seconds": 31.2,
+    "visual_style": "Latin Modern Roman headings, monospaced environment labels, pastel blue and coral palette, neutral gray connectors, and increased annotation clearance. Timing, metrics, native observations, and goal coordinates are unchanged."
+  }
+}

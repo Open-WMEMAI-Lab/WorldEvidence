@@ -1,0 +1,23 @@
+{
+  "reexecuted_trace_count": 621,
+  "exact_original_trace_hashes": 477,
+  "numerically_different_trace_hashes": 144,
+  "archive_parts": [
+    {
+      "file": "WorldEvidence_PLA05C_Reexecuted_Trace_Part1_of_2.zip",
+      "bytes": 80111146,
+      "sha256": "a6eb794766adcf558edd1ab6ea32fcda3630f6047f4838ebce71df594b183529",
+      "md5": "62372a727cff39340dcbb9728db6f211",
+      "trajectories": 356,
+      "verified": true
+    },
+    {
+      "file": "WorldEvidence_PLA05C_Reexecuted_Trace_Part2_of_2.zip",
+      "bytes": 51643528,
+      "sha256": "d5d91483986fecbd2d0afa43a96aff58a883ccb0c1bfd89f0f92ab768d67f22e",
+      "md5": "74ba5f11cb241350c79c2c93c68905c2",
+      "trajectories": 265,
+      "verified": true
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "protocol": "PLA-01 controlled evidence pilot",
+  "version": "1.0",
+  "scope": "analytical simulator, scalar state observations, reset probes; not native world-model checkpoints",
+  "seeds": {"train": 841101, "dev": 841102, "test": 841103, "bootstrap": 841104},
+  "contexts": {"train": 512, "dev": 128, "test": 512},
+  "domains": ["sliding_coulomb", "spring_mass"],
+  "noise_velocity_sd_mps": [0.0, 0.01, 0.03],
+  "noise_position_sd_m": 0.001,
+  "support_steps": 8,
+  "support_force_offsets_N": [-1.5, 1.5, -1.5, 1.5, -1.5, 1.5, -1.5, 1.5],
+  "query_force_offsets_N": [-2.25, -0.75, 0.0, 0.75, 2.25],
+  "support_duration_s": 0.2,
+  "transfer_duration_s": 0.4,
+  "ridge_penalty": 0.25,
+  "memory_bandwidth_N": 0.75,
+  "bootstrap_draws": 4000,
+  "primary": {"method": "ridge_residual", "noise_velocity_sd_mps": 0.01, "duration_s": 0.2, "queries": "nonzero force offsets", "loss": "mean squared differential acceleration-equivalent effect relative to center", "contrast": "redundant minus informative", "unit": "independent paired context", "domains": "macro-average across domains; stratified bootstrap", "direction": "positive"},
+  "secondary": ["informative vs crossed", "informative vs no update", "crossed vs no update", "absolute prediction", "candidate regret", "duration transport", "noise sensitivity", "preserved center response"],
+  "notes": "Internal protocol frozen before first result generation; not externally preregistered. Secondary intervals descriptive, no multiplicity correction. No hyperparameter tuning on test data. All contexts are synthetic."
+}

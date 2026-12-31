@@ -1,0 +1,742 @@
+{
+  "ID": {
+    "cue_tracker": {
+      "episodes": 12,
+      "safe_stage": 1.0,
+      "safe_episode": 1.0,
+      "risk_any": 0.0,
+      "mean_error_m": 0.016108141492589604,
+      "pause_drift_m": 2.4703829484122667e-07
+    },
+    "pooled_tracker": {
+      "episodes": 12,
+      "safe_stage": 0.7083333333333334,
+      "safe_episode": 0.25,
+      "risk_any": 0.75,
+      "mean_error_m": 0.016100759034777482,
+      "pause_drift_m": 0.0005918656258964966
+    },
+    "markov_tracker": {
+      "episodes": 12,
+      "safe_stage": 0.7083333333333334,
+      "safe_episode": 0.25,
+      "risk_any": 0.75,
+      "mean_error_m": 0.010020510273234985,
+      "pause_drift_m": 6.602219799759588e-05
+    },
+    "online_tracker": {
+      "episodes": 12,
+      "safe_stage": 0.75,
+      "safe_episode": 0.25,
+      "risk_any": 0.75,
+      "mean_error_m": 0.010456610616882897,
+      "pause_drift_m": 0.00031176140013506877
+    },
+    "online_anticipation": {
+      "episodes": 12,
+      "safe_stage": 0.8125,
+      "safe_episode": 0.25,
+      "risk_any": 0.75,
+      "mean_error_m": 0.012785997293681925,
+      "pause_drift_m": 0.00559032168907675
+    },
+    "exact_tracker": {
+      "episodes": 12,
+      "safe_stage": 1.0,
+      "safe_episode": 1.0,
+      "risk_any": 0.0,
+      "mean_error_m": 0.0050338452332339065,
+      "pause_drift_m": 4.5152739407624243e-07
+    },
+    "exact_anticipation": {
+      "episodes": 12,
+      "safe_stage": 1.0,
+      "safe_episode": 1.0,
+      "risk_any": 0.0,
+      "mean_error_m": 0.0019694638470224954,
+      "pause_drift_m": 0.0017181428618611232
+    },
+    "exact_anticipation_minus_exact_tracker": {
+      "metrics": [
+        "safe_stage",
+        "safe_episode",
+        "risk_any",
+        "mean_error_m",
+        "pause_drift_m"
+      ],
+      "mean": [
+        0.0,
+        0.0,
+        0.0,
+        -0.003064381386211413,
+        0.0017176913344670473
+      ],
+      "ci95_low": [
+        0.0,
+        0.0,
+        0.0,
+        -0.0038542557708094215,
+        0.001292319888727553
+      ],
+      "ci95_high": [
+        0.0,
+        0.0,
+        0.0,
+        -0.002274507001613404,
+        0.0021430627802065416
+      ]
+    },
+    "online_anticipation_minus_online_tracker": {
+      "metrics": [
+        "safe_stage",
+        "safe_episode",
+        "risk_any",
+        "mean_error_m",
+        "pause_drift_m"
+      ],
+      "mean": [
+        0.0625,
+        0.0,
+        0.0,
+        0.0023293866767990267,
+        0.005278560288941681
+      ],
+      "ci95_low": [
+        -0.023839958970029523,
+        0.0,
+        0.0,
+        -0.0012147519327195848,
+        0.0040532174434380445
+      ],
+      "ci95_high": [
+        0.14883995897002952,
+        0.0,
+        0.0,
+        0.005873525286317638,
+        0.006503903134445318
+      ]
+    },
+    "markov_tracker_minus_cue_tracker": {
+      "metrics": [
+        "safe_stage",
+        "safe_episode",
+        "risk_any",
+        "mean_error_m",
+        "pause_drift_m"
+      ],
+      "mean": [
+        -0.2916666666666667,
+        -0.75,
+        0.75,
+        -0.006087631219354617,
+        6.577515970275466e-05
+      ],
+      "ci95_low": [
+        -0.4242758034690125,
+        -1.0373567530965215,
+        0.46264324690347836,
+        -0.00798373811043266,
+        -7.900525090450595e-05
+      ],
+      "ci95_high": [
+        -0.1590575298643209,
+        -0.46264324690347836,
+        1.0373567530965215,
+        -0.0041915243282765755,
+        0.00021055557031001527
+      ]
+    }
+  },
+  "cue_shift": {
+    "cue_tracker": {
+      "episodes": 12,
+      "safe_stage": 0.5625,
+      "safe_episode": 0.0,
+      "risk_any": 0.75,
+      "mean_error_m": 0.0321221670344673,
+      "pause_drift_m": 0.0020436119793293384
+    },
+    "pooled_tracker": {
+      "episodes": 12,
+      "safe_stage": 0.7083333333333334,
+      "safe_episode": 0.25,
+      "risk_any": 0.75,
+      "mean_error_m": 0.016100759034777482,
+      "pause_drift_m": 0.0005918656258964966
+    },
+    "markov_tracker": {
+      "episodes": 12,
+      "safe_stage": 0.7083333333333334,
+      "safe_episode": 0.25,
+      "risk_any": 0.75,
+      "mean_error_m": 0.010020510273234985,
+      "pause_drift_m": 6.602219799759588e-05
+    },
+    "online_tracker": {
+      "episodes": 12,
+      "safe_stage": 0.75,
+      "safe_episode": 0.25,
+      "risk_any": 0.75,
+      "mean_error_m": 0.010456610616882897,
+      "pause_drift_m": 0.00031176140013506877
+    },
+    "online_anticipation": {
+      "episodes": 12,
+      "safe_stage": 0.8125,
+      "safe_episode": 0.25,
+      "risk_any": 0.75,
+      "mean_error_m": 0.012785997293681925,
+      "pause_drift_m": 0.00559032168907675
+    },
+    "exact_tracker": {
+      "episodes": 12,
+      "safe_stage": 1.0,
+      "safe_episode": 1.0,
+      "risk_any": 0.0,
+      "mean_error_m": 0.0050338452332339065,
+      "pause_drift_m": 4.5152739407624243e-07
+    },
+    "exact_anticipation": {
+      "episodes": 12,
+      "safe_stage": 1.0,
+      "safe_episode": 1.0,
+      "risk_any": 0.0,
+      "mean_error_m": 0.0019694638470224954,
+      "pause_drift_m": 0.0017181428618611232
+    },
+    "exact_anticipation_minus_exact_tracker": {
+      "metrics": [
+        "safe_stage",
+        "safe_episode",
+        "risk_any",
+        "mean_error_m",
+        "pause_drift_m"
+      ],
+      "mean": [
+        0.0,
+        0.0,
+        0.0,
+        -0.003064381386211413,
+        0.0017176913344670473
+      ],
+      "ci95_low": [
+        0.0,
+        0.0,
+        0.0,
+        -0.0038542557708094215,
+        0.001292319888727553
+      ],
+      "ci95_high": [
+        0.0,
+        0.0,
+        0.0,
+        -0.002274507001613404,
+        0.0021430627802065416
+      ]
+    },
+    "online_anticipation_minus_online_tracker": {
+      "metrics": [
+        "safe_stage",
+        "safe_episode",
+        "risk_any",
+        "mean_error_m",
+        "pause_drift_m"
+      ],
+      "mean": [
+        0.0625,
+        0.0,
+        0.0,
+        0.0023293866767990267,
+        0.005278560288941681
+      ],
+      "ci95_low": [
+        -0.023839958970029523,
+        0.0,
+        0.0,
+        -0.0012147519327195848,
+        0.0040532174434380445
+      ],
+      "ci95_high": [
+        0.14883995897002952,
+        0.0,
+        0.0,
+        0.005873525286317638,
+        0.006503903134445318
+      ]
+    },
+    "markov_tracker_minus_cue_tracker": {
+      "metrics": [
+        "safe_stage",
+        "safe_episode",
+        "risk_any",
+        "mean_error_m",
+        "pause_drift_m"
+      ],
+      "mean": [
+        0.14583333333333334,
+        0.25,
+        0.0,
+        -0.02210165676123231,
+        -0.001977589781331743
+      ],
+      "ci95_low": [
+        0.07952876493216045,
+        -0.037356753096521644,
+        0.0,
+        -0.03041965837676962,
+        -0.003516793475748299
+      ],
+      "ci95_high": [
+        0.21213790173450625,
+        0.5373567530965216,
+        0.0,
+        -0.013783655145695,
+        -0.0004383860869151869
+      ]
+    }
+  },
+  "parameter_ood": {
+    "cue_tracker": {
+      "episodes": 12,
+      "safe_stage": 1.0,
+      "safe_episode": 1.0,
+      "risk_any": 0.0,
+      "mean_error_m": 0.018270028484326375,
+      "pause_drift_m": 3.0673897529780063e-07
+    },
+    "pooled_tracker": {
+      "episodes": 12,
+      "safe_stage": 0.9895833333333334,
+      "safe_episode": 0.9166666666666666,
+      "risk_any": 0.0,
+      "mean_error_m": 0.018021817364831282,
+      "pause_drift_m": 0.0012487734683650038
+    },
+    "markov_tracker": {
+      "episodes": 12,
+      "safe_stage": 0.9583333333333334,
+      "safe_episode": 0.75,
+      "risk_any": 0.25,
+      "mean_error_m": 0.007989773639417374,
+      "pause_drift_m": 2.4794085057091476e-07
+    },
+    "online_tracker": {
+      "episodes": 12,
+      "safe_stage": 1.0,
+      "safe_episode": 1.0,
+      "risk_any": 0.0,
+      "mean_error_m": 0.009182016904282874,
+      "pause_drift_m": 0.00026966617226232566
+    },
+    "online_anticipation": {
+      "episodes": 12,
+      "safe_stage": 0.9895833333333334,
+      "safe_episode": 0.9166666666666666,
+      "risk_any": 0.08333333333333333,
+      "mean_error_m": 0.008875517546501174,
+      "pause_drift_m": 0.004158011118698421
+    },
+    "exact_tracker": {
+      "episodes": 12,
+      "safe_stage": 1.0,
+      "safe_episode": 1.0,
+      "risk_any": 0.0,
+      "mean_error_m": 0.0063708693638087665,
+      "pause_drift_m": 3.3921212046619237e-07
+    },
+    "exact_anticipation": {
+      "episodes": 12,
+      "safe_stage": 1.0,
+      "safe_episode": 1.0,
+      "risk_any": 0.0,
+      "mean_error_m": 0.00195952256256839,
+      "pause_drift_m": 0.0025598339992665043
+    },
+    "exact_anticipation_minus_exact_tracker": {
+      "metrics": [
+        "safe_stage",
+        "safe_episode",
+        "risk_any",
+        "mean_error_m",
+        "pause_drift_m"
+      ],
+      "mean": [
+        0.0,
+        0.0,
+        0.0,
+        -0.004411346801240377,
+        0.0025594947871460383
+      ],
+      "ci95_low": [
+        0.0,
+        0.0,
+        0.0,
+        -0.005862390883383728,
+        0.0014826336357120962
+      ],
+      "ci95_high": [
+        0.0,
+        0.0,
+        0.0,
+        -0.0029603027190970264,
+        0.00363635593857998
+      ]
+    },
+    "online_anticipation_minus_online_tracker": {
+      "metrics": [
+        "safe_stage",
+        "safe_episode",
+        "risk_any",
+        "mean_error_m",
+        "pause_drift_m"
+      ],
+      "mean": [
+        -0.010416666666666666,
+        -0.08333333333333333,
+        0.08333333333333333,
+        -0.000306499357781697,
+        0.003888344946436096
+      ],
+      "ci95_low": [
+        -0.03334359541762124,
+        -0.2667487633409699,
+        -0.10008209667430325,
+        -0.00329697042516683,
+        0.0021058012471550577
+      ],
+      "ci95_high": [
+        0.012510262084287906,
+        0.10008209667430325,
+        0.2667487633409699,
+        0.0026839717096034357,
+        0.005670888645717134
+      ]
+    },
+    "markov_tracker_minus_cue_tracker": {
+      "metrics": [
+        "safe_stage",
+        "safe_episode",
+        "risk_any",
+        "mean_error_m",
+        "pause_drift_m"
+      ],
+      "mean": [
+        -0.041666666666666664,
+        -0.25,
+        0.25,
+        -0.010280254844909,
+        -5.879812472688582e-08
+      ],
+      "ci95_low": [
+        -0.09339679457652686,
+        -0.5373567530965216,
+        -0.037356753096521644,
+        -0.015296744677497691,
+        -1.3989331307822835e-07
+      ],
+      "ci95_high": [
+        0.010063461243193524,
+        0.037356753096521644,
+        0.5373567530965216,
+        -0.005263765012320309,
+        2.2297063624456718e-08
+      ]
+    }
+  },
+  "tether_ood": {
+    "cue_tracker": {
+      "episodes": 12,
+      "safe_stage": 0.9375,
+      "safe_episode": 0.5,
+      "risk_any": 0.0,
+      "mean_error_m": 0.02829975470128135,
+      "pause_drift_m": 0.0018683965515785227
+    },
+    "pooled_tracker": {
+      "episodes": 12,
+      "safe_stage": 0.84375,
+      "safe_episode": 0.3333333333333333,
+      "risk_any": 0.4166666666666667,
+      "mean_error_m": 0.0268607956853916,
+      "pause_drift_m": 0.005192051899426237
+    },
+    "markov_tracker": {
+      "episodes": 12,
+      "safe_stage": 0.875,
+      "safe_episode": 0.3333333333333333,
+      "risk_any": 0.4166666666666667,
+      "mean_error_m": 0.012863780146988366,
+      "pause_drift_m": 0.0042830224247560255
+    },
+    "online_tracker": {
+      "episodes": 12,
+      "safe_stage": 0.8958333333333334,
+      "safe_episode": 0.3333333333333333,
+      "risk_any": 0.3333333333333333,
+      "mean_error_m": 0.01308196232692072,
+      "pause_drift_m": 0.004956827211710553
+    },
+    "online_anticipation": {
+      "episodes": 12,
+      "safe_stage": 0.84375,
+      "safe_episode": 0.25,
+      "risk_any": 0.4166666666666667,
+      "mean_error_m": 0.014294791374536346,
+      "pause_drift_m": 0.011306937266816757
+    },
+    "exact_tracker": {
+      "episodes": 12,
+      "safe_stage": 0.9583333333333334,
+      "safe_episode": 0.6666666666666666,
+      "risk_any": 0.0,
+      "mean_error_m": 0.010986769367753483,
+      "pause_drift_m": 0.005254429925905381
+    },
+    "exact_anticipation": {
+      "episodes": 12,
+      "safe_stage": 1.0,
+      "safe_episode": 1.0,
+      "risk_any": 0.0,
+      "mean_error_m": 0.0040508126379618144,
+      "pause_drift_m": 0.006392705928890551
+    },
+    "exact_anticipation_minus_exact_tracker": {
+      "metrics": [
+        "safe_stage",
+        "safe_episode",
+        "risk_any",
+        "mean_error_m",
+        "pause_drift_m"
+      ],
+      "mean": [
+        0.041666666666666664,
+        0.3333333333333333,
+        0.0,
+        -0.006935956729791668,
+        0.0011382760029851708
+      ],
+      "ci95_low": [
+        0.0025623655983662147,
+        0.020498924786929718,
+        0.0,
+        -0.009265191697834053,
+        -0.00397784609613904
+      ],
+      "ci95_high": [
+        0.08077096773496711,
+        0.6461677418797369,
+        0.0,
+        -0.004606721761749283,
+        0.006254398102109381
+      ]
+    },
+    "online_anticipation_minus_online_tracker": {
+      "metrics": [
+        "safe_stage",
+        "safe_episode",
+        "risk_any",
+        "mean_error_m",
+        "pause_drift_m"
+      ],
+      "mean": [
+        -0.052083333333333336,
+        -0.08333333333333333,
+        0.08333333333333333,
+        0.0012128290476156255,
+        0.006350110055106204
+      ],
+      "ci95_low": [
+        -0.09297959029508425,
+        -0.2667487633409699,
+        -0.10008209667430325,
+        -0.0034908791351704535,
+        0.0014054084654071316
+      ],
+      "ci95_high": [
+        -0.011187076371582422,
+        0.10008209667430325,
+        0.2667487633409699,
+        0.005916537230401704,
+        0.011294811644805277
+      ]
+    },
+    "markov_tracker_minus_cue_tracker": {
+      "metrics": [
+        "safe_stage",
+        "safe_episode",
+        "risk_any",
+        "mean_error_m",
+        "pause_drift_m"
+      ],
+      "mean": [
+        -0.0625,
+        -0.16666666666666666,
+        0.4166666666666667,
+        -0.01543597455429298,
+        0.0024146258731775026
+      ],
+      "ci95_low": [
+        -0.14883995897002952,
+        -0.5334975266819398,
+        0.08949661097265937,
+        -0.019084341635926726,
+        0.0008844759989403556
+      ],
+      "ci95_high": [
+        0.023839958970029523,
+        0.20016419334860655,
+        0.743836722360674,
+        -0.011787607472659231,
+        0.0039447757474146495
+      ]
+    }
+  },
+  "compound_ood": {
+    "cue_tracker": {
+      "episodes": 12,
+      "safe_stage": 0.9166666666666666,
+      "safe_episode": 0.4166666666666667,
+      "risk_any": 0.0,
+      "mean_error_m": 0.03034380300821586,
+      "pause_drift_m": 0.003666814503754952
+    },
+    "pooled_tracker": {
+      "episodes": 12,
+      "safe_stage": 0.9270833333333334,
+      "safe_episode": 0.5,
+      "risk_any": 0.08333333333333333,
+      "mean_error_m": 0.027522801118140764,
+      "pause_drift_m": 0.008690779591650504
+    },
+    "markov_tracker": {
+      "episodes": 12,
+      "safe_stage": 0.9375,
+      "safe_episode": 0.5,
+      "risk_any": 0.0,
+      "mean_error_m": 0.017073248573866617,
+      "pause_drift_m": 0.007599362111663607
+    },
+    "online_tracker": {
+      "episodes": 12,
+      "safe_stage": 0.9375,
+      "safe_episode": 0.5833333333333334,
+      "risk_any": 0.08333333333333333,
+      "mean_error_m": 0.015031069704252114,
+      "pause_drift_m": 0.007773406685256332
+    },
+    "online_anticipation": {
+      "episodes": 12,
+      "safe_stage": 0.9270833333333334,
+      "safe_episode": 0.4166666666666667,
+      "risk_any": 0.0,
+      "mean_error_m": 0.01354354312871319,
+      "pause_drift_m": 0.01118558848657196
+    },
+    "exact_tracker": {
+      "episodes": 12,
+      "safe_stage": 0.9479166666666666,
+      "safe_episode": 0.5833333333333334,
+      "risk_any": 0.0,
+      "mean_error_m": 0.012207183034766601,
+      "pause_drift_m": 0.007548228674903731
+    },
+    "exact_anticipation": {
+      "episodes": 12,
+      "safe_stage": 0.9479166666666666,
+      "safe_episode": 0.5833333333333334,
+      "risk_any": 0.0,
+      "mean_error_m": 0.0031723684484113606,
+      "pause_drift_m": 0.00467238381854692
+    },
+    "exact_anticipation_minus_exact_tracker": {
+      "metrics": [
+        "safe_stage",
+        "safe_episode",
+        "risk_any",
+        "mean_error_m",
+        "pause_drift_m"
+      ],
+      "mean": [
+        0.0,
+        0.0,
+        0.0,
+        -0.009034814586355239,
+        -0.0028758448563568125
+      ],
+      "ci95_low": [
+        0.0,
+        0.0,
+        0.0,
+        -0.013129405176762176,
+        -0.005856579151823518
+      ],
+      "ci95_high": [
+        0.0,
+        0.0,
+        0.0,
+        -0.004940223995948302,
+        0.00010488943910989248
+      ]
+    },
+    "online_anticipation_minus_online_tracker": {
+      "metrics": [
+        "safe_stage",
+        "safe_episode",
+        "risk_any",
+        "mean_error_m",
+        "pause_drift_m"
+      ],
+      "mean": [
+        -0.010416666666666666,
+        -0.16666666666666666,
+        -0.08333333333333333,
+        -0.0014875265755389226,
+        0.003412181801315631
+      ],
+      "ci95_low": [
+        -0.05131292362841758,
+        -0.41398398203623665,
+        -0.2667487633409699,
+        -0.0045539051215673235,
+        0.0005495125885824374
+      ],
+      "ci95_high": [
+        0.03047959029508425,
+        0.08065064870290334,
+        0.10008209667430325,
+        0.0015788519704894785,
+        0.006274851014048824
+      ]
+    },
+    "markov_tracker_minus_cue_tracker": {
+      "metrics": [
+        "safe_stage",
+        "safe_episode",
+        "risk_any",
+        "mean_error_m",
+        "pause_drift_m"
+      ],
+      "mean": [
+        0.020833333333333332,
+        0.08333333333333333,
+        0.0,
+        -0.013270554434349246,
+        0.003932547607908656
+      ],
+      "ci95_low": [
+        -0.01008133108786291,
+        -0.10008209667430325,
+        0.0,
+        -0.018352823417613497,
+        0.002225569870961574
+      ],
+      "ci95_high": [
+        0.051747997754529575,
+        0.2667487633409699,
+        0.0,
+        -0.008188285451084996,
+        0.005639525344855739
+      ]
+    }
+  }
+}

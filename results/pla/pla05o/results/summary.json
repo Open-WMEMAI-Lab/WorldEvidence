@@ -1,0 +1,47 @@
+{
+  "contexts": 48,
+  "simulated_planning_integration_steps": 2592000,
+  "metrics": {
+    "short_60": {
+      "stage_mean_mm": [
+        16.8118404947044,
+        12.64590736789495,
+        23.76830792485865
+      ],
+      "stage_success": [
+        11,
+        29,
+        13
+      ],
+      "all_three_success": 2,
+      "mean_goal_error_mm": 17.74201859581934,
+      "mean_completed_goals": 1.1041666666666667
+    },
+    "long_100": {
+      "stage_mean_mm": [
+        22.75475892393736,
+        21.416790011990397,
+        33.65877899943563
+      ],
+      "stage_success": [
+        1,
+        7,
+        4
+      ],
+      "all_three_success": 0,
+      "mean_goal_error_mm": 25.943442645121124,
+      "mean_completed_goals": 0.25
+    }
+  },
+  "short_minus_long_mm": -8.20142404930179,
+  "paired_ci95_mm": [
+    -11.527569637465017,
+    -4.8391042899632355
+  ],
+  "long_minus_short_completed_goals": -0.8541666666666666,
+  "goal_count_ci95": [
+    -1.0833333333333333,
+    -0.6041666666666666
+  ],
+  "mujoco": "3.3.0"
+}

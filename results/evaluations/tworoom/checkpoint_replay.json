@@ -1,0 +1,49 @@
+{
+  "status": "INDEPENDENT_ARCHIVE_CONTENT_AND_METRIC_AUDIT_PASS",
+  "input_archive": {
+    "name": "LeWAM_TwoRoom_1B_RGB_Goal_Remedy_50_Exact_Audited.zip",
+    "sha256": "45f4c9b15b0644c53934ac80e3c146d86324dec338fa0eca9130b47b853c9889"
+  },
+  "independent_archive_audit": {
+    "matched_cases": 50,
+    "episodes": 150,
+    "trace_hashes": 150,
+    "frame_hashes": 150,
+    "gate_blocks_recomputed": 3000,
+    "physical_controls_previously_replayed": 15000,
+    "actor_replans_previously_replayed": 3000,
+    "paired_metrics_match_original_ui_receipt": true
+  },
+  "raw_graph_outputs": {
+    "csv": {
+      "name": "graph_case_metrics.csv",
+      "sha256": "a9d195a8d101ca13c7b9e7d7c549a1db991ffb2478187426bc8388d92dd65c62",
+      "availability": "Recorded Kaggle output; not locally transferred"
+    },
+    "npz": {
+      "name": "graph_case_arrays.npz",
+      "sha256": "1a68da3a406444d40a3b966e68640da88fae5366b19929895180a14363f89453",
+      "availability": "Recorded Kaggle output; not locally transferred"
+    },
+    "vector_pdf": {
+      "name": "WorldEvidence_TwoRoom_Audited_Raw_Data_Figure.pdf",
+      "original_name": "tworoom_1b_rgb_goal_remedy.pdf",
+      "sha256": "c34bee49537930e92f66abceb33e4016f26448c983e9a4a0dd82973fe97033ed",
+      "git_blob_sha": "c331dc689565e1831535313d99b428f38839e66f",
+      "bytes": 23897,
+      "availability": "Exact original downloaded, local-byte verified vector PDF; no raster recreation."
+    },
+    "png": {
+      "name": "WorldEvidence_TwoRoom_Audited_Raw_Data_Figure.png",
+      "original_name": "tworoom_1b_rgb_goal_remedy.png",
+      "sha256": "029cf274367a14c531812c5b1ed29a6bb8be09d3183118e2814dc53a92086897",
+      "git_blob_sha": "224d5c414457ed48bf05f812752b052e1b81edfe",
+      "dimensions_px": [
+        6080,
+        1731
+      ],
+      "availability": "Exact downloaded and independently file-hash verified binary PNG; no modifications"
+    }
+  },
+  "scope": "Native nominal-hard source cases previously examined; one frozen author model with RGB arbitration. No unseen OOD, hardware, or universal safety claim. Independent reader recomputed archived metrics and gate; earlier separate native and neural audits establish simulator and actor replay. CSV/NPZ hashes observed, no local-byte verification for those files. Both original PDF/PNG exact downloaded files locally verified. No manuscript promotion in this receipt."
+}

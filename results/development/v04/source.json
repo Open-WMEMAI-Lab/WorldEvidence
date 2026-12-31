@@ -1,0 +1,10 @@
+{
+  "archive": "worldevidence-confirm-v4.zip",
+  "sha256": "3941738b670537a4945ad8665dd24d1ee17c0de654cd5b689d90d19402b8f9f0",
+  "files": {
+    "dataset_summary.json": {
+      "member": "audit.json",
+      "sha256": "7a2ad877fec7e0c9df8748b91e255c403e16203f555cfc5aaaa80a643119dfb0"
+    }
+  }
+}

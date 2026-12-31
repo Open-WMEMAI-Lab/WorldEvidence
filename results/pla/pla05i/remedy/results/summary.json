@@ -1,0 +1,47 @@
+{
+  "zero": {
+    "mean_act_error_N": 1.3701178427022818,
+    "mean_regret_mm": 7.931265657198082,
+    "failures": 495,
+    "queries": 1152
+  },
+  "last_command": {
+    "mean_act_error_N": 2.225866382567485,
+    "mean_regret_mm": 26.284006132441863,
+    "failures": 734,
+    "queries": 1152
+  },
+  "nominal_filter": {
+    "mean_act_error_N": 0.3858231038475464,
+    "mean_regret_mm": 1.7400420281490605,
+    "failures": 253,
+    "queries": 1152
+  },
+  "all_history_fit": {
+    "mean_act_error_N": 0.03255384035680994,
+    "mean_regret_mm": 0.4311391774037081,
+    "failures": 119,
+    "queries": 1152
+  },
+  "recent_contact_free_observer": {
+    "mean_act_error_N": 1.0185490775058203e-15,
+    "mean_regret_mm": 0.10581329727076133,
+    "failures": 43,
+    "queries": 1152
+  },
+  "oracle": {
+    "mean_act_error_N": 0.0,
+    "mean_regret_mm": 0.0,
+    "failures": 0,
+    "queries": 1152
+  },
+  "nominal_minus_observer_regret_delta_mm": {
+    "mean": 1.6342287308782995,
+    "ci95": [
+      1.2421266381380045,
+      2.0741751609311843
+    ]
+  },
+  "fallback_contexts": 0,
+  "scope": "same source snapshot and candidate controls; simulated branch uses true physical mass/friction/time constant to isolate initialization repair; never claim an end-to-end learned dynamics model"
+}

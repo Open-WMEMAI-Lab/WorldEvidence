@@ -1,0 +1,9 @@
+{
+  "contexts": 60,
+  "scalar_calibration_contexts": 5,
+  "scalar_max_calibration_score_abs_delta": 3.469446951953614e-17,
+  "independent_metric_max_error_delta_mm": 2.842170943040401e-14,
+  "all_saved_gate_choices_verified": true,
+  "all_metrics_recomputed": true,
+  "results_sha256": "60fc2fea826e2faf7b206f489add2962cb8534ea31122d38d38c4b525067bdae"
+}

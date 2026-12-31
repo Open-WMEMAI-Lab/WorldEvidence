@@ -1,0 +1,6 @@
+DROID — Khazatsky et al., A Large-Scale In-the-Wild Robot Manipulation Dataset (2024).
+https://droid-dataset.github.io/ · https://arxiv.org/abs/2403.12945
+Dataset: https://huggingface.co/datasets/lerobot/droid_100/tree/16cf0ac8bcd61bcf7362ea4894d49a462c1b6bab
+Original-data attribution: CC BY 4.0, as identified by the DROID maintainer: https://github.com/droid-dataset/droid/issues/62
+The LeRobot dataset card lists MIT. The original hosted license object was not independently retrieved.
+The demonstration uses 60 recorded RGB frames of episode 25 from the evaluation split, 3.00–8.93 s, presented at 10 Hz. No new robot execution is represented.

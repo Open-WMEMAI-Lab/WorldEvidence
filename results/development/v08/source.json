@@ -1,0 +1,10 @@
+{
+  "archive": "worldevidence-v8-results.zip",
+  "sha256": "5c4c52cd810bbf5675dd37174652f88d2c608d7c9b64110115d2895e6567b2df",
+  "files": {
+    "summary.json": {
+      "member": "evaluation/summary.json",
+      "sha256": "65266aaa0f1f60eee88e2b881e7edec48b5fe554d777f1f3c1f9d6d0415ac527"
+    }
+  }
+}

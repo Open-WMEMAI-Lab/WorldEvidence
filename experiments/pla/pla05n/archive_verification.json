@@ -1,0 +1,7 @@
+{
+  "source_prediction_records_verified": 9,
+  "exact_first64_preserved": true,
+  "dev_test_id_disjoint": true,
+  "correction_exact_array_recomputed": true,
+  "gain": 7.673849315097877
+}

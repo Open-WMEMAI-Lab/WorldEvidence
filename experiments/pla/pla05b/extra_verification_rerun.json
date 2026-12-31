@@ -1,0 +1,36 @@
+{
+  "branches": 46200,
+  "replayed_branches": 792,
+  "exploratory_fallback": {
+    "ID": {
+      "zero_risk": 0.14,
+      "learned_minrisk": 0.14,
+      "oracle_minrisk": 0.14,
+      "learned_minus_zero_ci": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "mass_friction_shift": {
+      "zero_risk": 0.08,
+      "learned_minrisk": 0.06,
+      "oracle_minrisk": 0.04,
+      "learned_minus_zero_ci": [
+        -0.02,
+        -0.04791898298031788,
+        0.007918982980317884
+      ]
+    },
+    "tether_shift": {
+      "zero_risk": 0.05,
+      "learned_minrisk": 0.05,
+      "oracle_minrisk": 0.04,
+      "learned_minus_zero_ci": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  }
+}

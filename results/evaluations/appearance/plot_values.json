@@ -1,0 +1,74 @@
+{
+  "source_sha256": "f290a10d81fa6b2f08b17a4bcaad74d660efff04bcd466e60eadc3a0353a065b",
+  "dataset_sha256": "e7f55f23aa293b967d4b7fbba14230477e7e0341207d26a115ed1ab8242a24d8",
+  "pairs": 256,
+  "plotted_values": [
+    {
+      "metric": "accuracy",
+      "method": "duplicate_clean",
+      "values": [
+        82.6171875,
+        57.421875,
+        61.9140625,
+        50.0
+      ]
+    },
+    {
+      "metric": "accuracy",
+      "method": "augment_dark",
+      "values": [
+        81.8359375,
+        81.25,
+        61.1328125,
+        50.0
+      ]
+    },
+    {
+      "metric": "nre",
+      "method": "duplicate_clean",
+      "values": [
+        0.18991719064156481,
+        0.22529398775174603,
+        0.5214545219356999,
+        1.0
+      ]
+    },
+    {
+      "metric": "nre",
+      "method": "augment_dark",
+      "values": [
+        0.19339835466459285,
+        0.25075190271443853,
+        0.5049746010274135,
+        1.0
+      ]
+    },
+    {
+      "metric": "endpoint_ratio",
+      "method": "duplicate_clean",
+      "values": [
+        0.5285552891889052,
+        0.930436691860906,
+        0.934240513322293,
+        0.9999999999999999
+      ]
+    },
+    {
+      "metric": "endpoint_ratio",
+      "method": "augment_dark",
+      "values": [
+        0.5282403332024702,
+        0.5308674618388074,
+        0.8542569137934442,
+        0.9999999999999999
+      ]
+    }
+  ],
+  "axis_order": [
+    "clean",
+    "attenuation_0.4",
+    "attenuation_0.25",
+    "color_gain"
+  ],
+  "changes": "Typography, marker, colors and layout only"
+}

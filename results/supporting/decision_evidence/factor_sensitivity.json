@@ -1,0 +1,169 @@
+{
+  "status": "exploratory following primary",
+  "groups": [
+    {
+      "bits": 1,
+      "changed": [
+        "damping"
+      ],
+      "mode": "object_two_histories",
+      "contexts": 32,
+      "ambig_fraction": 0.75,
+      "decision_ambig_fraction": 0.6484375,
+      "mean_max_regret_mm": 0.895929768789807
+    },
+    {
+      "bits": 1,
+      "changed": [
+        "damping"
+      ],
+      "mode": "object_and_pusher_two_histories",
+      "contexts": 32,
+      "ambig_fraction": 0.546875,
+      "decision_ambig_fraction": 0.484375,
+      "mean_max_regret_mm": 0.41129134579807136
+    },
+    {
+      "bits": 2,
+      "changed": [
+        "friction"
+      ],
+      "mode": "object_two_histories",
+      "contexts": 32,
+      "ambig_fraction": 0.0,
+      "decision_ambig_fraction": 0.0,
+      "mean_max_regret_mm": 0.0
+    },
+    {
+      "bits": 2,
+      "changed": [
+        "friction"
+      ],
+      "mode": "object_and_pusher_two_histories",
+      "contexts": 32,
+      "ambig_fraction": 0.0,
+      "decision_ambig_fraction": 0.0,
+      "mean_max_regret_mm": 0.0
+    },
+    {
+      "bits": 3,
+      "changed": [
+        "friction",
+        "damping"
+      ],
+      "mode": "object_two_histories",
+      "contexts": 32,
+      "ambig_fraction": 0.0,
+      "decision_ambig_fraction": 0.0,
+      "mean_max_regret_mm": 0.0
+    },
+    {
+      "bits": 3,
+      "changed": [
+        "friction",
+        "damping"
+      ],
+      "mode": "object_and_pusher_two_histories",
+      "contexts": 32,
+      "ambig_fraction": 0.0,
+      "decision_ambig_fraction": 0.0,
+      "mean_max_regret_mm": 0.0
+    },
+    {
+      "bits": 4,
+      "changed": [
+        "mass"
+      ],
+      "mode": "object_two_histories",
+      "contexts": 32,
+      "ambig_fraction": 0.4375,
+      "decision_ambig_fraction": 0.4375,
+      "mean_max_regret_mm": 0.27308289157735643
+    },
+    {
+      "bits": 4,
+      "changed": [
+        "mass"
+      ],
+      "mode": "object_and_pusher_two_histories",
+      "contexts": 32,
+      "ambig_fraction": 0.421875,
+      "decision_ambig_fraction": 0.421875,
+      "mean_max_regret_mm": 0.25361900911221164
+    },
+    {
+      "bits": 5,
+      "changed": [
+        "mass",
+        "damping"
+      ],
+      "mode": "object_two_histories",
+      "contexts": 32,
+      "ambig_fraction": 0.4375,
+      "decision_ambig_fraction": 0.4375,
+      "mean_max_regret_mm": 0.27527419387967655
+    },
+    {
+      "bits": 5,
+      "changed": [
+        "mass",
+        "damping"
+      ],
+      "mode": "object_and_pusher_two_histories",
+      "contexts": 32,
+      "ambig_fraction": 0.421875,
+      "decision_ambig_fraction": 0.421875,
+      "mean_max_regret_mm": 0.2601331120650452
+    },
+    {
+      "bits": 6,
+      "changed": [
+        "mass",
+        "friction"
+      ],
+      "mode": "object_two_histories",
+      "contexts": 32,
+      "ambig_fraction": 0.0859375,
+      "decision_ambig_fraction": 0.0859375,
+      "mean_max_regret_mm": 0.6530781038248432
+    },
+    {
+      "bits": 6,
+      "changed": [
+        "mass",
+        "friction"
+      ],
+      "mode": "object_and_pusher_two_histories",
+      "contexts": 32,
+      "ambig_fraction": 0.0078125,
+      "decision_ambig_fraction": 0.0078125,
+      "mean_max_regret_mm": 0.010765506978263483
+    },
+    {
+      "bits": 7,
+      "changed": [
+        "mass",
+        "friction",
+        "damping"
+      ],
+      "mode": "object_two_histories",
+      "contexts": 32,
+      "ambig_fraction": 0.0859375,
+      "decision_ambig_fraction": 0.0859375,
+      "mean_max_regret_mm": 0.6727553801810262
+    },
+    {
+      "bits": 7,
+      "changed": [
+        "mass",
+        "friction",
+        "damping"
+      ],
+      "mode": "object_and_pusher_two_histories",
+      "contexts": 32,
+      "ambig_fraction": 0.0,
+      "decision_ambig_fraction": 0.0,
+      "mean_max_regret_mm": 0.0
+    }
+  ]
+}

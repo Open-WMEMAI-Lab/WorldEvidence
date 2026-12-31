@@ -1,0 +1,18 @@
+{
+  "experiment": "Real-recorded DROID Cartesian action correspondence diagnostic",
+  "date": "2026-12-17",
+  "dataset": "lerobot/droid_1.0.1",
+  "revision": "71da9dcba338f53889907ac5762a2ebc6c2e55ff",
+  "source_files": {"file-000.parquet":"ed57b64db7a47ad9b0f4e210236c8ba77b22d70f6ba85e8fdb5e5319f32885e6","file-001.parquet":"6c1257a2a10cce0ddfe9834297981f85b2265269524acce46dd28c332ad4ce8b"},
+  "split": "file 000 all valid episodes train; file 001 all valid episodes held-out test; exact episode IDs disjoint; no train/test tuning",
+  "primary_horizon": 5,
+  "secondary_horizons": [1,15],
+  "target": "Observed displacement of end effector x,y,z from t to t+h; dataset declared Cartesian position (meters assumed from DROID conventions, report in dataset units if uncertain).",
+  "features": "Current Cartesian x,y,z, immediate previous observed xyz difference, and h future commanded Cartesian translational velocity vectors at t..t+h-1 (known candidate action sequence). Action-only command sequence, proprio-only history, constant velocity and zero controls.",
+  "mismatch": "Chronological action sequence shifted cyclically across the selected nonoverlapping windows within each episode by floor(number of windows/2). Preserves the full multiset of action windows; requires at least 2 windows. Identical selected states/targets/episode weights across arms. Shuffled controls are not physical executions.",
+  "train": "Equal total weight per training episode. Standardized features (train only), analytic ridge alpha 1.0 normalized to sum per-window weights = number of windows. Fit matched and mismatched training arms independently; test each on true commands and matched arm also on mismatched commands.",
+  "inclusion": "Complete contiguous episodes; exact frame_index sequence 0..L-1, is_first/is_last flags and positive finite timestamps; finite xyz and action velocities; windows t=1,1+h,..., t+h<L, n>=2; record all exclusions by horizon and reason. No success/contact/outcome screening.",
+  "primary_estimand": "Paired mean test-episode MSE (mismatched inference minus matched inference) for model trained on correctly associated actions; secondary training mismatch, proprio-only, action-only, constant velocity and zero baselines. No causal inference or native robot-model claim.",
+  "statistics": "Episode is unit; 10000 percentile bootstrap resamples, 95% interval; primary horizon 5; horizon 1 and 15 descriptive sensitivity only. No cross-lab generalization claim: collector or scene may overlap among splits.",
+  "scope": "Observational recorded robot proprioception and commands, not visual frames, not controlled counterfactual mass/friction, not closed-loop hardware, not a learned-memory world model, not cross-embodiment replication of AdaJEPA."
+}

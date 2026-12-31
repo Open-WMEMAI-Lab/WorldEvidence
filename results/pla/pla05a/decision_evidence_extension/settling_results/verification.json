@@ -1,0 +1,568 @@
+{
+  "contexts": 80,
+  "native_controls": 186880,
+  "native_microsteps": 5606400,
+  "max_abs_state_error": 0.0,
+  "records": [
+    {
+      "path": "cylinder/98700.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "64a77842a012616174b296b2cd646aeace4bafca439d6001ff945b8c245a7dda"
+    },
+    {
+      "path": "cylinder/98701.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "ec4eb808eac5706ceae0b83f79934053934e74f44554c42c664dee5407a27d47"
+    },
+    {
+      "path": "cylinder/98702.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "47cffeac96427abe2797b39cef1d99cd328603b36da99de22d6d92c5c092d8b5"
+    },
+    {
+      "path": "cylinder/98703.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "df55009289df630fff75131f83011110ceb76a91a1c506ed9796f31da978d031"
+    },
+    {
+      "path": "cylinder/98704.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "b05671c383bf941240edbd5f37c5712368102526c77654cdee4615bf1da4e944"
+    },
+    {
+      "path": "cylinder/98705.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "80b62ac8db5f78aa9ba79344e1d48c3fa60bc07f4fb20112869367ae7faf76c6"
+    },
+    {
+      "path": "cylinder/98706.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "ef3074ce03e6918f14f3fbcf3a9997db04c7dcf1093cc37aa8c21b37db9f8147"
+    },
+    {
+      "path": "cylinder/98707.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "e92bf5eac81aa99d5b3d3ceff089d00411f9958973094c569e38342d3ca42c78"
+    },
+    {
+      "path": "cylinder/99700.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "3a0a3549f31f3abd78deed8597b943dcd2030a4d48dabd58e5fcd97b5a58da28"
+    },
+    {
+      "path": "cylinder/99701.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "630e8212bda8b913da953853b422de805732f1e6a04696e48669ea9e6bd624d5"
+    },
+    {
+      "path": "cylinder/99702.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "aaa80530c9cfe5a1ed49f2cf6ece24f893aae82bded26f8a65deaaba6f7638ae"
+    },
+    {
+      "path": "cylinder/99703.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "9000e146a4e663b7da4f88bb7160a2eceb7040f29bbfe6ab5f7006150dc6c970"
+    },
+    {
+      "path": "cylinder/99704.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "b4ed8c3dfe51c6d5f457a96fdba1ffc385ee12d49c709f36ce5da1253229ce48"
+    },
+    {
+      "path": "cylinder/99705.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "0d3e0956ea842dba5cdcabb7582cbe9aaf4aeec66b486dd9c00d14f7a00cf597"
+    },
+    {
+      "path": "cylinder/99706.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "49ae9bb17ca706d053c0a68145fccbe82e33d553226b01c3b4ea77979dd3a703"
+    },
+    {
+      "path": "cylinder/99707.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "4f9d43ef411f93f45c9656a9a6428e54890a4ecf4432be6321fde8a4a91261ae"
+    },
+    {
+      "path": "cylinder/99708.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "ab369b414c66fa02628a85ab4481fab6979fecd9e11d7e108153b657f01d9085"
+    },
+    {
+      "path": "cylinder/99709.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "ce968caf731de5072f8a6304129cbc45332e9948c507e940832aaa25a8b45b43"
+    },
+    {
+      "path": "cylinder/99710.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "2b7c8d1ce5ecb970797be6ad7d6e49ef1aa20706370b6a8b0e94d3467bb5ed2f"
+    },
+    {
+      "path": "cylinder/99711.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "d48bcc9ba0cb7659d69c8fe73f7c27f298715300dfe230b80832fa01c998897a"
+    },
+    {
+      "path": "cylinder/99712.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "23ce469c24b2831ee4f622d936316697d1bb51df58b92822cae52c89dad67e30"
+    },
+    {
+      "path": "cylinder/99713.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "89b03546f491ccd7835d5d8e8e6b0fe534d55ebee0688ec1fd21dc024090ce4a"
+    },
+    {
+      "path": "cylinder/99714.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "5bb68484c2a9bfe61228a97fb173402a0d012b53134e3c5aa999dfd0605f3cff"
+    },
+    {
+      "path": "cylinder/99715.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "db70dc3101c61cbc07ac9f2fd5d88b4d2c1d0dbded5d81b203988a36ab143748"
+    },
+    {
+      "path": "cylinder/99716.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "a7384772bf9b3dabdda0b03069c855d7279b024df1a6df386a1dfeeebf63a67d"
+    },
+    {
+      "path": "cylinder/99717.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "de9db73eeae0f94421f0d42c2605b55912d7f1c2545818a54580bbd764a29777"
+    },
+    {
+      "path": "cylinder/99718.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "4d68f223cb22ac9b094a7c21c0ff521ebdbdd6dd8bee5fff3b204f4f111d2ade"
+    },
+    {
+      "path": "cylinder/99719.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "7c9ec67b9ab1ace6eea0de406515607ccab4381edd1eb1850f0e28b7d6009666"
+    },
+    {
+      "path": "cylinder/99720.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "102024beea84465bdd40c8e1b73adc4774c64103ea63868778b308714f33b3ce"
+    },
+    {
+      "path": "cylinder/99721.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "0d8368c40b50a98adea9a79c0b2b9750ac74cc539a5f162a44f0d27e9622f8ef"
+    },
+    {
+      "path": "cylinder/99722.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "77960771ede59a5cea83f81e8ac10574ac764ebc6b4a4422fa1583316fdc65eb"
+    },
+    {
+      "path": "cylinder/99723.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "c8e1769bab2423a323199eecc4c3d72fc7708a0e07479b9629725fca483e9b3b"
+    },
+    {
+      "path": "cylinder/99724.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "bb330a917e65f504334f68b9c9bddfde2e54cb3cb58200655657ed7bc28fb1f0"
+    },
+    {
+      "path": "cylinder/99725.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "3805fd9d8a3c7dc1f7a25a8012d0f57d75b7a22e8057099f07799009e5e66e0b"
+    },
+    {
+      "path": "cylinder/99726.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "9ab22fb86358623fd6cf81f8e512ceef33a084c88e6525b49cf60df94bb193ea"
+    },
+    {
+      "path": "cylinder/99727.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "0b854929df01e604b8229ea0698b5162513f2683fbd5eb46faeca2a19ce67ae1"
+    },
+    {
+      "path": "cylinder/99728.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "0b1f6c3469e72d84d87c1ec702ca14be4d60a6fc99aa1798facf58c388779f9b"
+    },
+    {
+      "path": "cylinder/99729.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "d17e36103291a83e048998d15883080255de99c12e3ebd1e6c981f8afda2e0b2"
+    },
+    {
+      "path": "cylinder/99730.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "ba32406329e4c8f92e7f12ddd5749177acaabe6789c68a6c7df44228fdb89924"
+    },
+    {
+      "path": "cylinder/99731.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "3613604cb98cad4e0876c93ef5b9ee270af16d8bc2cb28efcd645e4b00f291bc"
+    },
+    {
+      "path": "tether/98700.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "7a6671d9099e8f293fb2a6982f113da042c502e33a664b85621d7e167c4f605d"
+    },
+    {
+      "path": "tether/98701.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "08ce70dc88ccd4636e05820ed43950c72a347a57301e5c78294e283e74512374"
+    },
+    {
+      "path": "tether/98702.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "6edda9bdfbb2ae2c012c11c01f1beb0c561ce4d97e4f90eef11cc0a37e1460a6"
+    },
+    {
+      "path": "tether/98703.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "9272a13302da7507365cab0e8ddff7cca0e2539ad41368f0ac4e38d9ab5fcd62"
+    },
+    {
+      "path": "tether/98704.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "b8b4614eb2596c6ab313b0c1f39505c583496f0fa67aa9f9b134f419b46c34c4"
+    },
+    {
+      "path": "tether/98705.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "e95ae007c5d3d43eefa18d3cecf86ac463d2f8e30fcad52d9d01d8c60635ba34"
+    },
+    {
+      "path": "tether/98706.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "5cff526c061a402c736c26b12111bd5cb7de002ee991c28c8e5198477090c083"
+    },
+    {
+      "path": "tether/98707.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "268cd0bae8f6a616396eac4216f5f510309d0e0f1d02df299ee468e5d9ad5e80"
+    },
+    {
+      "path": "tether/99700.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "6949250031b8ddaeb01066b0be28c9623f4f45b91f53b44820e6fc167a68e21e"
+    },
+    {
+      "path": "tether/99701.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "888751d8138d845c4475e2dc81be78d7fd3ac56af4a7297664a1875e82d4812c"
+    },
+    {
+      "path": "tether/99702.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "c4ef3a0f792caa873202047231742ad15570eaea59a470e6f322fb8a02ac3a1e"
+    },
+    {
+      "path": "tether/99703.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "7f4c045363d48c15b9d324db291ad109fef22b51cd4e65c31fcfe89c8be71fc9"
+    },
+    {
+      "path": "tether/99704.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "6cf3fccbb1529b5991fbce6b43c58b70465f078383d175de51a5b2e6d7100a72"
+    },
+    {
+      "path": "tether/99705.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "1eacc2fa6a86996f0df9cc2ac8f9f88ec14e997f6802ec49a9dfd57f5833c029"
+    },
+    {
+      "path": "tether/99706.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "e8f1b649a8b1a2212dfe7c45064b15ba6f10cd3a234b0126866d351407ec4987"
+    },
+    {
+      "path": "tether/99707.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "43b5954a8801c0bb0670e1e90e5f95c628073b2e265523139082db0a06b84319"
+    },
+    {
+      "path": "tether/99708.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "3f73ad10403835677e81734045edf52a2505ceed4b73f8b7e20cb2f5469c912b"
+    },
+    {
+      "path": "tether/99709.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "2d6e76e17b9510583a39661aa35f0f43c306538415ea8af554030d77a5ee3526"
+    },
+    {
+      "path": "tether/99710.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "8d7836c9c0066adbcf9b7a3027b10e8fd4702bc66f2c25e19e5cb065ac9d0f7e"
+    },
+    {
+      "path": "tether/99711.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "285c88a19b4a26a0d03c52d83f23c0691cd812e660a39acab58805c8127604b0"
+    },
+    {
+      "path": "tether/99712.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "42210ca2d1158bacdbb1d740b7d6c0d130377d95278a1137a2c494970a68beb0"
+    },
+    {
+      "path": "tether/99713.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "07fec873210884872fd21a201be7cba71ce912ec6fcd4cfc41bcd600a99b1d0e"
+    },
+    {
+      "path": "tether/99714.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "b2d93de0fed573c26cef9a5dd93d63a5ff2545ee0e5293b4b36785a639ef1388"
+    },
+    {
+      "path": "tether/99715.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "5a8167427965e9960613c60042a2583998cd4d614557cf75798724ea8612ae9c"
+    },
+    {
+      "path": "tether/99716.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "75fc5b5f3545c3c44405defe17bb8eb4b6c3c5c055622b198f5b289e63a18985"
+    },
+    {
+      "path": "tether/99717.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "085477364ec33c34777863b1e0627eb9093ea58c8313227e1d23d5b08508dfce"
+    },
+    {
+      "path": "tether/99718.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "32d94101da84e30cc83920dbd354996eecb0c40d3928f6bb28d9c86e48fd85f5"
+    },
+    {
+      "path": "tether/99719.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "ec67f148d8f25994ed9a14b742b11ff6abe18362bbb84157b2e448213e538b16"
+    },
+    {
+      "path": "tether/99720.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "1491d7a7b86e1edde20849560351d34fa06f9a41f8fd3bf98e233751bcba7c70"
+    },
+    {
+      "path": "tether/99721.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "0048768916c2bb53be50083de6f0548664eb8d852304260ef0afe12b3efe1d79"
+    },
+    {
+      "path": "tether/99722.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "ccdf5ac2ad55665da0718bc080376f6fa9c2d99726a889dd37e7a3a45d8a262d"
+    },
+    {
+      "path": "tether/99723.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "dd35deb54d5663a00acd017edb3091ae17363e57f52d95cf00e9987ab4f625d8"
+    },
+    {
+      "path": "tether/99724.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "3dcd36a8f2703066b2df8049e2ede86b012d53585e443650b38943d7fb16aa9a"
+    },
+    {
+      "path": "tether/99725.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "143e56d42f48a0ce3c37a84ef75b28b592cd37bbae0d8011e2a7c77f674ad011"
+    },
+    {
+      "path": "tether/99726.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "754770b57bd17977d1bd5947cf78de6cb786cf210d42c92609b7269f6220970a"
+    },
+    {
+      "path": "tether/99727.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "f40b2f0547e98edc007a9fa9d4f9ccaa12b5f81df1c54c992f35b007921ddad7"
+    },
+    {
+      "path": "tether/99728.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "e5e4e9a0ecd0b5f1b82fcab2a0c51aa39331642b70e07f9f5493b17a4d060b67"
+    },
+    {
+      "path": "tether/99729.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "3dbc3f17ce045d82a1f82f004ecf89e453040a80701d1af477f0cda5b1d3002b"
+    },
+    {
+      "path": "tether/99730.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "ac490d39f71443b1d1f07bd6f1c2fe964bf5d5801448f67fcd30599eabf7d742"
+    },
+    {
+      "path": "tether/99731.npz",
+      "controls": 2336,
+      "microsteps": 70080,
+      "max_abs_state_error": 0.0,
+      "sha256": "8fb34c89382272ce4a49427b2811c74e64eb9fff131ec0f3955ecc575c2a0240"
+    }
+  ]
+}

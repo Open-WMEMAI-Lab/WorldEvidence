@@ -1,0 +1,1964 @@
+{
+  "split": "test",
+  "primary": {
+    "noise": 0.025,
+    "contrast": "joint_memory minus component_memory",
+    "design": "both",
+    "branch": "both",
+    "mean": 0.00019494213139728658,
+    "ci95": [
+      0.00015169389949404666,
+      0.0002386577526206913
+    ],
+    "n_contexts": 1024
+  },
+  "contrasts": [
+    {
+      "noise": 0.005,
+      "contrast": "joint_memory minus component_memory",
+      "design": "both",
+      "branch": "both",
+      "mean": 0.000295323523167224,
+      "ci95": [
+        0.0002649067183017241,
+        0.000327357048732034
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "joint_memory minus component_memory",
+      "design": "both",
+      "branch": "return",
+      "mean": -6.0178694634464626e-05,
+      "ci95": [
+        -8.407614507756293e-05,
+        -3.6425397806949265e-05
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "joint_memory minus component_memory",
+      "design": "both",
+      "branch": "alternate",
+      "mean": 0.0006508257409689126,
+      "ci95": [
+        0.000581763309396455,
+        0.0007203803360458931
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "joint_memory minus component_memory",
+      "design": "sparse",
+      "branch": "both",
+      "mean": 0.0005897390846480297,
+      "ci95": [
+        0.0005300129605707888,
+        0.0006496663852238923
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "joint_memory minus component_memory",
+      "design": "sparse",
+      "branch": "return",
+      "mean": -0.00012000159662181266,
+      "ci95": [
+        -0.00016738737085326334,
+        -7.148663697626928e-05
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "joint_memory minus component_memory",
+      "design": "sparse",
+      "branch": "alternate",
+      "mean": 0.0012994797659178722,
+      "ci95": [
+        0.0011692436063722104,
+        0.001438215141461725
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "joint_memory minus component_memory",
+      "design": "balanced",
+      "branch": "both",
+      "mean": 9.079616864183078e-07,
+      "ci95": [
+        7.125113668781728e-07,
+        1.112325576206133e-06
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "joint_memory minus component_memory",
+      "design": "balanced",
+      "branch": "return",
+      "mean": -3.55792647116597e-07,
+      "ci95": [
+        -4.796760317059828e-07,
+        -2.305515159564978e-07
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "joint_memory minus component_memory",
+      "design": "balanced",
+      "branch": "alternate",
+      "mean": 2.171716019953213e-06,
+      "ci95": [
+        1.7644235137868289e-06,
+        2.591319634015571e-06
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "reset minus component_memory",
+      "design": "both",
+      "branch": "both",
+      "mean": -0.00029531675860488226,
+      "ci95": [
+        -0.00038674243203222177,
+        -0.00020209748947488606
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "reset minus component_memory",
+      "design": "both",
+      "branch": "return",
+      "mean": 0.0017440353360580346,
+      "ci95": [
+        0.0015719010605576816,
+        0.001913729164195963
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "reset minus component_memory",
+      "design": "both",
+      "branch": "alternate",
+      "mean": -0.002334668853267799,
+      "ci95": [
+        -0.0026040713490053436,
+        -0.0020843953754350313
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "reset minus component_memory",
+      "design": "sparse",
+      "branch": "both",
+      "mean": -0.0005938337764861568,
+      "ci95": [
+        -0.0007841974044346099,
+        -0.0004070546053584467
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "reset minus component_memory",
+      "design": "sparse",
+      "branch": "return",
+      "mean": 0.003483346364595275,
+      "ci95": [
+        0.003156494405656374,
+        0.003839836142707699
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "reset minus component_memory",
+      "design": "sparse",
+      "branch": "alternate",
+      "mean": -0.0046710139175675895,
+      "ci95": [
+        -0.005179507368935343,
+        -0.004148563341263236
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "reset minus component_memory",
+      "design": "balanced",
+      "branch": "both",
+      "mean": 3.2002592763923175e-06,
+      "ci95": [
+        2.7785307088006377e-06,
+        3.632763311880711e-06
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "reset minus component_memory",
+      "design": "balanced",
+      "branch": "return",
+      "mean": 4.724307520793632e-06,
+      "ci95": [
+        4.213971520103544e-06,
+        5.207372760784589e-06
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "reset minus component_memory",
+      "design": "balanced",
+      "branch": "alternate",
+      "mean": 1.6762110319910036e-06,
+      "ci95": [
+        1.1346654913871637e-06,
+        2.219035898311285e-06
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "recent minus component_memory",
+      "design": "both",
+      "branch": "both",
+      "mean": 0.0022875731891562113,
+      "ci95": [
+        0.002100059730287271,
+        0.0024808833975112736
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "recent minus component_memory",
+      "design": "both",
+      "branch": "return",
+      "mean": 0.003352635621726748,
+      "ci95": [
+        0.003037351929256762,
+        0.0036840777092850877
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "recent minus component_memory",
+      "design": "both",
+      "branch": "alternate",
+      "mean": 0.0012225107565856748,
+      "ci95": [
+        0.0009551061899551009,
+        0.0014947543575852633
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "recent minus component_memory",
+      "design": "sparse",
+      "branch": "both",
+      "mean": 0.004527526433040405,
+      "ci95": [
+        0.00414974001461762,
+        0.004924946450670735
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "recent minus component_memory",
+      "design": "sparse",
+      "branch": "return",
+      "mean": 0.00666308217259653,
+      "ci95": [
+        0.006044153932765777,
+        0.00728044726701951
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "recent minus component_memory",
+      "design": "sparse",
+      "branch": "alternate",
+      "mean": 0.00239197069348428,
+      "ci95": [
+        0.0018560961829798388,
+        0.002934278100588131
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "recent minus component_memory",
+      "design": "balanced",
+      "branch": "both",
+      "mean": 4.76199452720179e-05,
+      "ci95": [
+        4.3052360635350535e-05,
+        5.2163744081504794e-05
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "recent minus component_memory",
+      "design": "balanced",
+      "branch": "return",
+      "mean": 4.21890708569664e-05,
+      "ci95": [
+        3.74551970825961e-05,
+        4.7023143847574125e-05
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "recent minus component_memory",
+      "design": "balanced",
+      "branch": "alternate",
+      "mean": 5.30508196870694e-05,
+      "ci95": [
+        4.702507219917738e-05,
+        5.9271195967499005e-05
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "pooled minus component_memory",
+      "design": "both",
+      "branch": "both",
+      "mean": 0.003185456132034261,
+      "ci95": [
+        0.0030273236064905754,
+        0.0033500632336432934
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "pooled minus component_memory",
+      "design": "both",
+      "branch": "return",
+      "mean": 0.0011805087444589242,
+      "ci95": [
+        0.0011123751940615365,
+        0.0012455533309412919
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "pooled minus component_memory",
+      "design": "both",
+      "branch": "alternate",
+      "mean": 0.005190403519609597,
+      "ci95": [
+        0.004874101773353716,
+        0.00550423686450011
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "pooled minus component_memory",
+      "design": "sparse",
+      "branch": "both",
+      "mean": 0.001755765192382076,
+      "ci95": [
+        0.0016280122607032507,
+        0.0018869323733178528
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "pooled minus component_memory",
+      "design": "sparse",
+      "branch": "return",
+      "mean": 0.00038224958400418505,
+      "ci95": [
+        0.0003112418054289209,
+        0.00045169072402529234
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "pooled minus component_memory",
+      "design": "sparse",
+      "branch": "alternate",
+      "mean": 0.003129280800759967,
+      "ci95": [
+        0.002870560682828198,
+        0.003388215132997445
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "pooled minus component_memory",
+      "design": "balanced",
+      "branch": "both",
+      "mean": 0.004615147071686446,
+      "ci95": [
+        0.0044227535692722844,
+        0.0048234660284094425
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "pooled minus component_memory",
+      "design": "balanced",
+      "branch": "return",
+      "mean": 0.0019787679049136633,
+      "ci95": [
+        0.0018884385785362097,
+        0.002071205126162863
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "pooled minus component_memory",
+      "design": "balanced",
+      "branch": "alternate",
+      "mean": 0.0072515262384592275,
+      "ci95": [
+        0.006853389502478089,
+        0.007653400199467513
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "placebo_component minus component_memory",
+      "design": "both",
+      "branch": "both",
+      "mean": 0.0008216636620429563,
+      "ci95": [
+        0.0006446094604363556,
+        0.0010007658231895398
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "placebo_component minus component_memory",
+      "design": "both",
+      "branch": "return",
+      "mean": 0.0028376156360417544,
+      "ci95": [
+        0.002536428832690479,
+        0.0031542682973150363
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "placebo_component minus component_memory",
+      "design": "both",
+      "branch": "alternate",
+      "mean": -0.0011942883119558413,
+      "ci95": [
+        -0.001550492092396192,
+        -0.0008447712176585394
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "placebo_component minus component_memory",
+      "design": "sparse",
+      "branch": "both",
+      "mean": 0.0016388582137787993,
+      "ci95": [
+        0.001293733500951441,
+        0.0019896786511149215
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "placebo_component minus component_memory",
+      "design": "sparse",
+      "branch": "return",
+      "mean": 0.0056689910912103925,
+      "ci95": [
+        0.005093087523372295,
+        0.0062825513326220965
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "placebo_component minus component_memory",
+      "design": "sparse",
+      "branch": "alternate",
+      "mean": -0.0023912746636527943,
+      "ci95": [
+        -0.003122177821601207,
+        -0.0016718703694235143
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "placebo_component minus component_memory",
+      "design": "balanced",
+      "branch": "both",
+      "mean": 4.469110307113458e-06,
+      "ci95": [
+        3.7226056542594065e-06,
+        5.204771789735086e-06
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "placebo_component minus component_memory",
+      "design": "balanced",
+      "branch": "return",
+      "mean": 6.240180873115692e-06,
+      "ci95": [
+        5.341344998793465e-06,
+        7.13845939828347e-06
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "placebo_component minus component_memory",
+      "design": "balanced",
+      "branch": "alternate",
+      "mean": 2.6980397411112234e-06,
+      "ci95": [
+        1.789926530842819e-06,
+        3.5921548642890994e-06
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "population: sparse minus balanced",
+      "design": "paired",
+      "branch": "both",
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "reset: sparse minus balanced",
+      "design": "paired",
+      "branch": "both",
+      "mean": 0.006383056574333397,
+      "ci95": [
+        0.006139966471875496,
+        0.006616133851004398
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "recent: sparse minus balanced",
+      "design": "paired",
+      "branch": "both",
+      "mean": 0.011459997097864333,
+      "ci95": [
+        0.010926822776460902,
+        0.011993820893084477
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "pooled: sparse minus balanced",
+      "design": "paired",
+      "branch": "both",
+      "mean": 0.0041207087307915755,
+      "ci95": [
+        0.00390877269237328,
+        0.004338178127395081
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "joint_memory: sparse minus balanced",
+      "design": "paired",
+      "branch": "both",
+      "mean": 0.007568921733057556,
+      "ci95": [
+        0.007216480922305269,
+        0.007928935358274797
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "component_memory: sparse minus balanced",
+      "design": "paired",
+      "branch": "both",
+      "mean": 0.0069800906100959455,
+      "ci95": [
+        0.0066703605770944184,
+        0.007288967365406116
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.005,
+      "contrast": "placebo_component: sparse minus balanced",
+      "design": "paired",
+      "branch": "both",
+      "mean": 0.00861447971356763,
+      "ci95": [
+        0.008245540023757176,
+        0.008988805563140237
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "joint_memory minus component_memory",
+      "design": "both",
+      "branch": "both",
+      "mean": 0.00019494213139728658,
+      "ci95": [
+        0.00015169389949404666,
+        0.0002386577526206913
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "joint_memory minus component_memory",
+      "design": "both",
+      "branch": "return",
+      "mean": 0.00010330167122109976,
+      "ci95": [
+        3.906900760720541e-05,
+        0.00017342339419424826
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "joint_memory minus component_memory",
+      "design": "both",
+      "branch": "alternate",
+      "mean": 0.00028658259157347344,
+      "ci95": [
+        0.00019758909940825286,
+        0.00038039841881366257
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "joint_memory minus component_memory",
+      "design": "sparse",
+      "branch": "both",
+      "mean": 0.00034415060615091054,
+      "ci95": [
+        0.00026067876013847915,
+        0.00042998812377972574
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "joint_memory minus component_memory",
+      "design": "sparse",
+      "branch": "return",
+      "mean": 0.0002055550990478057,
+      "ci95": [
+        7.791022407351647e-05,
+        0.0003450820996122999
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "joint_memory minus component_memory",
+      "design": "sparse",
+      "branch": "alternate",
+      "mean": 0.0004827461132540155,
+      "ci95": [
+        0.0003094043991561749,
+        0.0006703865612098264
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "joint_memory minus component_memory",
+      "design": "balanced",
+      "branch": "both",
+      "mean": 4.573365664366265e-05,
+      "ci95": [
+        3.4571793398616335e-05,
+        5.715581425877346e-05
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "joint_memory minus component_memory",
+      "design": "balanced",
+      "branch": "return",
+      "mean": 1.048243394393834e-06,
+      "ci95": [
+        -1.2404089239471874e-05,
+        1.4105749909687839e-05
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "joint_memory minus component_memory",
+      "design": "balanced",
+      "branch": "alternate",
+      "mean": 9.041906989293148e-05,
+      "ci95": [
+        7.036255046129204e-05,
+        0.00011174279478481305
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "reset minus component_memory",
+      "design": "both",
+      "branch": "both",
+      "mean": -9.23077460760873e-05,
+      "ci95": [
+        -0.00018945614591302486,
+        3.743824834421292e-06
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "reset minus component_memory",
+      "design": "both",
+      "branch": "return",
+      "mean": 0.0017709830606667564,
+      "ci95": [
+        0.001599342524175085,
+        0.0019421481223266396
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "reset minus component_memory",
+      "design": "both",
+      "branch": "alternate",
+      "mean": -0.0019555985528189306,
+      "ci95": [
+        -0.002196038666087121,
+        -0.0017209019708702665
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "reset minus component_memory",
+      "design": "sparse",
+      "branch": "both",
+      "mean": -0.0003685075456515085,
+      "ci95": [
+        -0.0005534975006152578,
+        -0.00018536403326196302
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "reset minus component_memory",
+      "design": "sparse",
+      "branch": "return",
+      "mean": 0.003184193450166461,
+      "ci95": [
+        0.002853712285237299,
+        0.0035254566829895887
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "reset minus component_memory",
+      "design": "sparse",
+      "branch": "alternate",
+      "mean": -0.003921208541469478,
+      "ci95": [
+        -0.004375301032831756,
+        -0.0034440307176305134
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "reset minus component_memory",
+      "design": "balanced",
+      "branch": "both",
+      "mean": 0.0001838920534993338,
+      "ci95": [
+        0.0001517941508500189,
+        0.0002169856485707922
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "reset minus component_memory",
+      "design": "balanced",
+      "branch": "return",
+      "mean": 0.00035777267116705186,
+      "ci95": [
+        0.0003241356534461969,
+        0.00039292787591969176
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "reset minus component_memory",
+      "design": "balanced",
+      "branch": "alternate",
+      "mean": 1.0011435831615715e-05,
+      "ci95": [
+        -2.8561996898935868e-05,
+        4.817582517654814e-05
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "recent minus component_memory",
+      "design": "both",
+      "branch": "both",
+      "mean": 0.003289585434640094,
+      "ci95": [
+        0.0030824090179835126,
+        0.003508778678236931
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "recent minus component_memory",
+      "design": "both",
+      "branch": "return",
+      "mean": 0.004128930848449324,
+      "ci95": [
+        0.003814713632443107,
+        0.004458669799424202
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "recent minus component_memory",
+      "design": "both",
+      "branch": "alternate",
+      "mean": 0.002450240020830864,
+      "ci95": [
+        0.0021061694790858333,
+        0.0028065173174617536
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "recent minus component_memory",
+      "design": "sparse",
+      "branch": "both",
+      "mean": 0.004371519768218342,
+      "ci95": [
+        0.004008238545435928,
+        0.004729735010460746
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "recent minus component_memory",
+      "design": "sparse",
+      "branch": "return",
+      "mean": 0.006205821063914215,
+      "ci95": [
+        0.005681930414372123,
+        0.0067848645327621285
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "recent minus component_memory",
+      "design": "sparse",
+      "branch": "alternate",
+      "mean": 0.00253721847252247,
+      "ci95": [
+        0.0019917722270880026,
+        0.0030871802074524416
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "recent minus component_memory",
+      "design": "balanced",
+      "branch": "both",
+      "mean": 0.0022076511010618457,
+      "ci95": [
+        0.0020657049922771617,
+        0.002353715616949984
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "recent minus component_memory",
+      "design": "balanced",
+      "branch": "return",
+      "mean": 0.0020520406329844337,
+      "ci95": [
+        0.0018979302531135123,
+        0.002198160460484717
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "recent minus component_memory",
+      "design": "balanced",
+      "branch": "alternate",
+      "mean": 0.0023632615691392576,
+      "ci95": [
+        0.002162610726866352,
+        0.0025636582198758926
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "pooled minus component_memory",
+      "design": "both",
+      "branch": "both",
+      "mean": 0.0028417893674062924,
+      "ci95": [
+        0.002673216797196629,
+        0.003019728992299434
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "pooled minus component_memory",
+      "design": "both",
+      "branch": "return",
+      "mean": 0.0009139810725728484,
+      "ci95": [
+        0.0008157246616665576,
+        0.0010098326782768227
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "pooled minus component_memory",
+      "design": "both",
+      "branch": "alternate",
+      "mean": 0.004769597662239736,
+      "ci95": [
+        0.004438852848432985,
+        0.005102327613095477
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "pooled minus component_memory",
+      "design": "sparse",
+      "branch": "both",
+      "mean": 0.0017693538058680945,
+      "ci95": [
+        0.0016203409335885954,
+        0.0019230514500667348
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "pooled minus component_memory",
+      "design": "sparse",
+      "branch": "return",
+      "mean": 0.000292247610258646,
+      "ci95": [
+        0.00019289723157282356,
+        0.0003846671925712345
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "pooled minus component_memory",
+      "design": "sparse",
+      "branch": "alternate",
+      "mean": 0.0032464600014775434,
+      "ci95": [
+        0.0029709779666953237,
+        0.003517913342672177
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "pooled minus component_memory",
+      "design": "balanced",
+      "branch": "both",
+      "mean": 0.00391422492894449,
+      "ci95": [
+        0.0036952035974391444,
+        0.0041396204740208825
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "pooled minus component_memory",
+      "design": "balanced",
+      "branch": "return",
+      "mean": 0.001535714534887051,
+      "ci95": [
+        0.0014040662017029031,
+        0.0016665590494089348
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "pooled minus component_memory",
+      "design": "balanced",
+      "branch": "alternate",
+      "mean": 0.006292735323001931,
+      "ci95": [
+        0.005884737930455141,
+        0.006705119703291959
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "placebo_component minus component_memory",
+      "design": "both",
+      "branch": "both",
+      "mean": 0.0009572746816761076,
+      "ci95": [
+        0.0007868588416873899,
+        0.0011281466111121234
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "placebo_component minus component_memory",
+      "design": "both",
+      "branch": "return",
+      "mean": 0.0027893162925198556,
+      "ci95": [
+        0.00251528258310694,
+        0.003084366761570696
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "placebo_component minus component_memory",
+      "design": "both",
+      "branch": "alternate",
+      "mean": -0.0008747669291676404,
+      "ci95": [
+        -0.0012073373942624321,
+        -0.0005334780082694984
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "placebo_component minus component_memory",
+      "design": "sparse",
+      "branch": "both",
+      "mean": 0.001608305661276349,
+      "ci95": [
+        0.0012823312559727697,
+        0.0019422784480333073
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "placebo_component minus component_memory",
+      "design": "sparse",
+      "branch": "return",
+      "mean": 0.005092053994041549,
+      "ci95": [
+        0.004524760637709357,
+        0.005677043389636243
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "placebo_component minus component_memory",
+      "design": "sparse",
+      "branch": "alternate",
+      "mean": -0.0018754426714888508,
+      "ci95": [
+        -0.0025297838454851006,
+        -0.0012145585280279804
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "placebo_component minus component_memory",
+      "design": "balanced",
+      "branch": "both",
+      "mean": 0.0003062437020758662,
+      "ci95": [
+        0.00026074183930180567,
+        0.0003552318614812884
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "placebo_component minus component_memory",
+      "design": "balanced",
+      "branch": "return",
+      "mean": 0.00048657859099816245,
+      "ci95": [
+        0.0004341738936962607,
+        0.0005417539822455357
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "placebo_component minus component_memory",
+      "design": "balanced",
+      "branch": "alternate",
+      "mean": 0.00012590881315356997,
+      "ci95": [
+        6.802856243065487e-05,
+        0.0001818598224697262
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "population: sparse minus balanced",
+      "design": "paired",
+      "branch": "both",
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "reset: sparse minus balanced",
+      "design": "paired",
+      "branch": "both",
+      "mean": 0.005382453150358725,
+      "ci95": [
+        0.005133501755754366,
+        0.005626133832307204
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "recent: sparse minus balanced",
+      "design": "paired",
+      "branch": "both",
+      "mean": 0.008098721416666064,
+      "ci95": [
+        0.007643311529988428,
+        0.00856887232360103
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "pooled: sparse minus balanced",
+      "design": "paired",
+      "branch": "both",
+      "mean": 0.0037899816264331723,
+      "ci95": [
+        0.00358174751607161,
+        0.004005537428857973
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "joint_memory: sparse minus balanced",
+      "design": "paired",
+      "branch": "both",
+      "mean": 0.006233269699016815,
+      "ci95": [
+        0.005919713994746904,
+        0.006556111299338394
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "component_memory: sparse minus balanced",
+      "design": "paired",
+      "branch": "both",
+      "mean": 0.005934852749509567,
+      "ci95": [
+        0.005639295466630011,
+        0.006246220423226582
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.025,
+      "contrast": "placebo_component: sparse minus balanced",
+      "design": "paired",
+      "branch": "both",
+      "mean": 0.007236914708710051,
+      "ci95": [
+        0.0068823127418200635,
+        0.00759529707580687
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "joint_memory minus component_memory",
+      "design": "both",
+      "branch": "both",
+      "mean": 8.510433934858861e-05,
+      "ci95": [
+        5.088058761803837e-05,
+        0.00012024079559860496
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "joint_memory minus component_memory",
+      "design": "both",
+      "branch": "return",
+      "mean": 0.00011498272186869049,
+      "ci95": [
+        6.1303391407056e-05,
+        0.00017548714526477294
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "joint_memory minus component_memory",
+      "design": "both",
+      "branch": "alternate",
+      "mean": 5.522595682848672e-05,
+      "ci95": [
+        -1.5238783392258958e-05,
+        0.00012841418092634808
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "joint_memory minus component_memory",
+      "design": "sparse",
+      "branch": "both",
+      "mean": 0.00012337315704958284,
+      "ci95": [
+        6.79438358917447e-05,
+        0.00017988148963751153
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "joint_memory minus component_memory",
+      "design": "sparse",
+      "branch": "return",
+      "mean": 0.0001805053765586722,
+      "ci95": [
+        8.892709004861957e-05,
+        0.00027996327583400336
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "joint_memory minus component_memory",
+      "design": "sparse",
+      "branch": "alternate",
+      "mean": 6.624093754049344e-05,
+      "ci95": [
+        -5.1154785323535726e-05,
+        0.000191754814627042
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "joint_memory minus component_memory",
+      "design": "balanced",
+      "branch": "both",
+      "mean": 4.683552164759439e-05,
+      "ci95": [
+        1.6367077423323823e-05,
+        7.851653764285024e-05
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "joint_memory minus component_memory",
+      "design": "balanced",
+      "branch": "return",
+      "mean": 4.9460067178708774e-05,
+      "ci95": [
+        1.3348783256429343e-05,
+        8.471044151222436e-05
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "joint_memory minus component_memory",
+      "design": "balanced",
+      "branch": "alternate",
+      "mean": 4.421097611648e-05,
+      "ci95": [
+        2.6649077952292678e-06,
+        8.857917646543946e-05
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "reset minus component_memory",
+      "design": "both",
+      "branch": "both",
+      "mean": 0.0002707302104904657,
+      "ci95": [
+        0.00015532417198849615,
+        0.0003873605229458319
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "reset minus component_memory",
+      "design": "both",
+      "branch": "return",
+      "mean": 0.0016472466964733196,
+      "ci95": [
+        0.0014622391064446874,
+        0.0018309981933327644
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "reset minus component_memory",
+      "design": "both",
+      "branch": "alternate",
+      "mean": -0.0011057862754923881,
+      "ci95": [
+        -0.001334243954313456,
+        -0.0008819852232852763
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "reset minus component_memory",
+      "design": "sparse",
+      "branch": "both",
+      "mean": 7.698943247091322e-05,
+      "ci95": [
+        -7.877628043037249e-05,
+        0.00024232480485716177
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "reset minus component_memory",
+      "design": "sparse",
+      "branch": "return",
+      "mean": 0.0023033168309410323,
+      "ci95": [
+        0.0020044405177141746,
+        0.002611665978976704
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "reset minus component_memory",
+      "design": "sparse",
+      "branch": "alternate",
+      "mean": -0.002149337965999206,
+      "ci95": [
+        -0.0025173210628031636,
+        -0.0018015855504989054
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "reset minus component_memory",
+      "design": "balanced",
+      "branch": "both",
+      "mean": 0.0004644709885100181,
+      "ci95": [
+        0.0003457839529053923,
+        0.0005840202299642835
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "reset minus component_memory",
+      "design": "balanced",
+      "branch": "return",
+      "mean": 0.0009911765620056068,
+      "ci95": [
+        0.0008609780155366981,
+        0.001121060935523626
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "reset minus component_memory",
+      "design": "balanced",
+      "branch": "alternate",
+      "mean": -6.223458498557047e-05,
+      "ci95": [
+        -0.00020345495878365405,
+        7.885812769508175e-05
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "recent minus component_memory",
+      "design": "both",
+      "branch": "both",
+      "mean": 0.0028315255629783754,
+      "ci95": [
+        0.002598170864896781,
+        0.003084712797686534
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "recent minus component_memory",
+      "design": "both",
+      "branch": "return",
+      "mean": 0.00342281397334037,
+      "ci95": [
+        0.0031183210179351164,
+        0.003734852777361512
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "recent minus component_memory",
+      "design": "both",
+      "branch": "alternate",
+      "mean": 0.002240237152616381,
+      "ci95": [
+        0.0018623698134827657,
+        0.0026398169589934416
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "recent minus component_memory",
+      "design": "sparse",
+      "branch": "both",
+      "mean": 0.0031870096048881064,
+      "ci95": [
+        0.0028802539932072293,
+        0.0035088759994859812
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "recent minus component_memory",
+      "design": "sparse",
+      "branch": "return",
+      "mean": 0.004294590007421465,
+      "ci95": [
+        0.0038753187253927784,
+        0.004726406351263081
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "recent minus component_memory",
+      "design": "sparse",
+      "branch": "alternate",
+      "mean": 0.002079429202354748,
+      "ci95": [
+        0.0015940734298096552,
+        0.0025872644671765155
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "recent minus component_memory",
+      "design": "balanced",
+      "branch": "both",
+      "mean": 0.002476041521068645,
+      "ci95": [
+        0.002244066999794774,
+        0.0027106860517897256
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "recent minus component_memory",
+      "design": "balanced",
+      "branch": "return",
+      "mean": 0.0025510379392592753,
+      "ci95": [
+        0.002308021953482668,
+        0.0027990255670122875
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "recent minus component_memory",
+      "design": "balanced",
+      "branch": "alternate",
+      "mean": 0.0024010451028780144,
+      "ci95": [
+        0.0021018813122434346,
+        0.0027095503886186063
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "pooled minus component_memory",
+      "design": "both",
+      "branch": "both",
+      "mean": 0.0019271740150882495,
+      "ci95": [
+        0.0017331839316935135,
+        0.0021264670570869016
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "pooled minus component_memory",
+      "design": "both",
+      "branch": "return",
+      "mean": 0.00033593888557344545,
+      "ci95": [
+        0.00016202804160357208,
+        0.0005021402452137286
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "pooled minus component_memory",
+      "design": "both",
+      "branch": "alternate",
+      "mean": 0.003518409144603053,
+      "ci95": [
+        0.0031765063861627276,
+        0.003853486044835883
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "pooled minus component_memory",
+      "design": "sparse",
+      "branch": "both",
+      "mean": 0.0016754681852397509,
+      "ci95": [
+        0.0014836350191102048,
+        0.0018692243552863599
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "pooled minus component_memory",
+      "design": "sparse",
+      "branch": "return",
+      "mean": 0.00013566537694307214,
+      "ci95": [
+        -3.8235451000419914e-05,
+        0.00030740856618181124
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "pooled minus component_memory",
+      "design": "sparse",
+      "branch": "alternate",
+      "mean": 0.0032152709935364295,
+      "ci95": [
+        0.002865165388255372,
+        0.0035513203560191
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "pooled minus component_memory",
+      "design": "balanced",
+      "branch": "both",
+      "mean": 0.002178879844936748,
+      "ci95": [
+        0.0019432550599195147,
+        0.0024176290400513625
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "pooled minus component_memory",
+      "design": "balanced",
+      "branch": "return",
+      "mean": 0.0005362123942038188,
+      "ci95": [
+        0.00033731654397326064,
+        0.0007388396486058407
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "pooled minus component_memory",
+      "design": "balanced",
+      "branch": "alternate",
+      "mean": 0.003821547295669677,
+      "ci95": [
+        0.0034421245971205023,
+        0.00420965091389804
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "placebo_component minus component_memory",
+      "design": "both",
+      "branch": "both",
+      "mean": 0.0011675734471225136,
+      "ci95": [
+        0.0009948319183433502,
+        0.0013551222473341701
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "placebo_component minus component_memory",
+      "design": "both",
+      "branch": "return",
+      "mean": 0.002497080771135723,
+      "ci95": [
+        0.002216335453803654,
+        0.0027919024336923457
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "placebo_component minus component_memory",
+      "design": "both",
+      "branch": "alternate",
+      "mean": -0.00016193387689069575,
+      "ci95": [
+        -0.0004824837898997624,
+        0.0001555557579365293
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "placebo_component minus component_memory",
+      "design": "sparse",
+      "branch": "both",
+      "mean": 0.001406241190169205,
+      "ci95": [
+        0.0011422434024914978,
+        0.0016700484074303032
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "placebo_component minus component_memory",
+      "design": "sparse",
+      "branch": "return",
+      "mean": 0.003561711482217285,
+      "ci95": [
+        0.0031265540040494927,
+        0.004032935468782182
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "placebo_component minus component_memory",
+      "design": "sparse",
+      "branch": "alternate",
+      "mean": -0.0007492291018788753,
+      "ci95": [
+        -0.0012532836914556727,
+        -0.0002591592108066107
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "placebo_component minus component_memory",
+      "design": "balanced",
+      "branch": "both",
+      "mean": 0.000928905704075822,
+      "ci95": [
+        0.00075462483503243,
+        0.0011107782617008947
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "placebo_component minus component_memory",
+      "design": "balanced",
+      "branch": "return",
+      "mean": 0.0014324500600541605,
+      "ci95": [
+        0.0012447847264962493,
+        0.0016266162822038419
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "placebo_component minus component_memory",
+      "design": "balanced",
+      "branch": "alternate",
+      "mean": 0.00042536134809748364,
+      "ci95": [
+        0.00022699960667472407,
+        0.000627756161091757
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "population: sparse minus balanced",
+      "design": "paired",
+      "branch": "both",
+      "mean": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "reset: sparse minus balanced",
+      "design": "paired",
+      "branch": "both",
+      "mean": 0.0027736739726775058,
+      "ci95": [
+        0.0024763023918862952,
+        0.003081748428440743
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "recent: sparse minus balanced",
+      "design": "paired",
+      "branch": "both",
+      "mean": 0.003872123612536072,
+      "ci95": [
+        0.003497658013380429,
+        0.004256000732574782
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "pooled: sparse minus balanced",
+      "design": "paired",
+      "branch": "both",
+      "mean": 0.0026577438690196134,
+      "ci95": [
+        0.0024474533399928343,
+        0.002874003328777251
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "joint_memory: sparse minus balanced",
+      "design": "paired",
+      "branch": "both",
+      "mean": 0.003237693164118599,
+      "ci95": [
+        0.002929181541527645,
+        0.003533115386812755
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "component_memory: sparse minus balanced",
+      "design": "paired",
+      "branch": "both",
+      "mean": 0.00316115552871661,
+      "ci95": [
+        0.002864386807040448,
+        0.0034592767290578205
+      ],
+      "n_contexts": 1024
+    },
+    {
+      "noise": 0.06,
+      "contrast": "placebo_component: sparse minus balanced",
+      "design": "paired",
+      "branch": "both",
+      "mean": 0.0036384910148099933,
+      "ci95": [
+        0.0032802647376554287,
+        0.003973358283575495
+      ],
+      "n_contexts": 1024
+    }
+  ],
+  "diagnostics": [
+    {
+      "domain": "coupled_spring",
+      "noise": 0.005,
+      "paired_sparse_floor_mean": 0.003659919030463507,
+      "unprobed_only_floor": 0.007319838060927014,
+      "min_nonzero_gain_difference": 0.04005114803637394,
+      "same_observation_sparse": true,
+      "same_signed_force": true,
+      "same_squared_force": true,
+      "probes": 4
+    },
+    {
+      "domain": "coupled_spring",
+      "noise": 0.025,
+      "paired_sparse_floor_mean": 0.003659919030463507,
+      "unprobed_only_floor": 0.007319838060927014,
+      "min_nonzero_gain_difference": 0.04005114803637394,
+      "same_observation_sparse": true,
+      "same_signed_force": true,
+      "same_squared_force": true,
+      "probes": 4
+    },
+    {
+      "domain": "coupled_spring",
+      "noise": 0.06,
+      "paired_sparse_floor_mean": 0.003659919030463507,
+      "unprobed_only_floor": 0.007319838060927014,
+      "min_nonzero_gain_difference": 0.04005114803637394,
+      "same_observation_sparse": true,
+      "same_signed_force": true,
+      "same_squared_force": true,
+      "probes": 4
+    },
+    {
+      "domain": "coupled_viscous",
+      "noise": 0.005,
+      "paired_sparse_floor_mean": 0.005828926427991562,
+      "unprobed_only_floor": 0.011657852855983124,
+      "min_nonzero_gain_difference": 0.04015185270631774,
+      "same_observation_sparse": true,
+      "same_signed_force": true,
+      "same_squared_force": true,
+      "probes": 4
+    },
+    {
+      "domain": "coupled_viscous",
+      "noise": 0.025,
+      "paired_sparse_floor_mean": 0.005828926427991562,
+      "unprobed_only_floor": 0.011657852855983124,
+      "min_nonzero_gain_difference": 0.04015185270631774,
+      "same_observation_sparse": true,
+      "same_signed_force": true,
+      "same_squared_force": true,
+      "probes": 4
+    },
+    {
+      "domain": "coupled_viscous",
+      "noise": 0.06,
+      "paired_sparse_floor_mean": 0.005828926427991562,
+      "unprobed_only_floor": 0.011657852855983124,
+      "min_nonzero_gain_difference": 0.04015185270631774,
+      "same_observation_sparse": true,
+      "same_signed_force": true,
+      "same_squared_force": true,
+      "probes": 4
+    }
+  ],
+  "n_contexts": 1024,
+  "protocol_sha256": "68e2fc657b51ab2af3f1e32161b40f59c8889aa16cfefffef1a8e671a5a8d3c0",
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+  }
+}

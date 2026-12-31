@@ -1,0 +1,26 @@
+[
+  {
+    "bytes": 20301444,
+    "component": "cube_gripper_carry",
+    "path": "components/cube-gripper-carry/training/data/0000011011010011001000118ea3b84206b674e538fb5e390f.lance",
+    "role": "dataset_payload",
+    "sha256": "d5edfa2e0f107e98e3eaf3149eaf19341c69e96f2eb27120cd63f047ff4fb78d",
+    "split": "training"
+  },
+  {
+    "bytes": 20351930,
+    "component": "cube_gripper_carry",
+    "path": "components/cube-gripper-carry/development/data/11000001101001010001000058d62f4b2baa1136a862814316.lance",
+    "role": "dataset_payload",
+    "sha256": "5cf79d9a2c649ac2d76d92329147c74a667426f727360bad7fae86ab52b2f01c",
+    "split": "development"
+  },
+  {
+    "bytes": 20541178,
+    "component": "cube_gripper_carry",
+    "path": "components/cube-gripper-carry/test/data/110110111100110001111100664873429ba94504c9ec17aa84.lance",
+    "role": "dataset_payload",
+    "sha256": "99b6ca64c09c63f3940c324fc4bd696bcf4f787d3ba5f5d70f63ab6f5d269e5d",
+    "split": "test"
+  }
+]

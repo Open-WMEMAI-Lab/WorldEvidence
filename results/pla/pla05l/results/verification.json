@@ -1,0 +1,112 @@
+{
+  "cube_gripper_carry": {
+    "metrics_verified": 16,
+    "comparisons": {
+      "paired_kernel__clean__correct minus history_kernel__clean__correct": {
+        "accuracy_difference_pp": 1.7578125,
+        "paired_bootstrap_95ci_pp": [
+          -0.5859375,
+          4.1015625
+        ]
+      },
+      "history_kernel__clean__correct minus query_kernel__clean__correct": {
+        "accuracy_difference_pp": 29.8828125,
+        "paired_bootstrap_95ci_pp": [
+          26.953125,
+          32.8125
+        ]
+      },
+      "paired_kernel__clean__correct minus query_kernel__clean__correct": {
+        "accuracy_difference_pp": 31.640625,
+        "paired_bootstrap_95ci_pp": [
+          28.7109375,
+          34.5703125
+        ]
+      },
+      "paired_kernel__clean__correct minus paired_kernel__clean__swapped": {
+        "accuracy_difference_pp": 63.28125,
+        "paired_bootstrap_95ci_pp": [
+          57.421875,
+          69.140625
+        ]
+      },
+      "history_kernel__clean__correct minus history_kernel__clean__swapped": {
+        "accuracy_difference_pp": 59.765625,
+        "paired_bootstrap_95ci_pp": [
+          53.90625,
+          65.625
+        ]
+      },
+      "paired_kernel__clean__correct minus paired_kernel__dark_history__correct": {
+        "accuracy_difference_pp": 11.5234375,
+        "paired_bootstrap_95ci_pp": [
+          7.6171875,
+          15.4296875
+        ]
+      },
+      "history_kernel__clean__correct minus history_kernel__dark_history__correct": {
+        "accuracy_difference_pp": 6.8359375,
+        "paired_bootstrap_95ci_pp": [
+          2.9296875,
+          10.7421875
+        ]
+      }
+    },
+    "test_pairs": 256
+  },
+  "robot_arm_mass": {
+    "metrics_verified": 16,
+    "comparisons": {
+      "paired_kernel__clean__correct minus history_kernel__clean__correct": {
+        "accuracy_difference_pp": -5.2734375,
+        "paired_bootstrap_95ci_pp": [
+          -8.59375,
+          -1.953125
+        ]
+      },
+      "history_kernel__clean__correct minus query_kernel__clean__correct": {
+        "accuracy_difference_pp": 11.71875,
+        "paired_bootstrap_95ci_pp": [
+          9.1796875,
+          14.453125
+        ]
+      },
+      "paired_kernel__clean__correct minus query_kernel__clean__correct": {
+        "accuracy_difference_pp": 6.4453125,
+        "paired_bootstrap_95ci_pp": [
+          4.4921875,
+          8.59375
+        ]
+      },
+      "paired_kernel__clean__correct minus paired_kernel__clean__swapped": {
+        "accuracy_difference_pp": 12.890625,
+        "paired_bootstrap_95ci_pp": [
+          8.984375,
+          17.1875
+        ]
+      },
+      "history_kernel__clean__correct minus history_kernel__clean__swapped": {
+        "accuracy_difference_pp": 23.4375,
+        "paired_bootstrap_95ci_pp": [
+          18.359375,
+          28.90625
+        ]
+      },
+      "paired_kernel__clean__correct minus paired_kernel__dark_history__correct": {
+        "accuracy_difference_pp": -0.390625,
+        "paired_bootstrap_95ci_pp": [
+          -1.171875,
+          0.390625
+        ]
+      },
+      "history_kernel__clean__correct minus history_kernel__dark_history__correct": {
+        "accuracy_difference_pp": 0.1953125,
+        "paired_bootstrap_95ci_pp": [
+          0.0,
+          0.5859375
+        ]
+      }
+    },
+    "test_pairs": 256
+  }
+}

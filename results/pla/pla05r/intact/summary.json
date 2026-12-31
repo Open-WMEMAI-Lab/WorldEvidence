@@ -1,0 +1,59 @@
+{
+  "source_suite": "reacher_2c_ood_2x_damping",
+  "source_suite_sha256": "23a298c05343cd55a57784c72c36df5bf3e88875eb09feea7e45aaec70b0c799",
+  "scaler_sha256": "9f2dd4f5758b160435fcb344dd35c7657bc1ebef4b08b2ba720168c25daaa87d",
+  "source_checkpoint_sha256": "a51968d11733b8478cf524dedcbbcb430db9f6ea178fb2111d925db8b51c0ec4",
+  "frozen_model_hash": "6d8e266ecc9f93a63132784ed938df480f30bfb2a8c8e421d47c70a653f6701f",
+  "tasks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "budget": {
+    "plans": 4,
+    "blocks_per_plan": 5,
+    "steps_per_block": 5,
+    "candidate_search": 0
+  },
+  "methods": {
+    "native_direct": {
+      "final_qpos_error_rad": 3.4991929684703402,
+      "min_qpos_error_rad": 3.348131996632674,
+      "final_success_at_0p15rad": 0.0,
+      "ever_success_at_0p15rad": 0.0,
+      "native_transition_mse": 0.706838624831289,
+      "corrected_transition_mse": 0.7068386287428439
+    },
+    "observed_gain": {
+      "final_qpos_error_rad": 3.3595627124065093,
+      "min_qpos_error_rad": 3.1882451435222396,
+      "final_success_at_0p15rad": 0.0,
+      "ever_success_at_0p15rad": 0.0,
+      "native_transition_mse": 0.7070728008635342,
+      "corrected_transition_mse": 0.22426337489159778
+    }
+  },
+  "note": "First eight PreplayWM physical 2x damping source tasks; history-free release actor from manifest [z,m,z*m] loaded strictly with source modules; uses PreplayWM published LeWM action scaling, not independently recomputed from raw HDF5; 0.15rad is local descriptive success; no hardware, no original task-distribution replication. Native Direct H5/RH5 (4 plans) and gain variant; same physical calls and additional diagnostic compute. Not the LeWM candidate-search selector. Actor predictions clip to simulator [-1,1].",
+  "paired_reduction_rad": {
+    "mean": 0.13963025606383084,
+    "ci95": [
+      -0.07123950477268448,
+      0.3751010638576865
+    ],
+    "all_pairs": [
+      -0.2067065374235204,
+      -0.19919546253023546,
+      0.38276852575773157,
+      -0.02775687159632989,
+      -0.08205186416843668,
+      0.4098046944810596,
+      0.7616188687887933,
+      0.07856069520158471
+    ]
+  }
+}

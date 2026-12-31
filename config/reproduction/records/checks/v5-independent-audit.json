@@ -1,0 +1,30 @@
+{
+  "status": "independent_recorded_data_audit_not_physics_rerun",
+  "date": "2026-11-26",
+  "v5": {
+    "physical_sha": "41e435ce3b1e8592f0f6b2580212e68d3b5dbf1e52ab14b93554d6511de0b0ca",
+    "rgb_sha": "7f33b8a644fd6ed689fd7522445d7f4548297d0d0552d3163a254c52f6607720",
+    "evaluation_sha": "f689b0d580a50c63761e834499774c49f8d75339b7a919d722d357c6dccc8b65",
+    "contexts": 112,
+    "physical_rollouts": 30464,
+    "transitions": 3411968,
+    "rgb_frames": 8064,
+    "recomputed_oracle_records": 960
+  },
+  "v4": {
+    "physical_sha": "3941738b670537a4945ad8665dd24d1ee17c0de654cd5b689d90d19402b8f9f0",
+    "verified_shards": 192
+  },
+  "lewm": {
+    "original_sha": "bf1d7ffe4efab3105a0ecfd700a5855d8b2ef57a8a1b158c028e7089d4da185d",
+    "evidence_sha": "ea0ab61c74661a6ab09934b5dd0b24a8113434ca8d740b9e2065cea274375ee9",
+    "episodes": 50,
+    "successes": 43,
+    "verified_video_files": 50
+  },
+  "empirical_v3": {
+    "sha": "2722f5375727759b16f4e55ad5334077c2afa7b23ebbfdfff747c14c3545e48e",
+    "records": 12288
+  },
+  "binary_upload": "not performed"
+}

@@ -1,0 +1,62 @@
+{
+  "status": "independent_saved_prediction_record_replay_20261129",
+  "records": 211200,
+  "unique_target_windows": 148801,
+  "unique_target_episodes": 2400,
+  "folds": 10,
+  "candidate_fits": 840,
+  "selected_fits": 420,
+  "nonconverged_candidates": 0,
+  "nonconverged_selected": 0,
+  "max_record_delta_m": 1.0432314970221235e-8,
+  "archive_crc_passed": 7,
+  "identical_v10_checkpoint_and_both_final_zips": {
+    "bytes": 153536708,
+    "sha256": "d2b55a8528cf38b6f5e31233c4f4ec98e2323fc311736d792f400c6599c979a6"
+  },
+  "macro_mm": {
+    "lift_within": {
+      "persistence": 10.87115,
+      "random_robust": 10.25097,
+      "conditional_robust": 10.71048,
+      "gain_robust": 11.3466,
+      "full_robust": 10.22453,
+      "blind_robust": 10.49907
+    },
+    "push_to_lift": {
+      "persistence": 10.87115,
+      "random_robust": 11.32933,
+      "conditional_robust": 11.57757,
+      "gain_robust": 12.2531,
+      "full_robust": 11.30359,
+      "blind_robust": 11.3749
+    }
+  },
+  "strata": {
+    "lift_within": {
+      "random_robust": {
+        "low_m": 0.0037546432577073574,
+        "high_m": 0.039196647703647614,
+        "over50_fraction": 0.022948854800709063
+      },
+      "gain_robust": {
+        "low_m": 0.006379323825240135,
+        "high_m": 0.03350105173885822,
+        "over50_fraction": 0.016019005534189473
+      }
+    },
+    "push_to_lift": {
+      "random_robust": {
+        "low_m": 0.004328485764563084,
+        "high_m": 0.04308575987815857,
+        "over50_fraction": 0.030353005324799242
+      },
+      "gain_robust": {
+        "low_m": 0.005750381853431463,
+        "high_m": 0.042361685633659364,
+        "over50_fraction": 0.030118142875634735
+      }
+    }
+  },
+  "limitations": "Recomputed all saved errors using grouped float64 accumulation and verified original fold hashes, disjoint saved indices, aggregate unique label budgets, shared initial selections and validation candidate minima. No prepared Lift archive supplied; cannot reconstruct source data, per-episode train budgets, coefficient inference or sensor strata independently. Uploaded audit reports coefficient and selection replay; not new independent evidence in this pass."
+}

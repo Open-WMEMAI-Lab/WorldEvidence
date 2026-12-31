@@ -1,0 +1,8 @@
+{
+  "criterion": "minimum Development NRE + endpoint ratio, across the two frozen kernel methods; fixed before new fourth-fragment confirmation; earlier pilot confirmation and Test results already partly viewed, so only fourth-fragment evaluation is fresh",
+  "selected": {
+    "contact_friction": "paired_kernel",
+    "action_strength": "paired_kernel",
+    "motion_damping": "history_kernel"
+  }
+}

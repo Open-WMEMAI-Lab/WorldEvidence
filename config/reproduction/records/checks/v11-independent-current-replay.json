@@ -1,0 +1,43 @@
+{
+  "status": "current_turn_independent_v11_saved_coefficient_replay",
+  "jobs": 72,
+  "candidate_fits": 1152,
+  "prediction_rows": 5187480,
+  "metric_groups": 720,
+  "max_coordinate_delta_m": 2.2351741790771484e-8,
+  "max_episode_error_delta_m": 2.875471388774642e-10,
+  "max_validation_scaled_delta": 5.960464477539063e-8,
+  "per_episode_budget_checks": 805560,
+  "quartile_checks": 920640,
+  "archive_crc_sha_passed": 6,
+  "exact_cross_cohort_episode_overlap": 0,
+  "prepared": {
+    "weak": {
+      "episodes": 2395,
+      "transitions": 3601731,
+      "windows": 43111,
+      "robots": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "smooth": {
+      "episodes": 2400,
+      "transitions": 3618065,
+      "windows": 43229,
+      "robots": [
+        1,
+        3,
+        5,
+        6,
+        7,
+        8
+      ]
+    }
+  },
+  "limits": "Saved coefficients, transforms and split replay; no independent original LMDB reconstruction, acquisition residual re-fit or hardware deployment."
+}

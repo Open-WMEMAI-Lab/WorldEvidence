@@ -1,0 +1,13 @@
+{
+ "question":"At exactly the same continuing physical state, can observed tracking residual predict whether refreshing the native ACT chunk improves the subsequent physical outcome?",
+ "model":"aadarshram/act_pusht pinned native ACT 100-step chunk",
+ "source_seeds":[11501,11502,11503,11504,11505,11506,11507,11508,11509,11510,11511,11512,11513,11514,11515,11516,11517,11518,11519,11520,11521,11522,11523,11524],
+ "test_seeds":[11601,11602,11603,11604,11605,11606,11607,11608,11609,11610,11611,11612,11613,11614,11615,11616,11617,11618,11619,11620,11621,11622,11623,11624],
+ "conditions":["nominal","switch"],
+ "branch_times":[16,35,55,80],
+ "branch_horizon":15,
+ "label":"fresh vs stale final physical goal overlap (fresh minus stale), no intervention on hidden state; equal action duration",
+ "primary":"test switch per-context paired regret reduction vs fixed second/fourth query allocation using exactly two of four opportunities, a causal sequential feature-only selection that forces query when remaining count equals budget; practical improvement 0.025 overlap; descriptive bootstrap",
+ "baselines":["fixed positions 1,3 zero-based","tracking residual ranking threshold source median training context; online sequential limit/force","ridge on tracking","extra trees using current observation, past actions and residual"],
+ "limitations":"branch alternatives share immutable unrefreshed prefix, so this is decision-local causal evaluation and not a full new rollout. No hidden state, goal overlap, or future observation used as predictor input. Fresh and stale branch oracle is privileged diagnostic only. Source training labels only nominal; test includes nominal and switched physics as independent cohort. Source switch results retained as predeclared secondary heldout domain, not used for training."
+}

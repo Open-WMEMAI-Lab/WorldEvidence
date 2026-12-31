@@ -1,0 +1,23 @@
+{
+  "nested_training": {
+    "1200": {
+      "complete_trajectories_per_mode": 15,
+      "locked_fit_exact": true
+    },
+    "2400": {
+      "complete_trajectories_per_mode": 30,
+      "locked_fit_exact": true
+    },
+    "4800": {
+      "complete_trajectories_per_mode": 60,
+      "locked_fit_exact": true
+    },
+    "9600": {
+      "complete_trajectories_per_mode": 120,
+      "locked_fit_exact": true
+    }
+  },
+  "parent_full_source_weights_exact": true,
+  "shared_beam_equivalence_queries": 1536,
+  "shared_beam_action_and_original_diagnostics_exact": true
+}

@@ -1,0 +1,7 @@
+task,condition,random,reactive,greedy,lookahead,guarded
+FetchPush-v4,id,0.0,87.5,56.25,62.5,87.5
+FetchPush-v4,joint,0.0,0.0,6.25,6.25,0.0
+FetchPush-v4,joint_delay,0.0,0.0,0.0,0.0,0.0
+FetchSlide-v4,id,0.0,68.75,37.5,56.25,68.75
+FetchSlide-v4,joint,0.0,0.0,0.0,0.0,0.0
+FetchSlide-v4,joint_delay,0.0,0.0,0.0,0.0,0.0

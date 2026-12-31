@@ -1,0 +1,9 @@
+{
+ "source":"branch_protocol.json nominal source seeds only; no test labels used",
+ "test_seeds":[11701,11702,11703,11704,11705,11706,11707,11708,11709,11710,11711,11712],
+ "conditions":["nominal","switch"],
+ "methods":["fixed","tracking","benefit_tree"],
+ "rule":"two of four opportunities 16,35,55,80; fixed selects 35 and 80; tracking threshold median source tracking; benefit_tree ExtraTrees label is signed physical outcome advantage fresh minus stale; regression threshold median source prediction; force use remaining quota; initial and step 100 native queries; 4 total model queries; no future data, no regime signal, no reset environment",
+ "primary":"test switch final coverage difference benefit_tree minus fixed, paired independent seeds, practical threshold 0.05; report max coverage, success, contact counts, tracking separately; 12 pairs exploratory",
+ "falsification":"if learned gate fails to outperform fixed schedule practically, no new architecture justified; compare calibration and benefit distribution; no claim of safety from coverage"
+}

@@ -1,0 +1,25 @@
+{
+  "measurement_bundle_sha256": "67264a3136bb4f693204667e0fa9e270942c65e11e45b114756a74e54da50dd9",
+  "files": {
+    "jobs.json": {
+      "archive_member": "worldevidence-v12-checkpoint/summary.json",
+      "sha256": "a97da9aa3261a1e8958685789cdab0b4e8405ad3678fd4ab36a52962c8210219"
+    },
+    "summary.json": {
+      "archive_member": "worldevidence-v12-independent-audit/audit.json",
+      "sha256": "0e8cf3cf1245e1ef674a1964a9c839bf9738652fa54d5767efe8fa90849c87fe"
+    },
+    "negative_controls.json": {
+      "archive_member": "worldevidence-v12-negative-controls/report.json",
+      "sha256": "418d6326be59dd1b01a873e287293ed67809207ad5607d50c8f5d19eba076d84"
+    },
+    "gate_calibration.json": {
+      "archive_member": "worldevidence-v12-independent-audit/gate-calibration.json",
+      "sha256": "126e0188d64bc3c0b953a12129516209f38f821546fdf1dfc7c749c65b667796"
+    },
+    "sensor_strata.json": {
+      "archive_member": "worldevidence-v12-independent-audit/sensor-strata.json",
+      "sha256": "25af02ec7843af343a6b1cb525174c029bdc1578abdfc064dd27e823ffb3c9a1"
+    }
+  }
+}

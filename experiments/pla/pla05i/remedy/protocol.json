@@ -1,0 +1,14 @@
+{
+  "study": "PLA05H: actuator-state omission and replay-consensus failure",
+  "status": "protocol fixed before new native executions; archived LIBERO analysis is retrospective",
+  "hypotheses": ["Two reconstructions that share an omitted actuator-state variable can agree on an action yet disagree with the fully restored native source.", "Restoring the omitted actuator state alone, holding the rest of the integration state fixed, eliminates the intervention-induced discrepancy."],
+  "simulator": "MuJoCo 3.3.0, force-controlled Cartesian pusher and a sliding block, native integration",
+  "cohorts": {"calibration": {"seed": 64351, "contexts": 64, "mass_kg": [0.09,0.16], "friction": [0.24,0.48], "time_constant_s": [0.07,0.12]}, "test": {"seed": 79131, "contexts": 96, "mass_kg": [0.16,0.24], "friction": [0.48,0.72], "time_constant_s": [0.12,0.19]}},
+  "actions": "five fixed motor commands; source warm-up randomized before branch reset; horizons 20, 60, 120 integration steps at dt=0.004 s",
+  "goals": "object XY at source branch boundary plus 9 fixed metric offsets, no future source labels used to define goals",
+  "interventions": ["full integration state source", "identical state with zero actuator activation", "identical state with activation set to last control", "act-only restore from zero activation"],
+  "primary": "For each horizon, report fraction of all queries where both incomplete protocols choose same action, false consensus conditional on agreement (>0.5mm source regret), source regret, coverage and risk after calibration on distinct contexts. Paired context bootstrap on aggregate quantities; fixed seed 2344.",
+  "calibration": "Worst pairwise cost-gap residual across each calibration context's goals and candidates, separately for each horizon. 95% split-conformal order statistic (no coverage guarantee under test parameter shift). Select using midpoint of two incomplete replay costs; compare against simple consensus and independent absolute-endpoint bound. No test-label tuning.",
+  "controls": "Exact source versus act-only restoration, task-independent fixed goals, identical controls and visible mechanics at interventions. Archive output is source-reference, not physical ground truth.",
+  "limitations": "Synthetic native MuJoCo experiment; no physical hardware, not a foundation model, no AGI proof. All results regardless of direction retained."
+}

@@ -1,0 +1,215 @@
+{
+  "original_payloads": {
+    "ogbcube_1b_hard_3d_pickplace.json": {
+      "sha256": "c4b9c24c93d3c5a50e15203893fef222496a5446d833af76c6636c51ec0ddae7",
+      "publisher_git_blob": "90fa597d61c17bb9f206263adbe620b6de029efa",
+      "bytes": 206881,
+      "tasks": 50
+    },
+    "ogbcube_2b_ood_invisible_3d_wall.json": {
+      "sha256": "becf7a641ca1a5ed9bf898f95cc95af231c9505b6605903c3545fc369b2b3c16",
+      "publisher_git_blob": "7413275f8922c83f6817b41c49748629dcc8a78d",
+      "bytes": 221959,
+      "tasks": 50
+    },
+    "ogbcube_2c_ood_2p5x_mass.json": {
+      "sha256": "298a8c6e577f23089b934644eb6854001a8cf0832c4ff49157c263a7527e0a8d",
+      "publisher_git_blob": "c433a965fa92ab95f20e32bcba63612f0f97c09b",
+      "bytes": 207545,
+      "tasks": 50
+    }
+  },
+  "source_wall_overlap_checks": {
+    "start_cube_pos": 0,
+    "start_eff_pos": 0,
+    "goal_cube_pos": 0,
+    "goal_eff_pos": 0
+  },
+  "native_trajectories_verified": 350,
+  "total_native_controls": 34683,
+  "groups": {
+    "clean_direct": {
+      "n": 50,
+      "success": 50,
+      "mean_terminal_distance_mm": 29.931575296592296,
+      "mean_wall_interventions": 0.0,
+      "mean_first_hit_steps_successes_only": 53.36,
+      "max_initial_effector_discrepancy_mm": 0.8378359614843784,
+      "max_initial_cube_discrepancy_mm": 0.0
+    },
+    "wall_direct": {
+      "n": 50,
+      "success": 2,
+      "mean_terminal_distance_mm": 249.70929318477903,
+      "mean_wall_interventions": 148.84,
+      "mean_first_hit_steps_successes_only": 104.0,
+      "max_initial_effector_discrepancy_mm": 0.8378359614843784,
+      "max_initial_cube_discrepancy_mm": 0.0
+    },
+    "wall_detour": {
+      "n": 50,
+      "success": 34,
+      "mean_terminal_distance_mm": 98.90809020781246,
+      "mean_wall_interventions": 44.58,
+      "mean_first_hit_steps_successes_only": 78.1470588235294,
+      "max_initial_effector_discrepancy_mm": 0.8378359614843784,
+      "max_initial_cube_discrepancy_mm": 0.0
+    },
+    "wall_drop_plan": {
+      "n": 50,
+      "success": 4,
+      "mean_terminal_distance_mm": 209.31668044306292,
+      "mean_wall_interventions": 116.88,
+      "mean_first_hit_steps_successes_only": 143.75,
+      "max_initial_effector_discrepancy_mm": 0.8378359614843784,
+      "max_initial_cube_discrepancy_mm": 0.0
+    },
+    "mass1": {
+      "n": 50,
+      "success": 50,
+      "mean_terminal_distance_mm": 32.40208557412445,
+      "mean_wall_interventions": 0.0,
+      "mean_first_hit_steps_successes_only": 44.12,
+      "max_initial_effector_discrepancy_mm": 1.0719028955839305,
+      "max_initial_cube_discrepancy_mm": 0.0,
+      "actual_native_mass_kg": 0.07936000000000001,
+      "actual_native_inertia": [
+        2.116266666666667e-05,
+        2.116266666666667e-05,
+        2.116266666666667e-05
+      ]
+    },
+    "mass2.5": {
+      "n": 50,
+      "success": 50,
+      "mean_terminal_distance_mm": 32.521587069442944,
+      "mean_wall_interventions": 0.0,
+      "mean_first_hit_steps_successes_only": 44.06,
+      "max_initial_effector_discrepancy_mm": 1.0719028955839305,
+      "max_initial_cube_discrepancy_mm": 0.0,
+      "actual_native_mass_kg": 0.19840000000000002,
+      "actual_native_inertia": [
+        5.290666666666667e-05,
+        5.290666666666667e-05,
+        5.290666666666667e-05
+      ]
+    },
+    "mass4": {
+      "n": 50,
+      "success": 50,
+      "mean_terminal_distance_mm": 31.708115988295518,
+      "mean_wall_interventions": 0.0,
+      "mean_first_hit_steps_successes_only": 43.32,
+      "max_initial_effector_discrepancy_mm": 1.0719028955839305,
+      "max_initial_cube_discrepancy_mm": 0.0,
+      "actual_native_mass_kg": 0.31744000000000006,
+      "actual_native_inertia": [
+        8.465066666666668e-05,
+        8.465066666666668e-05,
+        8.465066666666668e-05
+      ]
+    }
+  },
+  "comparisons": {
+    "wall_detour minus wall_direct": {
+      "success": {
+        "difference": 64.0,
+        "paired_bootstrap_95CI": [
+          50.0,
+          76.0
+        ]
+      },
+      "terminal_distance": {
+        "difference": -150.8012029769666,
+        "paired_bootstrap_95CI": [
+          -185.6688654042603,
+          -113.30534895490604
+        ]
+      },
+      "hits": {
+        "difference": -104.26,
+        "paired_bootstrap_95CI": [
+          -123.2,
+          -83.72
+        ]
+      },
+      "converted_failures": 32,
+      "converted_losses": 0
+    },
+    "wall_detour minus wall_drop_plan": {
+      "success": {
+        "difference": 60.0,
+        "paired_bootstrap_95CI": [
+          46.0,
+          74.0
+        ]
+      },
+      "terminal_distance": {
+        "difference": -110.40859023525049,
+        "paired_bootstrap_95CI": [
+          -145.09027606030477,
+          -75.02274265388442
+        ]
+      },
+      "hits": {
+        "difference": -72.3,
+        "paired_bootstrap_95CI": [
+          -89.301,
+          -54.859500000000004
+        ]
+      },
+      "converted_failures": 30,
+      "converted_losses": 0
+    },
+    "mass2.5 minus mass1": {
+      "success": {
+        "difference": 0.0,
+        "paired_bootstrap_95CI": [
+          0.0,
+          0.0
+        ]
+      },
+      "terminal_distance": {
+        "difference": 0.11950149531849495,
+        "paired_bootstrap_95CI": [
+          -1.0699190712070865,
+          1.457381432491692
+        ]
+      },
+      "hits": {
+        "difference": 0.0,
+        "paired_bootstrap_95CI": [
+          0.0,
+          0.0
+        ]
+      },
+      "converted_failures": 0,
+      "converted_losses": 0
+    },
+    "mass4 minus mass1": {
+      "success": {
+        "difference": 0.0,
+        "paired_bootstrap_95CI": [
+          0.0,
+          0.0
+        ]
+      },
+      "terminal_distance": {
+        "difference": -0.6939695858289257,
+        "paired_bootstrap_95CI": [
+          -2.02338260623253,
+          0.8199211417043909
+        ]
+      },
+      "hits": {
+        "difference": 0.0,
+        "paired_bootstrap_95CI": [
+          0.0,
+          0.0
+        ]
+      },
+      "converted_failures": 0,
+      "converted_losses": 0
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "archive": "WorldEvidence_PLA03D_Complete.zip",
+  "sha256": "446d69c732d3b70e4333704e547db911b600445eaa2ec4931c459666008ab8f3",
+  "files": {
+    "summary.json": {
+      "member": "WorldEvidence_PLA03D/results/analysis.json",
+      "sha256": "405b1fc152bbc0f5154b7e2085597f2d27eaac98ec2ab9c5a79d2786d487d492"
+    },
+    "prior_factor.json": {
+      "member": "WorldEvidence_PLA03D/results/prior_factor_audit.json",
+      "sha256": "3d3da1c8eb27fe660487577ce07fe1ba8dfa82e01a26c448eb9c693156077d7f"
+    },
+    "supplementary.json": {
+      "member": "WorldEvidence_PLA03D/results/supplementary.json",
+      "sha256": "fa83f1fcd28f351233ef26a855e6c181bea0435fea28d765a6b605a8a5968e2a"
+    },
+    "metrics.csv": {
+      "member": "WorldEvidence_PLA03D/results/metrics.csv",
+      "sha256": "6c353e201510b98a749b3272b16ef411bdebe7ffd6d37baba94f4f53270deecc"
+    },
+    "friction/summary.json": {
+      "member": "WorldEvidence_PLA03D/friction_extension/results/analysis.json",
+      "sha256": "2762078fe19c23f24aeac873c446a5ac157daf8f314b04a1c1aa537a959a624a"
+    },
+    "friction/metrics.csv": {
+      "member": "WorldEvidence_PLA03D/friction_extension/results/metrics.csv",
+      "sha256": "d71b398fb64fd5643fa098004218a9ec19eba2489cdde90336dc189e832c8b91"
+    }
+  }
+}

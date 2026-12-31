@@ -1,0 +1,4449 @@
+{
+  "status": "PASS",
+  "verified_episodes": 600,
+  "original_simulator_commands": 60000,
+  "replayed_simulator_commands_from_source_verifiers": 60000,
+  "all_start_goal_states_and_RGB_match": true,
+  "all_archives_and_verification_receipts_match_SHA256": true,
+  "source_metrics_match_replay_receipts": true,
+  "rows": {
+    "LeWAM (direct flow actor)": [
+      10,
+      22,
+      8,
+      2,
+      5,
+      2
+    ],
+    "LeWM (latent candidate planner)": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "GOLeWM (slot candidate planner)": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "GAWM (native candidate planner)": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "INTACT-JEPA (direct H5/RH5 actor)": [
+      26,
+      29,
+      24,
+      2,
+      4,
+      2
+    ],
+    "LoL-WM (native hierarchy)": [
+      2,
+      8,
+      0,
+      1,
+      7,
+      0
+    ]
+  },
+  "column_maxima": [
+    26,
+    29,
+    24,
+    2,
+    7,
+    2
+  ],
+  "counts": [
+    {
+      "model": "LeWAM",
+      "rows": [
+        {
+          "case": 0,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 1,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 2,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 3,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 4,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 5,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 6,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 7,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 8,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 9,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 10,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 11,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 12,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 13,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 14,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 15,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 16,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 17,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 18,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 19,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 20,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 21,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 22,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 23,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 24,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 25,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 26,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 27,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 28,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 29,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 30,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 31,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 32,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 33,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 34,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 35,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 36,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 37,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 38,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 39,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 40,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 41,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 42,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 43,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 44,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 45,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 46,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 47,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 48,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 49,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 0,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 1,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 2,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 3,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 4,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 5,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 6,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 7,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 8,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 9,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 10,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 11,
+          "condition": "invisible_bar",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 12,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 13,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 14,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 15,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 16,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 17,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 18,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 19,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 20,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 21,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 22,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 23,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 24,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 25,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 26,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 27,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 28,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 29,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 30,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 31,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 32,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 33,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 34,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 35,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 36,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 37,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 38,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 39,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 40,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 41,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 42,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 43,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 44,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 45,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 46,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 47,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 48,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 49,
+          "condition": "invisible_bar",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        }
+      ]
+    },
+    {
+      "model": "lewm",
+      "rows": [
+        {
+          "case": 0,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 1,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 2,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 3,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 4,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 5,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 6,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 7,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 8,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 9,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 10,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 11,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 12,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 13,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 14,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 15,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 16,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 17,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 18,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 19,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 20,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 21,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 22,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 23,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 24,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 25,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 26,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 27,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 28,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 29,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 30,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 31,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 32,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 33,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 34,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 35,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 36,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 37,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 38,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 39,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 40,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 41,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 42,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 43,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 44,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 45,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 46,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 47,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 48,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 49,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 0,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 1,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 2,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 3,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 4,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 5,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 6,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 7,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 8,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 9,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 10,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 11,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 12,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 13,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 14,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 15,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 16,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 17,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 18,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 19,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 20,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 21,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 22,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 23,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 24,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 25,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 26,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 27,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 28,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 29,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 30,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 31,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 32,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 33,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 34,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 35,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 36,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 37,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 38,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 39,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 40,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 41,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 42,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 43,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 44,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 45,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 46,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 47,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 48,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 49,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        }
+      ]
+    },
+    {
+      "model": "golewm",
+      "rows": [
+        {
+          "case": 0,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 1,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 2,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 3,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 4,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 5,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 6,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 7,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 8,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 9,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 10,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 11,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 12,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 13,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 14,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 15,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 16,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 17,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 18,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 19,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 20,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 21,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 22,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 23,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 24,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 25,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 26,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 27,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 28,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 29,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 30,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 31,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 32,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 33,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 34,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 35,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 36,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 37,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 38,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 39,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 40,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 41,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 42,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 43,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 44,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 45,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 46,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 47,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 48,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 49,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 0,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 1,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 2,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 3,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 4,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 5,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 6,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 7,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 8,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 9,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 10,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 11,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 12,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 13,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 14,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 15,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 16,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 17,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 18,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 19,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 20,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 21,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 22,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 23,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 24,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 25,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 26,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 27,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 28,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 29,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 30,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 31,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 32,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 33,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 34,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 35,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 36,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 37,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 38,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 39,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 40,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 41,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 42,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 43,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 44,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 45,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 46,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 47,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 48,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 49,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        }
+      ]
+    },
+    {
+      "model": "gawm",
+      "rows": [
+        {
+          "case": 0,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 1,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 2,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 3,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 4,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 5,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 6,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 7,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 8,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 9,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 10,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 11,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 12,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 13,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 14,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 15,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 16,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 17,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 18,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 19,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 20,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 21,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 22,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 23,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 24,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 25,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 26,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 27,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 28,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 29,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 30,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 31,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 32,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 33,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 34,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 35,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 36,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 37,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 38,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 39,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 40,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 41,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 42,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 43,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 44,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 45,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 46,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 47,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 48,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 49,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 0,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 1,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 2,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 3,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 4,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 5,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 6,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 7,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 8,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 9,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 10,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 11,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 12,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 13,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 14,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 15,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 16,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 17,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 18,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 19,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 20,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 21,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 22,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 23,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 24,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 25,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 26,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 27,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 28,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 29,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 30,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 31,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 32,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 33,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 34,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 35,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 36,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 37,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 38,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 39,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 40,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 41,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 42,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 43,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 44,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 45,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 46,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 47,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 48,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 49,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        }
+      ]
+    },
+    {
+      "model": "intact",
+      "rows": [
+        {
+          "case": 0,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 1,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 2,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 3,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 4,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 5,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 6,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 7,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 8,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 9,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 10,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 11,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 12,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 13,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 14,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 15,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 16,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 17,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 18,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 19,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 20,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 21,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 22,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 23,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 24,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 25,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 26,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 27,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 28,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 29,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 30,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 31,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 32,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 33,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 34,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 35,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 36,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 37,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 38,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 39,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 40,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 41,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 42,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 43,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 44,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 45,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 46,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 47,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 48,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 49,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 0,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 1,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 2,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 3,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 4,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 5,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 6,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 7,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 8,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 9,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 10,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 11,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 12,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 13,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 14,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 15,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 16,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 17,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 18,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 19,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 20,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 21,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 22,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 23,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 24,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 25,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 26,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 27,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 28,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 29,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 30,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 31,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 32,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 33,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 34,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 35,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 36,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 37,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 38,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 39,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 40,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 41,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 42,
+          "condition": "invisible_bar",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 43,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 44,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 45,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 46,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 47,
+          "condition": "invisible_bar",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 1
+        },
+        {
+          "case": 48,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 49,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        }
+      ]
+    },
+    {
+      "model": "lol",
+      "rows": [
+        {
+          "case": 0,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 1,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 2,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 3,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 4,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 5,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 6,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 7,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 8,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 9,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 10,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 11,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 12,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 13,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 14,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 15,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 16,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 17,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 18,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 19,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 20,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 21,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 22,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 23,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 24,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 25,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 26,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 27,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 28,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 29,
+          "condition": "nominal",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 30,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 31,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 32,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 33,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 34,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 35,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 36,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 37,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 38,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 39,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 40,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 41,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 42,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 43,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 44,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 45,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 46,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 47,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 48,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 49,
+          "condition": "nominal",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 0,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 1,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 2,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 3,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 4,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 5,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 6,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 7,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 8,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 9,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 10,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 11,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 12,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 13,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 14,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 15,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 16,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 17,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 18,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 19,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 20,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 21,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 22,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 23,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 24,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 25,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 26,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 27,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 28,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 29,
+          "condition": "invisible_bar",
+          "terminal": 1,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 30,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 31,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 32,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 33,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 34,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 35,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 36,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 37,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 1,
+          "sustained": 0
+        },
+        {
+          "case": 38,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 39,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 40,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 41,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 42,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 43,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 44,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 45,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 46,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 47,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 48,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        },
+        {
+          "case": 49,
+          "condition": "invisible_bar",
+          "terminal": 0,
+          "ever": 0,
+          "sustained": 0
+        }
+      ]
+    }
+  ],
+  "source_protocol": {
+    "source_sha256": "6ace16a732ecf724134bdcacb0496a0d6d3367409ad48c61487fc590acaefd92",
+    "verified_cohorts": [
+      {
+        "model": "LeWAM",
+        "episodes": 100,
+        "archive_sha256": "1118d93f885def66ee0a8443f629dca7c346428366418bfeef7c0db218812bdc",
+        "verification_sha256": "338a4725d214f3468eb624c064e683ab571d3c64260b0efc8587b7466b43f4e0"
+      },
+      {
+        "model": "lewm",
+        "episodes": 100,
+        "archive_sha256": "ace976e70aae453f342477b213a943ef2daddebda61f7e7671e8dcb333f1a45e",
+        "verification_sha256": "d228a6b4666eecc21fc4e765788eb192f9cdb3cc15bc706a1f411dc3472be036"
+      },
+      {
+        "model": "golewm",
+        "episodes": 100,
+        "archive_sha256": "ace976e70aae453f342477b213a943ef2daddebda61f7e7671e8dcb333f1a45e",
+        "verification_sha256": "d228a6b4666eecc21fc4e765788eb192f9cdb3cc15bc706a1f411dc3472be036"
+      },
+      {
+        "model": "gawm",
+        "episodes": 100,
+        "archive_sha256": "c2e1ba02b8716654fade4a6814c39d813caac400e87b9aff32565cbcdb6031c9",
+        "verification_sha256": "a52e04ab114141f786ffada7ce85434f252ed4d58e8f3c3e1f9d650a3c2cbda3"
+      },
+      {
+        "model": "intact",
+        "episodes": 100,
+        "archive_sha256": "83348144a14d7310c3d1248c694820c38686091b3108accdfa2d2b0f30cf9337",
+        "verification_sha256": "62d89cc0ffd46803367a4ce83cbb62cc45e280f5cc74096ad8088312c664e20d"
+      },
+      {
+        "model": "lol",
+        "episodes": 100,
+        "archive_sha256": "bf9e56bf31d512cb3c366d0fab58f43fb7b2c9e408358d608392e68408afb391",
+        "verification_sha256": "2449f1a060b2a934773280750b40cc54ebb1b6a1ab626ea65ebccff705ee0508"
+      }
+    ],
+    "source_case_count": 50,
+    "rows": {
+      "LeWAM (direct flow actor)": [
+        10,
+        22,
+        8,
+        2,
+        5,
+        2
+      ],
+      "LeWM (latent candidate planner)": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "GOLeWM (slot candidate planner)": [
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ],
+      "GAWM (native candidate planner)": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "INTACT-JEPA (direct H5/RH5 actor)": [
+        26,
+        29,
+        24,
+        2,
+        4,
+        2
+      ],
+      "LoL-WM (native hierarchy)": [
+        2,
+        8,
+        0,
+        1,
+        7,
+        0
+      ]
+    },
+    "metric_columns": [
+      "nominal_terminal",
+      "nominal_ever",
+      "nominal_sustained",
+      "bar_terminal",
+      "bar_ever",
+      "bar_sustained"
+    ],
+    "matched_start_goal_and_initial_pixels_across_methods": true,
+    "model_specific_compute": {
+      "LeWAM": {
+        "method": "direct flow actor",
+        "executed_actions_per_call": 5,
+        "physical_calls": 100,
+        "flow_seed": 42
+      },
+      "lewm": {
+        "control_budget": 100,
+        "replans": 4,
+        "candidate_count": 8,
+        "plan_blocks": 5,
+        "candidate_block_predictions": 160,
+        "native_baseline_additional_diagnostic_predictions": 20
+      },
+      "golewm": {
+        "control_budget": 100,
+        "replans": 4,
+        "candidate_count": 8,
+        "plan_blocks": 5,
+        "candidate_block_predictions": 160,
+        "native_baseline_additional_diagnostic_predictions": 20
+      },
+      "gawm": {
+        "control_budget": 100,
+        "replans": 4,
+        "candidate_count": 8,
+        "plan_blocks": 5,
+        "candidate_block_predictions": 160,
+        "native_baseline_additional_diagnostic_predictions": 20
+      },
+      "intact": {
+        "control_budget": 100,
+        "replans": 4,
+        "candidate_count": 0,
+        "plan_blocks": 5,
+        "candidate_block_predictions": 0,
+        "native_baseline_additional_diagnostic_predictions": 20,
+        "actor_plan_blocks": 20
+      },
+      "lol": {
+        "method": "native hierarchical CEM",
+        "candidate_count_per_high_or_low_round": 8,
+        "iterations_per_round": 1,
+        "native_macro_work": "retained, not equivalent to flat candidate-block counts",
+        "physical_commands": 100
+      }
+    },
+    "scope": "600 native episodes, 60000 original commands and 60000 independent physical replay commands for six completed 100-episode cohorts; same physical budget, distinct compute, no pristine confirmation or all-suite ranking."
+  }
+}

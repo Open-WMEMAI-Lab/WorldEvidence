@@ -1,0 +1,5321 @@
+{
+  "protocol": "push-frozen-v3",
+  "primary": {
+    "id": {
+      "utility": {
+        "initial_gap": {
+          "mean": 0.01071480641547547,
+          "lo": 0.010027056160637472,
+          "hi": 0.011434138036169507,
+          "contexts": 32
+        },
+        "probe_gain_40": {
+          "mean": 0.010699668229617489,
+          "lo": 0.0100045411360843,
+          "hi": 0.011425409525917932,
+          "contexts": 32
+        },
+        "contexts_positive_gap": 32
+      },
+      "success": {
+        "initial_gap": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "contexts": 32
+        },
+        "probe_gain_40": {
+          "mean": 0.0,
+          "lo": 0.0,
+          "hi": 0.0,
+          "contexts": 32
+        },
+        "contexts_positive_gap": 0
+      }
+    },
+    "mass": {
+      "utility": {
+        "initial_gap": {
+          "mean": 0.010867348420449133,
+          "lo": 0.009275209866108528,
+          "hi": 0.012713841745295874,
+          "contexts": 32
+        },
+        "probe_gain_40": {
+          "mean": 0.010867348420449133,
+          "lo": 0.009275209866108528,
+          "hi": 0.012713841745295874,
+          "contexts": 32
+        },
+        "contexts_positive_gap": 32
+      },
+      "success": {
+        "initial_gap": {
+          "mean": 0.0003720238095238095,
+          "lo": 0.0,
+          "hi": 0.0011160714285714285,
+          "contexts": 32
+        },
+        "probe_gain_40": {
+          "mean": 0.0003720238095238095,
+          "lo": 0.0,
+          "hi": 0.0011160714285714285,
+          "contexts": 32
+        },
+        "contexts_positive_gap": 1
+      }
+    },
+    "friction": {
+      "utility": {
+        "initial_gap": {
+          "mean": 0.019981768560120242,
+          "lo": 0.01786708262755335,
+          "hi": 0.022300616489778102,
+          "contexts": 32
+        },
+        "probe_gain_40": {
+          "mean": 0.019981768560120242,
+          "lo": 0.01786708262755335,
+          "hi": 0.022300616489778102,
+          "contexts": 32
+        },
+        "contexts_positive_gap": 32
+      },
+      "success": {
+        "initial_gap": {
+          "mean": 0.002232142857142857,
+          "lo": 0.0,
+          "hi": 0.004464285714285714,
+          "contexts": 32
+        },
+        "probe_gain_40": {
+          "mean": 0.002232142857142857,
+          "lo": 0.0,
+          "hi": 0.004464285714285714,
+          "contexts": 32
+        },
+        "contexts_positive_gap": 3
+      }
+    },
+    "joint": {
+      "utility": {
+        "initial_gap": {
+          "mean": 0.02078171840461361,
+          "lo": 0.01861728258452897,
+          "hi": 0.02301086031524769,
+          "contexts": 32
+        },
+        "probe_gain_40": {
+          "mean": 0.02078171840461361,
+          "lo": 0.01861728258452897,
+          "hi": 0.02301086031524769,
+          "contexts": 32
+        },
+        "contexts_positive_gap": 32
+      },
+      "success": {
+        "initial_gap": {
+          "mean": 0.004836309523809524,
+          "lo": 0.0018601190476190475,
+          "hi": 0.008184523809523808,
+          "contexts": 32
+        },
+        "probe_gain_40": {
+          "mean": 0.004836309523809524,
+          "lo": 0.0018601190476190475,
+          "hi": 0.008184523809523808,
+          "contexts": 32
+        },
+        "contexts_positive_gap": 7
+      }
+    }
+  },
+  "curves": [
+    {
+      "split": "id",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 0,
+      "bayes": {
+        "mean": 0.8743149439492339,
+        "lo": 0.8647375328569407,
+        "hi": 0.8832412851008536,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.01071480641547547,
+        "lo": 0.010027056160637472,
+        "hi": 0.011434138036169507,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "id",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 24,
+      "bayes": {
+        "mean": 0.8743149439492339,
+        "lo": 0.8647375328569407,
+        "hi": 0.8832412851008536,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.01071480641547547,
+        "lo": 0.010027056160637472,
+        "hi": 0.011434138036169507,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "id",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 28,
+      "bayes": {
+        "mean": 0.8743149439492339,
+        "lo": 0.8647375328569407,
+        "hi": 0.8832412851008536,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.01071480641547547,
+        "lo": 0.010027056160637472,
+        "hi": 0.011434138036169507,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "id",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 32,
+      "bayes": {
+        "mean": 0.8743149439492339,
+        "lo": 0.8647375328569407,
+        "hi": 0.8832412851008536,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.01071480641547547,
+        "lo": 0.010027056160637472,
+        "hi": 0.011434138036169507,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "id",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 36,
+      "bayes": {
+        "mean": 0.8743149439492339,
+        "lo": 0.8647375328569407,
+        "hi": 0.8832412851008536,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.01071480641547547,
+        "lo": 0.010027056160637472,
+        "hi": 0.011434138036169507,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "id",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 40,
+      "bayes": {
+        "mean": 0.8743149439492339,
+        "lo": 0.8647375328569407,
+        "hi": 0.8832412851008536,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.01071480641547547,
+        "lo": 0.010027056160637472,
+        "hi": 0.011434138036169507,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "id",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 56,
+      "bayes": {
+        "mean": 0.8743149439492339,
+        "lo": 0.8647375328569407,
+        "hi": 0.8832412851008536,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.01071480641547547,
+        "lo": 0.010027056160637472,
+        "hi": 0.011434138036169507,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "id",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 72,
+      "bayes": {
+        "mean": 0.8743149439492339,
+        "lo": 0.8647375328569407,
+        "hi": 0.8832412851008536,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.01071480641547547,
+        "lo": 0.010027056160637472,
+        "hi": 0.011434138036169507,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "id",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 0,
+      "bayes": {
+        "mean": 0.8743149439492339,
+        "lo": 0.8647375328569407,
+        "hi": 0.8832412851008536,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.01071480641547547,
+        "lo": 0.010027056160637472,
+        "hi": 0.011434138036169507,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "id",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 24,
+      "bayes": {
+        "mean": 0.8743149439492339,
+        "lo": 0.8647375328569407,
+        "hi": 0.8832412851008536,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.01071480641547547,
+        "lo": 0.010027056160637472,
+        "hi": 0.011434138036169507,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "id",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 28,
+      "bayes": {
+        "mean": 0.8846822353441033,
+        "lo": 0.8752721347169252,
+        "hi": 0.8936240008707905,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0003475150206060061,
+        "lo": 0.00015661692326606342,
+        "hi": 0.0006169166709589436,
+        "contexts": 32
+      },
+      "mean_classes": 3.09375
+    },
+    {
+      "split": "id",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 32,
+      "bayes": {
+        "mean": 0.8850158572708944,
+        "lo": 0.8754955879966809,
+        "hi": 0.8939511828813459,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 1.389309381492898e-05,
+        "lo": 0.0,
+        "hi": 3.645465516096921e-05,
+        "contexts": 32
+      },
+      "mean_classes": 3.9375
+    },
+    {
+      "split": "id",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 36,
+      "bayes": {
+        "mean": 0.8850245257384255,
+        "lo": 0.8755064064712315,
+        "hi": 0.8939511828813459,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 5.224626283817732e-06,
+        "lo": 0.0,
+        "hi": 1.5673878851453198e-05,
+        "contexts": 32
+      },
+      "mean_classes": 3.96875
+    },
+    {
+      "split": "id",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 40,
+      "bayes": {
+        "mean": 0.8850245257384255,
+        "lo": 0.8755064064712315,
+        "hi": 0.8939511828813459,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 5.224626283817732e-06,
+        "lo": 0.0,
+        "hi": 1.5673878851453198e-05,
+        "contexts": 32
+      },
+      "mean_classes": 3.96875
+    },
+    {
+      "split": "id",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 56,
+      "bayes": {
+        "mean": 0.8850245257384255,
+        "lo": 0.8755064064712315,
+        "hi": 0.8939511828813459,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 5.224626283817732e-06,
+        "lo": 0.0,
+        "hi": 1.5673878851453198e-05,
+        "contexts": 32
+      },
+      "mean_classes": 3.96875
+    },
+    {
+      "split": "id",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 72,
+      "bayes": {
+        "mean": 0.8850245257384255,
+        "lo": 0.8755064064712315,
+        "hi": 0.8939511828813459,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 5.224626283817732e-06,
+        "lo": 0.0,
+        "hi": 1.5673878851453198e-05,
+        "contexts": 32
+      },
+      "mean_classes": 3.96875
+    },
+    {
+      "split": "id",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 0,
+      "bayes": {
+        "mean": 0.8743149439492339,
+        "lo": 0.8647375328569407,
+        "hi": 0.8832412851008536,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.01071480641547547,
+        "lo": 0.010027056160637472,
+        "hi": 0.011434138036169507,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "id",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 24,
+      "bayes": {
+        "mean": 0.8743149439492339,
+        "lo": 0.8647375328569407,
+        "hi": 0.8832412851008536,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.01071480641547547,
+        "lo": 0.010027056160637472,
+        "hi": 0.011434138036169507,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "id",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 28,
+      "bayes": {
+        "mean": 0.884798778323924,
+        "lo": 0.8753013009331875,
+        "hi": 0.8937472248180741,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.00023097204078538914,
+        "lo": 8.080627993233072e-05,
+        "hi": 0.0004682162193767248,
+        "contexts": 32
+      },
+      "mean_classes": 3.46875
+    },
+    {
+      "split": "id",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 32,
+      "bayes": {
+        "mean": 0.8850046986192772,
+        "lo": 0.8755063494260473,
+        "hi": 0.8939459008582584,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 2.5051745432147532e-05,
+        "lo": 0.0,
+        "hi": 7.51552362964426e-05,
+        "contexts": 32
+      },
+      "mean_classes": 3.96875
+    },
+    {
+      "split": "id",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 36,
+      "bayes": {
+        "mean": 0.8850046986192772,
+        "lo": 0.8755063494260473,
+        "hi": 0.8939459008582584,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 2.5051745432147532e-05,
+        "lo": 0.0,
+        "hi": 7.51552362964426e-05,
+        "contexts": 32
+      },
+      "mean_classes": 3.96875
+    },
+    {
+      "split": "id",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 40,
+      "bayes": {
+        "mean": 0.8850046986192772,
+        "lo": 0.8755063494260473,
+        "hi": 0.8939459008582584,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 2.5051745432147532e-05,
+        "lo": 0.0,
+        "hi": 7.51552362964426e-05,
+        "contexts": 32
+      },
+      "mean_classes": 3.96875
+    },
+    {
+      "split": "id",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 56,
+      "bayes": {
+        "mean": 0.8850046986192772,
+        "lo": 0.8755063494260473,
+        "hi": 0.8939459008582584,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 2.5051745432147532e-05,
+        "lo": 0.0,
+        "hi": 7.51552362964426e-05,
+        "contexts": 32
+      },
+      "mean_classes": 3.96875
+    },
+    {
+      "split": "id",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 72,
+      "bayes": {
+        "mean": 0.8850046986192772,
+        "lo": 0.8755063494260473,
+        "hi": 0.8939459008582584,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 2.5051745432147532e-05,
+        "lo": 0.0,
+        "hi": 7.51552362964426e-05,
+        "contexts": 32
+      },
+      "mean_classes": 3.96875
+    },
+    {
+      "split": "id",
+      "metric": "success",
+      "probe": 0,
+      "budget": 0,
+      "bayes": {
+        "mean": 0.8329613095238095,
+        "lo": 0.8154761904761905,
+        "hi": 0.8493303571428571,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "id",
+      "metric": "success",
+      "probe": 0,
+      "budget": 24,
+      "bayes": {
+        "mean": 0.8329613095238095,
+        "lo": 0.8154761904761905,
+        "hi": 0.8493303571428571,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "id",
+      "metric": "success",
+      "probe": 0,
+      "budget": 28,
+      "bayes": {
+        "mean": 0.8329613095238095,
+        "lo": 0.8154761904761905,
+        "hi": 0.8493303571428571,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "id",
+      "metric": "success",
+      "probe": 0,
+      "budget": 32,
+      "bayes": {
+        "mean": 0.8329613095238095,
+        "lo": 0.8154761904761905,
+        "hi": 0.8493303571428571,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "id",
+      "metric": "success",
+      "probe": 0,
+      "budget": 36,
+      "bayes": {
+        "mean": 0.8329613095238095,
+        "lo": 0.8154761904761905,
+        "hi": 0.8493303571428571,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "id",
+      "metric": "success",
+      "probe": 0,
+      "budget": 40,
+      "bayes": {
+        "mean": 0.8329613095238095,
+        "lo": 0.8154761904761905,
+        "hi": 0.8493303571428571,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "id",
+      "metric": "success",
+      "probe": 0,
+      "budget": 56,
+      "bayes": {
+        "mean": 0.8329613095238095,
+        "lo": 0.8154761904761905,
+        "hi": 0.8493303571428571,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "id",
+      "metric": "success",
+      "probe": 0,
+      "budget": 72,
+      "bayes": {
+        "mean": 0.8329613095238095,
+        "lo": 0.8154761904761905,
+        "hi": 0.8493303571428571,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "id",
+      "metric": "success",
+      "probe": 6,
+      "budget": 0,
+      "bayes": {
+        "mean": 0.8329613095238095,
+        "lo": 0.8154761904761905,
+        "hi": 0.8493303571428571,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "id",
+      "metric": "success",
+      "probe": 6,
+      "budget": 24,
+      "bayes": {
+        "mean": 0.8329613095238095,
+        "lo": 0.8154761904761905,
+        "hi": 0.8493303571428571,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "id",
+      "metric": "success",
+      "probe": 6,
+      "budget": 28,
+      "bayes": {
+        "mean": 0.8329613095238095,
+        "lo": 0.8154761904761905,
+        "hi": 0.8493303571428571,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 3.09375
+    },
+    {
+      "split": "id",
+      "metric": "success",
+      "probe": 6,
+      "budget": 32,
+      "bayes": {
+        "mean": 0.8329613095238095,
+        "lo": 0.8154761904761905,
+        "hi": 0.8493303571428571,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 3.9375
+    },
+    {
+      "split": "id",
+      "metric": "success",
+      "probe": 6,
+      "budget": 36,
+      "bayes": {
+        "mean": 0.8329613095238095,
+        "lo": 0.8154761904761905,
+        "hi": 0.8493303571428571,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 3.96875
+    },
+    {
+      "split": "id",
+      "metric": "success",
+      "probe": 6,
+      "budget": 40,
+      "bayes": {
+        "mean": 0.8329613095238095,
+        "lo": 0.8154761904761905,
+        "hi": 0.8493303571428571,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 3.96875
+    },
+    {
+      "split": "id",
+      "metric": "success",
+      "probe": 6,
+      "budget": 56,
+      "bayes": {
+        "mean": 0.8329613095238095,
+        "lo": 0.8154761904761905,
+        "hi": 0.8493303571428571,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 3.96875
+    },
+    {
+      "split": "id",
+      "metric": "success",
+      "probe": 6,
+      "budget": 72,
+      "bayes": {
+        "mean": 0.8329613095238095,
+        "lo": 0.8154761904761905,
+        "hi": 0.8493303571428571,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 3.96875
+    },
+    {
+      "split": "id",
+      "metric": "success",
+      "probe": 22,
+      "budget": 0,
+      "bayes": {
+        "mean": 0.8329613095238095,
+        "lo": 0.8154761904761905,
+        "hi": 0.8493303571428571,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "id",
+      "metric": "success",
+      "probe": 22,
+      "budget": 24,
+      "bayes": {
+        "mean": 0.8329613095238095,
+        "lo": 0.8154761904761905,
+        "hi": 0.8493303571428571,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "id",
+      "metric": "success",
+      "probe": 22,
+      "budget": 28,
+      "bayes": {
+        "mean": 0.8329613095238095,
+        "lo": 0.8154761904761905,
+        "hi": 0.8493303571428571,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 3.46875
+    },
+    {
+      "split": "id",
+      "metric": "success",
+      "probe": 22,
+      "budget": 32,
+      "bayes": {
+        "mean": 0.8329613095238095,
+        "lo": 0.8154761904761905,
+        "hi": 0.8493303571428571,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 3.96875
+    },
+    {
+      "split": "id",
+      "metric": "success",
+      "probe": 22,
+      "budget": 36,
+      "bayes": {
+        "mean": 0.8329613095238095,
+        "lo": 0.8154761904761905,
+        "hi": 0.8493303571428571,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 3.96875
+    },
+    {
+      "split": "id",
+      "metric": "success",
+      "probe": 22,
+      "budget": 40,
+      "bayes": {
+        "mean": 0.8329613095238095,
+        "lo": 0.8154761904761905,
+        "hi": 0.8493303571428571,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 3.96875
+    },
+    {
+      "split": "id",
+      "metric": "success",
+      "probe": 22,
+      "budget": 56,
+      "bayes": {
+        "mean": 0.8329613095238095,
+        "lo": 0.8154761904761905,
+        "hi": 0.8493303571428571,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 3.96875
+    },
+    {
+      "split": "id",
+      "metric": "success",
+      "probe": 22,
+      "budget": 72,
+      "bayes": {
+        "mean": 0.8329613095238095,
+        "lo": 0.8154761904761905,
+        "hi": 0.8493303571428571,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 3.96875
+    },
+    {
+      "split": "mass",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 0,
+      "bayes": {
+        "mean": 0.8703044179418455,
+        "lo": 0.8582799268850213,
+        "hi": 0.8811898528206298,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.010867348420449133,
+        "lo": 0.009275209866108528,
+        "hi": 0.012713841745295874,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "mass",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 24,
+      "bayes": {
+        "mean": 0.8703044179418455,
+        "lo": 0.8582799268850213,
+        "hi": 0.8811898528206298,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.010867348420449133,
+        "lo": 0.009275209866108528,
+        "hi": 0.012713841745295874,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "mass",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 28,
+      "bayes": {
+        "mean": 0.8703044179418455,
+        "lo": 0.8582799268850213,
+        "hi": 0.8811898528206298,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.010867348420449133,
+        "lo": 0.009275209866108528,
+        "hi": 0.012713841745295874,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "mass",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 32,
+      "bayes": {
+        "mean": 0.8703044179418455,
+        "lo": 0.8582799268850213,
+        "hi": 0.8811898528206298,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.010867348420449133,
+        "lo": 0.009275209866108528,
+        "hi": 0.012713841745295874,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "mass",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 36,
+      "bayes": {
+        "mean": 0.8703044179418455,
+        "lo": 0.8582799268850213,
+        "hi": 0.8811898528206298,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.010867348420449133,
+        "lo": 0.009275209866108528,
+        "hi": 0.012713841745295874,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "mass",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 40,
+      "bayes": {
+        "mean": 0.8703044179418455,
+        "lo": 0.8582799268850213,
+        "hi": 0.8811898528206298,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.010867348420449133,
+        "lo": 0.009275209866108528,
+        "hi": 0.012713841745295874,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "mass",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 56,
+      "bayes": {
+        "mean": 0.8703044179418455,
+        "lo": 0.8582799268850213,
+        "hi": 0.8811898528206298,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.010867348420449133,
+        "lo": 0.009275209866108528,
+        "hi": 0.012713841745295874,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "mass",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 72,
+      "bayes": {
+        "mean": 0.8703044179418455,
+        "lo": 0.8582799268850213,
+        "hi": 0.8811898528206298,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.010867348420449133,
+        "lo": 0.009275209866108528,
+        "hi": 0.012713841745295874,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "mass",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 0,
+      "bayes": {
+        "mean": 0.8703044179418455,
+        "lo": 0.8582799268850213,
+        "hi": 0.8811898528206298,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.010867348420449133,
+        "lo": 0.009275209866108528,
+        "hi": 0.012713841745295874,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "mass",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 24,
+      "bayes": {
+        "mean": 0.8703044179418455,
+        "lo": 0.8582799268850213,
+        "hi": 0.8811898528206298,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.010867348420449133,
+        "lo": 0.009275209866108528,
+        "hi": 0.012713841745295874,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "mass",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 28,
+      "bayes": {
+        "mean": 0.88032979223935,
+        "lo": 0.8688782930475158,
+        "hi": 0.8906478826865701,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0008419741229445429,
+        "lo": 0.00026476890992140794,
+        "hi": 0.0015904289832966477,
+        "contexts": 32
+      },
+      "mean_classes": 2.75
+    },
+    {
+      "split": "mass",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 32,
+      "bayes": {
+        "mean": 0.8811491353279779,
+        "lo": 0.8697569305248519,
+        "hi": 0.8914761976405823,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 2.263103431672321e-05,
+        "lo": -4.956352788505163e-19,
+        "hi": 5.9031243787437555e-05,
+        "contexts": 32
+      },
+      "mean_classes": 3.8125
+    },
+    {
+      "split": "mass",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 36,
+      "bayes": {
+        "mean": 0.8811717663622946,
+        "lo": 0.8697924339348839,
+        "hi": 0.8914801699275303,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": -3.304235192336775e-19,
+        "lo": -1.4869058365515489e-18,
+        "hi": 4.956352788505163e-19,
+        "contexts": 32
+      },
+      "mean_classes": 3.9375
+    },
+    {
+      "split": "mass",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 40,
+      "bayes": {
+        "mean": 0.8811717663622946,
+        "lo": 0.8697924339348839,
+        "hi": 0.8914801699275303,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": -3.304235192336775e-19,
+        "lo": -1.4869058365515489e-18,
+        "hi": 4.956352788505163e-19,
+        "contexts": 32
+      },
+      "mean_classes": 3.9375
+    },
+    {
+      "split": "mass",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 56,
+      "bayes": {
+        "mean": 0.8811717663622946,
+        "lo": 0.8697924339348839,
+        "hi": 0.8914801699275303,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": -3.304235192336775e-19,
+        "lo": -1.4869058365515489e-18,
+        "hi": 4.956352788505163e-19,
+        "contexts": 32
+      },
+      "mean_classes": 3.9375
+    },
+    {
+      "split": "mass",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 72,
+      "bayes": {
+        "mean": 0.8811717663622946,
+        "lo": 0.8697924339348839,
+        "hi": 0.8914801699275303,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": -3.304235192336775e-19,
+        "lo": -1.4869058365515489e-18,
+        "hi": 4.956352788505163e-19,
+        "contexts": 32
+      },
+      "mean_classes": 3.9375
+    },
+    {
+      "split": "mass",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 0,
+      "bayes": {
+        "mean": 0.8703044179418455,
+        "lo": 0.8582799268850213,
+        "hi": 0.8811898528206298,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.010867348420449133,
+        "lo": 0.009275209866108528,
+        "hi": 0.012713841745295874,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "mass",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 24,
+      "bayes": {
+        "mean": 0.8703044179418455,
+        "lo": 0.8582799268850213,
+        "hi": 0.8811898528206298,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.010867348420449133,
+        "lo": 0.009275209866108528,
+        "hi": 0.012713841745295874,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "mass",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 28,
+      "bayes": {
+        "mean": 0.8809247832514844,
+        "lo": 0.8695905691513985,
+        "hi": 0.8911929456727546,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.00024698311081025647,
+        "lo": 6.852693890226084e-05,
+        "hi": 0.0005285533404536023,
+        "contexts": 32
+      },
+      "mean_classes": 3.34375
+    },
+    {
+      "split": "mass",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 32,
+      "bayes": {
+        "mean": 0.8811717663622946,
+        "lo": 0.8697924339348839,
+        "hi": 0.8914801699275303,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "mass",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 36,
+      "bayes": {
+        "mean": 0.8811717663622946,
+        "lo": 0.8697924339348839,
+        "hi": 0.8914801699275303,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "mass",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 40,
+      "bayes": {
+        "mean": 0.8811717663622946,
+        "lo": 0.8697924339348839,
+        "hi": 0.8914801699275303,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "mass",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 56,
+      "bayes": {
+        "mean": 0.8811717663622946,
+        "lo": 0.8697924339348839,
+        "hi": 0.8914801699275303,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "mass",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 72,
+      "bayes": {
+        "mean": 0.8811717663622946,
+        "lo": 0.8697924339348839,
+        "hi": 0.8914801699275303,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "mass",
+      "metric": "success",
+      "probe": 0,
+      "budget": 0,
+      "bayes": {
+        "mean": 0.828125,
+        "lo": 0.8065476190476191,
+        "hi": 0.8478422619047619,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0003720238095238095,
+        "lo": 0.0,
+        "hi": 0.0011160714285714285,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "mass",
+      "metric": "success",
+      "probe": 0,
+      "budget": 24,
+      "bayes": {
+        "mean": 0.828125,
+        "lo": 0.8065476190476191,
+        "hi": 0.8478422619047619,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0003720238095238095,
+        "lo": 0.0,
+        "hi": 0.0011160714285714285,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "mass",
+      "metric": "success",
+      "probe": 0,
+      "budget": 28,
+      "bayes": {
+        "mean": 0.828125,
+        "lo": 0.8065476190476191,
+        "hi": 0.8478422619047619,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0003720238095238095,
+        "lo": 0.0,
+        "hi": 0.0011160714285714285,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "mass",
+      "metric": "success",
+      "probe": 0,
+      "budget": 32,
+      "bayes": {
+        "mean": 0.828125,
+        "lo": 0.8065476190476191,
+        "hi": 0.8478422619047619,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0003720238095238095,
+        "lo": 0.0,
+        "hi": 0.0011160714285714285,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "mass",
+      "metric": "success",
+      "probe": 0,
+      "budget": 36,
+      "bayes": {
+        "mean": 0.828125,
+        "lo": 0.8065476190476191,
+        "hi": 0.8478422619047619,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0003720238095238095,
+        "lo": 0.0,
+        "hi": 0.0011160714285714285,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "mass",
+      "metric": "success",
+      "probe": 0,
+      "budget": 40,
+      "bayes": {
+        "mean": 0.828125,
+        "lo": 0.8065476190476191,
+        "hi": 0.8478422619047619,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0003720238095238095,
+        "lo": 0.0,
+        "hi": 0.0011160714285714285,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "mass",
+      "metric": "success",
+      "probe": 0,
+      "budget": 56,
+      "bayes": {
+        "mean": 0.828125,
+        "lo": 0.8065476190476191,
+        "hi": 0.8478422619047619,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0003720238095238095,
+        "lo": 0.0,
+        "hi": 0.0011160714285714285,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "mass",
+      "metric": "success",
+      "probe": 0,
+      "budget": 72,
+      "bayes": {
+        "mean": 0.828125,
+        "lo": 0.8065476190476191,
+        "hi": 0.8478422619047619,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0003720238095238095,
+        "lo": 0.0,
+        "hi": 0.0011160714285714285,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "mass",
+      "metric": "success",
+      "probe": 6,
+      "budget": 0,
+      "bayes": {
+        "mean": 0.828125,
+        "lo": 0.8065476190476191,
+        "hi": 0.8478422619047619,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0003720238095238095,
+        "lo": 0.0,
+        "hi": 0.0011160714285714285,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "mass",
+      "metric": "success",
+      "probe": 6,
+      "budget": 24,
+      "bayes": {
+        "mean": 0.828125,
+        "lo": 0.8065476190476191,
+        "hi": 0.8478422619047619,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0003720238095238095,
+        "lo": 0.0,
+        "hi": 0.0011160714285714285,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "mass",
+      "metric": "success",
+      "probe": 6,
+      "budget": 28,
+      "bayes": {
+        "mean": 0.8284970238095238,
+        "lo": 0.8069196428571428,
+        "hi": 0.8482142857142857,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 2.75
+    },
+    {
+      "split": "mass",
+      "metric": "success",
+      "probe": 6,
+      "budget": 32,
+      "bayes": {
+        "mean": 0.8284970238095238,
+        "lo": 0.8069196428571428,
+        "hi": 0.8482142857142857,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 3.8125
+    },
+    {
+      "split": "mass",
+      "metric": "success",
+      "probe": 6,
+      "budget": 36,
+      "bayes": {
+        "mean": 0.8284970238095238,
+        "lo": 0.8069196428571428,
+        "hi": 0.8482142857142857,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 3.9375
+    },
+    {
+      "split": "mass",
+      "metric": "success",
+      "probe": 6,
+      "budget": 40,
+      "bayes": {
+        "mean": 0.8284970238095238,
+        "lo": 0.8069196428571428,
+        "hi": 0.8482142857142857,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 3.9375
+    },
+    {
+      "split": "mass",
+      "metric": "success",
+      "probe": 6,
+      "budget": 56,
+      "bayes": {
+        "mean": 0.8284970238095238,
+        "lo": 0.8069196428571428,
+        "hi": 0.8482142857142857,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 3.9375
+    },
+    {
+      "split": "mass",
+      "metric": "success",
+      "probe": 6,
+      "budget": 72,
+      "bayes": {
+        "mean": 0.8284970238095238,
+        "lo": 0.8069196428571428,
+        "hi": 0.8482142857142857,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 3.9375
+    },
+    {
+      "split": "mass",
+      "metric": "success",
+      "probe": 22,
+      "budget": 0,
+      "bayes": {
+        "mean": 0.828125,
+        "lo": 0.8065476190476191,
+        "hi": 0.8478422619047619,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0003720238095238095,
+        "lo": 0.0,
+        "hi": 0.0011160714285714285,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "mass",
+      "metric": "success",
+      "probe": 22,
+      "budget": 24,
+      "bayes": {
+        "mean": 0.828125,
+        "lo": 0.8065476190476191,
+        "hi": 0.8478422619047619,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0003720238095238095,
+        "lo": 0.0,
+        "hi": 0.0011160714285714285,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "mass",
+      "metric": "success",
+      "probe": 22,
+      "budget": 28,
+      "bayes": {
+        "mean": 0.8284970238095238,
+        "lo": 0.8069196428571428,
+        "hi": 0.8482142857142857,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 3.34375
+    },
+    {
+      "split": "mass",
+      "metric": "success",
+      "probe": 22,
+      "budget": 32,
+      "bayes": {
+        "mean": 0.8284970238095238,
+        "lo": 0.8069196428571428,
+        "hi": 0.8482142857142857,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "mass",
+      "metric": "success",
+      "probe": 22,
+      "budget": 36,
+      "bayes": {
+        "mean": 0.8284970238095238,
+        "lo": 0.8069196428571428,
+        "hi": 0.8482142857142857,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "mass",
+      "metric": "success",
+      "probe": 22,
+      "budget": 40,
+      "bayes": {
+        "mean": 0.8284970238095238,
+        "lo": 0.8069196428571428,
+        "hi": 0.8482142857142857,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "mass",
+      "metric": "success",
+      "probe": 22,
+      "budget": 56,
+      "bayes": {
+        "mean": 0.8284970238095238,
+        "lo": 0.8069196428571428,
+        "hi": 0.8482142857142857,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "mass",
+      "metric": "success",
+      "probe": 22,
+      "budget": 72,
+      "bayes": {
+        "mean": 0.8284970238095238,
+        "lo": 0.8069196428571428,
+        "hi": 0.8482142857142857,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "friction",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 0,
+      "bayes": {
+        "mean": 0.8726136550195613,
+        "lo": 0.8625249001652565,
+        "hi": 0.8814007449788098,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.019981768560120242,
+        "lo": 0.01786708262755335,
+        "hi": 0.022300616489778102,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "friction",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 24,
+      "bayes": {
+        "mean": 0.8726136550195613,
+        "lo": 0.8625249001652565,
+        "hi": 0.8814007449788098,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.019981768560120242,
+        "lo": 0.01786708262755335,
+        "hi": 0.022300616489778102,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "friction",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 28,
+      "bayes": {
+        "mean": 0.8726136550195613,
+        "lo": 0.8625249001652565,
+        "hi": 0.8814007449788098,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.019981768560120242,
+        "lo": 0.01786708262755335,
+        "hi": 0.022300616489778102,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "friction",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 32,
+      "bayes": {
+        "mean": 0.8726136550195613,
+        "lo": 0.8625249001652565,
+        "hi": 0.8814007449788098,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.019981768560120242,
+        "lo": 0.01786708262755335,
+        "hi": 0.022300616489778102,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "friction",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 36,
+      "bayes": {
+        "mean": 0.8726136550195613,
+        "lo": 0.8625249001652565,
+        "hi": 0.8814007449788098,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.019981768560120242,
+        "lo": 0.01786708262755335,
+        "hi": 0.022300616489778102,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "friction",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 40,
+      "bayes": {
+        "mean": 0.8726136550195613,
+        "lo": 0.8625249001652565,
+        "hi": 0.8814007449788098,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.019981768560120242,
+        "lo": 0.01786708262755335,
+        "hi": 0.022300616489778102,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "friction",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 56,
+      "bayes": {
+        "mean": 0.8726136550195613,
+        "lo": 0.8625249001652565,
+        "hi": 0.8814007449788098,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.019981768560120242,
+        "lo": 0.01786708262755335,
+        "hi": 0.022300616489778102,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "friction",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 72,
+      "bayes": {
+        "mean": 0.8726136550195613,
+        "lo": 0.8625249001652565,
+        "hi": 0.8814007449788098,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.019981768560120242,
+        "lo": 0.01786708262755335,
+        "hi": 0.022300616489778102,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "friction",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 0,
+      "bayes": {
+        "mean": 0.8726136550195613,
+        "lo": 0.8625249001652565,
+        "hi": 0.8814007449788098,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.019981768560120242,
+        "lo": 0.01786708262755335,
+        "hi": 0.022300616489778102,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "friction",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 24,
+      "bayes": {
+        "mean": 0.8726136550195613,
+        "lo": 0.8625249001652565,
+        "hi": 0.8814007449788098,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.019981768560120242,
+        "lo": 0.01786708262755335,
+        "hi": 0.022300616489778102,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "friction",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 28,
+      "bayes": {
+        "mean": 0.8924293326112626,
+        "lo": 0.8834482413441265,
+        "hi": 0.9002324844802789,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.00016609096841899962,
+        "lo": 1.1975976418666844e-05,
+        "hi": 0.00043684106392878115,
+        "contexts": 32
+      },
+      "mean_classes": 3.4375
+    },
+    {
+      "split": "friction",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 32,
+      "bayes": {
+        "mean": 0.8925954235796817,
+        "lo": 0.8836505030723013,
+        "hi": 0.9004435300335227,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 1.1564823173178713e-18,
+        "lo": 0.0,
+        "hi": 2.9738116731030977e-18,
+        "contexts": 32
+      },
+      "mean_classes": 3.9375
+    },
+    {
+      "split": "friction",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 36,
+      "bayes": {
+        "mean": 0.8925954235796817,
+        "lo": 0.8836505030723013,
+        "hi": 0.9004435300335227,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "friction",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 40,
+      "bayes": {
+        "mean": 0.8925954235796817,
+        "lo": 0.8836505030723013,
+        "hi": 0.9004435300335227,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "friction",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 56,
+      "bayes": {
+        "mean": 0.8925954235796817,
+        "lo": 0.8836505030723013,
+        "hi": 0.9004435300335227,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "friction",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 72,
+      "bayes": {
+        "mean": 0.8925954235796817,
+        "lo": 0.8836505030723013,
+        "hi": 0.9004435300335227,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "friction",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 0,
+      "bayes": {
+        "mean": 0.8726136550195613,
+        "lo": 0.8625249001652565,
+        "hi": 0.8814007449788098,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.019981768560120242,
+        "lo": 0.01786708262755335,
+        "hi": 0.022300616489778102,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "friction",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 24,
+      "bayes": {
+        "mean": 0.8726136550195613,
+        "lo": 0.8625249001652565,
+        "hi": 0.8814007449788098,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.019981768560120242,
+        "lo": 0.01786708262755335,
+        "hi": 0.022300616489778102,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "friction",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 28,
+      "bayes": {
+        "mean": 0.892429590616582,
+        "lo": 0.8835131862744144,
+        "hi": 0.9002377723599537,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.00016583296309972433,
+        "lo": 2.385145061556598e-06,
+        "hi": 0.0004811201332670098,
+        "contexts": 32
+      },
+      "mean_classes": 3.59375
+    },
+    {
+      "split": "friction",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 32,
+      "bayes": {
+        "mean": 0.8925954235796817,
+        "lo": 0.8836505030723013,
+        "hi": 0.9004435300335227,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": -3.304235192336775e-19,
+        "lo": -1.4869058365515489e-18,
+        "hi": 4.956352788505163e-19,
+        "contexts": 32
+      },
+      "mean_classes": 3.9375
+    },
+    {
+      "split": "friction",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 36,
+      "bayes": {
+        "mean": 0.8925954235796817,
+        "lo": 0.8836505030723013,
+        "hi": 0.9004435300335227,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "friction",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 40,
+      "bayes": {
+        "mean": 0.8925954235796817,
+        "lo": 0.8836505030723013,
+        "hi": 0.9004435300335227,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "friction",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 56,
+      "bayes": {
+        "mean": 0.8925954235796817,
+        "lo": 0.8836505030723013,
+        "hi": 0.9004435300335227,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "friction",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 72,
+      "bayes": {
+        "mean": 0.8925954235796817,
+        "lo": 0.8836505030723013,
+        "hi": 0.9004435300335227,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "friction",
+      "metric": "success",
+      "probe": 0,
+      "budget": 0,
+      "bayes": {
+        "mean": 0.7886904761904763,
+        "lo": 0.7715773809523809,
+        "hi": 0.8039434523809523,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.002232142857142857,
+        "lo": 0.0,
+        "hi": 0.004464285714285714,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "friction",
+      "metric": "success",
+      "probe": 0,
+      "budget": 24,
+      "bayes": {
+        "mean": 0.7886904761904763,
+        "lo": 0.7715773809523809,
+        "hi": 0.8039434523809523,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.002232142857142857,
+        "lo": 0.0,
+        "hi": 0.004464285714285714,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "friction",
+      "metric": "success",
+      "probe": 0,
+      "budget": 28,
+      "bayes": {
+        "mean": 0.7886904761904763,
+        "lo": 0.7715773809523809,
+        "hi": 0.8039434523809523,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.002232142857142857,
+        "lo": 0.0,
+        "hi": 0.004464285714285714,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "friction",
+      "metric": "success",
+      "probe": 0,
+      "budget": 32,
+      "bayes": {
+        "mean": 0.7886904761904763,
+        "lo": 0.7715773809523809,
+        "hi": 0.8039434523809523,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.002232142857142857,
+        "lo": 0.0,
+        "hi": 0.004464285714285714,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "friction",
+      "metric": "success",
+      "probe": 0,
+      "budget": 36,
+      "bayes": {
+        "mean": 0.7886904761904763,
+        "lo": 0.7715773809523809,
+        "hi": 0.8039434523809523,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.002232142857142857,
+        "lo": 0.0,
+        "hi": 0.004464285714285714,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "friction",
+      "metric": "success",
+      "probe": 0,
+      "budget": 40,
+      "bayes": {
+        "mean": 0.7886904761904763,
+        "lo": 0.7715773809523809,
+        "hi": 0.8039434523809523,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.002232142857142857,
+        "lo": 0.0,
+        "hi": 0.004464285714285714,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "friction",
+      "metric": "success",
+      "probe": 0,
+      "budget": 56,
+      "bayes": {
+        "mean": 0.7886904761904763,
+        "lo": 0.7715773809523809,
+        "hi": 0.8039434523809523,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.002232142857142857,
+        "lo": 0.0,
+        "hi": 0.004464285714285714,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "friction",
+      "metric": "success",
+      "probe": 0,
+      "budget": 72,
+      "bayes": {
+        "mean": 0.7886904761904763,
+        "lo": 0.7715773809523809,
+        "hi": 0.8039434523809523,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.002232142857142857,
+        "lo": 0.0,
+        "hi": 0.004464285714285714,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "friction",
+      "metric": "success",
+      "probe": 6,
+      "budget": 0,
+      "bayes": {
+        "mean": 0.7886904761904763,
+        "lo": 0.7715773809523809,
+        "hi": 0.8039434523809523,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.002232142857142857,
+        "lo": 0.0,
+        "hi": 0.004464285714285714,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "friction",
+      "metric": "success",
+      "probe": 6,
+      "budget": 24,
+      "bayes": {
+        "mean": 0.7886904761904763,
+        "lo": 0.7715773809523809,
+        "hi": 0.8039434523809523,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.002232142857142857,
+        "lo": 0.0,
+        "hi": 0.004464285714285714,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "friction",
+      "metric": "success",
+      "probe": 6,
+      "budget": 28,
+      "bayes": {
+        "mean": 0.7909226190476191,
+        "lo": 0.7752976190476191,
+        "hi": 0.8050595238095238,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 3.4375
+    },
+    {
+      "split": "friction",
+      "metric": "success",
+      "probe": 6,
+      "budget": 32,
+      "bayes": {
+        "mean": 0.7909226190476191,
+        "lo": 0.7752976190476191,
+        "hi": 0.8050595238095238,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 3.9375
+    },
+    {
+      "split": "friction",
+      "metric": "success",
+      "probe": 6,
+      "budget": 36,
+      "bayes": {
+        "mean": 0.7909226190476191,
+        "lo": 0.7752976190476191,
+        "hi": 0.8050595238095238,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "friction",
+      "metric": "success",
+      "probe": 6,
+      "budget": 40,
+      "bayes": {
+        "mean": 0.7909226190476191,
+        "lo": 0.7752976190476191,
+        "hi": 0.8050595238095238,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "friction",
+      "metric": "success",
+      "probe": 6,
+      "budget": 56,
+      "bayes": {
+        "mean": 0.7909226190476191,
+        "lo": 0.7752976190476191,
+        "hi": 0.8050595238095238,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "friction",
+      "metric": "success",
+      "probe": 6,
+      "budget": 72,
+      "bayes": {
+        "mean": 0.7909226190476191,
+        "lo": 0.7752976190476191,
+        "hi": 0.8050595238095238,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "friction",
+      "metric": "success",
+      "probe": 22,
+      "budget": 0,
+      "bayes": {
+        "mean": 0.7886904761904763,
+        "lo": 0.7715773809523809,
+        "hi": 0.8039434523809523,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.002232142857142857,
+        "lo": 0.0,
+        "hi": 0.004464285714285714,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "friction",
+      "metric": "success",
+      "probe": 22,
+      "budget": 24,
+      "bayes": {
+        "mean": 0.7886904761904763,
+        "lo": 0.7715773809523809,
+        "hi": 0.8039434523809523,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.002232142857142857,
+        "lo": 0.0,
+        "hi": 0.004464285714285714,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "friction",
+      "metric": "success",
+      "probe": 22,
+      "budget": 28,
+      "bayes": {
+        "mean": 0.7909226190476191,
+        "lo": 0.7752976190476191,
+        "hi": 0.8050595238095238,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 3.59375
+    },
+    {
+      "split": "friction",
+      "metric": "success",
+      "probe": 22,
+      "budget": 32,
+      "bayes": {
+        "mean": 0.7909226190476191,
+        "lo": 0.7752976190476191,
+        "hi": 0.8050595238095238,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 3.9375
+    },
+    {
+      "split": "friction",
+      "metric": "success",
+      "probe": 22,
+      "budget": 36,
+      "bayes": {
+        "mean": 0.7909226190476191,
+        "lo": 0.7752976190476191,
+        "hi": 0.8050595238095238,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "friction",
+      "metric": "success",
+      "probe": 22,
+      "budget": 40,
+      "bayes": {
+        "mean": 0.7909226190476191,
+        "lo": 0.7752976190476191,
+        "hi": 0.8050595238095238,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "friction",
+      "metric": "success",
+      "probe": 22,
+      "budget": 56,
+      "bayes": {
+        "mean": 0.7909226190476191,
+        "lo": 0.7752976190476191,
+        "hi": 0.8050595238095238,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "friction",
+      "metric": "success",
+      "probe": 22,
+      "budget": 72,
+      "bayes": {
+        "mean": 0.7909226190476191,
+        "lo": 0.7752976190476191,
+        "hi": 0.8050595238095238,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "joint",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 0,
+      "bayes": {
+        "mean": 0.8657971622471751,
+        "lo": 0.8545554905120676,
+        "hi": 0.8763220801818479,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.02078171840461361,
+        "lo": 0.01861728258452897,
+        "hi": 0.02301086031524769,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "joint",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 24,
+      "bayes": {
+        "mean": 0.8657971622471751,
+        "lo": 0.8545554905120676,
+        "hi": 0.8763220801818479,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.02078171840461361,
+        "lo": 0.01861728258452897,
+        "hi": 0.02301086031524769,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "joint",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 28,
+      "bayes": {
+        "mean": 0.8657971622471751,
+        "lo": 0.8545554905120676,
+        "hi": 0.8763220801818479,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.02078171840461361,
+        "lo": 0.01861728258452897,
+        "hi": 0.02301086031524769,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "joint",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 32,
+      "bayes": {
+        "mean": 0.8657971622471751,
+        "lo": 0.8545554905120676,
+        "hi": 0.8763220801818479,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.02078171840461361,
+        "lo": 0.01861728258452897,
+        "hi": 0.02301086031524769,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "joint",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 36,
+      "bayes": {
+        "mean": 0.8657971622471751,
+        "lo": 0.8545554905120676,
+        "hi": 0.8763220801818479,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.02078171840461361,
+        "lo": 0.01861728258452897,
+        "hi": 0.02301086031524769,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "joint",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 40,
+      "bayes": {
+        "mean": 0.8657971622471751,
+        "lo": 0.8545554905120676,
+        "hi": 0.8763220801818479,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.02078171840461361,
+        "lo": 0.01861728258452897,
+        "hi": 0.02301086031524769,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "joint",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 56,
+      "bayes": {
+        "mean": 0.8657971622471751,
+        "lo": 0.8545554905120676,
+        "hi": 0.8763220801818479,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.02078171840461361,
+        "lo": 0.01861728258452897,
+        "hi": 0.02301086031524769,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "joint",
+      "metric": "utility",
+      "probe": 0,
+      "budget": 72,
+      "bayes": {
+        "mean": 0.8657971622471751,
+        "lo": 0.8545554905120676,
+        "hi": 0.8763220801818479,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.02078171840461361,
+        "lo": 0.01861728258452897,
+        "hi": 0.02301086031524769,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "joint",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 0,
+      "bayes": {
+        "mean": 0.8657971622471751,
+        "lo": 0.8545554905120676,
+        "hi": 0.8763220801818479,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.02078171840461361,
+        "lo": 0.01861728258452897,
+        "hi": 0.02301086031524769,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "joint",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 24,
+      "bayes": {
+        "mean": 0.8657971622471751,
+        "lo": 0.8545554905120676,
+        "hi": 0.8763220801818479,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.02078171840461361,
+        "lo": 0.01861728258452897,
+        "hi": 0.02301086031524769,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "joint",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 28,
+      "bayes": {
+        "mean": 0.8865518361904153,
+        "lo": 0.8764141284385956,
+        "hi": 0.8960611081703208,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 2.7044461373271884e-05,
+        "lo": 4.3362831285772505e-06,
+        "hi": 5.5408348603096085e-05,
+        "contexts": 32
+      },
+      "mean_classes": 3.21875
+    },
+    {
+      "split": "joint",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 32,
+      "bayes": {
+        "mean": 0.8865788806517886,
+        "lo": 0.8764191701824606,
+        "hi": 0.8960820121146689,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 3.96875
+    },
+    {
+      "split": "joint",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 36,
+      "bayes": {
+        "mean": 0.8865788806517886,
+        "lo": 0.8764191701824606,
+        "hi": 0.8960820121146689,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "joint",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 40,
+      "bayes": {
+        "mean": 0.8865788806517886,
+        "lo": 0.8764191701824606,
+        "hi": 0.8960820121146689,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "joint",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 56,
+      "bayes": {
+        "mean": 0.8865788806517886,
+        "lo": 0.8764191701824606,
+        "hi": 0.8960820121146689,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "joint",
+      "metric": "utility",
+      "probe": 6,
+      "budget": 72,
+      "bayes": {
+        "mean": 0.8865788806517886,
+        "lo": 0.8764191701824606,
+        "hi": 0.8960820121146689,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "joint",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 0,
+      "bayes": {
+        "mean": 0.8657971622471751,
+        "lo": 0.8545554905120676,
+        "hi": 0.8763220801818479,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.02078171840461361,
+        "lo": 0.01861728258452897,
+        "hi": 0.02301086031524769,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "joint",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 24,
+      "bayes": {
+        "mean": 0.8657971622471751,
+        "lo": 0.8545554905120676,
+        "hi": 0.8763220801818479,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.02078171840461361,
+        "lo": 0.01861728258452897,
+        "hi": 0.02301086031524769,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "joint",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 28,
+      "bayes": {
+        "mean": 0.8865777278558199,
+        "lo": 0.8764170915035943,
+        "hi": 0.8960817143779152,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 1.152795968744337e-06,
+        "lo": 3.5075234590133844e-12,
+        "hi": 3.2060233683316426e-06,
+        "contexts": 32
+      },
+      "mean_classes": 3.5
+    },
+    {
+      "split": "joint",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 32,
+      "bayes": {
+        "mean": 0.8865788806517886,
+        "lo": 0.8764191701824606,
+        "hi": 0.8960820121146689,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "joint",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 36,
+      "bayes": {
+        "mean": 0.8865788806517886,
+        "lo": 0.8764191701824606,
+        "hi": 0.8960820121146689,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "joint",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 40,
+      "bayes": {
+        "mean": 0.8865788806517886,
+        "lo": 0.8764191701824606,
+        "hi": 0.8960820121146689,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "joint",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 56,
+      "bayes": {
+        "mean": 0.8865788806517886,
+        "lo": 0.8764191701824606,
+        "hi": 0.8960820121146689,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "joint",
+      "metric": "utility",
+      "probe": 22,
+      "budget": 72,
+      "bayes": {
+        "mean": 0.8865788806517886,
+        "lo": 0.8764191701824606,
+        "hi": 0.8960820121146689,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "joint",
+      "metric": "success",
+      "probe": 0,
+      "budget": 0,
+      "bayes": {
+        "mean": 0.7760416666666666,
+        "lo": 0.7578125,
+        "hi": 0.7935267857142857,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.004836309523809524,
+        "lo": 0.0018601190476190475,
+        "hi": 0.008184523809523808,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "joint",
+      "metric": "success",
+      "probe": 0,
+      "budget": 24,
+      "bayes": {
+        "mean": 0.7760416666666666,
+        "lo": 0.7578125,
+        "hi": 0.7935267857142857,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.004836309523809524,
+        "lo": 0.0018601190476190475,
+        "hi": 0.008184523809523808,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "joint",
+      "metric": "success",
+      "probe": 0,
+      "budget": 28,
+      "bayes": {
+        "mean": 0.7760416666666666,
+        "lo": 0.7578125,
+        "hi": 0.7935267857142857,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.004836309523809524,
+        "lo": 0.0018601190476190475,
+        "hi": 0.008184523809523808,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "joint",
+      "metric": "success",
+      "probe": 0,
+      "budget": 32,
+      "bayes": {
+        "mean": 0.7760416666666666,
+        "lo": 0.7578125,
+        "hi": 0.7935267857142857,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.004836309523809524,
+        "lo": 0.0018601190476190475,
+        "hi": 0.008184523809523808,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "joint",
+      "metric": "success",
+      "probe": 0,
+      "budget": 36,
+      "bayes": {
+        "mean": 0.7760416666666666,
+        "lo": 0.7578125,
+        "hi": 0.7935267857142857,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.004836309523809524,
+        "lo": 0.0018601190476190475,
+        "hi": 0.008184523809523808,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "joint",
+      "metric": "success",
+      "probe": 0,
+      "budget": 40,
+      "bayes": {
+        "mean": 0.7760416666666666,
+        "lo": 0.7578125,
+        "hi": 0.7935267857142857,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.004836309523809524,
+        "lo": 0.0018601190476190475,
+        "hi": 0.008184523809523808,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "joint",
+      "metric": "success",
+      "probe": 0,
+      "budget": 56,
+      "bayes": {
+        "mean": 0.7760416666666666,
+        "lo": 0.7578125,
+        "hi": 0.7935267857142857,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.004836309523809524,
+        "lo": 0.0018601190476190475,
+        "hi": 0.008184523809523808,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "joint",
+      "metric": "success",
+      "probe": 0,
+      "budget": 72,
+      "bayes": {
+        "mean": 0.7760416666666666,
+        "lo": 0.7578125,
+        "hi": 0.7935267857142857,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.004836309523809524,
+        "lo": 0.0018601190476190475,
+        "hi": 0.008184523809523808,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "joint",
+      "metric": "success",
+      "probe": 6,
+      "budget": 0,
+      "bayes": {
+        "mean": 0.7760416666666666,
+        "lo": 0.7578125,
+        "hi": 0.7935267857142857,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.004836309523809524,
+        "lo": 0.0018601190476190475,
+        "hi": 0.008184523809523808,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "joint",
+      "metric": "success",
+      "probe": 6,
+      "budget": 24,
+      "bayes": {
+        "mean": 0.7760416666666666,
+        "lo": 0.7578125,
+        "hi": 0.7935267857142857,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.004836309523809524,
+        "lo": 0.0018601190476190475,
+        "hi": 0.008184523809523808,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "joint",
+      "metric": "success",
+      "probe": 6,
+      "budget": 28,
+      "bayes": {
+        "mean": 0.7808779761904763,
+        "lo": 0.7648809523809523,
+        "hi": 0.7961309523809523,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 3.21875
+    },
+    {
+      "split": "joint",
+      "metric": "success",
+      "probe": 6,
+      "budget": 32,
+      "bayes": {
+        "mean": 0.7808779761904763,
+        "lo": 0.7648809523809523,
+        "hi": 0.7961309523809523,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 3.96875
+    },
+    {
+      "split": "joint",
+      "metric": "success",
+      "probe": 6,
+      "budget": 36,
+      "bayes": {
+        "mean": 0.7808779761904763,
+        "lo": 0.7648809523809523,
+        "hi": 0.7961309523809523,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "joint",
+      "metric": "success",
+      "probe": 6,
+      "budget": 40,
+      "bayes": {
+        "mean": 0.7808779761904763,
+        "lo": 0.7648809523809523,
+        "hi": 0.7961309523809523,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "joint",
+      "metric": "success",
+      "probe": 6,
+      "budget": 56,
+      "bayes": {
+        "mean": 0.7808779761904763,
+        "lo": 0.7648809523809523,
+        "hi": 0.7961309523809523,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "joint",
+      "metric": "success",
+      "probe": 6,
+      "budget": 72,
+      "bayes": {
+        "mean": 0.7808779761904763,
+        "lo": 0.7648809523809523,
+        "hi": 0.7961309523809523,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "joint",
+      "metric": "success",
+      "probe": 22,
+      "budget": 0,
+      "bayes": {
+        "mean": 0.7760416666666666,
+        "lo": 0.7578125,
+        "hi": 0.7935267857142857,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.004836309523809524,
+        "lo": 0.0018601190476190475,
+        "hi": 0.008184523809523808,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "joint",
+      "metric": "success",
+      "probe": 22,
+      "budget": 24,
+      "bayes": {
+        "mean": 0.7760416666666666,
+        "lo": 0.7578125,
+        "hi": 0.7935267857142857,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.004836309523809524,
+        "lo": 0.0018601190476190475,
+        "hi": 0.008184523809523808,
+        "contexts": 32
+      },
+      "mean_classes": 1.0
+    },
+    {
+      "split": "joint",
+      "metric": "success",
+      "probe": 22,
+      "budget": 28,
+      "bayes": {
+        "mean": 0.7808779761904763,
+        "lo": 0.7648809523809523,
+        "hi": 0.7961309523809523,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 3.5
+    },
+    {
+      "split": "joint",
+      "metric": "success",
+      "probe": 22,
+      "budget": 32,
+      "bayes": {
+        "mean": 0.7808779761904763,
+        "lo": 0.7648809523809523,
+        "hi": 0.7961309523809523,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "joint",
+      "metric": "success",
+      "probe": 22,
+      "budget": 36,
+      "bayes": {
+        "mean": 0.7808779761904763,
+        "lo": 0.7648809523809523,
+        "hi": 0.7961309523809523,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "joint",
+      "metric": "success",
+      "probe": 22,
+      "budget": 40,
+      "bayes": {
+        "mean": 0.7808779761904763,
+        "lo": 0.7648809523809523,
+        "hi": 0.7961309523809523,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "joint",
+      "metric": "success",
+      "probe": 22,
+      "budget": 56,
+      "bayes": {
+        "mean": 0.7808779761904763,
+        "lo": 0.7648809523809523,
+        "hi": 0.7961309523809523,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    },
+    {
+      "split": "joint",
+      "metric": "success",
+      "probe": 22,
+      "budget": 72,
+      "bayes": {
+        "mean": 0.7808779761904763,
+        "lo": 0.7648809523809523,
+        "hi": 0.7961309523809523,
+        "contexts": 32
+      },
+      "gap": {
+        "mean": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "contexts": 32
+      },
+      "mean_classes": 4.0
+    }
+  ],
+  "learned": [
+    {
+      "split": "friction",
+      "probe": 0,
+      "budget": 0,
+      "history_minus_blind": {
+        "mean": 0.03725554634478452,
+        "lo": 0.017032801407136013,
+        "hi": 0.0587614588325038,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.024914259445817138,
+        0.028829666093274895,
+        0.058022713495261516
+      ]
+    },
+    {
+      "split": "friction",
+      "probe": 0,
+      "budget": 24,
+      "history_minus_blind": {
+        "mean": 0.0484300932944661,
+        "lo": 0.027529049421799238,
+        "hi": 0.06873100888814936,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.05639594308777002,
+        0.02641969726765304,
+        0.06247463952797524
+      ]
+    },
+    {
+      "split": "friction",
+      "probe": 0,
+      "budget": 28,
+      "history_minus_blind": {
+        "mean": 0.04668508187779159,
+        "lo": 0.02543998359312199,
+        "hi": 0.06740712977749683,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.05435586188917868,
+        0.02721093099511789,
+        0.058488452749078206
+      ]
+    },
+    {
+      "split": "friction",
+      "probe": 0,
+      "budget": 32,
+      "history_minus_blind": {
+        "mean": 0.04801765529932407,
+        "lo": 0.0261410254985575,
+        "hi": 0.06941010496760511,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.05586768951852053,
+        0.029287428327917208,
+        0.05889784805153448
+      ]
+    },
+    {
+      "split": "friction",
+      "probe": 0,
+      "budget": 36,
+      "history_minus_blind": {
+        "mean": 0.04715905260401961,
+        "lo": 0.02539545833573204,
+        "hi": 0.06845423128202528,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.052939329510458794,
+        0.030027253997384866,
+        0.058510574304215184
+      ]
+    },
+    {
+      "split": "friction",
+      "probe": 0,
+      "budget": 40,
+      "history_minus_blind": {
+        "mean": 0.0466868181253749,
+        "lo": 0.02447552779435547,
+        "hi": 0.06797038728273903,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.05304641917193936,
+        0.03073861860058832,
+        0.05627541660359702
+      ]
+    },
+    {
+      "split": "friction",
+      "probe": 0,
+      "budget": 56,
+      "history_minus_blind": {
+        "mean": 0.04613305183914772,
+        "lo": 0.023646098195803458,
+        "hi": 0.06778167913264736,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.052050947478928536,
+        0.03113630403342854,
+        0.05521190400508607
+      ]
+    },
+    {
+      "split": "friction",
+      "probe": 0,
+      "budget": 72,
+      "history_minus_blind": {
+        "mean": 0.04588115559305363,
+        "lo": 0.02299821364100911,
+        "hi": 0.06778664542374085,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.052901217676286305,
+        0.03018505513039591,
+        0.054557193972478664
+      ]
+    },
+    {
+      "split": "friction",
+      "probe": 22,
+      "budget": 0,
+      "history_minus_blind": {
+        "mean": 0.03725554634478452,
+        "lo": 0.017032801407136013,
+        "hi": 0.0587614588325038,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.024914259445817138,
+        0.028829666093274895,
+        0.058022713495261516
+      ]
+    },
+    {
+      "split": "friction",
+      "probe": 22,
+      "budget": 24,
+      "history_minus_blind": {
+        "mean": 0.04759040831209796,
+        "lo": 0.03637049022827596,
+        "hi": 0.0585036824479972,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.03194729514021685,
+        0.050472052234631734,
+        0.060351877561445305
+      ]
+    },
+    {
+      "split": "friction",
+      "probe": 22,
+      "budget": 28,
+      "history_minus_blind": {
+        "mean": 0.016879215494927973,
+        "lo": 0.008061869135180491,
+        "hi": 0.025018307355334776,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.011690469408622246,
+        0.01864277503860146,
+        0.020304402037560218
+      ]
+    },
+    {
+      "split": "friction",
+      "probe": 22,
+      "budget": 32,
+      "history_minus_blind": {
+        "mean": 0.04085913272975851,
+        "lo": 0.03244319388254104,
+        "hi": 0.04939809212174284,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.07309512043151659,
+        0.009572616067731844,
+        0.03990966169002709
+      ]
+    },
+    {
+      "split": "friction",
+      "probe": 22,
+      "budget": 36,
+      "history_minus_blind": {
+        "mean": 0.11367672025420783,
+        "lo": 0.09949270954070379,
+        "hi": 0.1267468690854239,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.16290615153888016,
+        0.10494658431041357,
+        0.07317742491332972
+      ]
+    },
+    {
+      "split": "friction",
+      "probe": 22,
+      "budget": 40,
+      "history_minus_blind": {
+        "mean": 0.14909115201720025,
+        "lo": 0.1375957886257528,
+        "hi": 0.16041612463361635,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.13892969881325426,
+        0.15982877540512236,
+        0.14851498183322415
+      ]
+    },
+    {
+      "split": "friction",
+      "probe": 22,
+      "budget": 56,
+      "history_minus_blind": {
+        "mean": 0.12132459980679876,
+        "lo": 0.1079703574210164,
+        "hi": 0.13381417371307572,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.12221436897008899,
+        0.1428581089586249,
+        0.0989013214916824
+      ]
+    },
+    {
+      "split": "friction",
+      "probe": 22,
+      "budget": 72,
+      "history_minus_blind": {
+        "mean": 0.11087782070195204,
+        "lo": 0.09479741518338688,
+        "hi": 0.1260883797376789,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.12285493349120362,
+        0.12852225320943483,
+        0.08125627540521763
+      ]
+    },
+    {
+      "split": "friction",
+      "probe": 6,
+      "budget": 0,
+      "history_minus_blind": {
+        "mean": 0.03725554634478452,
+        "lo": 0.017032801407136013,
+        "hi": 0.0587614588325038,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.024914259445817138,
+        0.028829666093274895,
+        0.058022713495261516
+      ]
+    },
+    {
+      "split": "friction",
+      "probe": 6,
+      "budget": 24,
+      "history_minus_blind": {
+        "mean": 0.050697902955459465,
+        "lo": 0.04098993901629149,
+        "hi": 0.06214019980925161,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.03092705326086872,
+        0.043290505788173256,
+        0.07787614981733644
+      ]
+    },
+    {
+      "split": "friction",
+      "probe": 6,
+      "budget": 28,
+      "history_minus_blind": {
+        "mean": 0.02150542919878104,
+        "lo": 0.013284433862197593,
+        "hi": 0.029163815102655533,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.00664693502755067,
+        0.033965747825954934,
+        0.023903604742837512
+      ]
+    },
+    {
+      "split": "friction",
+      "probe": 6,
+      "budget": 32,
+      "history_minus_blind": {
+        "mean": 0.05216654547523579,
+        "lo": 0.039535862444847046,
+        "hi": 0.06463707673148372,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.11714642672291578,
+        0.013211618403326034,
+        0.02614159129946554
+      ]
+    },
+    {
+      "split": "friction",
+      "probe": 6,
+      "budget": 36,
+      "history_minus_blind": {
+        "mean": 0.1432433552940143,
+        "lo": 0.13028572722789092,
+        "hi": 0.15570005955137664,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.15375108328737785,
+        0.12490444133481038,
+        0.1510745412598547
+      ]
+    },
+    {
+      "split": "friction",
+      "probe": 6,
+      "budget": 40,
+      "history_minus_blind": {
+        "mean": 0.14421761023027596,
+        "lo": 0.12874913131176424,
+        "hi": 0.1595222469783594,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.11434923208724788,
+        0.1509182209972595,
+        0.1673853776063205
+      ]
+    },
+    {
+      "split": "friction",
+      "probe": 6,
+      "budget": 56,
+      "history_minus_blind": {
+        "mean": 0.15916503332389892,
+        "lo": 0.1416035283468578,
+        "hi": 0.17658134010171117,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.15073691532273542,
+        0.15118962012972828,
+        0.17556856451923303
+      ]
+    },
+    {
+      "split": "friction",
+      "probe": 6,
+      "budget": 72,
+      "history_minus_blind": {
+        "mean": 0.1574911723860384,
+        "lo": 0.1391975319855494,
+        "hi": 0.1752046830242846,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.1448322655133482,
+        0.15335857176919807,
+        0.17428267987556895
+      ]
+    },
+    {
+      "split": "id",
+      "probe": 0,
+      "budget": 0,
+      "history_minus_blind": {
+        "mean": -0.02173470206580043,
+        "lo": -0.026900218846709893,
+        "hi": -0.016370385906968172,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.02005701003181506,
+        -0.02400897577523628,
+        -0.021138120390349943
+      ]
+    },
+    {
+      "split": "id",
+      "probe": 0,
+      "budget": 24,
+      "history_minus_blind": {
+        "mean": -0.017938058199240298,
+        "lo": -0.023658844733461568,
+        "hi": -0.01195043711708965,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.011759073492476874,
+        -0.02457918018140627,
+        -0.01747592092383775
+      ]
+    },
+    {
+      "split": "id",
+      "probe": 0,
+      "budget": 28,
+      "history_minus_blind": {
+        "mean": -0.019173408197765283,
+        "lo": -0.025052141261059688,
+        "hi": -0.013123032743188698,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.013673144163495621,
+        -0.024763605042508546,
+        -0.019083475387291677
+      ]
+    },
+    {
+      "split": "id",
+      "probe": 0,
+      "budget": 32,
+      "history_minus_blind": {
+        "mean": -0.01910075947808043,
+        "lo": -0.02507685152195474,
+        "hi": -0.01305816273619524,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.013537395863390953,
+        -0.02477204800835547,
+        -0.018992834562494874
+      ]
+    },
+    {
+      "split": "id",
+      "probe": 0,
+      "budget": 36,
+      "history_minus_blind": {
+        "mean": -0.01899430465012147,
+        "lo": -0.024988324304092584,
+        "hi": -0.01296984341501028,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.013370178619053288,
+        -0.024447266348276014,
+        -0.019165468983035117
+      ]
+    },
+    {
+      "split": "id",
+      "probe": 0,
+      "budget": 40,
+      "history_minus_blind": {
+        "mean": -0.019388080497109016,
+        "lo": -0.02556773633446696,
+        "hi": -0.013319652841827439,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.013435889705732167,
+        -0.02467197071669833,
+        -0.020056381068896557
+      ]
+    },
+    {
+      "split": "id",
+      "probe": 0,
+      "budget": 56,
+      "history_minus_blind": {
+        "mean": -0.0184005198198633,
+        "lo": -0.024404503699763488,
+        "hi": -0.012486004774467306,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.012835118482307211,
+        -0.022345861333484224,
+        -0.02002057964379846
+      ]
+    },
+    {
+      "split": "id",
+      "probe": 0,
+      "budget": 72,
+      "history_minus_blind": {
+        "mean": -0.018119206071612125,
+        "lo": -0.02411215946141788,
+        "hi": -0.012200029227180267,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.012269991537062028,
+        -0.02206704703397588,
+        -0.02002057964379846
+      ]
+    },
+    {
+      "split": "id",
+      "probe": 22,
+      "budget": 0,
+      "history_minus_blind": {
+        "mean": -0.02173470206580043,
+        "lo": -0.026900218846709893,
+        "hi": -0.016370385906968172,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.02005701003181506,
+        -0.02400897577523628,
+        -0.021138120390349943
+      ]
+    },
+    {
+      "split": "id",
+      "probe": 22,
+      "budget": 24,
+      "history_minus_blind": {
+        "mean": 0.0017487412318178907,
+        "lo": -0.0028885598391198645,
+        "hi": 0.00580553604867615,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.006178230459050433,
+        0.007714729387861559,
+        0.0037097247666425456
+      ]
+    },
+    {
+      "split": "id",
+      "probe": 22,
+      "budget": 28,
+      "history_minus_blind": {
+        "mean": -0.0002555711265803558,
+        "lo": -0.0038370315500652454,
+        "hi": 0.0031067399221552695,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.004884641928534387,
+        0.004091670719426021,
+        2.6257829367298813e-05
+      ]
+    },
+    {
+      "split": "id",
+      "probe": 22,
+      "budget": 32,
+      "history_minus_blind": {
+        "mean": -0.0005044484326055902,
+        "lo": -0.004386583500285563,
+        "hi": 0.002919842797668109,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.005404255328561907,
+        0.0030964738094984186,
+        0.0007944362212467179
+      ]
+    },
+    {
+      "split": "id",
+      "probe": 22,
+      "budget": 36,
+      "history_minus_blind": {
+        "mean": -6.783567621676068e-05,
+        "lo": -0.003436256817312523,
+        "hi": 0.002907348829877956,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.004970742897773349,
+        0.0037989958636217742,
+        0.0009682400055012925
+      ]
+    },
+    {
+      "split": "id",
+      "probe": 22,
+      "budget": 40,
+      "history_minus_blind": {
+        "mean": -0.001043088087004991,
+        "lo": -0.004858000512615345,
+        "hi": 0.002244577440504644,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.005264726209422657,
+        0.002576922319691085,
+        -0.000441460371283401
+      ]
+    },
+    {
+      "split": "id",
+      "probe": 22,
+      "budget": 56,
+      "history_minus_blind": {
+        "mean": -0.00040159588988651607,
+        "lo": -0.0035969979638495343,
+        "hi": 0.0025554296224958263,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.005624966352691867,
+        0.002891624440856798,
+        0.0015285542421755206
+      ]
+    },
+    {
+      "split": "id",
+      "probe": 22,
+      "budget": 72,
+      "history_minus_blind": {
+        "mean": -0.0001035743538756774,
+        "lo": -0.003231607617900488,
+        "hi": 0.0027041146628876533,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.004630132349645457,
+        0.003159658568776407,
+        0.0011597507192420177
+      ]
+    },
+    {
+      "split": "id",
+      "probe": 6,
+      "budget": 0,
+      "history_minus_blind": {
+        "mean": -0.02173470206580043,
+        "lo": -0.026900218846709893,
+        "hi": -0.016370385906968172,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.02005701003181506,
+        -0.02400897577523628,
+        -0.021138120390349943
+      ]
+    },
+    {
+      "split": "id",
+      "probe": 6,
+      "budget": 24,
+      "history_minus_blind": {
+        "mean": -0.0012761767057201264,
+        "lo": -0.003707780256440239,
+        "hi": 0.0011421227650384,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.002630092532978818,
+        0.00025113143692399864,
+        -0.0014495690211055595
+      ]
+    },
+    {
+      "split": "id",
+      "probe": 6,
+      "budget": 28,
+      "history_minus_blind": {
+        "mean": -5.7070055954962446e-05,
+        "lo": -0.0033431800665163717,
+        "hi": 0.0030087293404778255,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.00516407132311876,
+        0.005603596989755495,
+        -0.0006107358345016217
+      ]
+    },
+    {
+      "split": "id",
+      "probe": 6,
+      "budget": 32,
+      "history_minus_blind": {
+        "mean": 4.779637091782685e-05,
+        "lo": -0.003592185953189913,
+        "hi": 0.0034094607395266994,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.0032801412255119566,
+        0.003916493663153393,
+        -0.0004929633248879559
+      ]
+    },
+    {
+      "split": "id",
+      "probe": 6,
+      "budget": 36,
+      "history_minus_blind": {
+        "mean": -0.0005144422189663673,
+        "lo": -0.003974499582606377,
+        "hi": 0.002599199737642526,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.0037869778988708254,
+        0.0019524845670612703,
+        0.00029116667491045287
+      ]
+    },
+    {
+      "split": "id",
+      "probe": 6,
+      "budget": 40,
+      "history_minus_blind": {
+        "mean": 0.00028505128075093566,
+        "lo": -0.0030135142678185288,
+        "hi": 0.0032346870951404957,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.0037140280514044895,
+        0.0042767940068258355,
+        0.00029238788683146055
+      ]
+    },
+    {
+      "split": "id",
+      "probe": 6,
+      "budget": 56,
+      "history_minus_blind": {
+        "mean": 0.000567800449805761,
+        "lo": -0.0023208917700610933,
+        "hi": 0.0032420827914587135,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.004924907437086668,
+        0.005310983184348458,
+        0.0013173256021554933
+      ]
+    },
+    {
+      "split": "id",
+      "probe": 6,
+      "budget": 72,
+      "history_minus_blind": {
+        "mean": -0.0013829420983874434,
+        "lo": -0.005009041739352823,
+        "hi": 0.0019738936044296812,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.006132382444927885,
+        0.002196033886376854,
+        -0.00021247773661129885
+      ]
+    },
+    {
+      "split": "joint",
+      "probe": 0,
+      "budget": 0,
+      "history_minus_blind": {
+        "mean": 0.05852869330777129,
+        "lo": 0.0360070801248074,
+        "hi": 0.08206947338500749,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.051161263752114244,
+        0.049303424383371056,
+        0.0751213917878286
+      ]
+    },
+    {
+      "split": "joint",
+      "probe": 0,
+      "budget": 24,
+      "history_minus_blind": {
+        "mean": 0.06370158666792858,
+        "lo": 0.043343916463783015,
+        "hi": 0.08287371133398937,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.06619849950807344,
+        0.047254696432697335,
+        0.07765156406301495
+      ]
+    },
+    {
+      "split": "joint",
+      "probe": 0,
+      "budget": 28,
+      "history_minus_blind": {
+        "mean": 0.064259972544164,
+        "lo": 0.0423641253546126,
+        "hi": 0.08480828932500077,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.0670150813238635,
+        0.048632037419681556,
+        0.07713279888894693
+      ]
+    },
+    {
+      "split": "joint",
+      "probe": 0,
+      "budget": 32,
+      "history_minus_blind": {
+        "mean": 0.06355852027377085,
+        "lo": 0.04105558284613742,
+        "hi": 0.08453804665003448,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.06604231838283228,
+        0.05013149097003615,
+        0.07450175146844412
+      ]
+    },
+    {
+      "split": "joint",
+      "probe": 0,
+      "budget": 36,
+      "history_minus_blind": {
+        "mean": 0.06241338030848676,
+        "lo": 0.039448540315120795,
+        "hi": 0.08391608367054966,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.06354761849059985,
+        0.050065084135828955,
+        0.07362743829903146
+      ]
+    },
+    {
+      "split": "joint",
+      "probe": 0,
+      "budget": 40,
+      "history_minus_blind": {
+        "mean": 0.0636706396267731,
+        "lo": 0.04016027091756192,
+        "hi": 0.08566210245694186,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.06577602805846225,
+        0.05199290031802632,
+        0.07324299050383075
+      ]
+    },
+    {
+      "split": "joint",
+      "probe": 0,
+      "budget": 56,
+      "history_minus_blind": {
+        "mean": 0.06524502130445176,
+        "lo": 0.0419403155323872,
+        "hi": 0.08705865385658103,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.07023912285682299,
+        0.052114673068374404,
+        0.0733812679881579
+      ]
+    },
+    {
+      "split": "joint",
+      "probe": 0,
+      "budget": 72,
+      "history_minus_blind": {
+        "mean": 0.06536730010014326,
+        "lo": 0.042116728579213586,
+        "hi": 0.086862988717671,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.06912180537543522,
+        0.05211701074677151,
+        0.07486308417822307
+      ]
+    },
+    {
+      "split": "joint",
+      "probe": 22,
+      "budget": 0,
+      "history_minus_blind": {
+        "mean": 0.05852869330777129,
+        "lo": 0.0360070801248074,
+        "hi": 0.08206947338500749,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.051161263752114244,
+        0.049303424383371056,
+        0.0751213917878286
+      ]
+    },
+    {
+      "split": "joint",
+      "probe": 22,
+      "budget": 24,
+      "history_minus_blind": {
+        "mean": 0.056592540743089434,
+        "lo": 0.04534934554751246,
+        "hi": 0.06783667135144954,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.0426912379641015,
+        0.05987125117620966,
+        0.06721513308895712
+      ]
+    },
+    {
+      "split": "joint",
+      "probe": 22,
+      "budget": 28,
+      "history_minus_blind": {
+        "mean": 0.020495079274526817,
+        "lo": 0.010806013478773696,
+        "hi": 0.030336697131290773,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.018219737248168243,
+        0.024178390932679636,
+        0.01908710964273257
+      ]
+    },
+    {
+      "split": "joint",
+      "probe": 22,
+      "budget": 32,
+      "history_minus_blind": {
+        "mean": 0.035644198833419065,
+        "lo": 0.026207217263657413,
+        "hi": 0.045990476934008956,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.05930695065512824,
+        0.008940214644125227,
+        0.03868543120100372
+      ]
+    },
+    {
+      "split": "joint",
+      "probe": 22,
+      "budget": 36,
+      "history_minus_blind": {
+        "mean": 0.11331345704147397,
+        "lo": 0.0981559296066114,
+        "hi": 0.12862842268401095,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.16042114624034795,
+        0.10627325654479998,
+        0.07324596833927396
+      ]
+    },
+    {
+      "split": "joint",
+      "probe": 22,
+      "budget": 40,
+      "history_minus_blind": {
+        "mean": 0.1481100881166279,
+        "lo": 0.13499980517982282,
+        "hi": 0.16205851778709976,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.15135398661082622,
+        0.15961431909971696,
+        0.13336195863934056
+      ]
+    },
+    {
+      "split": "joint",
+      "probe": 22,
+      "budget": 56,
+      "history_minus_blind": {
+        "mean": 0.11920028730579994,
+        "lo": 0.10734914677251729,
+        "hi": 0.13175916346565436,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.12577825394395786,
+        0.14221737368555565,
+        0.08960523428788636
+      ]
+    },
+    {
+      "split": "joint",
+      "probe": 22,
+      "budget": 72,
+      "history_minus_blind": {
+        "mean": 0.11602270811800787,
+        "lo": 0.1025072449411383,
+        "hi": 0.13035914929051157,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.14287522072304823,
+        0.1321434127924837,
+        0.07304949083849172
+      ]
+    },
+    {
+      "split": "joint",
+      "probe": 6,
+      "budget": 0,
+      "history_minus_blind": {
+        "mean": 0.05852869330777129,
+        "lo": 0.0360070801248074,
+        "hi": 0.08206947338500749,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.051161263752114244,
+        0.049303424383371056,
+        0.0751213917878286
+      ]
+    },
+    {
+      "split": "joint",
+      "probe": 6,
+      "budget": 24,
+      "history_minus_blind": {
+        "mean": 0.05682658645531194,
+        "lo": 0.0438351871898184,
+        "hi": 0.07106204206186746,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.047355226698312713,
+        0.04243121388586776,
+        0.08069331878175535
+      ]
+    },
+    {
+      "split": "joint",
+      "probe": 6,
+      "budget": 28,
+      "history_minus_blind": {
+        "mean": 0.02636298887744244,
+        "lo": 0.018442523341322504,
+        "hi": 0.03421107427015278,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.014446166420941126,
+        0.038957118569617845,
+        0.025685681641768338
+      ]
+    },
+    {
+      "split": "joint",
+      "probe": 6,
+      "budget": 32,
+      "history_minus_blind": {
+        "mean": 0.0505612533613777,
+        "lo": 0.03672313221397948,
+        "hi": 0.0650506487666781,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.11704807990023863,
+        0.013836806019754445,
+        0.020798874164140013
+      ]
+    },
+    {
+      "split": "joint",
+      "probe": 6,
+      "budget": 36,
+      "history_minus_blind": {
+        "mean": 0.137853483192243,
+        "lo": 0.122400303846932,
+        "hi": 0.15361119871657894,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.1570905643282447,
+        0.12057876687453004,
+        0.1358911183739543
+      ]
+    },
+    {
+      "split": "joint",
+      "probe": 6,
+      "budget": 40,
+      "history_minus_blind": {
+        "mean": 0.1463182967075562,
+        "lo": 0.12707503674319418,
+        "hi": 0.1661126711915304,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.12195801667932771,
+        0.14577964511223335,
+        0.17121722833110753
+      ]
+    },
+    {
+      "split": "joint",
+      "probe": 6,
+      "budget": 56,
+      "history_minus_blind": {
+        "mean": 0.1560132748452339,
+        "lo": 0.13497390858313635,
+        "hi": 0.17696613217082122,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.15181114865045908,
+        0.14128205382975156,
+        0.17494662205549114
+      ]
+    },
+    {
+      "split": "joint",
+      "probe": 6,
+      "budget": 72,
+      "history_minus_blind": {
+        "mean": 0.15289219610624907,
+        "lo": 0.13481259188787637,
+        "hi": 0.1710932879376544,
+        "contexts": 32
+      },
+      "seed_means": [
+        0.1430677685074036,
+        0.14525364796552287,
+        0.17035517184582083
+      ]
+    },
+    {
+      "split": "mass",
+      "probe": 0,
+      "budget": 0,
+      "history_minus_blind": {
+        "mean": -0.02233669997264142,
+        "lo": -0.027404700760978423,
+        "hi": -0.0175104743361304,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.021384742246307202,
+        -0.02409719593489099,
+        -0.02152816173672607
+      ]
+    },
+    {
+      "split": "mass",
+      "probe": 0,
+      "budget": 24,
+      "history_minus_blind": {
+        "mean": -0.019501307902067576,
+        "lo": -0.025952786648693153,
+        "hi": -0.013555170514777138,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.01446752970727331,
+        -0.023309076883101635,
+        -0.020727317115827783
+      ]
+    },
+    {
+      "split": "mass",
+      "probe": 0,
+      "budget": 28,
+      "history_minus_blind": {
+        "mean": -0.019587621643021448,
+        "lo": -0.026271008780767317,
+        "hi": -0.013395546043030768,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.01426184658763963,
+        -0.023107964653206584,
+        -0.021393053688218124
+      ]
+    },
+    {
+      "split": "mass",
+      "probe": 0,
+      "budget": 32,
+      "history_minus_blind": {
+        "mean": -0.019852419292386965,
+        "lo": -0.02662251116851574,
+        "hi": -0.013529235828680937,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.014828659240845098,
+        -0.023839405528363757,
+        -0.020889193107952033
+      ]
+    },
+    {
+      "split": "mass",
+      "probe": 0,
+      "budget": 36,
+      "history_minus_blind": {
+        "mean": -0.02012470247537882,
+        "lo": -0.02705581560574904,
+        "hi": -0.013706637318213002,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.015744602995062158,
+        -0.023624858425815458,
+        -0.021004646005258847
+      ]
+    },
+    {
+      "split": "mass",
+      "probe": 0,
+      "budget": 40,
+      "history_minus_blind": {
+        "mean": -0.02006691724296607,
+        "lo": -0.02707942035787211,
+        "hi": -0.013614921288456103,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.015326335795214727,
+        -0.0231582851821446,
+        -0.021716130751538887
+      ]
+    },
+    {
+      "split": "mass",
+      "probe": 0,
+      "budget": 56,
+      "history_minus_blind": {
+        "mean": -0.02027008035930881,
+        "lo": -0.027260582692761135,
+        "hi": -0.013747293431662479,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.015185951980538768,
+        -0.023348597373811997,
+        -0.02227569172357567
+      ]
+    },
+    {
+      "split": "mass",
+      "probe": 0,
+      "budget": 72,
+      "history_minus_blind": {
+        "mean": -0.019939746210141565,
+        "lo": -0.026910328442504735,
+        "hi": -0.013416576590390953,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.015565427752106904,
+        -0.02293680219026221,
+        -0.02131700868805558
+      ]
+    },
+    {
+      "split": "mass",
+      "probe": 22,
+      "budget": 0,
+      "history_minus_blind": {
+        "mean": -0.02233669997264142,
+        "lo": -0.027404700760978423,
+        "hi": -0.0175104743361304,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.021384742246307202,
+        -0.02409719593489099,
+        -0.02152816173672607
+      ]
+    },
+    {
+      "split": "mass",
+      "probe": 22,
+      "budget": 24,
+      "history_minus_blind": {
+        "mean": 0.0019167620399403512,
+        "lo": -0.0034327136985124996,
+        "hi": 0.0062903681891378505,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.0033877834447164426,
+        0.005242375141509974,
+        0.003895694423027521
+      ]
+    },
+    {
+      "split": "mass",
+      "probe": 22,
+      "budget": 28,
+      "history_minus_blind": {
+        "mean": -0.00047744566731427085,
+        "lo": -0.004923797749669217,
+        "hi": 0.003539935722690401,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.004217215185395532,
+        0.0028226080472446465,
+        -3.772986379192711e-05
+      ]
+    },
+    {
+      "split": "mass",
+      "probe": 22,
+      "budget": 32,
+      "history_minus_blind": {
+        "mean": 0.0004711742947147179,
+        "lo": -0.0037886003826523578,
+        "hi": 0.004395941766088519,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.00321900387329168,
+        0.002378806475574577,
+        0.0022537202818612573
+      ]
+    },
+    {
+      "split": "mass",
+      "probe": 22,
+      "budget": 36,
+      "history_minus_blind": {
+        "mean": 0.00036503577111096793,
+        "lo": -0.0033321305008853592,
+        "hi": 0.003765502785958208,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.004037115318815482,
+        0.0024903167213435953,
+        0.002641905910804789
+      ]
+    },
+    {
+      "split": "mass",
+      "probe": 22,
+      "budget": 40,
+      "history_minus_blind": {
+        "mean": -0.0004350404893397862,
+        "lo": -0.004508615836983819,
+        "hi": 0.003202295267942757,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.005262046874244954,
+        0.0018442128321340956,
+        0.0021127125740914993
+      ]
+    },
+    {
+      "split": "mass",
+      "probe": 22,
+      "budget": 56,
+      "history_minus_blind": {
+        "mean": 0.0012882495311642174,
+        "lo": -0.002434379548821802,
+        "hi": 0.004675655629403468,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.003738283161316667,
+        0.0034187964255869667,
+        0.004184235329222352
+      ]
+    },
+    {
+      "split": "mass",
+      "probe": 22,
+      "budget": 72,
+      "history_minus_blind": {
+        "mean": 0.0007572353820718112,
+        "lo": -0.0027982572545793526,
+        "hi": 0.004019434668271613,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.00399470276867173,
+        0.003200578859624423,
+        0.003065830055262741
+      ]
+    },
+    {
+      "split": "mass",
+      "probe": 6,
+      "budget": 0,
+      "history_minus_blind": {
+        "mean": -0.02233669997264142,
+        "lo": -0.027404700760978423,
+        "hi": -0.0175104743361304,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.021384742246307202,
+        -0.02409719593489099,
+        -0.02152816173672607
+      ]
+    },
+    {
+      "split": "mass",
+      "probe": 6,
+      "budget": 24,
+      "history_minus_blind": {
+        "mean": -0.0006116643479725919,
+        "lo": -0.0036018198104711494,
+        "hi": 0.002133321800170331,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.0011815477325736803,
+        2.3968901235266182e-05,
+        -0.0006774142125793615
+      ]
+    },
+    {
+      "split": "mass",
+      "probe": 6,
+      "budget": 28,
+      "history_minus_blind": {
+        "mean": 0.0008291911061704633,
+        "lo": -0.0029055619204528455,
+        "hi": 0.0041738999450879775,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.004088104480770776,
+        0.0067992347953468105,
+        -0.00022355699606464371
+      ]
+    },
+    {
+      "split": "mass",
+      "probe": 6,
+      "budget": 32,
+      "history_minus_blind": {
+        "mean": 0.0009053662080799351,
+        "lo": -0.0026208600883378193,
+        "hi": 0.004108528701735624,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.002001032913393975,
+        0.003109373019023587,
+        0.0016077585186101938
+      ]
+    },
+    {
+      "split": "mass",
+      "probe": 6,
+      "budget": 36,
+      "history_minus_blind": {
+        "mean": -0.00017812806349127544,
+        "lo": -0.004110243934215379,
+        "hi": 0.0033540229070494164,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.003871592608269161,
+        0.002161456711029845,
+        0.001175751706765489
+      ]
+    },
+    {
+      "split": "mass",
+      "probe": 6,
+      "budget": 40,
+      "history_minus_blind": {
+        "mean": 0.0008740019229135871,
+        "lo": -0.0027687351154107066,
+        "hi": 0.00419488812449935,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.0020023559742982436,
+        0.002563874731127097,
+        0.0020604870119119087
+      ]
+    },
+    {
+      "split": "mass",
+      "probe": 6,
+      "budget": 56,
+      "history_minus_blind": {
+        "mean": 0.0022608166811173757,
+        "lo": -0.0007319333720150527,
+        "hi": 0.005149666114865356,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.002132305739992041,
+        0.005052090379137588,
+        0.003862665404206579
+      ]
+    },
+    {
+      "split": "mass",
+      "probe": 6,
+      "budget": 72,
+      "history_minus_blind": {
+        "mean": -0.0006219557811717824,
+        "lo": -0.004308215463866016,
+        "hi": 0.0027171654924448754,
+        "contexts": 32
+      },
+      "seed_means": [
+        -0.0037564391454049696,
+        0.0012030108329252262,
+        0.0006875609689643951
+      ]
+    }
+  ]
+}

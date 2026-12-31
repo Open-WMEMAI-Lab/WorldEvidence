@@ -1,0 +1,10 @@
+{
+  "archive": "worldevidence-continuous-v6.zip",
+  "sha256": "22154d5914408685f14e863c3d7095c8c3befd0ee228dc7fa308cf5e0098cbdd",
+  "files": {
+    "summary.json": {
+      "member": "summary.json",
+      "sha256": "8a6e9bfc1bf52ac7732a9d950436be61dd9ecf2e04cde9ac85ce1dea374c180e"
+    }
+  }
+}

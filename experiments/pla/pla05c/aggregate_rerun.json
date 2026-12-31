@@ -1,0 +1,107 @@
+{
+  "paired_bank": {
+    "ID": {
+      "robust_minus_nominal_stage": [
+        0.08333333333333333,
+        -0.07670791623744062,
+        0.2433745829041073
+      ],
+      "robust_minus_nominal_risk": [
+        -0.6666666666666666,
+        -0.9795010752130702,
+        -0.35383225812026303
+      ],
+      "robust_minus_adaptive_stage": [
+        0.052083333333333336,
+        -0.10109251167022976,
+        0.20525917833689644
+      ],
+      "robust_minus_adaptive_risk": [
+        -0.5833333333333334,
+        -0.9105033890273406,
+        -0.25616327763932606
+      ],
+      "zero_event_one_sided_95_upper_per_12": 0.22092219194555585
+    },
+    "parameter": {
+      "robust_minus_nominal_stage": [
+        -0.010416666666666666,
+        -0.143565232693134,
+        0.12273189935980068
+      ],
+      "robust_minus_nominal_risk": [
+        -0.5,
+        -0.8318109975074672,
+        -0.16818900249253282
+      ],
+      "robust_minus_adaptive_stage": [
+        0.03125,
+        -0.11292639667776797,
+        0.17542639667776797
+      ],
+      "robust_minus_adaptive_risk": [
+        -0.5833333333333334,
+        -0.9105033890273406,
+        -0.25616327763932606
+      ],
+      "zero_event_one_sided_95_upper_per_12": 0.22092219194555585
+    },
+    "tether": {
+      "robust_minus_nominal_stage": [
+        0.020833333333333332,
+        -0.12613330357388788,
+        0.16779997024055457
+      ],
+      "robust_minus_nominal_risk": [
+        -0.5833333333333334,
+        -0.9105033890273406,
+        -0.25616327763932606
+      ],
+      "robust_minus_adaptive_stage": [
+        0.0,
+        -0.13963028366372968,
+        0.13963028366372968
+      ],
+      "robust_minus_adaptive_risk": [
+        -0.5,
+        -0.8318109975074672,
+        -0.16818900249253282
+      ],
+      "zero_event_one_sided_95_upper_per_12": 0.22092219194555585
+    },
+    "weak_pad": {
+      "robust_minus_nominal_stage": [
+        -0.10416666666666667,
+        -0.19269279334945139,
+        -0.015640539983881943
+      ],
+      "robust_minus_nominal_risk": [
+        -0.08333333333333333,
+        -0.2667487633409699,
+        0.10008209667430325
+      ],
+      "robust_minus_adaptive_stage": [
+        -0.041666666666666664,
+        -0.15567431587207045,
+        0.07234098253873714
+      ],
+      "robust_minus_adaptive_risk": [
+        -0.4166666666666667,
+        -0.743836722360674,
+        -0.08949661097265937
+      ],
+      "zero_event_one_sided_95_upper_per_12": 0.22092219194555585
+    }
+  },
+  "actual_contact_microstep_pairs": 6029596,
+  "offline_state_world_evaluations": 1700,
+  "offline_first_action_branches": 11900,
+  "offline_backup_tail_branches": 47600,
+  "offline_macro_integrations": 154700,
+  "offline_microsteps": 6188000,
+  "actual_closed_and_collection_microsteps": 1589760,
+  "actual_macro_integrations": 39744,
+  "data_and_actual_execution_microsteps": 7777760,
+  "privileged_and_model_bank_planning_macro_integrations": 870912,
+  "separate_planning_microsteps": 34836480
+}

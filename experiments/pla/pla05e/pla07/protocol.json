@@ -1,0 +1,13 @@
+{
+ "stage":"PLA-05E",
+ "question":"Does allocating a fixed number of fresh policy queries in response to observed tracking error improve closed-loop manipulation compared with periodic queries, when physical regimes change?",
+ "benchmark":"gym_pusht/PushT-v0, gym-pusht 0.1.8; official 0.95 target coverage; all runs continue 200 environment steps to measure maintenance, even after official first success",
+ "seeds":[11401,11402,11403,11404,11405,11406,11407,11408,11409,11410,11411,11412],
+ "conditions":{"nominal":"native","contrast":"pixel RGB times 0.85, unchanged physics","switch":"k_p factor 1,0.5,1,0.75 at steps 0,40,100,160; friction unchanged","hold":"agent position command every step 54 through 61 inclusive; policy queried as scheduled"},
+ "act_modes":{"native":"unmodified native select_action 100-step chunk","periodic":"official select_action, policy reset at group step 0 and 20 modulo 40","event":"official select_action, policy reset at group step 0 and first step 8..32 with previous step residual above threshold or at 32, exactly two per group"},
+ "vqbet_modes":["native"],
+ "primary":"paired 12 context mean difference event minus periodic on switch maximum coverage; practical threshold +0.05 (descriptive 95% bootstrap); also final, ever success, 5 consecutive success, tracking residual and budget",
+ "qualification":"identical initial simulator state, same action replay for switch must produce >1 simulator px difference in physical object trajectory in >=9 of 12 contexts; contrast changes only observation, hold action is recorded; query budgets exactly 10 for both ACT refresh methods",
+ "threshold_source":"median command-response projected gain and 90th percentile residual norm derived only from PLA05D source training episodes; fixed before test; no test tuning",
+ "scope":"repeated physical dynamics and external interruption, not general lifelong learning; comparison with third-party ACT checkpoint and official VQ-BeT is native pretrained evaluation, not matched training; no aircraft/hardware safety claims"
+}

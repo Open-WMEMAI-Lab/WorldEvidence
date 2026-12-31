@@ -1,0 +1,70 @@
+{
+  "status": "archived_V3_data_analysis",
+  "data_manifest_sha": "de2ca3e483a15873e6da945beaa535bcfeaa3e2106fdb9ee78f4d4943dab74cb",
+  "evaluation_sha": "403c4a32de7917ea74af9bb9752de2dd65d47c501bfe85ee2fcd316375f80f57",
+  "neural_rows": 387072,
+  "noise_records": 6144,
+  "noise_draws_per_world": 128,
+  "primary": "two active probes, step 40, same history model vs idle; 5000 context bootstrap, pointwise",
+  "contrast": {
+    "id": {
+      "active_minus_idle": {
+        "mean": 0.019009062093981993,
+        "lo": 0.0123401609397792,
+        "hi": 0.026425903959144847
+      },
+      "active_minus_zero_rounded": 0.021356,
+      "zero_minus_blind_rounded": -0.021735
+    },
+    "mass": {
+      "active_minus_idle": {
+        "mean": 0.020286397959752962,
+        "lo": 0.013636865749314334,
+        "hi": 0.0277997973641042
+      },
+      "active_minus_zero_rounded": 0.022556,
+      "zero_minus_blind_rounded": -0.022337
+    },
+    "friction": {
+      "active_minus_idle": {
+        "mean": 0.09996756299836321,
+        "lo": 0.07400790091414604,
+        "hi": 0.12695834595662595
+      },
+      "active_minus_zero_rounded": 0.109399,
+      "zero_minus_blind_rounded": 0.037256
+    },
+    "joint": {
+      "active_minus_idle": {
+        "mean": 0.08354355278531894,
+        "lo": 0.053706582088318085,
+        "hi": 0.1138660557650501
+      },
+      "active_minus_zero_rounded": 0.088685,
+      "zero_minus_blind_rounded": 0.058529
+    }
+  },
+  "noise_32mm_loss": {
+    "id": {
+      "mean": 0.002274026283210811,
+      "lo": 0.0018324768480867603,
+      "hi": 0.00274830562888364
+    },
+    "mass": {
+      "mean": 0.002451626725895658,
+      "lo": 0.0018260491130744736,
+      "hi": 0.0031888510659985833
+    },
+    "friction": {
+      "mean": 0.000497200725188874,
+      "lo": 0.00016458998866472697,
+      "hi": 0.0009296756236603689
+    },
+    "joint": {
+      "mean": 0.00019461100742217824,
+      "lo": 0.00014427740178346956,
+      "hi": 0.0002478904595774011
+    }
+  },
+  "limitations": "Simulated Gaussian noise was applied to saved quantized position logs under a finite, known context prior, with action logs excluded. V3 analysis is retrospective, and the V4 comparison is exploratory."
+}

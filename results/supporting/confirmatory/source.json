@@ -1,0 +1,30 @@
+{
+  "archive": "WorldEvidence_Confirmatory_Complete.zip",
+  "sha256": "0bf23918f647670ad7ec43584b589e3f694f3e33f41795738e34c96a5c01f151",
+  "files": {
+    "correspondence.json": {
+      "member": "WorldEvidence_Confirmatory/correspondence/results/confirmatory.json",
+      "sha256": "6b7fcc81767bb212f7cd7bc3b4fcc26820ad89b96781b5f509b3f03cfe88420d"
+    },
+    "context_metrics.csv": {
+      "member": "WorldEvidence_Confirmatory/correspondence/results/context_metrics.csv",
+      "sha256": "1add34b8018b7d14c547de4ed7ee3ce87d46a5c52db8c904d97f06d896b23cc2"
+    },
+    "planning.json": {
+      "member": "WorldEvidence_Confirmatory/planning/planning_analysis.json",
+      "sha256": "b53646f0ee1dc1a3284a3cba300a3963d80a7dd0f92df78233dc61411a581b6d"
+    },
+    "bridge.json": {
+      "member": "WorldEvidence_Confirmatory/bridge_audit/results.json",
+      "sha256": "524953797f57c040e8894168d5117d13eb3f70fd75870534b34935d7735d7b11"
+    },
+    "robot_records.json": {
+      "member": "WorldEvidence_Confirmatory/robot_records/results.json",
+      "sha256": "e85456f597bf8e5cfd56819f367da45b0a944bd9523b48905c82e504c3513c31"
+    },
+    "robot_ood.json": {
+      "member": "WorldEvidence_Confirmatory/robot_records/ood_sensitivity.json",
+      "sha256": "342dcd7f06409260ce1de5fb94285cc04f4e90ea3b640ee94b2bd398ea370af5"
+    }
+  }
+}

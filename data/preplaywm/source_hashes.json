@@ -1,0 +1,77 @@
+[
+  {
+    "path": "dataset/preplaywm/SOURCE",
+    "sha256": "7a749ff98b2a950569ae4ad068a7583a3d20a76461b51e9343915d062efaf947",
+    "verified": true
+  },
+  {
+    "path": "dataset/preplaywm/manifest.json",
+    "sha256": "ed0ee11b05bd2c704ea29c00e8ba7ef89508b5ad69fa8df725e396c8110a11f9",
+    "verified": true
+  },
+  {
+    "path": "dataset/preplaywm/suites/ogbcube_1b_hard_3d_pickplace.json",
+    "sha256": "c4b9c24c93d3c5a50e15203893fef222496a5446d833af76c6636c51ec0ddae7",
+    "verified": true
+  },
+  {
+    "path": "dataset/preplaywm/suites/ogbcube_2b_ood_invisible_3d_wall.json",
+    "sha256": "becf7a641ca1a5ed9bf898f95cc95af231c9505b6605903c3545fc369b2b3c16",
+    "verified": true
+  },
+  {
+    "path": "dataset/preplaywm/suites/ogbcube_2c_ood_2p5x_mass.json",
+    "sha256": "298a8c6e577f23089b934644eb6854001a8cf0832c4ff49157c263a7527e0a8d",
+    "verified": true
+  },
+  {
+    "path": "dataset/preplaywm/suites/pusht_1b_hard_contact.json",
+    "sha256": "cb86bc45217c1178368de0861cd815bae50d691b67187bf7a760f1e07e718e3b",
+    "verified": true
+  },
+  {
+    "path": "dataset/preplaywm/suites/pusht_2b_ood_invisible_bar_truepush.json",
+    "sha256": "6ace16a732ecf724134bdcacb0496a0d6d3367409ad48c61487fc590acaefd92",
+    "verified": true
+  },
+  {
+    "path": "dataset/preplaywm/suites/pusht_2c_ood_2x_mass.json",
+    "sha256": "139e7a8e9cafc7c135777580a67434c1a99c060a4d78629bfc6508318d02d679",
+    "verified": true
+  },
+  {
+    "path": "dataset/preplaywm/suites/reacher_1b_hard_swing.json",
+    "sha256": "9bee278643e474a14a7c9f4908525811c115a1863cbbdc84ae77dd7c6b367d3a",
+    "verified": true
+  },
+  {
+    "path": "dataset/preplaywm/suites/reacher_2b_ood_invisible_arc.json",
+    "sha256": "a90b082555d631b61d23b9d263fc0b4f250c146fdd3821142c336323363d1c0c",
+    "verified": true
+  },
+  {
+    "path": "dataset/preplaywm/suites/reacher_2c_ood_2x_damping.json",
+    "sha256": "23a298c05343cd55a57784c72c36df5bf3e88875eb09feea7e45aaec70b0c799",
+    "verified": true
+  },
+  {
+    "path": "dataset/preplaywm/suites/tworoom_1b_crosswall.json",
+    "sha256": "c85cb965a3fb1b29727be4886212acb6941bd6a2fa8b9649095de2d8519bf1a5",
+    "verified": true
+  },
+  {
+    "path": "dataset/preplaywm/suites/tworoom_2b_ood_red_wall.json",
+    "sha256": "90768a043f94f63b21a4541005cb9f27a9313ea7830ba5dc45615a08aa321c31",
+    "verified": true
+  },
+  {
+    "path": "dataset/preplaywm/suites/tworoom_2c_ood_invisible_glass.json",
+    "sha256": "b3f9a131dcaf3157b182f31cae028f00922be8b18363e16fcef2cdf72176d716",
+    "verified": true
+  },
+  {
+    "path": "dataset/preplaywm/suites/tworoom_2d_compound_crossdoor_glass.json",
+    "sha256": "d88e1a0212e1912c53b6fb4659575f45198855edb3bb778fddbca92a08a6d1b1",
+    "verified": true
+  }
+]

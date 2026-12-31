@@ -1,0 +1,31 @@
+{
+  "source_suite_sha256": "a90b082555d631b61d23b9d263fc0b4f250c146fdd3821142c336323363d1c0c",
+  "tasks": 50,
+  "physical_steps_per_task": 120,
+  "comparison": "same privileged feedback and goal, direct shortest winding versus four-block observed stall triggers alternative shoulder winding; no hidden obstacle or contact flags to policy; no learned model",
+  "suite_note": "same published public suite as independent earlier wrapper consistency audit; no tuning on performance outcomes; not unseen cohort or a native SOTA reproduction",
+  "local_success_threshold_rad": 0.15,
+  "methods": {
+    "direct": {
+      "final_qpos_error_rad": 1.3255267625012084,
+      "min_qpos_error_rad": 1.3255267625012084,
+      "contacts": 112.46,
+      "final_success_count": 0,
+      "ever_success_count": 0,
+      "triggered_tasks": 0
+    },
+    "stall_reverse": {
+      "final_qpos_error_rad": 0.3708655173017157,
+      "min_qpos_error_rad": 0.2199708416984793,
+      "contacts": 16.44,
+      "final_success_count": 12,
+      "ever_success_count": 35,
+      "triggered_tasks": 50
+    }
+  },
+  "paired_terminal_reduction_rad_mean": 0.9546612451994928,
+  "paired_terminal_reduction_rad_ci95": [
+    0.8492023537558727,
+    1.047926499041494
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "archive": "WorldEvidence_PLA05Q_Reproduction.zip",
+  "archive_sha256": "627261a1a4092016f2880608201914bd48635253cc97e6c69be9945df8a6edd7",
+  "source_case": 0,
+  "sources": {
+    "pla05q_cube/figures/wall_detour_replay_frames.npz": {
+      "file": "wall_detour_replay_frames.npz",
+      "sha256": "6992b9a30bc746042a2d59ba003b071bc9bbc44bc8511d500b0f1c5b70efe8a5"
+    },
+    "pla05q_cube/results/00_detour_wall1.npz": {
+      "file": "00_detour_wall1.npz",
+      "sha256": "0cab4ca263927f3d4a2597000a1e273af730a7740d9caec48e57970a099299ac"
+    },
+    "pla05q_cube/results/00_direct_wall1.npz": {
+      "file": "00_direct_wall1.npz",
+      "sha256": "2962f06a0575c068901e8f9a359d1c37ce69f2849003f8621e93a38e2855f62d"
+    },
+    "pla05q_cube/suites/ogbcube_2b_ood_invisible_3d_wall.json": {
+      "file": "ogbcube_2b_ood_invisible_3d_wall.json",
+      "sha256": "becf7a641ca1a5ed9bf898f95cc95af231c9505b6605903c3545fc369b2b3c16"
+    },
+    "pla05q_cube/figures/replay_receipt.json": {
+      "file": "replay_receipt.json",
+      "sha256": "d63bc4d55d56d4c5e20fde8b3fda675c256c403c327b4607cb661185dcb4e31b"
+    }
+  }
+}

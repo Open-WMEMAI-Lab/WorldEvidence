@@ -1,0 +1,14 @@
+{
+  "episodes": 360,
+  "macros": 99072,
+  "microsteps": 2972160,
+  "python_macro_checks": 5760,
+  "search_reference_cases": 256,
+  "exact_trajectory_and_metric_checks": true,
+  "paired_identical_physics_ID_cue_shift": 72,
+  "cue_independent_exact_episode_matches": 48,
+  "posterior_results_sha256": "de775e10a469b1f2ba9416c7d47d9c4910fba639b430418eb02fad5bb029af6d",
+  "results.json_sha256": "7cb1bb5641458726b2d504379d1a6b69d1a7878b974f319418b0a0961af10058",
+  "training_receipt.json_sha256": "44c75e94a846848f0d0b5f529286ffb029e02186d07d7ffbe4269f1f75903d60",
+  "neural_weights.npz_sha256": "355af44a98acfe75a7e805cd7aca225eff7e6fc70dff80954d2fdc068cd6ffd6"
+}

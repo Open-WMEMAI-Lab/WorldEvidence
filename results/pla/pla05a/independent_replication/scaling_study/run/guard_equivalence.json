@@ -1,0 +1,562 @@
+[
+  {
+    "cohort": "ID",
+    "episodes": 12,
+    "all_actions_and_trajectories_identical": true,
+    "action_changes": 0,
+    "records": [
+      {
+        "seed": 90700,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90701,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90702,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90703,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90704,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90705,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90706,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90707,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90708,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90709,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90710,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90711,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      }
+    ]
+  },
+  {
+    "cohort": "parameter_ood",
+    "episodes": 12,
+    "all_actions_and_trajectories_identical": true,
+    "action_changes": 0,
+    "records": [
+      {
+        "seed": 90700,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90701,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90702,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90703,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90704,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90705,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90706,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90707,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90708,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90709,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90710,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90711,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      }
+    ]
+  },
+  {
+    "cohort": "tether_ood",
+    "episodes": 12,
+    "all_actions_and_trajectories_identical": true,
+    "action_changes": 0,
+    "records": [
+      {
+        "seed": 90700,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90701,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90702,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90703,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90704,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90705,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90706,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90707,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90708,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90709,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90710,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 90711,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      }
+    ]
+  },
+  {
+    "cohort": "compound_ood",
+    "episodes": 12,
+    "all_actions_and_trajectories_identical": true,
+    "action_changes": 0,
+    "records": [
+      {
+        "seed": 91700,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 91701,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 91702,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 91703,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 91704,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 91705,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 91706,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 91707,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 91708,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 91709,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 91710,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      },
+      {
+        "seed": 91711,
+        "array_exact": {
+          "actions": true,
+          "traces": true,
+          "stages": true,
+          "belief": true,
+          "guard_diagnostics": true
+        },
+        "nonidentical_actions": 0
+      }
+    ]
+  }
+]

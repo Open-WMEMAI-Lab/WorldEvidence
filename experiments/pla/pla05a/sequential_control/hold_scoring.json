@@ -1,0 +1,12 @@
+{
+  "title": "Prospective equal-budget adaptive ensemble planning under hidden physical changes",
+  "source": "WorldEvidence PLA05A native MuJoCo 3.3.7 planar force-control plant and four-regime ridge/RLS predictor",
+  "development_seeds": [92700,92701,92702,92703,92704,92705,92706,92707],
+  "test_seeds": [93700,93701,93702,93703,93704,93705,93706,93707,93708,93709,93710,93711,93712,93713,93714,93715,93716,93717,93718,93719,93720,93721,93722,93723,93724,93725,93726,93727,93728,93729,93730,93731],
+  "cohorts": ["nominal","parameter","compound"],
+  "comparators": ["posterior expected absolute cost", "worst-case absolute cost", "half posterior expected regret plus half worst-case regret"],
+  "primary": "paired context-level fraction of eight safe stages completed, relative regret versus both comparators on compound shift",
+  "secondary": ["all eight safe stages", "any microstep violation", "terminal position error", "pause drift", "predictor evaluations", "selection wall time"],
+  "controls": "identical observed state and action feedback interfaces, source training bank, per-mode recursive adaptation, 289 distinct two-command proposals, four model rollouts per proposal, common goal/risk score and action/macro budgets. No physical mode label, switch time, future state or true dynamics supplied to the controller. Hidden shifts occur after 8-18 controls in stages 2-8; same held-out simulator case across arms.",
+  "analysis": "development and test separate; test seeds locked prior to any execution; no threshold selection from test; paired t interval at context level; no claim of general novelty from standard robust regret objective. Full test includes all arms, including adverse outcomes."
+}

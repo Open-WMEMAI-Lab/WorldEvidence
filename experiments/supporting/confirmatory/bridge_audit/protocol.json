@@ -1,0 +1,9 @@
+{
+ "study":"Independent BridgeData V2 data provenance and action-target algebraic leakage audit",
+ "source":"ember-lab-berkeley/bridge_v2",
+ "rev":"e52a7cfa7d9acdc6cf7a4ef630c403f78ed743e2",
+ "sources":{"file-000.parquet":"4552215e6339c65967a629ca815960b33f4c87a90aa0f6ad10111ff38b541088","file-001.parquet":"16a6044f972e6eefdd5f26ad80dffc3b9b04044523cffbcaec8f128a1cdc4ec7"},
+ "reason":"Certain downstream BridgeData pipelines relabel action as measured next-state minus current-state. Converted dataset metadata names state axes joint_0..joint_5, whereas upstream descriptions of Bridge state use Cartesian pose. Before interpreting action as an exogenous command, test algebraic equality on the raw numerical fields. Do not infer physical units or claim control variables from this alone.",
+ "scope":"All consecutive valid same-episode transitions in two source shards. No outcome selection. Compare first six action entries to next minus current first six state entries, exact within 1e-6 and 1e-4 per coordinate; first three independently; compare preceding and following delta as lag diagnostics. Exclude only invalid/nonconsecutive frame pairs and report counts. Report per episode means and row-level summaries; do not train predictor if semantics remain uncertain.",
+ "interpretation":"Near equality is warning about algebraic dependence/possible relabeling, not proof of how release was produced. Absence of equality does not prove independence. Separate dataset/embodiment provenance audit, not cross-robot transfer, counterfactual, or hardware evaluation."
+}

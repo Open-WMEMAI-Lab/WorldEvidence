@@ -1,0 +1,473 @@
+{
+  "scope": "Seven full vector replots from frozen recorded source arrays or verified summary records. Original metrics and units retained; extra displayed precision/labels only where faithful. No invented observations or uncertainty bars. All 7 source and output hashes, exact plotted values and printed numeric values included.",
+  "figures": [
+    {
+      "figure_number": 26,
+      "name": "pla05l_harder_appearance",
+      "old_pdf_sha256": "f0d4508d2eea00f86c77320ad972a451c39e27e30caf43798dd78c0ac8157786",
+      "new_pdf_sha256": "d7fd8f930fe4067311dd5fd0c834c982c129d63def85de001bb9ca444796d588",
+      "png_sha256": "97a289eec02c7d6aab7b1c580b9cfaa0f03900999dfb1129f5b0425c61bf912e",
+      "source_hashes": {
+        "v1_refined/analysis/pla05l_harder_appearance_result.json": "f290a10d81fa6b2f08b17a4bcaad74d660efff04bcd466e60eadc3a0353a065b"
+      },
+      "exact_values": {
+        "accuracy": [
+          [
+            82.6171875,
+            57.421875,
+            61.9140625,
+            50.0
+          ],
+          [
+            81.8359375,
+            81.25,
+            61.1328125,
+            50.0
+          ]
+        ],
+        "nre": [
+          [
+            0.18991719064156481,
+            0.22529398775174603,
+            0.5214545219356999,
+            1.0
+          ],
+          [
+            0.19339835466459285,
+            0.25075190271443853,
+            0.5049746010274135,
+            1.0
+          ]
+        ],
+        "endpoint_ratio": [
+          [
+            0.5285552891889052,
+            0.930436691860906,
+            0.934240513322293,
+            0.9999999999999999
+          ],
+          [
+            0.5282403332024702,
+            0.5308674618388074,
+            0.8542569137934442,
+            0.9999999999999999
+          ]
+        ]
+      },
+      "displayed_numeric_labels": [
+        "82.62",
+        "57.42",
+        "61.91",
+        "50.00",
+        "81.84",
+        "81.25",
+        "61.13",
+        "50.00",
+        "0.19",
+        "0.23",
+        "0.52",
+        "1.00",
+        "0.19",
+        "0.25",
+        "0.50",
+        "1.00",
+        "0.53",
+        "0.93",
+        "0.93",
+        "1.00",
+        "0.53",
+        "0.53",
+        "0.85",
+        "1.00"
+      ],
+      "all_displayed_labels_verified_in_pdf": true,
+      "vector_only": true,
+      "pdf_extent_pt": [
+        396.0,
+        385.20001220703125
+      ]
+    },
+    {
+      "figure_number": 29,
+      "name": "pla05q_integrity",
+      "old_pdf_sha256": "9be89fb4fca2eecd11c3912120c46f78870592af5bde7059ba1bc20d830b80a9",
+      "new_pdf_sha256": "23de6d7c0f7b3327611f87fd41b495ab74ec2a8cd1d071b8761f6990f6b7acd3",
+      "png_sha256": "651f71884d757e46a365a0647bed8c755bb4fd31063d4f5edbb822dce0d3e765",
+      "source_hashes": {
+        "v1_refined/analysis/pla05q_pusht_integrity.json": "c921c043e0d1f88627246cbb730dcce065a99a4574b05a7cbf4474f329255841",
+        "v1_refined/analysis/pla05q_reacher_integrity.json": "5ea63944e3c834fea00cdd1b761105fd532b56067440c9173839db22ef9e503d"
+      },
+      "exact_values": [
+        [
+          30.115100701924483,
+          0.0
+        ],
+        [
+          0.07366470937167999,
+          0.0
+        ]
+      ],
+      "displayed_numeric_labels": [
+        "30.12",
+        "0.00",
+        "0.0737",
+        "0.0000"
+      ],
+      "all_displayed_labels_verified_in_pdf": true,
+      "vector_only": true,
+      "pdf_extent_pt": [
+        396.0,
+        212.39999389648438
+      ]
+    },
+    {
+      "figure_number": 36,
+      "name": "pla05q_cube_stop_resume",
+      "old_pdf_sha256": "e2c4049bfbaad947db348460b22feb65d25a20e498a545203d03de34c64251f3",
+      "new_pdf_sha256": "c135dff20065818f1f5537747883b911b36225937503b3c517d7d03b08944470",
+      "png_sha256": "6772eef9558ac3ed965b9e736426dda30ce72699c2d9292cd4b7996b1c812187",
+      "source_hashes": {
+        "v1_refined/analysis/pla05q_cube_stop_resume.json": "2109c56167a5cb8240d169c37afe1ebad6cb2e3a06dfec82287214d802b8afbb"
+      },
+      "exact_values": [
+        [
+          100.0,
+          0.0
+        ],
+        [
+          182.60597997751083,
+          12.889924511250078
+        ],
+        [
+          193.87506388872004,
+          13.03007127380153
+        ]
+      ],
+      "displayed_numeric_labels": [
+        "100",
+        "0",
+        "182.6",
+        "12.9",
+        "193.9",
+        "13.0"
+      ],
+      "all_displayed_labels_verified_in_pdf": true,
+      "vector_only": true,
+      "pdf_extent_pt": [
+        396.0,
+        302.3999938964844
+      ]
+    },
+    {
+      "figure_number": 37,
+      "name": "golewm_contextworld_cube_metrics",
+      "old_pdf_sha256": "ec3b50cb0e5cc265977bd027dafe41ad8b964e636af13e6c7e85b7a5d9cfdba3",
+      "new_pdf_sha256": "98e578088a88f805c6ecde81668b939aeab6e58c4c1280d81ed1511ff6929bae",
+      "png_sha256": "4d71203c5f168d77cda030b855c21ecd7846ae2c7372ab90a3b11339101386dc",
+      "source_hashes": {
+        "v1_refined/analysis/pla05r_golewm_test.json": "b0b85cc43fa5f9ea1d4da5c3cf16e274ba88c36e769595d8e74930e079f9d1ea"
+      },
+      "exact_values": [
+        [
+          50.0,
+          50.0,
+          51.5625,
+          56.25
+        ],
+        [
+          0.9987680912017822,
+          0.9982682466506958,
+          0.9156762217183402,
+          0.9208084706372531
+        ],
+        [
+          1.8780280351638794,
+          0.9407598972320557,
+          1.6047831072473486,
+          1.7071681414341466
+        ]
+      ],
+      "displayed_numeric_labels": [
+        "50.00",
+        "50.00",
+        "51.56",
+        "56.25",
+        "0.999",
+        "0.998",
+        "0.916",
+        "0.921",
+        "1.878",
+        "0.941",
+        "1.605",
+        "1.707"
+      ],
+      "all_displayed_labels_verified_in_pdf": true,
+      "vector_only": true,
+      "pdf_extent_pt": [
+        396.0,
+        360.0
+      ]
+    },
+    {
+      "figure_number": 38,
+      "name": "golewm_pair_diagnostics",
+      "old_pdf_sha256": "4cde011ea7613ed780ea1bf7ad572ccc8163efb75d01e87858f2ce8bdbbd0f6d",
+      "new_pdf_sha256": "132981d926dbaed0dfb48d77a533b25506d4ce754d1ef41f5a375dfda627f9f2",
+      "png_sha256": "60f6ca291a592243f01f2ccf78af631cf5aacebf4ed1983d4deac2bd09fb6875",
+      "source_hashes": {
+        "figure_r/pla05r_competitor/results/test.npz": "5d9b249eccd5473b211f83c06337552c45bcbe94e666a0e33cda43076b1bdc09"
+      },
+      "exact_values": {
+        "classification_counts": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "per_pair_nre_reduction": [
+          0.0025190380004548266,
+          -0.002465506486485844,
+          -0.003135461806596747,
+          -0.0068601288533959165,
+          0.0021379405193500747,
+          -0.001429297023043917,
+          0.013153548677512592,
+          0.002520204072640704,
+          0.0022356311358227576,
+          -0.0007097024221487912,
+          0.006056044370826276,
+          0.013762774166022151,
+          0.0009175938094679458,
+          -0.004231058265592086,
+          0.03089405052625825,
+          0.0035591358743448445,
+          0.0021845681932528855,
+          0.0009365113348061525,
+          0.0003244111471653764,
+          -0.0008568869737968182,
+          -0.0015760745464034782,
+          0.009813361170868432,
+          0.003798030079022359,
+          0.0058575800793469746,
+          -0.002481698362435992,
+          -0.0003982611312461316,
+          -0.002032261118656415,
+          -0.0012346100945178021,
+          -0.0003472013889118039,
+          0.008581770010239666,
+          0.00039556346207619917,
+          -0.003930005403261938
+        ],
+        "aggregate": 0.07795960275298479
+      },
+      "displayed_numeric_labels": [
+        "0/2",
+        "1/2",
+        "2/2"
+      ],
+      "all_displayed_labels_verified_in_pdf": true,
+      "vector_only": true,
+      "pdf_extent_pt": [
+        396.0,
+        266.3999938964844
+      ]
+    },
+    {
+      "figure_number": 39,
+      "name": "pla05r_common_menu_results",
+      "old_pdf_sha256": "f50bdab3fab86c3e1a9b4a8301637a4532e91ca38332a22d31f06c4fe9e8ee5e",
+      "new_pdf_sha256": "cc56fba4ef350a6dfcf884cb414cc1689deb837d8eafb7be9e838523fdf66156",
+      "png_sha256": "1d7701d6d9e64ecfb10fdab697b91356c4c279ef5a82b8e8d0271c22e19febc5",
+      "source_hashes": {
+        "v1_refined/analysis/LeWM_summary.json": "9894e135f994a180ff4c1259527d205cacab2b9bbe4466e17729e51c4d1e46aa",
+        "v1_refined/analysis/GAWM_summary.json": "81920096b7f28d41c81e35579ecd342b37774b4a583e0cc28b10694df1547332"
+      },
+      "exact_values": [
+        [
+          [
+            2.3958317799782276,
+            0.7984849060628868
+          ],
+          [
+            2.4254767673088002,
+            2.9926360053087087
+          ]
+        ],
+        [
+          [
+            3.1502493582161875,
+            1.5529024843008468
+          ],
+          [
+            3.17989434554676,
+            3.747053583546668
+          ]
+        ]
+      ],
+      "displayed_numeric_labels": [
+        "2.40",
+        "0.80",
+        "2.43",
+        "2.99",
+        "3.15",
+        "1.55",
+        "3.18",
+        "3.75"
+      ],
+      "all_displayed_labels_verified_in_pdf": true,
+      "vector_only": true,
+      "pdf_extent_pt": [
+        396.0,
+        259.20001220703125
+      ]
+    },
+    {
+      "figure_number": 45,
+      "name": "route_memory_metrics",
+      "old_pdf_sha256": "b05bc9817f4f81deaa0d15d624a4b69defde3cbf1e720f58d2d47812672353c3",
+      "new_pdf_sha256": "e6ef19e2b653f4455cbec0a02fa7226592c4e4d8b720b256ff3fde7ade6a47ed",
+      "png_sha256": "869b2732be5414e75d65b534ac9df5e86b15487488d1d285f82071ee9e157ba7",
+      "source_hashes": {
+        "fourth_tworoom/route_memory_results.npz": "c4d62fa52646d6f8bddc067a07d1d147b6b6c1867f8b53b941ca5b9703773127"
+      },
+      "exact_values": [
+        [
+          100.0,
+          0.0,
+          0.0,
+          60.0
+        ],
+        [
+          14.38724530742522,
+          85.19247019237528,
+          86.46806250993093,
+          19.660556931092177
+        ],
+        [
+          0.0,
+          85.86,
+          28.94,
+          16.28
+        ]
+      ],
+      "displayed_numeric_labels": [
+        "100.0",
+        "0.0",
+        "0.0",
+        "60.0",
+        "14.4",
+        "85.2",
+        "86.5",
+        "19.7",
+        "0.0",
+        "85.9",
+        "28.9",
+        "16.3"
+      ],
+      "all_displayed_labels_verified_in_pdf": true,
+      "vector_only": true,
+      "pdf_extent_pt": [
+        396.0,
+        334.79998779296875
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1496 @@
+{
+  "qualification": {
+    "parameter_ood": {
+      "reference": "parent exact_anticipation",
+      "episodes": 12,
+      "safe_stage": 1.0,
+      "qualifies": true
+    },
+    "ID": {
+      "reference": "parent exact_anticipation",
+      "episodes": 12,
+      "safe_stage": 1.0,
+      "qualifies": true
+    },
+    "tether_ood": {
+      "reference": "parent exact_anticipation",
+      "episodes": 12,
+      "safe_stage": 1.0,
+      "qualifies": true
+    },
+    "compound_ood": {
+      "reference": "parent exact_anticipation",
+      "episodes": 12,
+      "safe_stage": 0.9479166666666666,
+      "qualifies": true
+    }
+  },
+  "scaling": {
+    "ID": {
+      "1200": {
+        "online_tracker": {
+          "episodes": 12,
+          "safe_stage": 0.7604166666666666,
+          "safe_episode": 0.25,
+          "risk_any": 0.75,
+          "mean_error_m": 0.010483334033260086,
+          "pause_drift_m": 2.697518699676144e-06,
+          "guard_expansions": 0.0,
+          "predicted_unsafe_candidates": 0.0,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "online_anticipation": {
+          "episodes": 12,
+          "safe_stage": 0.7395833333333334,
+          "safe_episode": 0.25,
+          "risk_any": 0.75,
+          "mean_error_m": 0.01703338216869343,
+          "pause_drift_m": 0.007494100763867996,
+          "guard_expansions": 0.0,
+          "predicted_unsafe_candidates": 0.0,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "paired_online_anticipation_minus_online_tracker": {
+          "safe_stage": {
+            "mean": -0.020833333333333332,
+            "low": -0.07783715793603523,
+            "high": 0.03617049126936857
+          },
+          "safe_episode": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "risk_any": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "mean_error_m": {
+            "mean": 0.006550048135433347,
+            "low": 0.001964899452185859,
+            "high": 0.011135196818680835
+          },
+          "pause_drift_m": {
+            "mean": 0.0074914032451683195,
+            "low": 0.005412016440342039,
+            "high": 0.0095707900499946
+          },
+          "guard_expansions": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "predicted_unsafe_candidates": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "first_step_fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          }
+        }
+      },
+      "2400": {
+        "online_tracker": {
+          "episodes": 12,
+          "safe_stage": 0.71875,
+          "safe_episode": 0.25,
+          "risk_any": 0.75,
+          "mean_error_m": 0.00982776024602682,
+          "pause_drift_m": 2.4860505446250435e-07,
+          "guard_expansions": 0.0,
+          "predicted_unsafe_candidates": 0.0,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "online_anticipation": {
+          "episodes": 12,
+          "safe_stage": 0.78125,
+          "safe_episode": 0.25,
+          "risk_any": 0.75,
+          "mean_error_m": 0.012379723918959551,
+          "pause_drift_m": 0.005522785899315866,
+          "guard_expansions": 0.0,
+          "predicted_unsafe_candidates": 0.0,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "paired_online_anticipation_minus_online_tracker": {
+          "safe_stage": {
+            "mean": 0.0625,
+            "low": 0.008954230523546207,
+            "high": 0.11604576947645379
+          },
+          "safe_episode": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "risk_any": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "mean_error_m": {
+            "mean": 0.002551963672932733,
+            "low": -0.0007062335112062008,
+            "high": 0.005810160857071667
+          },
+          "pause_drift_m": {
+            "mean": 0.0055225372942614035,
+            "low": 0.0037372408210644666,
+            "high": 0.0073078337674583405
+          },
+          "guard_expansions": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "predicted_unsafe_candidates": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "first_step_fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          }
+        }
+      },
+      "4800": {
+        "online_tracker": {
+          "episodes": 12,
+          "safe_stage": 0.71875,
+          "safe_episode": 0.25,
+          "risk_any": 0.75,
+          "mean_error_m": 0.009483174093865667,
+          "pause_drift_m": 1.3909032331783056e-05,
+          "guard_expansions": 0.0,
+          "predicted_unsafe_candidates": 0.0,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "online_anticipation": {
+          "episodes": 12,
+          "safe_stage": 0.8333333333333334,
+          "safe_episode": 0.25,
+          "risk_any": 0.75,
+          "mean_error_m": 0.011046034789671666,
+          "pause_drift_m": 0.0045393618759321614,
+          "guard_expansions": 0.0,
+          "predicted_unsafe_candidates": 0.0,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "paired_online_anticipation_minus_online_tracker": {
+          "safe_stage": {
+            "mean": 0.11458333333333333,
+            "low": 0.051605373882887606,
+            "high": 0.17756129278377905
+          },
+          "safe_episode": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "risk_any": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "mean_error_m": {
+            "mean": 0.001562860695805997,
+            "low": -0.00121501236124604,
+            "high": 0.004340733752858034
+          },
+          "pause_drift_m": {
+            "mean": 0.004525452843600378,
+            "low": 0.0028491567045250098,
+            "high": 0.006201748982675746
+          },
+          "guard_expansions": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "predicted_unsafe_candidates": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "first_step_fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          }
+        }
+      },
+      "9600": {
+        "online_tracker": {
+          "episodes": 12,
+          "safe_stage": 0.75,
+          "safe_episode": 0.25,
+          "risk_any": 0.75,
+          "mean_error_m": 0.010456610616882897,
+          "pause_drift_m": 0.00031176140013506877,
+          "guard_expansions": 0.0,
+          "predicted_unsafe_candidates": 0.0,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "online_anticipation": {
+          "episodes": 12,
+          "safe_stage": 0.8125,
+          "safe_episode": 0.25,
+          "risk_any": 0.75,
+          "mean_error_m": 0.012785997293681925,
+          "pause_drift_m": 0.00559032168907675,
+          "guard_expansions": 0.0,
+          "predicted_unsafe_candidates": 0.0,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "paired_online_anticipation_minus_online_tracker": {
+          "safe_stage": {
+            "mean": 0.0625,
+            "low": -0.023839958970029523,
+            "high": 0.14883995897002952
+          },
+          "safe_episode": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "risk_any": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "mean_error_m": {
+            "mean": 0.0023293866767990267,
+            "low": -0.0012147519327195848,
+            "high": 0.005873525286317638
+          },
+          "pause_drift_m": {
+            "mean": 0.005278560288941681,
+            "low": 0.0040532174434380445,
+            "high": 0.006503903134445318
+          },
+          "guard_expansions": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "predicted_unsafe_candidates": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "first_step_fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          }
+        }
+      },
+      "full_minus_smallest_online_tracker": {
+        "safe_stage": {
+          "mean": -0.010416666666666666,
+          "low": -0.0635143465125109,
+          "high": 0.042681013179177565
+        },
+        "safe_episode": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "risk_any": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "mean_error_m": {
+          "mean": -2.6723416377188135e-05,
+          "low": -0.0009294634307220254,
+          "high": 0.0008760165979676491
+        },
+        "pause_drift_m": {
+          "mean": 0.0003090638814353926,
+          "low": -0.000374438992829034,
+          "high": 0.0009925667556998192
+        },
+        "guard_expansions": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "predicted_unsafe_candidates": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "fallbacks": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "first_step_fallbacks": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        }
+      },
+      "full_minus_smallest_online_anticipation": {
+        "safe_stage": {
+          "mean": 0.07291666666666667,
+          "low": -0.013146116759926163,
+          "high": 0.1589794500932595
+        },
+        "safe_episode": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "risk_any": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "mean_error_m": {
+          "mean": -0.004247384875011508,
+          "low": -0.00913724738070414,
+          "high": 0.0006424776306811252
+        },
+        "pause_drift_m": {
+          "mean": -0.0019037790747912459,
+          "low": -0.00416804978937961,
+          "high": 0.0003604916397971188
+        },
+        "guard_expansions": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "predicted_unsafe_candidates": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "fallbacks": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "first_step_fallbacks": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        }
+      }
+    },
+    "tether_ood": {
+      "1200": {
+        "online_tracker": {
+          "episodes": 12,
+          "safe_stage": 0.8854166666666666,
+          "safe_episode": 0.3333333333333333,
+          "risk_any": 0.3333333333333333,
+          "mean_error_m": 0.013214632841448767,
+          "pause_drift_m": 0.004084175161571329,
+          "guard_expansions": 0.0,
+          "predicted_unsafe_candidates": 0.0,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "online_anticipation": {
+          "episodes": 12,
+          "safe_stage": 0.84375,
+          "safe_episode": 0.25,
+          "risk_any": 0.3333333333333333,
+          "mean_error_m": 0.014684329057069956,
+          "pause_drift_m": 0.009345683352986878,
+          "guard_expansions": 0.0,
+          "predicted_unsafe_candidates": 0.0,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "paired_online_anticipation_minus_online_tracker": {
+          "safe_stage": {
+            "mean": -0.041666666666666664,
+            "low": -0.08077096773496711,
+            "high": -0.0025623655983662147
+          },
+          "safe_episode": {
+            "mean": -0.08333333333333333,
+            "low": -0.2667487633409699,
+            "high": 0.10008209667430325
+          },
+          "risk_any": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "mean_error_m": {
+            "mean": 0.0014696962156211864,
+            "low": -0.0016468389585661133,
+            "high": 0.004586231389808486
+          },
+          "pause_drift_m": {
+            "mean": 0.005261508191415548,
+            "low": 0.0006282837681244524,
+            "high": 0.009894732614706643
+          },
+          "guard_expansions": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "predicted_unsafe_candidates": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "first_step_fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          }
+        }
+      },
+      "2400": {
+        "online_tracker": {
+          "episodes": 12,
+          "safe_stage": 0.90625,
+          "safe_episode": 0.3333333333333333,
+          "risk_any": 0.4166666666666667,
+          "mean_error_m": 0.01266423457508026,
+          "pause_drift_m": 0.003805889684324225,
+          "guard_expansions": 0.0,
+          "predicted_unsafe_candidates": 0.0,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "online_anticipation": {
+          "episodes": 12,
+          "safe_stage": 0.8541666666666666,
+          "safe_episode": 0.25,
+          "risk_any": 0.4166666666666667,
+          "mean_error_m": 0.012329604478939203,
+          "pause_drift_m": 0.00789854086222336,
+          "guard_expansions": 0.0,
+          "predicted_unsafe_candidates": 0.0,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "paired_online_anticipation_minus_online_tracker": {
+          "safe_stage": {
+            "mean": -0.052083333333333336,
+            "low": -0.10518101317917755,
+            "high": 0.0010143465125108872
+          },
+          "safe_episode": {
+            "mean": -0.08333333333333333,
+            "low": -0.2667487633409699,
+            "high": 0.10008209667430325
+          },
+          "risk_any": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "mean_error_m": {
+            "mean": -0.0003346300961410569,
+            "low": -0.004039544002775769,
+            "high": 0.0033702838104936552
+          },
+          "pause_drift_m": {
+            "mean": 0.004092651177899134,
+            "low": 0.0011053612522199802,
+            "high": 0.007079941103578288
+          },
+          "guard_expansions": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "predicted_unsafe_candidates": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "first_step_fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          }
+        }
+      },
+      "4800": {
+        "online_tracker": {
+          "episodes": 12,
+          "safe_stage": 0.875,
+          "safe_episode": 0.25,
+          "risk_any": 0.4166666666666667,
+          "mean_error_m": 0.014363516141863196,
+          "pause_drift_m": 0.0050732740979968485,
+          "guard_expansions": 0.0,
+          "predicted_unsafe_candidates": 0.0,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "online_anticipation": {
+          "episodes": 12,
+          "safe_stage": 0.84375,
+          "safe_episode": 0.25,
+          "risk_any": 0.3333333333333333,
+          "mean_error_m": 0.015948920186319628,
+          "pause_drift_m": 0.011384889131886853,
+          "guard_expansions": 0.0,
+          "predicted_unsafe_candidates": 0.0,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "paired_online_anticipation_minus_online_tracker": {
+          "safe_stage": {
+            "mean": -0.03125,
+            "low": -0.0671695941370652,
+            "high": 0.0046695941370652055
+          },
+          "safe_episode": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "risk_any": {
+            "mean": -0.08333333333333333,
+            "low": -0.2667487633409699,
+            "high": 0.10008209667430325
+          },
+          "mean_error_m": {
+            "mean": 0.0015854040444564302,
+            "low": -0.0024099231433003633,
+            "high": 0.005580731232213224
+          },
+          "pause_drift_m": {
+            "mean": 0.006311615033890004,
+            "low": 0.0010657706856923134,
+            "high": 0.011557459382087694
+          },
+          "guard_expansions": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "predicted_unsafe_candidates": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "first_step_fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          }
+        }
+      },
+      "9600": {
+        "online_tracker": {
+          "episodes": 12,
+          "safe_stage": 0.8958333333333334,
+          "safe_episode": 0.3333333333333333,
+          "risk_any": 0.3333333333333333,
+          "mean_error_m": 0.01308196232692072,
+          "pause_drift_m": 0.004956827211710552,
+          "guard_expansions": 0.0,
+          "predicted_unsafe_candidates": 0.0,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "online_anticipation": {
+          "episodes": 12,
+          "safe_stage": 0.84375,
+          "safe_episode": 0.25,
+          "risk_any": 0.4166666666666667,
+          "mean_error_m": 0.014294791374536346,
+          "pause_drift_m": 0.011306937266816757,
+          "guard_expansions": 0.0,
+          "predicted_unsafe_candidates": 0.0,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "paired_online_anticipation_minus_online_tracker": {
+          "safe_stage": {
+            "mean": -0.052083333333333336,
+            "low": -0.09297959029508425,
+            "high": -0.011187076371582422
+          },
+          "safe_episode": {
+            "mean": -0.08333333333333333,
+            "low": -0.2667487633409699,
+            "high": 0.10008209667430325
+          },
+          "risk_any": {
+            "mean": 0.08333333333333333,
+            "low": -0.10008209667430325,
+            "high": 0.2667487633409699
+          },
+          "mean_error_m": {
+            "mean": 0.0012128290476156255,
+            "low": -0.0034908791351704535,
+            "high": 0.005916537230401704
+          },
+          "pause_drift_m": {
+            "mean": 0.006350110055106204,
+            "low": 0.0014054084654071316,
+            "high": 0.011294811644805277
+          },
+          "guard_expansions": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "predicted_unsafe_candidates": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "first_step_fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          }
+        }
+      },
+      "full_minus_smallest_online_tracker": {
+        "safe_stage": {
+          "mean": 0.010416666666666666,
+          "low": -0.012510262084287906,
+          "high": 0.03334359541762124
+        },
+        "safe_episode": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "risk_any": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "mean_error_m": {
+          "mean": -0.0001326705145280494,
+          "low": -0.001592505851398195,
+          "high": 0.0013271648223420961
+        },
+        "pause_drift_m": {
+          "mean": 0.0008726520501392237,
+          "low": -0.0002953531527785014,
+          "high": 0.002040657253056949
+        },
+        "guard_expansions": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "predicted_unsafe_candidates": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "fallbacks": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "first_step_fallbacks": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        }
+      },
+      "full_minus_smallest_online_anticipation": {
+        "safe_stage": {
+          "mean": 0.0,
+          "low": -0.04789279218275361,
+          "high": 0.04789279218275361
+        },
+        "safe_episode": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "risk_any": {
+          "mean": 0.08333333333333333,
+          "low": -0.10008209667430325,
+          "high": 0.2667487633409699
+        },
+        "mean_error_m": {
+          "mean": -0.0003895376825336099,
+          "low": -0.005476287063208889,
+          "high": 0.004697211698141669
+        },
+        "pause_drift_m": {
+          "mean": 0.00196125391382988,
+          "low": -0.0044379449711732764,
+          "high": 0.008360452798833037
+        },
+        "guard_expansions": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "predicted_unsafe_candidates": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "fallbacks": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "first_step_fallbacks": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        }
+      }
+    },
+    "compound_ood": {
+      "1200": {
+        "online_tracker": {
+          "episodes": 12,
+          "safe_stage": 0.9479166666666666,
+          "safe_episode": 0.5833333333333334,
+          "risk_any": 0.0,
+          "mean_error_m": 0.017135109897547792,
+          "pause_drift_m": 0.008286517488559427,
+          "guard_expansions": 0.0,
+          "predicted_unsafe_candidates": 0.0,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "online_anticipation": {
+          "episodes": 12,
+          "safe_stage": 0.9166666666666666,
+          "safe_episode": 0.5,
+          "risk_any": 0.0,
+          "mean_error_m": 0.016057252930180514,
+          "pause_drift_m": 0.014360863164660601,
+          "guard_expansions": 0.0,
+          "predicted_unsafe_candidates": 0.0,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "paired_online_anticipation_minus_online_tracker": {
+          "safe_stage": {
+            "mean": -0.03125,
+            "low": -0.08061676021881223,
+            "high": 0.01811676021881222
+          },
+          "safe_episode": {
+            "mean": -0.08333333333333333,
+            "low": -0.2667487633409699,
+            "high": 0.10008209667430325
+          },
+          "risk_any": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "mean_error_m": {
+            "mean": -0.0010778569673672777,
+            "low": -0.005957930824032499,
+            "high": 0.003802216889297943
+          },
+          "pause_drift_m": {
+            "mean": 0.006074345676101173,
+            "low": 3.69347332831501e-05,
+            "high": 0.012111756618919197
+          },
+          "guard_expansions": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "predicted_unsafe_candidates": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "first_step_fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          }
+        }
+      },
+      "2400": {
+        "online_tracker": {
+          "episodes": 12,
+          "safe_stage": 0.9375,
+          "safe_episode": 0.5,
+          "risk_any": 0.08333333333333333,
+          "mean_error_m": 0.015066612201859437,
+          "pause_drift_m": 0.007227833219769369,
+          "guard_expansions": 0.0,
+          "predicted_unsafe_candidates": 0.0,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "online_anticipation": {
+          "episodes": 12,
+          "safe_stage": 0.9375,
+          "safe_episode": 0.5,
+          "risk_any": 0.0,
+          "mean_error_m": 0.01339914335855544,
+          "pause_drift_m": 0.010687586433290396,
+          "guard_expansions": 0.0,
+          "predicted_unsafe_candidates": 0.0,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "paired_online_anticipation_minus_online_tracker": {
+          "safe_stage": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "safe_episode": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "risk_any": {
+            "mean": -0.08333333333333333,
+            "low": -0.2667487633409699,
+            "high": 0.10008209667430325
+          },
+          "mean_error_m": {
+            "mean": -0.0016674688433039944,
+            "low": -0.004237172341174115,
+            "high": 0.0009022346545661261
+          },
+          "pause_drift_m": {
+            "mean": 0.003459753213521023,
+            "low": 0.0011282730471638028,
+            "high": 0.005791233379878243
+          },
+          "guard_expansions": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "predicted_unsafe_candidates": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "first_step_fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          }
+        }
+      },
+      "4800": {
+        "online_tracker": {
+          "episodes": 12,
+          "safe_stage": 0.9479166666666666,
+          "safe_episode": 0.5833333333333334,
+          "risk_any": 0.0,
+          "mean_error_m": 0.014833142409859898,
+          "pause_drift_m": 0.0071898477953958075,
+          "guard_expansions": 0.0,
+          "predicted_unsafe_candidates": 0.0,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "online_anticipation": {
+          "episodes": 12,
+          "safe_stage": 0.9166666666666666,
+          "safe_episode": 0.4166666666666667,
+          "risk_any": 0.0,
+          "mean_error_m": 0.015481099275781627,
+          "pause_drift_m": 0.013383930437061209,
+          "guard_expansions": 0.0,
+          "predicted_unsafe_candidates": 0.0,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "paired_online_anticipation_minus_online_tracker": {
+          "safe_stage": {
+            "mean": -0.03125,
+            "low": -0.08061676021881223,
+            "high": 0.01811676021881222
+          },
+          "safe_episode": {
+            "mean": -0.16666666666666666,
+            "low": -0.41398398203623665,
+            "high": 0.08065064870290334
+          },
+          "risk_any": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "mean_error_m": {
+            "mean": 0.000647956865921726,
+            "low": -0.003710916005466401,
+            "high": 0.005006829737309853
+          },
+          "pause_drift_m": {
+            "mean": 0.006194082641665401,
+            "low": -0.00040154370225322766,
+            "high": 0.012789708985584031
+          },
+          "guard_expansions": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "predicted_unsafe_candidates": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "first_step_fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          }
+        }
+      },
+      "9600": {
+        "online_tracker": {
+          "episodes": 12,
+          "safe_stage": 0.9375,
+          "safe_episode": 0.5833333333333334,
+          "risk_any": 0.08333333333333333,
+          "mean_error_m": 0.015031069704252114,
+          "pause_drift_m": 0.007773406685256331,
+          "guard_expansions": 0.0,
+          "predicted_unsafe_candidates": 0.0,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "online_anticipation": {
+          "episodes": 12,
+          "safe_stage": 0.9270833333333334,
+          "safe_episode": 0.4166666666666667,
+          "risk_any": 0.0,
+          "mean_error_m": 0.013543543128713191,
+          "pause_drift_m": 0.011185588486571961,
+          "guard_expansions": 0.0,
+          "predicted_unsafe_candidates": 0.0,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "paired_online_anticipation_minus_online_tracker": {
+          "safe_stage": {
+            "mean": -0.010416666666666666,
+            "low": -0.05131292362841758,
+            "high": 0.03047959029508425
+          },
+          "safe_episode": {
+            "mean": -0.16666666666666666,
+            "low": -0.41398398203623665,
+            "high": 0.08065064870290334
+          },
+          "risk_any": {
+            "mean": -0.08333333333333333,
+            "low": -0.2667487633409699,
+            "high": 0.10008209667430325
+          },
+          "mean_error_m": {
+            "mean": -0.0014875265755389226,
+            "low": -0.0045539051215673235,
+            "high": 0.0015788519704894785
+          },
+          "pause_drift_m": {
+            "mean": 0.003412181801315631,
+            "low": 0.0005495125885824374,
+            "high": 0.006274851014048824
+          },
+          "guard_expansions": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "predicted_unsafe_candidates": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "first_step_fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          }
+        }
+      },
+      "full_minus_smallest_online_tracker": {
+        "safe_stage": {
+          "mean": -0.010416666666666666,
+          "low": -0.03334359541762124,
+          "high": 0.012510262084287906
+        },
+        "safe_episode": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "risk_any": {
+          "mean": 0.08333333333333333,
+          "low": -0.10008209667430325,
+          "high": 0.2667487633409699
+        },
+        "mean_error_m": {
+          "mean": -0.0021040401932956774,
+          "low": -0.004311730172035219,
+          "high": 0.00010364978544386439
+        },
+        "pause_drift_m": {
+          "mean": -0.0005131108033030968,
+          "low": -0.002007038751850625,
+          "high": 0.0009808171452444316
+        },
+        "guard_expansions": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "predicted_unsafe_candidates": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "fallbacks": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "first_step_fallbacks": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        }
+      },
+      "full_minus_smallest_online_anticipation": {
+        "safe_stage": {
+          "mean": 0.010416666666666666,
+          "low": -0.030479590295084263,
+          "high": 0.05131292362841759
+        },
+        "safe_episode": {
+          "mean": -0.08333333333333333,
+          "low": -0.26674876334096986,
+          "high": 0.10008209667430322
+        },
+        "risk_any": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "mean_error_m": {
+          "mean": -0.0025137098014673225,
+          "low": -0.006588803280836932,
+          "high": 0.0015613836779022868
+        },
+        "pause_drift_m": {
+          "mean": -0.003175274678088639,
+          "low": -0.00889677601229149,
+          "high": 0.0025462266561142107
+        },
+        "guard_expansions": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "predicted_unsafe_candidates": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "fallbacks": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        },
+        "first_step_fallbacks": {
+          "mean": 0.0,
+          "low": 0.0,
+          "high": 0.0
+        }
+      }
+    }
+  },
+  "guard": {
+    "ID": {
+      "9600": {
+        "soft_guard": {
+          "episodes": 12,
+          "safe_stage": 0.5520833333333334,
+          "safe_episode": 0.0,
+          "risk_any": 0.0,
+          "mean_error_m": 0.056805915631384964,
+          "pause_drift_m": 6.888842968410524e-05,
+          "guard_expansions": 154950.0,
+          "predicted_unsafe_candidates": 10915.833333333334,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "hard_guard": {
+          "episodes": 12,
+          "safe_stage": 0.5520833333333334,
+          "safe_episode": 0.0,
+          "risk_any": 0.0,
+          "mean_error_m": 0.056805915631384964,
+          "pause_drift_m": 6.888842968410524e-05,
+          "guard_expansions": 154950.0,
+          "predicted_unsafe_candidates": 10915.833333333334,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "paired_hard_guard_minus_soft_guard": {
+          "safe_stage": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "safe_episode": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "risk_any": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "mean_error_m": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "pause_drift_m": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "guard_expansions": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "predicted_unsafe_candidates": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "first_step_fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          }
+        }
+      }
+    },
+    "parameter_ood": {
+      "9600": {
+        "soft_guard": {
+          "episodes": 12,
+          "safe_stage": 0.4375,
+          "safe_episode": 0.0,
+          "risk_any": 0.0,
+          "mean_error_m": 0.07136284139402398,
+          "pause_drift_m": 0.001157407732711472,
+          "guard_expansions": 154950.0,
+          "predicted_unsafe_candidates": 3810.5833333333335,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "hard_guard": {
+          "episodes": 12,
+          "safe_stage": 0.4375,
+          "safe_episode": 0.0,
+          "risk_any": 0.0,
+          "mean_error_m": 0.07136284139402398,
+          "pause_drift_m": 0.001157407732711472,
+          "guard_expansions": 154950.0,
+          "predicted_unsafe_candidates": 3810.5833333333335,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "paired_hard_guard_minus_soft_guard": {
+          "safe_stage": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "safe_episode": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "risk_any": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "mean_error_m": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "pause_drift_m": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "guard_expansions": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "predicted_unsafe_candidates": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "first_step_fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          }
+        }
+      }
+    },
+    "tether_ood": {
+      "9600": {
+        "soft_guard": {
+          "episodes": 12,
+          "safe_stage": 0.4479166666666667,
+          "safe_episode": 0.0,
+          "risk_any": 0.0,
+          "mean_error_m": 0.0747476452043082,
+          "pause_drift_m": 0.0032651511269142183,
+          "guard_expansions": 274630.0,
+          "predicted_unsafe_candidates": 4374.666666666667,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "hard_guard": {
+          "episodes": 12,
+          "safe_stage": 0.4479166666666667,
+          "safe_episode": 0.0,
+          "risk_any": 0.0,
+          "mean_error_m": 0.0747476452043082,
+          "pause_drift_m": 0.0032651511269142183,
+          "guard_expansions": 274630.0,
+          "predicted_unsafe_candidates": 4374.666666666667,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "paired_hard_guard_minus_soft_guard": {
+          "safe_stage": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "safe_episode": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "risk_any": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "mean_error_m": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "pause_drift_m": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "guard_expansions": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "predicted_unsafe_candidates": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "first_step_fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          }
+        }
+      }
+    },
+    "compound_ood": {
+      "9600": {
+        "soft_guard": {
+          "episodes": 12,
+          "safe_stage": 0.4166666666666667,
+          "safe_episode": 0.0,
+          "risk_any": 0.0,
+          "mean_error_m": 0.07516081105489096,
+          "pause_drift_m": 0.007118361869435237,
+          "guard_expansions": 253676.0,
+          "predicted_unsafe_candidates": 953.75,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "hard_guard": {
+          "episodes": 12,
+          "safe_stage": 0.4166666666666667,
+          "safe_episode": 0.0,
+          "risk_any": 0.0,
+          "mean_error_m": 0.07516081105489096,
+          "pause_drift_m": 0.007118361869435237,
+          "guard_expansions": 253676.0,
+          "predicted_unsafe_candidates": 953.75,
+          "fallbacks": 0.0,
+          "first_step_fallbacks": 0.0
+        },
+        "paired_hard_guard_minus_soft_guard": {
+          "safe_stage": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "safe_episode": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "risk_any": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "mean_error_m": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "pause_drift_m": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "guard_expansions": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "predicted_unsafe_candidates": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "first_step_fallbacks": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          }
+        }
+      }
+    }
+  }
+}

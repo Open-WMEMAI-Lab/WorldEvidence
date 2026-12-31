@@ -1,0 +1,34 @@
+{
+  "parameters": 18034478,
+  "strict_state_dict_keys": 303,
+  "frames": 1030,
+  "train": 720,
+  "test": 205,
+  "mean_latent_contrast_mse": 0.6795839071273804,
+  "results": [
+    {
+      "model": "lewm",
+      "target": "state",
+      "clean": 651.1339833427427,
+      "contrast": 5082.9444481424825
+    },
+    {
+      "model": "lewm",
+      "target": "gray",
+      "clean": 110.67557070812771,
+      "contrast": 174.9094510752335
+    },
+    {
+      "model": "rgb_lowres",
+      "target": "state",
+      "clean": 5982.413157828758,
+      "contrast": 5374784.326426006
+    },
+    {
+      "model": "rgb_lowres",
+      "target": "gray",
+      "clean": 246.7072658200774,
+      "contrast": 25668.29878225254
+    }
+  ]
+}

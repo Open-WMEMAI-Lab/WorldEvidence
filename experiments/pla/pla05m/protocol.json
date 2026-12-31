@@ -1,0 +1,43 @@
+{
+  "seed": 2026122519,
+  "contexts": 32,
+  "methods": [
+    "nominal",
+    "full_history",
+    "recent_history",
+    "witness_select",
+    "oracle"
+  ],
+  "step_seconds": 0.004,
+  "warmup_steps": 120,
+  "execution_steps": 360,
+  "goal_blocks": 3,
+  "steps_per_goal": 120,
+  "plan_steps": 60,
+  "execute_steps": 20,
+  "candidates": 25,
+  "initial_lag_seconds": [
+    0.05,
+    0.09
+  ],
+  "switched_lag_seconds": [
+    0.18,
+    0.26
+  ],
+  "return_lag_seconds": [
+    0.04,
+    0.09
+  ],
+  "mass_kg": [
+    0.16,
+    0.24
+  ],
+  "friction": [
+    0.48,
+    0.72
+  ],
+  "noise_std_m_per_s": 1e-05,
+  "success_radius_mm": 10,
+  "witness_rule": "Use latest contact-free estimator only when its 20-step recent fitted time constant is more than 1.7x or less than 1/1.7x full-history estimate; otherwise use full-history estimate. If either unavailable use the available estimate or nominal; propagate previously estimated activation if current history unavailable. Rule fixed before deployment.",
+  "statement": "New native simulation extension of PLA05J/K, not LeMemoire reproduction or a new architecture. Three predetermined increasing targets; at deployment start and at step 240 physically change lag (A-B-A). Warm-up establishes a coherent majority of A history. No reset across goals; equal simulator and action budgets. No hardware safety claim."
+}

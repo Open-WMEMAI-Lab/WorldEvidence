@@ -1,0 +1,65 @@
+{
+  "status": "independent_stored_v8_audit_20261127",
+  "archives": {
+    "worldevidence-interventions-v8.zip": "07bdb341ad13721ead50553cb7ed6c2e9516ca972389a8e6ed73565901267b2f",
+    "worldevidence-interventions-v8-checkpoint.zip": "07bdb341ad13721ead50553cb7ed6c2e9516ca972389a8e6ed73565901267b2f",
+    "worldevidence-v8-features.zip": "5d4d3f01aa2048a09bb2c52c54525b46d94b1f45d4e1b6eb5949852a188310e5",
+    "worldevidence-v8-model-checkpoint.zip": "a3fc6cdc4d06fc2806e0913dcba0fca1d4be81d63a2792b18b8ee7055c2f30aa",
+    "worldevidence-v8-results.zip": "5c4c52cd810bbf5675dd37174652f88d2c608d7c9b64110115d2895e6567b2df"
+  },
+  "crc_passed": 5,
+  "physical_contexts_verified": 640,
+  "physical_rollouts": 2560,
+  "transitions": 143360,
+  "rendered_frames": 12160,
+  "weights_hashes_verified": 18,
+  "epoch_logs_checked": 720,
+  "records_recomputed": 92160,
+  "physical_checkpoint_identical_to_final": true,
+  "model_checkpoint_members_match_final": true,
+  "primary": {
+    "effect_rmse_m": {
+      "mean": 0.0008785375805272853,
+      "lo": -0.0006269486710373281,
+      "hi": 0.0024709654544474023
+    },
+    "regret": {
+      "mean": -0.0010363095109299993,
+      "lo": -0.021346994517335308,
+      "hi": 0.0232856191988339
+    },
+    "passes_both_co_primary": false
+  },
+  "clean_joint_final_horizon": {
+    "blind": {
+      "position_error_m": 0.0908123204,
+      "effect_rmse_m": 0.1392620239,
+      "regret": 0.15980402,
+      "success": 0,
+      "utility": 0.55706033
+    },
+    "absolute": {
+      "position_error_m": 0.0908878095,
+      "effect_rmse_m": 0.1458203981,
+      "regret": 0.22991856,
+      "success": 0.15104167,
+      "utility": 0.48694578
+    },
+    "effect": {
+      "position_error_m": 0.0968616313,
+      "effect_rmse_m": 0.1466989357,
+      "regret": 0.22888225,
+      "success": 0.15104167,
+      "utility": 0.48798209
+    }
+  },
+  "training_branch_contact_any": {
+    "FetchPush": 0.294921875,
+    "FetchSlide": 0.23046875
+  },
+  "limits": "Stored-data checks; no independent simulator rerun or DINO inference. V8 primary failed; action-aware predictors worse mean normalized utility than idle. Contact fraction descriptive, not causal. No figure ZIP provided; no hardware deployment; no claimed novelty. All V8 archives retained externally, not uploaded to GitHub.",
+  "cpu_strict_loads": 18,
+  "cpu_replayed_prediction_rows": 69120,
+  "max_cpu_position_delta_m": 2.980232238769531e-07,
+  "max_cpu_support_probability_delta": 5.960464477539062e-07
+}

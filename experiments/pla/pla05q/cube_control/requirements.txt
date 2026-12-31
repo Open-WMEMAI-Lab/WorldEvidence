@@ -1,0 +1,6 @@
+mujoco==3.3.0
+dm-control==1.0.28
+gymnasium==1.1.1
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.10.8

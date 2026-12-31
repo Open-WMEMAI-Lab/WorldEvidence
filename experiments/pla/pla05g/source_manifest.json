@@ -1,0 +1,57 @@
+{
+  "source": "OpenWAM-Stanford/LIBERO-CF64k, CC BY 4.0",
+  "revision": "c1f915a37d868dbb008d13b5621a38ec8c2eb373",
+  "source_segments": 90,
+  "source_contexts": 30,
+  "archive_parts": [
+    {
+      "file": "WorldEvidence_LIBERO_CF64k_Verified_01_of_07.zip",
+      "size": "80806268",
+      "sha256": "77e8a414638c85bf8d6ee3e20094d8d817128999e91af2d15ef289c71d156ab9",
+      "md5": "ceaff4dbd0b674cffdc17a9db167a6d0",
+      "verified": true
+    },
+    {
+      "file": "WorldEvidence_LIBERO_CF64k_Verified_02_of_07.zip",
+      "size": "84756599",
+      "sha256": "4a797a5773c966709db306480eba3cfd53fb4bd3f3e40791bcfdf5863a66f688",
+      "md5": "26e4ef5b22973c4daf26755cc28c289b",
+      "verified": true
+    },
+    {
+      "file": "WorldEvidence_LIBERO_CF64k_Verified_03_of_07.zip",
+      "size": "81394114",
+      "sha256": "23a0ea92a9eb3b2ae49c1801dbe0385b95f4f6ab167616a80a2afad3cf7aa534",
+      "md5": "05f5b44f73ac70e105a7f294e390227d",
+      "verified": true
+    },
+    {
+      "file": "WorldEvidence_LIBERO_CF64k_Verified_04_of_07.zip",
+      "size": "84016611",
+      "sha256": "80951b6c0e5be810ed8c2f50a63ac94e682d1cd56db9ad5b92fbe6e01db83640",
+      "md5": "76db43dbd28eb38cb9f1df60a07fd3fb",
+      "verified": true
+    },
+    {
+      "file": "WorldEvidence_LIBERO_CF64k_Verified_05_of_07.zip",
+      "size": "81152252",
+      "sha256": "4d4e099f3cd1e23d55e9ff4e70934948a6728fc67becbecfc58a60b35ad48781",
+      "md5": "5669b503e1ba874d2a449c7e6bce72be",
+      "verified": true
+    },
+    {
+      "file": "WorldEvidence_LIBERO_CF64k_Verified_06_of_07.zip",
+      "size": "84499088",
+      "sha256": "27904b515a37ff2f5193eeebd51cefeb55594bc226cc139a6a452f7324f76335",
+      "md5": "7e289f069a7c66af7c7ec351e8b01f50",
+      "verified": true
+    },
+    {
+      "file": "WorldEvidence_LIBERO_CF64k_Verified_07_of_07.zip",
+      "size": "53320535",
+      "sha256": "259f60f12db9ca8e0a38d986eaa732ddb8816537ae5c928b86ddc9571b8494df",
+      "md5": "4a630c7821c076d6b4624601c9fe31a5",
+      "verified": true
+    }
+  ]
+}

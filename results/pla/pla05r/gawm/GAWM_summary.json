@@ -1,0 +1,27 @@
+{
+  "GAWM": {
+    "native": {
+      "terminal_error_rad": 3.17989434554676,
+      "regret_rad": 2.4254767673088002,
+      "oracle_error_rad": 0.7544175782379599,
+      "rho": -0.5721794871794871,
+      "success_count": 0
+    },
+    "gain": {
+      "terminal_error_rad": 3.747053583546668,
+      "regret_rad": 2.9926360053087087,
+      "oracle_error_rad": 0.7544175782379599,
+      "rho": -0.7249358974358974,
+      "success_count": 0
+    },
+    "paired_regret_reduction": {
+      "mean_rad": -0.5671592379999076,
+      "ci95_rad": [
+        -0.8548654665683556,
+        -0.2781101971964673
+      ],
+      "improved": 1,
+      "worsened": 10
+    }
+  }
+}

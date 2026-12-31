@@ -1,0 +1,87 @@
+{
+  "kind": "Reacher",
+  "title": "WorldEvidence | Reacher",
+  "subtitle": "Frozen LeWM · doubled damping (2×) · source case 14",
+  "steps": [
+    0,
+    25,
+    50,
+    75,
+    100
+  ],
+  "errors": [
+    4.106913178199958,
+    2.7108664661178095,
+    1.140613554654435,
+    0.6198638255614648,
+    0.007956541067465826
+  ],
+  "unit": "rad",
+  "precision": 3,
+  "total": 100,
+  "method": "Frozen LeWM planning",
+  "result1": "Terminal: 0.008 rad",
+  "result2": "Success: 1 / 50 cases",
+  "result3": "Selected successful example",
+  "case_sha256": "e537cfb757bc4b61bc5373d0f5a45ec18931c832e4c079f95923f71cb41cc37d",
+  "archive_sha256": "0ec2639d52a8a43c0186665e6a8d2bd17038efe2791583138658942e5c949196",
+  "archive": "Reacher_LeWM_Full_100_Arms_Physics_Replayed.zip",
+  "archive_members": {
+    "compare_reacher/full_lewm_damping/14-source_damping.npz": {
+      "sha256": "065bc4f877d42c8850d4dcfb6273d172a9409d659f24952400c5fb4fb54ce63f",
+      "file": "14-source_damping.npz"
+    },
+    "compare_reacher/full_lewm_damping/14-source_damping.json": {
+      "sha256": "b20b56386340e1c14791b76cd4320e0664762dd8f9e39f3ee4f6f907156a4479",
+      "file": "14-source_damping.json"
+    },
+    "compare_reacher/old_q/preplay_reacher/data/reacher_2c_ood_2x_damping.json": {
+      "sha256": "23a298c05343cd55a57784c72c36df5bf3e88875eb09feea7e45aaec70b0c799",
+      "file": "reacher_2c_ood_2x_damping.json"
+    },
+    "compare_reacher/full_lewm_damping/PHYSICAL_REPLAY.json": {
+      "sha256": "b35eb5b827ea67920ef9d456d55cb2cf2ab0972dd587d66c71200138bac5d544",
+      "file": "PHYSICAL_REPLAY.json"
+    },
+    "compare_reacher/run_full_lewm.py": {
+      "sha256": "fac7770af2c95e22081e95753c9da2bbd0cd9b86be63a8e4c31715b294f6e93a",
+      "file": "run_full_lewm.py"
+    },
+    "compare_reacher/replay_full_lewm_physics.py": {
+      "sha256": "c9df183b1e02e2b154398d8bb582613fc883aeb00fd9179a0478003d79fc8514",
+      "file": "replay_full_lewm_physics.py"
+    }
+  },
+  "description": "Five native sampled observations; goal RGB is separate source target. Recorded case was selected because terminal success. All source-damping cases are represented by 1/50 terminal successes, not the displayed sample alone.",
+  "source_suite_sha256": "23a298c05343cd55a57784c72c36df5bf3e88875eb09feea7e45aaec70b0c799",
+  "end_goal_error_rad": 0.007956541067465826,
+  "first_hit": 81,
+  "replay_scope": "Exact recorded RGB and state replay from 100-arm archive; source case 14 has 6/6 frame pixels and state path exact",
+  "video_sha256": "bcc03f535549f599b3484ad0620afc219e5236b47452210746f7d4bd0374289b",
+  "width": 832,
+  "height": 608,
+  "fps": 10,
+  "display_hold_frames": 12,
+  "duration_seconds": 6,
+  "source_rgb_frame_sha256": [
+    "075c1149f3718316348a95d22f0da08416c595bdb505de430c3aa8fe32e3b283",
+    "691ba5883136279fa1fe6016427f4c99496b76c9fa3c2be8c216a188f14001d1",
+    "314f0e492c3ecaa491e17f3cf24b510c41450bbb66ce33e0b62c40bb85eb68e9",
+    "4e91afe8060ac6ab6d27ec451aa935ea5fb853e359057bb6e000145b36b99bad",
+    "1a48eada2775b2c683289f7cbee89fd9c40522824fdf38820f6c93f705cd4fa5"
+  ],
+  "goal_rgb_sha256": "da893800df9237adcae338c07699a5f74513c0d53595bd3ca902ae13472b108a",
+  "files": [
+    "rollout.mp4",
+    "preview.png",
+    "frames.npz",
+    "trace.json",
+    "replay.json"
+  ],
+  "included_source_names": {
+    "frames": "frames.npz",
+    "trace": "trace.json",
+    "replay": "replay.json"
+  },
+  "render_verification": "Byte-identical rendition regenerated from pinned source observations in the verified Linux environment."
+}

@@ -1,0 +1,7 @@
+{
+  "source_contexts": 40,
+  "queries": 160,
+  "all_predicted_score_arrays_verified": true,
+  "selected_and_fixed_alternative_native_branches_replayed": 472,
+  "scope": "Selected candidate of each method and menu indices 0 and 288 at every query; 160 full candidate actual menus executed by original native runner. Common-state reference trajectory independently replayed."
+}

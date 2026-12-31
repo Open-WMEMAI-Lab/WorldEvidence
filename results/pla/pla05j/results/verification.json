@@ -1,0 +1,16 @@
+{
+  "original_training_fragments_verified": 13,
+  "publisher_scorer_metrics_recomputed": 31,
+  "native_results": {
+    "closed_loop": {
+      "contexts": 64,
+      "metrics_match": true,
+      "data_sha256": "71d7474f63c923932b44f1132b7b559639c4d658284a81d1526fd352fd788b80"
+    },
+    "menu": {
+      "contexts": 48,
+      "metrics_match": true,
+      "data_sha256": "2384406962b3087edebddc0dd255b59d7531d2d7ed735fdf62732ccf47592814"
+    }
+  }
+}

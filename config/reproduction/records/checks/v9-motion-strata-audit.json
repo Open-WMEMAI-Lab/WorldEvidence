@@ -1,0 +1,92 @@
+{
+  "status": "independent_local_v9_motion_strata_audit",
+  "archives": {
+    "worldevidence-continuous-v6-figures.zip": {
+      "bytes": 12553012,
+      "sha256": "2ae993baf4d5f64e46aa30c9311f248a93d32e8599dc5694846f3830aa32763e"
+    },
+    "worldevidence-v6-highres.zip": {
+      "bytes": 32377812,
+      "sha256": "e016fbdc6dd5d415907a019c6c96ef95a70043cec9fe6b9e372cfd0d9b7d24db"
+    },
+    "worldevidence-v6-media.zip": {
+      "bytes": 7203498,
+      "sha256": "3edb9a3e39e3275a529e3b4120dccb552415c6773bb80af7a72573259847b0dc"
+    },
+    "worldevidence-visual-v7-checkpoint.zip": {
+      "bytes": 190068349,
+      "sha256": "72e7b34746d4f73245398c5953fb4212f412df68e5fc65a0f1d72398debaa7ee"
+    },
+    "worldevidence-visual-v7.zip": {
+      "bytes": 196053865,
+      "sha256": "e14ed3bf069460a0acef52c8a8cfc9d7732e9bc0020e0bea20f8a5040f0f9fe7"
+    },
+    "worldevidence-interventions-v8.zip": {
+      "bytes": 99247021,
+      "sha256": "07bdb341ad13721ead50553cb7ed6c2e9516ca972389a8e6ed73565901267b2f"
+    },
+    "worldevidence-interventions-v8-checkpoint.zip": {
+      "bytes": 99247021,
+      "sha256": "07bdb341ad13721ead50553cb7ed6c2e9516ca972389a8e6ed73565901267b2f"
+    },
+    "worldevidence-v8-features.zip": {
+      "bytes": 57806789,
+      "sha256": "5d4d3f01aa2048a09bb2c52c54525b46d94b1f45d4e1b6eb5949852a188310e5"
+    },
+    "worldevidence-v8-model-checkpoint.zip": {
+      "bytes": 43783931,
+      "sha256": "a3fc6cdc4d06fc2806e0913dcba0fca1d4be81d63a2792b18b8ee7055c2f30aa"
+    },
+    "worldevidence-v8-results.zip": {
+      "bytes": 67973607,
+      "sha256": "5c4c52cd810bbf5675dd37174652f88d2c608d7c9b64110115d2895e6567b2df"
+    },
+    "worldevidence-real-v9-results.zip": {
+      "bytes": 68543636,
+      "sha256": "58191ec4f735fb2c54e79922bf3b35c7cc5b93632d7266a1483269eba1a8d242"
+    },
+    "worldevidence-real-v9-checkpoint.zip": {
+      "bytes": 68543636,
+      "sha256": "58191ec4f735fb2c54e79922bf3b35c7cc5b93632d7266a1483269eba1a8d242"
+    },
+    "worldevidence-real-v9-data.zip": {
+      "bytes": 110017405,
+      "sha256": "02ee7dc780762ffef4f571fc75f41318b8a5cfbdc5a460b7de6a917bbcba2d25"
+    }
+  },
+  "transitions": 2410084,
+  "episodes": 3200,
+  "windows": 99200,
+  "records": 60800,
+  "replayed_model_horizon_windows": 5356800,
+  "max_prediction_delta_m": 1.043081283569336e-7,
+  "max_episode_error_delta_m": 0,
+  "threshold_m": 0.02,
+  "active_windows": 10163,
+  "active_by_robot": {
+    "1": 2332,
+    "3": 2087,
+    "5": 1720,
+    "7": 1756,
+    "8": 2268
+  },
+  "macro_all_mm": {
+    "persistence": 10.553114488720894,
+    "random": 11.083116382360458,
+    "context": 13.104158639907837,
+    "marginal": 12.925097160041332,
+    "conditional": 13.183197751641273,
+    "full": 10.936840809881687,
+    "blind": 10.798255167901516
+  },
+  "macro_active_mm": {
+    "persistence": 52.257419377565384,
+    "random": 42.30045527219772,
+    "context": 39.527153968811035,
+    "marginal": 39.54606205224991,
+    "conditional": 39.44818526506424,
+    "full": 42.151738703250885,
+    "blind": 43.69940757751465
+  },
+  "limits": "Retrospective slicing by measured outcomes. Within each robot, average over active windows and seeds before robot-macro aggregation. V9 uses 31 windows per episode. Publisher re-download, refitting and hardware deployment were outside this check."
+}

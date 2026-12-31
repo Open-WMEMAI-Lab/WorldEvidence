@@ -1,0 +1,1522 @@
+[
+  {
+    "seed": 10101,
+    "condition": "nominal",
+    "steps": 200,
+    "elapsed_s": 2.389596797999957,
+    "success": false,
+    "max_reward": 0.7098337879838456,
+    "max_coverage": 0.6743420985846532,
+    "final_coverage": 0.6743420985846532,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10101,
+    "condition": "contrast",
+    "steps": 200,
+    "elapsed_s": 2.3777994140000374,
+    "success": false,
+    "max_reward": 0.5374171073814369,
+    "max_coverage": 0.510546252012365,
+    "final_coverage": 0.2808571532018097,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10101,
+    "condition": "contrast_known_inverse",
+    "steps": 200,
+    "elapsed_s": 2.3261294879998786,
+    "success": false,
+    "max_reward": 0.7098322648782865,
+    "max_coverage": 0.6743406516343722,
+    "final_coverage": 0.6743406516343722,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10101,
+    "condition": "contact_friction",
+    "steps": 200,
+    "elapsed_s": 2.4731894650001323,
+    "success": false,
+    "max_reward": 0.6576221463159474,
+    "max_coverage": 0.62474103900015,
+    "final_coverage": 0.62474103900015,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10101,
+    "condition": "weak_actuator",
+    "steps": 200,
+    "elapsed_s": 2.403051950999952,
+    "success": false,
+    "max_reward": 0.5008059444907199,
+    "max_coverage": 0.4757656472661839,
+    "final_coverage": 0.32857259480230944,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10102,
+    "condition": "nominal",
+    "steps": 200,
+    "elapsed_s": 2.558124603000124,
+    "success": false,
+    "max_reward": 0.9927365775500011,
+    "max_coverage": 0.943099748672501,
+    "final_coverage": 0.9312143777553213,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10102,
+    "condition": "contrast",
+    "steps": 200,
+    "elapsed_s": 2.541776936000133,
+    "success": false,
+    "max_reward": 0.9927396928340901,
+    "max_coverage": 0.9431027081923856,
+    "final_coverage": 0.931215451186401,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10102,
+    "condition": "contrast_known_inverse",
+    "steps": 200,
+    "elapsed_s": 2.8465645599999334,
+    "success": false,
+    "max_reward": 0.9927367306138123,
+    "max_coverage": 0.9430998940831217,
+    "final_coverage": 0.9312146642915267,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10102,
+    "condition": "contact_friction",
+    "steps": 138,
+    "elapsed_s": 1.6494775869998648,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9811494765561372,
+    "final_coverage": 0.9811494765561372,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10102,
+    "condition": "weak_actuator",
+    "steps": 200,
+    "elapsed_s": 2.4544184280000536,
+    "success": false,
+    "max_reward": 0.026693725275655673,
+    "max_coverage": 0.025359039011872888,
+    "final_coverage": 0.025359039011872888,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10103,
+    "condition": "nominal",
+    "steps": 146,
+    "elapsed_s": 1.999260827000171,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9646281031343965,
+    "final_coverage": 0.9646281031343965,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10103,
+    "condition": "contrast",
+    "steps": 146,
+    "elapsed_s": 1.7346287840000514,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9646290345819497,
+    "final_coverage": 0.9646290345819497,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10103,
+    "condition": "contrast_known_inverse",
+    "steps": 146,
+    "elapsed_s": 1.6326728009998988,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9646279706966795,
+    "final_coverage": 0.9646279706966795,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10103,
+    "condition": "contact_friction",
+    "steps": 177,
+    "elapsed_s": 2.0755569630000537,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9543649032314236,
+    "final_coverage": 0.9543649032314236,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10103,
+    "condition": "weak_actuator",
+    "steps": 200,
+    "elapsed_s": 2.2027580500000568,
+    "success": false,
+    "max_reward": 0.9497107301792604,
+    "max_coverage": 0.9022251936702974,
+    "final_coverage": 0.8444669111055624,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10104,
+    "condition": "nominal",
+    "steps": 200,
+    "elapsed_s": 2.1669621319999806,
+    "success": false,
+    "max_reward": 0.41692795265445726,
+    "max_coverage": 0.39608155502173437,
+    "final_coverage": 0.3707102827152428,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10104,
+    "condition": "contrast",
+    "steps": 200,
+    "elapsed_s": 2.7073496370001067,
+    "success": false,
+    "max_reward": 0.41695640825091523,
+    "max_coverage": 0.39610858783836944,
+    "final_coverage": 0.3706348536140984,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10104,
+    "condition": "contrast_known_inverse",
+    "steps": 200,
+    "elapsed_s": 3.3781335590001618,
+    "success": false,
+    "max_reward": 0.4169278156047917,
+    "max_coverage": 0.3960814248245521,
+    "final_coverage": 0.3707101234865003,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10104,
+    "condition": "contact_friction",
+    "steps": 200,
+    "elapsed_s": 2.987561127999925,
+    "success": false,
+    "max_reward": 0.4118787601405286,
+    "max_coverage": 0.39128482213350213,
+    "final_coverage": 0.35416949811765025,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10104,
+    "condition": "weak_actuator",
+    "steps": 200,
+    "elapsed_s": 2.8994099060000735,
+    "success": false,
+    "max_reward": 0.0,
+    "max_coverage": 0.0,
+    "final_coverage": 0.0,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10105,
+    "condition": "nominal",
+    "steps": 200,
+    "elapsed_s": 2.353023568000026,
+    "success": false,
+    "max_reward": 0.012740821241772528,
+    "max_coverage": 0.012103780179683901,
+    "final_coverage": 0.012103780179683901,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10105,
+    "condition": "contrast",
+    "steps": 200,
+    "elapsed_s": 2.6355560659999355,
+    "success": false,
+    "max_reward": 0.012740821241772528,
+    "max_coverage": 0.012103780179683901,
+    "final_coverage": 0.012103780179683901,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10105,
+    "condition": "contrast_known_inverse",
+    "steps": 200,
+    "elapsed_s": 2.81535683900006,
+    "success": false,
+    "max_reward": 0.012740821241772528,
+    "max_coverage": 0.012103780179683901,
+    "final_coverage": 0.012103780179683901,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10105,
+    "condition": "contact_friction",
+    "steps": 200,
+    "elapsed_s": 2.82197952599995,
+    "success": false,
+    "max_reward": 0.012740821241772528,
+    "max_coverage": 0.012103780179683901,
+    "final_coverage": 0.012103780179683901,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10105,
+    "condition": "weak_actuator",
+    "steps": 200,
+    "elapsed_s": 2.653842253999983,
+    "success": false,
+    "max_reward": 0.032299342390151926,
+    "max_coverage": 0.03068437527064433,
+    "final_coverage": 0.03068437527064433,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10106,
+    "condition": "nominal",
+    "steps": 97,
+    "elapsed_s": 1.4571584069999517,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9684035156468681,
+    "final_coverage": 0.9684035156468681,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10106,
+    "condition": "contrast",
+    "steps": 97,
+    "elapsed_s": 1.2599712809999346,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9684038704661718,
+    "final_coverage": 0.9684038704661718,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10106,
+    "condition": "contrast_known_inverse",
+    "steps": 97,
+    "elapsed_s": 1.287995113000079,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9684035962183597,
+    "final_coverage": 0.9684035962183597,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10106,
+    "condition": "contact_friction",
+    "steps": 75,
+    "elapsed_s": 1.071966558999975,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9534896556354424,
+    "final_coverage": 0.9534896556354424,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10106,
+    "condition": "weak_actuator",
+    "steps": 200,
+    "elapsed_s": 2.732294065999895,
+    "success": false,
+    "max_reward": 0.9929597913625577,
+    "max_coverage": 0.9433118017944299,
+    "final_coverage": 0.8950152971711793,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10107,
+    "condition": "nominal",
+    "steps": 169,
+    "elapsed_s": 2.41350171199997,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9671829592486637,
+    "final_coverage": 0.9671829592486637,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10107,
+    "condition": "contrast",
+    "steps": 173,
+    "elapsed_s": 2.4259020399999827,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9684558294209309,
+    "final_coverage": 0.9684558294209309,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10107,
+    "condition": "contrast_known_inverse",
+    "steps": 169,
+    "elapsed_s": 2.295928731999993,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9671827472372322,
+    "final_coverage": 0.9671827472372322,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10107,
+    "condition": "contact_friction",
+    "steps": 141,
+    "elapsed_s": 1.7526996359999885,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9561354079763333,
+    "final_coverage": 0.9561354079763333,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10107,
+    "condition": "weak_actuator",
+    "steps": 200,
+    "elapsed_s": 2.236008439999978,
+    "success": false,
+    "max_reward": 0.9871946974157483,
+    "max_coverage": 0.9378349625449608,
+    "final_coverage": 0.8697682865087099,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10108,
+    "condition": "nominal",
+    "steps": 111,
+    "elapsed_s": 1.312206563000018,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9892580235841916,
+    "final_coverage": 0.9892580235841916,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10108,
+    "condition": "contrast",
+    "steps": 111,
+    "elapsed_s": 1.1653006940000523,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9799136500808332,
+    "final_coverage": 0.9799136500808332,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10108,
+    "condition": "contrast_known_inverse",
+    "steps": 111,
+    "elapsed_s": 1.1434514140000829,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9892581189035141,
+    "final_coverage": 0.9892581189035141,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10108,
+    "condition": "contact_friction",
+    "steps": 200,
+    "elapsed_s": 2.35105474199986,
+    "success": false,
+    "max_reward": 0.9994968661466199,
+    "max_coverage": 0.9495220228392889,
+    "final_coverage": 0.9332086318857387,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10108,
+    "condition": "weak_actuator",
+    "steps": 194,
+    "elapsed_s": 2.758611017000021,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9503838254384563,
+    "final_coverage": 0.9503838254384563,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10109,
+    "condition": "nominal",
+    "steps": 200,
+    "elapsed_s": 2.689633936000064,
+    "success": false,
+    "max_reward": 0.9883920790127275,
+    "max_coverage": 0.9389724750620911,
+    "final_coverage": 0.9177524629306587,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10109,
+    "condition": "contrast",
+    "steps": 200,
+    "elapsed_s": 2.396612000999994,
+    "success": false,
+    "max_reward": 0.9883996211789123,
+    "max_coverage": 0.9389796401199667,
+    "final_coverage": 0.9177566340850656,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10109,
+    "condition": "contrast_known_inverse",
+    "steps": 200,
+    "elapsed_s": 2.6055627320001804,
+    "success": false,
+    "max_reward": 0.9883939398031609,
+    "max_coverage": 0.9389742428130028,
+    "final_coverage": 0.9177536944066624,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10109,
+    "condition": "contact_friction",
+    "steps": 200,
+    "elapsed_s": 2.375653532000115,
+    "success": false,
+    "max_reward": 0.7237234194781835,
+    "max_coverage": 0.6875372485042743,
+    "final_coverage": 0.6809360084053272,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10109,
+    "condition": "weak_actuator",
+    "steps": 200,
+    "elapsed_s": 2.4511315700001433,
+    "success": false,
+    "max_reward": 0.8755126361509287,
+    "max_coverage": 0.8317370043433822,
+    "final_coverage": 0.8317370043433822,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10110,
+    "condition": "nominal",
+    "steps": 200,
+    "elapsed_s": 2.474841541999922,
+    "success": false,
+    "max_reward": 0.4799887595486978,
+    "max_coverage": 0.4559893215712629,
+    "final_coverage": 0.4559893215712629,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10110,
+    "condition": "contrast",
+    "steps": 200,
+    "elapsed_s": 2.447350694000079,
+    "success": false,
+    "max_reward": 0.47976980550250153,
+    "max_coverage": 0.4557813152273764,
+    "final_coverage": 0.4557813152273764,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10110,
+    "condition": "contrast_known_inverse",
+    "steps": 200,
+    "elapsed_s": 2.2597076370000195,
+    "success": false,
+    "max_reward": 0.4797784592744361,
+    "max_coverage": 0.4557895363107142,
+    "final_coverage": 0.4557895363107142,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10110,
+    "condition": "contact_friction",
+    "steps": 200,
+    "elapsed_s": 2.5002360549999594,
+    "success": false,
+    "max_reward": 0.5294175038673163,
+    "max_coverage": 0.5029466286739505,
+    "final_coverage": 0.33404634901725166,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10110,
+    "condition": "weak_actuator",
+    "steps": 200,
+    "elapsed_s": 2.4812015229999815,
+    "success": false,
+    "max_reward": 0.1791500933052078,
+    "max_coverage": 0.1701925886399474,
+    "final_coverage": 0.09735567105586262,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10111,
+    "condition": "nominal",
+    "steps": 200,
+    "elapsed_s": 2.4677923540000393,
+    "success": false,
+    "max_reward": 0.9946771116187554,
+    "max_coverage": 0.9449432560378176,
+    "final_coverage": 0.9449432560378176,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10111,
+    "condition": "contrast",
+    "steps": 200,
+    "elapsed_s": 2.862555147999956,
+    "success": false,
+    "max_reward": 0.9946810867494428,
+    "max_coverage": 0.9449470324119706,
+    "final_coverage": 0.9449470324119706,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10111,
+    "condition": "contrast_known_inverse",
+    "steps": 200,
+    "elapsed_s": 2.8648078129999703,
+    "success": false,
+    "max_reward": 0.9946770501837059,
+    "max_coverage": 0.9449431976745205,
+    "final_coverage": 0.9449431976745205,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10111,
+    "condition": "contact_friction",
+    "steps": 90,
+    "elapsed_s": 1.5343352490001507,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9649884151378088,
+    "final_coverage": 0.9649884151378088,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10111,
+    "condition": "weak_actuator",
+    "steps": 166,
+    "elapsed_s": 2.5429148000000623,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9568213403261357,
+    "final_coverage": 0.9568213403261357,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10112,
+    "condition": "nominal",
+    "steps": 200,
+    "elapsed_s": 2.7581984890000513,
+    "success": false,
+    "max_reward": 0.5860498865418163,
+    "max_coverage": 0.5567473922147255,
+    "final_coverage": 0.5567473922147255,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10112,
+    "condition": "contrast",
+    "steps": 200,
+    "elapsed_s": 2.8621234809997986,
+    "success": false,
+    "max_reward": 0.5860524869289068,
+    "max_coverage": 0.5567498625824614,
+    "final_coverage": 0.5567498625824614,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10112,
+    "condition": "contrast_known_inverse",
+    "steps": 200,
+    "elapsed_s": 3.132597361999842,
+    "success": false,
+    "max_reward": 0.5860498569214766,
+    "max_coverage": 0.5567473640754027,
+    "final_coverage": 0.5567473640754027,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10112,
+    "condition": "contact_friction",
+    "steps": 200,
+    "elapsed_s": 2.3154215969998404,
+    "success": false,
+    "max_reward": 0.6459089917247983,
+    "max_coverage": 0.6136135421385583,
+    "final_coverage": 0.5865365942141192,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10112,
+    "condition": "weak_actuator",
+    "steps": 200,
+    "elapsed_s": 2.4838662940001086,
+    "success": false,
+    "max_reward": 0.4307424559708183,
+    "max_coverage": 0.40920533317227736,
+    "final_coverage": 0.1876031150902952,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10113,
+    "condition": "nominal",
+    "steps": 200,
+    "elapsed_s": 2.5436188470000616,
+    "success": false,
+    "max_reward": 0.47192386892877347,
+    "max_coverage": 0.44832767548233476,
+    "final_coverage": 0.44832767548233476,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10113,
+    "condition": "contrast",
+    "steps": 200,
+    "elapsed_s": 2.9888913839999987,
+    "success": false,
+    "max_reward": 0.47560303661855224,
+    "max_coverage": 0.4518228847876246,
+    "final_coverage": 0.4518228847876246,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10113,
+    "condition": "contrast_known_inverse",
+    "steps": 200,
+    "elapsed_s": 3.088619389000087,
+    "success": false,
+    "max_reward": 0.47192390086919656,
+    "max_coverage": 0.4483277058257367,
+    "final_coverage": 0.4483277058257367,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10113,
+    "condition": "contact_friction",
+    "steps": 200,
+    "elapsed_s": 3.1286225159999503,
+    "success": false,
+    "max_reward": 0.002710567958146621,
+    "max_coverage": 0.00257503956023929,
+    "final_coverage": 0.0,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10113,
+    "condition": "weak_actuator",
+    "steps": 200,
+    "elapsed_s": 3.202773501000138,
+    "success": false,
+    "max_reward": 0.0037414519327523452,
+    "max_coverage": 0.003554379336114728,
+    "final_coverage": 0.0,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10114,
+    "condition": "nominal",
+    "steps": 176,
+    "elapsed_s": 2.7779133970000203,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9546745004996948,
+    "final_coverage": 0.9546745004996948,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10114,
+    "condition": "contrast",
+    "steps": 176,
+    "elapsed_s": 2.8338722260000395,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9546732795949735,
+    "final_coverage": 0.9546732795949735,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10114,
+    "condition": "contrast_known_inverse",
+    "steps": 176,
+    "elapsed_s": 2.42303326199999,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9546746724084257,
+    "final_coverage": 0.9546746724084257,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10114,
+    "condition": "contact_friction",
+    "steps": 151,
+    "elapsed_s": 2.3592040189998897,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9503963944577033,
+    "final_coverage": 0.9503963944577033,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10114,
+    "condition": "weak_actuator",
+    "steps": 200,
+    "elapsed_s": 2.842627140000104,
+    "success": false,
+    "max_reward": 0.13887807052686332,
+    "max_coverage": 0.13193416700052016,
+    "final_coverage": 0.0,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10115,
+    "condition": "nominal",
+    "steps": 185,
+    "elapsed_s": 2.3013153649999367,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9607310615222475,
+    "final_coverage": 0.9607310615222475,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10115,
+    "condition": "contrast",
+    "steps": 185,
+    "elapsed_s": 2.622294082000053,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9607303203710073,
+    "final_coverage": 0.9607303203710073,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10115,
+    "condition": "contrast_known_inverse",
+    "steps": 185,
+    "elapsed_s": 2.8007426650001435,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9607312281538085,
+    "final_coverage": 0.9607312281538085,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10115,
+    "condition": "contact_friction",
+    "steps": 137,
+    "elapsed_s": 2.036865073999934,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.9622045105524,
+    "final_coverage": 0.9622045105524,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10115,
+    "condition": "weak_actuator",
+    "steps": 200,
+    "elapsed_s": 2.8696956320000027,
+    "success": false,
+    "max_reward": 0.7965426527689224,
+    "max_coverage": 0.7567155201304763,
+    "final_coverage": 0.7567155201304763,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10116,
+    "condition": "nominal",
+    "steps": 200,
+    "elapsed_s": 2.6491726849999395,
+    "success": false,
+    "max_reward": 0.9994420606208394,
+    "max_coverage": 0.9494699575897974,
+    "final_coverage": 0.9067852960224837,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10116,
+    "condition": "contrast",
+    "steps": 200,
+    "elapsed_s": 2.4515069799999765,
+    "success": false,
+    "max_reward": 0.9994419161079439,
+    "max_coverage": 0.9494698203025467,
+    "final_coverage": 0.906793792434517,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10116,
+    "condition": "contrast_known_inverse",
+    "steps": 200,
+    "elapsed_s": 2.6711682350000956,
+    "success": false,
+    "max_reward": 0.9994421154863232,
+    "max_coverage": 0.949470009712007,
+    "final_coverage": 0.9067853049574028,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10116,
+    "condition": "contact_friction",
+    "steps": 187,
+    "elapsed_s": 2.7521319890001905,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.950111495770597,
+    "final_coverage": 0.950111495770597,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  },
+  {
+    "seed": 10116,
+    "condition": "weak_actuator",
+    "steps": 71,
+    "elapsed_s": 1.1716786730000877,
+    "success": true,
+    "max_reward": 1.0,
+    "max_coverage": 0.959771167970175,
+    "final_coverage": 0.959771167970175,
+    "clipped_actions": 0,
+    "mass_moment_before": [
+      1.0,
+      3000.0
+    ],
+    "mass_moment_after": [
+      1.0,
+      3000.0
+    ]
+  }
+]

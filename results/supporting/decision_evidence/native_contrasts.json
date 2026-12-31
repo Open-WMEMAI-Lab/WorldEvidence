@@ -1,0 +1,50 @@
+{
+  "status": "post-scoring exploratory paired contrasts; no formal inference",
+  "contrasts": [
+    {
+      "a": "visual_matched_carry",
+      "b": "visual_swapped_actions",
+      "mean": 0.10532395253162348,
+      "ci95": [
+        0.028873906919160152,
+        0.19776577480173177
+      ],
+      "n": 48
+    },
+    {
+      "a": "visual_matched_carry",
+      "b": "visual_frozen",
+      "mean": 0.04543848971067646,
+      "ci95": [
+        -0.2163972165509913,
+        0.3281737814716403
+      ],
+      "n": 48
+    },
+    {
+      "a": "visual_matched_carry",
+      "b": "proprio_matched_carry",
+      "mean": 3.7376231525497006,
+      "ci95": [
+        2.95368989799959,
+        4.534017701578829
+      ],
+      "n": 48
+    },
+    {
+      "a": "visual_matched_carry",
+      "b": "privileged_pusher_only",
+      "mean": 3.7978070070642738,
+      "ci95": [
+        3.0315354436626434,
+        4.593180769530015
+      ],
+      "n": 48
+    }
+  ],
+  "pusher_choice_agreement": {
+    "proprio_frozen": 1.0,
+    "proprio_matched_carry": 0.9986979166666666,
+    "visual_matched_carry": 0.8974609375
+  }
+}

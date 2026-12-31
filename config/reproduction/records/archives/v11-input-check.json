@@ -1,0 +1,51 @@
+{
+  "status": "independent_v11_archive_and_saved_prediction_audit",
+  "counts": {
+    "jobs": 72,
+    "prediction_rows": 5187480,
+    "candidates": 1152,
+    "converged": 1152,
+    "budget_checks": 805560,
+    "quartile_checks": 920640,
+    "metrics": 720
+  },
+  "maximum_episode_mean_delta_m": 2.875471388774642e-10,
+  "maximum_quantile_delta_m": 0,
+  "exact_cross_cohort_episode_overlap": 0,
+  "prepared": {
+    "weak": {
+      "transitions": 3601731,
+      "episodes": 2395,
+      "windows": 43111,
+      "excluded": 0,
+      "tail": 0
+    },
+    "smooth": {
+      "transitions": 3618065,
+      "episodes": 2400,
+      "windows": 43229,
+      "excluded": 0,
+      "tail": 0
+    }
+  },
+  "robots": [
+    1,
+    3,
+    5,
+    6,
+    7,
+    8
+  ],
+  "primary_delta_m": {
+    "mean_m": 0.0016520610705081345,
+    "low": 0.00275407193435563,
+    "high": -0.0032139857196145567
+  },
+  "primary_descriptive_pass": false,
+  "robot_signs": {
+    "aggregate_worse": 6,
+    "low_worse": 6,
+    "high_better": 6
+  },
+  "limits": "Actual uploaded prepared data and saved prediction arithmetic, not raw publisher reconstruction or independent coefficient inference. Quantile checked using float64; all six archives CRC and SHA matched user manifest."
+}

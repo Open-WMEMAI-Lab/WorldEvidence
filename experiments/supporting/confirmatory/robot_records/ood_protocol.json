@@ -1,0 +1,7 @@
+{
+ "purpose":"Exploratory metadata-defined distribution shift sensitivity; proposed after aggregate results, before inspecting subgroup losses.",
+ "definition":"Test episodes whose building, collector_id or task_category label never occurs in source train shard; also report their union. Exact identity labels used only to select groups; saved outputs contain episode IDs and hashed group labels, no raw collector IDs.",
+ "primary_horizon":5,
+ "no_retraining":true,
+ "metrics":"Frozen previously fitted model predictions, paired episode average excess MSE of mismatched inference over matched, state-only over matched, mismatched training over matched. Report group sizes and group means; do not present a population inference with only small number of held-out groups. Dataset labels may not establish physical dynamics shift."
+}

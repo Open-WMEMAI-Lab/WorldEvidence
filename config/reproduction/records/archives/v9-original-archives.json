@@ -1,0 +1,14 @@
+{
+  "worldevidence-real-v9-data.zip": {
+    "bytes": 110017405,
+    "sha256": "02ee7dc780762ffef4f571fc75f41318b8a5cfbdc5a460b7de6a917bbcba2d25"
+  },
+  "worldevidence-real-v9-checkpoint.zip": {
+    "bytes": 68543636,
+    "sha256": "58191ec4f735fb2c54e79922bf3b35c7cc5b93632d7266a1483269eba1a8d242"
+  },
+  "worldevidence-real-v9-results.zip": {
+    "bytes": 68543636,
+    "sha256": "58191ec4f735fb2c54e79922bf3b35c7cc5b93632d7266a1483269eba1a8d242"
+  }
+}

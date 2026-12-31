@@ -1,0 +1,7 @@
+Cohort,Method,First-hit / terminal / sustained,Mean terminal px,Mean actual glass hits,Mean active commands,Mean path px
+Fresh generated compound,Direct actor,0/6 /0/6 /0/6,57.156,39.0,100.0,315.623
+Fresh generated compound,Actor→recovery,6/6 /6/6 /5/6,10.676,3.333,86.833,425.572
+Fresh generated compound,Sparse prior only,6/6 /6/6 /6/6,10.530,2.5,75.167,363.333
+Published 2C prior-exposed,Direct actor,1/6 /1/6 /1/6,61.954,35.0,100.0,351.360
+Published 2C prior-exposed,Actor→recovery,6/6 /6/6 /6/6,10.458,4.167,58.5,283.285
+Published 2C prior-exposed,Sparse prior only,6/6 /6/6 /6/6,10.455,3.333,41.0,188.333

@@ -1,0 +1,54 @@
+{
+  "clean_direct": {
+    "archived_steps": 43,
+    "rendered_steps": [
+      0,
+      11,
+      22,
+      32,
+      43
+    ],
+    "max_effector_replay_difference_mm": 0.0,
+    "max_cube_replay_difference_mm": 0.0,
+    "archived_success": true
+  },
+  "wall_direct": {
+    "archived_steps": 115,
+    "rendered_steps": [
+      0,
+      29,
+      58,
+      86,
+      115
+    ],
+    "max_effector_replay_difference_mm": 0.0,
+    "max_cube_replay_difference_mm": 0.0,
+    "archived_success": true
+  },
+  "wall_detour": {
+    "archived_steps": 63,
+    "rendered_steps": [
+      0,
+      16,
+      32,
+      47,
+      63
+    ],
+    "max_effector_replay_difference_mm": 0.0,
+    "max_cube_replay_difference_mm": 0.0,
+    "archived_success": true
+  },
+  "wall_drop_plan": {
+    "archived_steps": 200,
+    "rendered_steps": [
+      0,
+      50,
+      100,
+      150,
+      200
+    ],
+    "max_effector_replay_difference_mm": 0.0,
+    "max_cube_replay_difference_mm": 0.0,
+    "archived_success": false
+  }
+}

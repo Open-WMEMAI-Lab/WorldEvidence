@@ -1,0 +1,6 @@
+# LeWM release compatibility (Transformers 4.x).
+# https://github.com/lucas-maes/le-wm/issues/95
+transformers==4.57.6
+datasets==4.8.4
+huggingface-hub==0.36.2
+tokenizers==0.22.2

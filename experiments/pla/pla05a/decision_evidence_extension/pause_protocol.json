@@ -1,0 +1,12 @@
+{
+  "title": "Matched-budget anticipatory hold scoring in sequential physical control",
+  "source": "WorldEvidence PLA05A native MuJoCo planar force-control plant, ridge/RLS history estimator, and prospective hidden mid-stage switches",
+  "development_seeds": [94700,94701,94702,94703,94704,94705,94706,94707],
+  "test_seeds": [95700,95701,95702,95703,95704,95705,95706,95707,95708,95709,95710,95711,95712,95713,95714,95715,95716,95717,95718,95719,95720,95721,95722,95723,95724,95725,95726,95727,95728,95729,95730,95731],
+  "cohorts":["nominal","parameter","compound"],
+  "arms": ["endpoint: expected two-command endpoint except mandatory final pause", "hold_only: expected endpoint after hypothetical zero-control continuation", "joint_hold: equal-weight mean of immediate and post-pause goal losses"],
+  "controls": "Identical predictions, 4 modes x 289 two-action branches, followed by 4 or 6 zero commands each planning decision. Same history estimator, observed position and velocity, native control duration, target and risk thresholds. All arms plan through the mandatory actual pause at the last active pair. No hidden mode or switch label provided. Only ranking objective changes.",
+  "primary": "context-paired safe stage completion fraction on compound shift, joint_hold versus endpoint; hold_only is the pre-specified contribution ablation",
+  "secondary": ["all eight safe stages", "any risk", "mean terminal error", "pause drift", "prediction count and selection wall time"],
+  "analysis": "Locked test seeds before development; report all arms and cohorts, never retune on test. No claim of universal superiority or novel general receding-horizon planning."
+}

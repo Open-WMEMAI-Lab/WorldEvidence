@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-29",
+  "type": "Post hoc sensitivity analysis of V11 factorial contrasts",
+  "source_archive_sha256": "d63bab14bb4524ef8e9bb3d11d41540037989c97db8d03ecf046a5e7bb93c24a",
+  "scope": "weak_to_smooth",
+  "horizon": 64,
+  "robots": [
+    1,
+    3,
+    5,
+    6,
+    7,
+    8
+  ],
+  "units": "mm",
+  "contrasts": {
+    "balanced_conditional_minus_balanced_random": {
+      "mean": {
+        "macro": 1.4816653451959383,
+        "leave_one_robot_out_range": [
+          1.152791509965672,
+          1.691643263960973
+        ]
+      },
+      "low": {
+        "macro": 2.4790966417640448,
+        "leave_one_robot_out_range": [
+          2.0035147356490293,
+          2.8477384708821774
+        ]
+      },
+      "high": {
+        "macro": -2.930775284767151,
+        "leave_one_robot_out_range": [
+          -3.4441558023293823,
+          -2.4597950279712677
+        ]
+      }
+    },
+    "balanced_conditional_minus_balanced_blind": {
+      "mean": {
+        "macro": 3.8682571591224337,
+        "leave_one_robot_out_range": [
+          3.469335383351562,
+          4.116449170536822
+        ]
+      },
+      "low": {
+        "macro": 8.015611364195744,
+        "leave_one_robot_out_range": [
+          7.546992103258768,
+          8.356798424695928
+        ]
+      },
+      "high": {
+        "macro": -13.35275752676858,
+        "leave_one_robot_out_range": [
+          -13.579017420609793,
+          -13.119118163983027
+        ]
+      }
+    }
+  },
+  "notes": [
+    "Leave-one-robot-out sensitivity ranges differ from confidence intervals; the source training folds overlap.",
+    "Permutation donor-index consistency was verified on all 72 saved V11 test partitions."
+  ]
+}

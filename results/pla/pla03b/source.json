@@ -1,0 +1,30 @@
+{
+  "archive": "WorldEvidence_PLA03B_Complete.zip",
+  "sha256": "b6b6014a112240fe37a05e08a7a26b165a1960c4e7ec99008a0a15df23c5b5b5",
+  "files": {
+    "summary.json": {
+      "member": "WorldEvidence_PLA03B/results/analysis.json",
+      "sha256": "f0c95346afbe01751e4442f4002bf2e799135235cac019068524d92948d26154"
+    },
+    "test_metrics.csv": {
+      "member": "WorldEvidence_PLA03B/results/native_test_metrics.csv",
+      "sha256": "cc8766432b7a65f511de1ac4fc0b8195d757f3244f929c07fa777553fea058c8"
+    },
+    "oracle_metrics.csv": {
+      "member": "WorldEvidence_PLA03B/results/oracle/metrics.csv",
+      "sha256": "42dd191e14da55a237556bc947d15705feb8c57adc9aace2ba5e29c9ef3003ba"
+    },
+    "oracle_recovery.csv": {
+      "member": "WorldEvidence_PLA03B/results/oracle_rescue/metrics.csv",
+      "sha256": "538e11c788ee10d980ea5ef890797f59077cddf96fd2e9c0e9e53eeb02566112"
+    },
+    "memory_metrics.csv": {
+      "member": "WorldEvidence_PLA03B/results/memory/metrics.csv",
+      "sha256": "667d7751a98c91bc850c51efb87f094974a15b33868c0d7b96670595608f2607"
+    },
+    "memory_summary.json": {
+      "member": "WorldEvidence_PLA03B/results/memory/mechanism_identifiability.json",
+      "sha256": "b6138865c36400c7a4c39e44295a2dc886c45fd7522a8145c7ef54f24f8d8448"
+    }
+  }
+}

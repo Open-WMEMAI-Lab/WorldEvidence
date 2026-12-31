@@ -1,0 +1,34 @@
+{
+  "package": "worldevidence-v10-exact-transfer.bin",
+  "bytes": 154037311,
+  "sha256": "61acdb404a019d6ff2276acc62211ac3a5611b6b9df8bae8195da9bb941c4a48",
+  "parts": [
+    {
+      "name": "worldevidence-v10-exact-part01.bin",
+      "bytes": 33554432,
+      "sha256": "cd705bf11a6426394fa37b2ff1b3efcff9c4762f7191cae058610c8f24bace7b"
+    },
+    {
+      "name": "worldevidence-v10-exact-part02.bin",
+      "bytes": 33554432,
+      "sha256": "e6ac3366f1837d3b02e921788157f2876ac54c8526ad78eebfb72b368b45496c"
+    },
+    {
+      "name": "worldevidence-v10-exact-part03.bin",
+      "bytes": 33554432,
+      "sha256": "2516fc81f06411743c73b4e3e97c883c947eeead9a7040de99f93a65dd641de9"
+    },
+    {
+      "name": "worldevidence-v10-exact-part04.bin",
+      "bytes": 33554432,
+      "sha256": "579e31f784ecc85921aba94969f1c8f6169005f195e860cd3546277141151af0"
+    },
+    {
+      "name": "worldevidence-v10-exact-part05.bin",
+      "bytes": 19819583,
+      "sha256": "a23e666605b7154d0cc0c0b62c838531732844db1701f39c68692844a0983090"
+    }
+  ],
+  "distinct_files": 8,
+  "expected_names": 10
+}

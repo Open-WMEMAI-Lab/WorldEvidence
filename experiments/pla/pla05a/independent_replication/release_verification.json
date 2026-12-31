@@ -1,0 +1,560 @@
+{
+  "new_files_verified": 90,
+  "exact_blob_matches": 90,
+  "archive_parts": 13,
+  "archive_bytes": 716971594,
+  "code_checks": [
+    {
+      "path": "physics.py",
+      "expected": "67db4a6bbd2de5a2593ab607d562612d5ec07528",
+      "actual": "67db4a6bbd2de5a2593ab607d562612d5ec07528",
+      "exact": true
+    },
+    {
+      "path": "fast_macro.c",
+      "expected": "3a8c88d56ccf3dffc993eea149e56a955bec0615",
+      "actual": "3a8c88d56ccf3dffc993eea149e56a955bec0615",
+      "exact": true
+    },
+    {
+      "path": "native.py",
+      "expected": "bf134b766562e2ab8431fffd409199caf26d04b0",
+      "actual": "bf134b766562e2ab8431fffd409199caf26d04b0",
+      "exact": true
+    },
+    {
+      "path": "check_native.py",
+      "expected": "9cda1ada7d2d2ed80ce7776f07d17fe5e790be44",
+      "actual": "9cda1ada7d2d2ed80ce7776f07d17fe5e790be44",
+      "exact": true
+    },
+    {
+      "path": "protocol.json",
+      "expected": "d780a1639939cea6cac0ed4ba5bac05c191cec71",
+      "actual": "d780a1639939cea6cac0ed4ba5bac05c191cec71",
+      "exact": true
+    },
+    {
+      "path": "replicate.py",
+      "expected": "ffb9869c6499001a8190a9707c2d8655d6986f39",
+      "actual": "ffb9869c6499001a8190a9707c2d8655d6986f39",
+      "exact": true
+    },
+    {
+      "path": "verify.py",
+      "expected": "0e2e1061cc25f2acf9c16bc430ad4fd32ddb7554",
+      "actual": "0e2e1061cc25f2acf9c16bc430ad4fd32ddb7554",
+      "exact": true
+    },
+    {
+      "path": "SOURCE_SHA256SUMS",
+      "expected": "041ba7ad32de6ebda1303d7b1320cee536643956",
+      "actual": "041ba7ad32de6ebda1303d7b1320cee536643956",
+      "exact": true
+    },
+    {
+      "path": "run/results.json",
+      "expected": "358580bd808b3c49ea84ebd788784b371f73b906",
+      "actual": "358580bd808b3c49ea84ebd788784b371f73b906",
+      "exact": true
+    },
+    {
+      "path": "run/verification.json",
+      "expected": "ce315d9944f62668a75613c21f0a0ad59e93a3cd",
+      "actual": "ce315d9944f62668a75613c21f0a0ad59e93a3cd",
+      "exact": true
+    },
+    {
+      "path": "verify_initial_dtype.log",
+      "expected": "89935f490aeef86494867f178bb57626adc1353d",
+      "actual": "89935f490aeef86494867f178bb57626adc1353d",
+      "exact": true
+    },
+    {
+      "path": "memory_study/protocol.json",
+      "expected": "b1bb194e6e3b641ecc99bdda0716ac70f44492a2",
+      "actual": "b1bb194e6e3b641ecc99bdda0716ac70f44492a2",
+      "exact": true
+    },
+    {
+      "path": "memory_study/memory_study.py",
+      "expected": "24ceb84dbe835b5ca2a93d0a9d4970c0e022e0b9",
+      "actual": "24ceb84dbe835b5ca2a93d0a9d4970c0e022e0b9",
+      "exact": true
+    },
+    {
+      "path": "memory_study/memory_study_scalar.py",
+      "expected": "6ccd9373b355208ccf7f62bbf9ce00efeb2923ef",
+      "actual": "6ccd9373b355208ccf7f62bbf9ce00efeb2923ef",
+      "exact": true
+    },
+    {
+      "path": "memory_study/resume_vectorized.py",
+      "expected": "2ac91733e1f9e19d20e51c3d4db0ee30d5bc4ab7",
+      "actual": "2ac91733e1f9e19d20e51c3d4db0ee30d5bc4ab7",
+      "exact": true
+    },
+    {
+      "path": "memory_study/verify.py",
+      "expected": "b6134f6db1f8f57a74ef0d49052f1dacb752833d",
+      "actual": "b6134f6db1f8f57a74ef0d49052f1dacb752833d",
+      "exact": true
+    },
+    {
+      "path": "memory_study/calibration_gate.py",
+      "expected": "8858695724b64ee91cb55d53aed1aa6657106786",
+      "actual": "8858695724b64ee91cb55d53aed1aa6657106786",
+      "exact": true
+    },
+    {
+      "path": "memory_study/calibration_gate_scalar.py",
+      "expected": "8b3b0185e967680f9c317cc30e4c95288b7bdadc",
+      "actual": "8b3b0185e967680f9c317cc30e4c95288b7bdadc",
+      "exact": true
+    },
+    {
+      "path": "memory_study/calibration_gate_protocol.json",
+      "expected": "d414623145f750edde607b011a3a4840756ea023",
+      "actual": "d414623145f750edde607b011a3a4840756ea023",
+      "exact": true
+    },
+    {
+      "path": "memory_study/verify_gate.py",
+      "expected": "cf71db3b3775bbbda7d7c58e486de9460fd91517",
+      "actual": "cf71db3b3775bbbda7d7c58e486de9460fd91517",
+      "exact": true
+    },
+    {
+      "path": "memory_study/make_figure.py",
+      "expected": "a3e7c1709d08b9eb12b73dc7f453947a3c0019a7",
+      "actual": "a3e7c1709d08b9eb12b73dc7f453947a3c0019a7",
+      "exact": true
+    },
+    {
+      "path": "memory_study/SOURCE_SHA256SUMS",
+      "expected": "47195eafe4ae15d0ca28a27a28e45a877c8f4d6c",
+      "actual": "47195eafe4ae15d0ca28a27a28e45a877c8f4d6c",
+      "exact": true
+    },
+    {
+      "path": "memory_study/GATE_SHA256SUMS",
+      "expected": "5e94a5dff0570483aa7c8a9e3977c4e77b32394e",
+      "actual": "5e94a5dff0570483aa7c8a9e3977c4e77b32394e",
+      "exact": true
+    },
+    {
+      "path": "memory_study/runs/results.json",
+      "expected": "dcd1b3ef7b45f00d1839a86b4cce5d66865eab5c",
+      "actual": "dcd1b3ef7b45f00d1839a86b4cce5d66865eab5c",
+      "exact": true
+    },
+    {
+      "path": "memory_study/runs/verification.json",
+      "expected": "3aa0e57a19aa39662d801882b512121df965a1a6",
+      "actual": "3aa0e57a19aa39662d801882b512121df965a1a6",
+      "exact": true
+    },
+    {
+      "path": "memory_study/gate_runs/results.json",
+      "expected": "3ec19be5bfcee388b8b96b73a369e02c339321f8",
+      "actual": "3ec19be5bfcee388b8b96b73a369e02c339321f8",
+      "exact": true
+    },
+    {
+      "path": "memory_study/gate_runs/verification.json",
+      "expected": "0f775e87f9c6dbaa0da83f566a359fcfea6b58cf",
+      "actual": "0f775e87f9c6dbaa0da83f566a359fcfea6b58cf",
+      "exact": true
+    },
+    {
+      "path": "physical_id/protocol_v1.json",
+      "expected": "5773117db816996bcf97547c6159002f01532c08",
+      "actual": "5773117db816996bcf97547c6159002f01532c08",
+      "exact": true
+    },
+    {
+      "path": "physical_id/corrective_v1.py",
+      "expected": "067181329c409deb2c8f139bb60fa60650357806",
+      "actual": "067181329c409deb2c8f139bb60fa60650357806",
+      "exact": true
+    },
+    {
+      "path": "physical_id/protocol.json",
+      "expected": "2f3bd915a919c9a774c6fd1e3818d67dd2c3c5ca",
+      "actual": "2f3bd915a919c9a774c6fd1e3818d67dd2c3c5ca",
+      "exact": true
+    },
+    {
+      "path": "physical_id/corrective.py",
+      "expected": "78573e191d5132bf79ddd69f8b8e2358a6662188",
+      "actual": "78573e191d5132bf79ddd69f8b8e2358a6662188",
+      "exact": true
+    },
+    {
+      "path": "physical_id/SOURCE_SHA256SUMS",
+      "expected": "3b018ffeea74deb9d61cff4f3d02e5394d36c80a",
+      "actual": "3b018ffeea74deb9d61cff4f3d02e5394d36c80a",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/deadline_study/SOURCE_SHA256SUMS",
+      "expected": "afd71d3f015e6deaafaaf4c30012ddfc36082a0b",
+      "actual": "afd71d3f015e6deaafaaf4c30012ddfc36082a0b",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/deadline_study/protocol.json",
+      "expected": "618024e65640015a36efe300d239bd245a8b2e76",
+      "actual": "618024e65640015a36efe300d239bd245a8b2e76",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/deadline_study/run/results.json",
+      "expected": "d5785efa281cf6fe4dc95870c0b9d19840436fc9",
+      "actual": "d5785efa281cf6fe4dc95870c0b9d19840436fc9",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/deadline_study/run/verification.json",
+      "expected": "d00a5f31f8cdaabd7305e85a68cdc3108cbbd531",
+      "actual": "d00a5f31f8cdaabd7305e85a68cdc3108cbbd531",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/deadline_study/run_deadline.py",
+      "expected": "c1cc2b8431ad93c99df442c8702b82ab8bc0714f",
+      "actual": "c1cc2b8431ad93c99df442c8702b82ab8bc0714f",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/FINAL_SOURCE_SHA256SUMS",
+      "expected": "021e9d89035c4aa17cb2a9056b5201e0c2ac83a8",
+      "actual": "021e9d89035c4aa17cb2a9056b5201e0c2ac83a8",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/POSTERIOR_PROTOCOL.json",
+      "expected": "3d668fe7b6197e08ad81da06ea4f8c3a69d1b361",
+      "actual": "3d668fe7b6197e08ad81da06ea4f8c3a69d1b361",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/POSTERIOR_SOURCE_SHA256SUMS",
+      "expected": "1c219e0e2298b654b5cf49c539354b220b37b167",
+      "actual": "1c219e0e2298b654b5cf49c539354b220b37b167",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/PROTOCOL.json",
+      "expected": "7567d73a9f2db6395701aaafa118afe0632d6772",
+      "actual": "7567d73a9f2db6395701aaafa118afe0632d6772",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/SHIELD_PROTOCOL.json",
+      "expected": "01f5f9af6fb4e66d007169ffdc481e2e3916f043",
+      "actual": "01f5f9af6fb4e66d007169ffdc481e2e3916f043",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/SHIELD_SOURCE_SHA256SUMS",
+      "expected": "81709341e08a41f3f949a378baca3714ce6e6648",
+      "actual": "81709341e08a41f3f949a378baca3714ce6e6648",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/SOURCE_SHA256SUMS",
+      "expected": "8f6bf734fd427bb563eb46df7fa322afd9df194d",
+      "actual": "8f6bf734fd427bb563eb46df7fa322afd9df194d",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/ablation_extra/PROTOCOL.json",
+      "expected": "df8894c3e20d5f6401111e31fa9403a2f2e09d01",
+      "actual": "df8894c3e20d5f6401111e31fa9403a2f2e09d01",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/ablation_extra/PROTOCOL_NOTE.md",
+      "expected": "a5b989806a24465bde8eea7796553a7d38922944",
+      "actual": "a5b989806a24465bde8eea7796553a7d38922944",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/ablation_extra/SOURCE_SHA256SUMS",
+      "expected": "649ffce093c3014f4c113413c824f35af6ca4f9c",
+      "actual": "649ffce093c3014f4c113413c824f35af6ca4f9c",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/ablation_extra/package_extra.py",
+      "expected": "daabc7bfc6378de2bd244c8d316c31524dcc5b1b",
+      "actual": "daabc7bfc6378de2bd244c8d316c31524dcc5b1b",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/ablation_extra/run/results.json",
+      "expected": "797439321da314445bb9ad294190a98451448236",
+      "actual": "797439321da314445bb9ad294190a98451448236",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/ablation_extra/run/verification.json",
+      "expected": "4ccdb72771a64f005ff96ba025863453500ae758",
+      "actual": "4ccdb72771a64f005ff96ba025863453500ae758",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/ablation_extra/run_extra.py",
+      "expected": "6d91ef40886abe0b0ce96be9cde145dad1547ac0",
+      "actual": "6d91ef40886abe0b0ce96be9cde145dad1547ac0",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/ablation_extra/verify_extra.py",
+      "expected": "38bbbf5d23089deaf181b77d83114262e87392f1",
+      "actual": "38bbbf5d23089deaf181b77d83114262e87392f1",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/beam.c",
+      "expected": "c5859530aa7ce25290b189f458680e728083e3af",
+      "actual": "c5859530aa7ce25290b189f458680e728083e3af",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/make_table.py",
+      "expected": "55c8c75f8f02295d9580f17ba7e9bcbd4a52e6a6",
+      "actual": "55c8c75f8f02295d9580f17ba7e9bcbd4a52e6a6",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/package_depth.py",
+      "expected": "bc9e31eeead339e2c148485ee31eb3fabd5500e3",
+      "actual": "bc9e31eeead339e2c148485ee31eb3fabd5500e3",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/package_shield.py",
+      "expected": "6bade5f27e18a6ce356048fc310fe8271bf107aa",
+      "actual": "6bade5f27e18a6ce356048fc310fe8271bf107aa",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/posterior_cue.py",
+      "expected": "60aee7693a1bdfd12d65d096761449c92ee06561",
+      "actual": "60aee7693a1bdfd12d65d096761449c92ee06561",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/run/posterior_calibration.json",
+      "expected": "4b51d3e93a71ffa7fb6b829503d4b38889eb73f0",
+      "actual": "4b51d3e93a71ffa7fb6b829503d4b38889eb73f0",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/run/posterior_results.json",
+      "expected": "9f145f86f897cdaf67fc7c67083c17efb4f4b3a3",
+      "actual": "9f145f86f897cdaf67fc7c67083c17efb4f4b3a3",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/run/results.json",
+      "expected": "c89e30e85f8d2cfc4fda1a5f6606f00690e368d2",
+      "actual": "c89e30e85f8d2cfc4fda1a5f6606f00690e368d2",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/run/table_depth.tex",
+      "expected": "7d8dc35e31b0277cbc42654401f9c2926ca54c5e",
+      "actual": "7d8dc35e31b0277cbc42654401f9c2926ca54c5e",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/run/training_receipt.json",
+      "expected": "1b72d942341106906bf03f2df9b1b740bd962b8d",
+      "actual": "1b72d942341106906bf03f2df9b1b740bd962b8d",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/run/verification.json",
+      "expected": "a6a01fde2a081f883410c11302d9ce02ace45929",
+      "actual": "a6a01fde2a081f883410c11302d9ce02ace45929",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/run_depth.py",
+      "expected": "819cc5fb5ec0c76a3d174343a173da646d038893",
+      "actual": "819cc5fb5ec0c76a3d174343a173da646d038893",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/shield_cue.py",
+      "expected": "d7068fae0cce44c27e85f8f76cd19bd17191dfb8",
+      "actual": "d7068fae0cce44c27e85f8f76cd19bd17191dfb8",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/shield_run/calibration.json",
+      "expected": "a8b66aa8ac33d79fd92497ff0ceee0b1b82be80f",
+      "actual": "a8b66aa8ac33d79fd92497ff0ceee0b1b82be80f",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/shield_run/results.json",
+      "expected": "3852b46a3f9da9b82da67727c99ad6a03e92d8cc",
+      "actual": "3852b46a3f9da9b82da67727c99ad6a03e92d8cc",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/shield_run/verification.json",
+      "expected": "08ad0d72d537f69e11e55e6918f33d80f4b79c3e",
+      "actual": "08ad0d72d537f69e11e55e6918f33d80f4b79c3e",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/verify_depth.py",
+      "expected": "de94f0624cb27a7213d7913af3debd70349ff992",
+      "actual": "de94f0624cb27a7213d7913af3debd70349ff992",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/depth_study/verify_shield.py",
+      "expected": "c15da1027c6cabb3463ab42849b1f44026a76b82",
+      "actual": "c15da1027c6cabb3463ab42849b1f44026a76b82",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/physical_id/development/results.json",
+      "expected": "e7bbb7420d6636ed29dd6b8643040e6f17bc81a5",
+      "actual": "e7bbb7420d6636ed29dd6b8643040e6f17bc81a5",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/physical_id/development2/results.json",
+      "expected": "ad00a378510b97c92712a77dc441e639ab828220",
+      "actual": "ad00a378510b97c92712a77dc441e639ab828220",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/physical_id/test/results.json",
+      "expected": "614471961324d587a459dd2f18b11d25753a4d07",
+      "actual": "614471961324d587a459dd2f18b11d25753a4d07",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/physical_id/verification.json",
+      "expected": "356ab8df5e4390a0d208a6463835dba14b3f247b",
+      "actual": "356ab8df5e4390a0d208a6463835dba14b3f247b",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/scaling_study/METHOD.md",
+      "expected": "a20296a0c85b5918db2fa8200742a56c94bf0397",
+      "actual": "a20296a0c85b5918db2fa8200742a56c94bf0397",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/scaling_study/SOURCE_SHA256SUMS",
+      "expected": "4cff269077e2304378411f1eb43d1e5a065a2ef8",
+      "actual": "4cff269077e2304378411f1eb43d1e5a065a2ef8",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/scaling_study/beam.c",
+      "expected": "c0cb60e06d0e93a9bee4a1332ff982e16103540b",
+      "actual": "c0cb60e06d0e93a9bee4a1332ff982e16103540b",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/scaling_study/experiment.py",
+      "expected": "e6ced558cee99dfb678f4d922dc53b6fa5615e23",
+      "actual": "e6ced558cee99dfb678f4d922dc53b6fa5615e23",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/scaling_study/import_shared.py",
+      "expected": "0eeccb3f828b971038a34173fa1471fc87344ba8",
+      "actual": "0eeccb3f828b971038a34173fa1471fc87344ba8",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/scaling_study/pack.py",
+      "expected": "4623079607755612f6ebb90562bdac12d12b8e34",
+      "actual": "4623079607755612f6ebb90562bdac12d12b8e34",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/scaling_study/protocol.json",
+      "expected": "f0aa87f09816fc36b0f62793aaf808c68619b03b",
+      "actual": "f0aa87f09816fc36b0f62793aaf808c68619b03b",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/scaling_study/run/guard_equivalence.json",
+      "expected": "e9f2a666b46556f966be733b3adae5838bb937ac",
+      "actual": "e9f2a666b46556f966be733b3adae5838bb937ac",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/scaling_study/run/results.json",
+      "expected": "8bc354b6d6295d7dc3ced77459a34a86af4bf3b3",
+      "actual": "8bc354b6d6295d7dc3ced77459a34a86af4bf3b3",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/scaling_study/run/shared_controls.json",
+      "expected": "715a5531321610175fe3f8beaf1f91bfc23e8288",
+      "actual": "715a5531321610175fe3f8beaf1f91bfc23e8288",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/scaling_study/run/source_verification.json",
+      "expected": "4c5aaadbb6bca1013ae58de783db5dece48235e1",
+      "actual": "4c5aaadbb6bca1013ae58de783db5dece48235e1",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/scaling_study/run/training_lock.json",
+      "expected": "eee4e02ff4277e6ea09f2004b41cfab9d6edc1a2",
+      "actual": "eee4e02ff4277e6ea09f2004b41cfab9d6edc1a2",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/scaling_study/run/verification.json",
+      "expected": "e49a605c06f7baf1ab85e274927500c56d126147",
+      "actual": "e49a605c06f7baf1ab85e274927500c56d126147",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/scaling_study/verify.py",
+      "expected": "c68b965a71bb08321cc38034d9f08beb27a981d5",
+      "actual": "c68b965a71bb08321cc38034d9f08beb27a981d5",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/scaling_study/verify_guard_equivalence.py",
+      "expected": "0dbebcbe139c7328994835ee7b59d08609a689a0",
+      "actual": "0dbebcbe139c7328994835ee7b59d08609a689a0",
+      "exact": true
+    },
+    {
+      "path": "experiments/pla05a/independent_replication/scaling_study/verify_training_and_beam.py",
+      "expected": "052b286bc8b040ae81425319f04948edfcf9c948",
+      "actual": "052b286bc8b040ae81425319f04948edfcf9c948",
+      "exact": true
+    }
+  ],
+  "paper": {
+    "pages": 93,
+    "figures": 55,
+    "tables": 28,
+    "figures_referenced": 55,
+    "tables_referenced": 28,
+    "legacy_figure_assets_retained": 116,
+    "duplicate_consensus_table_removed": true,
+    "pdf_md5": "ebc436b458debd4653faf3b10594b184",
+    "overleaf_md5": "25ac7b7db70e4ce8d18d48f9766e6a4f",
+    "compilation": "two-pass clean; no undefined references or overfull boxes"
+  }
+}

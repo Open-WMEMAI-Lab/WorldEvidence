@@ -1,0 +1,6 @@
+{
+  "physical_trace_bit_equal": true,
+  "paired_contexts": 50,
+  "rows_checked": 2500,
+  "original_and_refreshed_metrics_match": true
+}

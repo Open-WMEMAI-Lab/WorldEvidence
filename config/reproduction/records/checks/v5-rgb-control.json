@@ -1,0 +1,34 @@
+{
+  "status": "locally_executed_retrospective_rgb_pixel_knn_control",
+  "physical_sha": "41e435ce3b1e8592f0f6b2580212e68d3b5dbf1e52ab14b93554d6511de0b0ca",
+  "rgb_sha": "7f33b8a644fd6ed689fd7522445d7f4548297d0d0552d3163a254c52f6607720",
+  "settings": "4 neighbors for all 12 arm/mode combinations; validation grid 4,16,32",
+  "utility": {
+    "id": {
+      "direct_initial": 0.81407704,
+      "contact_x_history": 0.3312576,
+      "contact_y_history": 0.60248847
+    },
+    "mass": {
+      "direct_initial": 0.82744553,
+      "contact_x_history": 0.40290635,
+      "contact_y_history": 0.61136157
+    },
+    "friction": {
+      "direct_initial": 0.54617432,
+      "contact_x_history": 0.24520228,
+      "contact_y_history": 0.42226729
+    },
+    "joint": {
+      "direct_initial": 0.54774978,
+      "contact_x_history": 0.24965288,
+      "contact_y_history": 0.42829536
+    },
+    "new_joint": {
+      "direct_initial": 0.65403926,
+      "contact_x_history": 0.41314108,
+      "contact_y_history": 0.50252508
+    }
+  },
+  "note": "rounded values, actual recorded RGB only; not JEPA"
+}

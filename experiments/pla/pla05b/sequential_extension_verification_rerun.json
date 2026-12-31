@@ -1,0 +1,168 @@
+{
+  "closed_episodes": 240,
+  "closed_macros_replayed": 23040,
+  "closed_results": {
+    "ID": {
+      "marginal": {
+        "safe_stage": 0.2,
+        "safe_episode": 0.0,
+        "episode_risk": 1.0,
+        "accept": 0.8979166666666668,
+        "chunk_risk": 0.3541666666666667,
+        "unsafe_accepted_joint": 0.26458333333333334,
+        "mean_goal_error_m": 0.31020750510541695,
+        "unsafe_fallback_joint": 0.08958333333333332
+      },
+      "policy_risk": {
+        "safe_stage": 0.11875,
+        "safe_episode": 0.0,
+        "episode_risk": 0.95,
+        "accept": 0.8583333333333334,
+        "chunk_risk": 0.2979166666666666,
+        "unsafe_accepted_joint": 0.24374999999999997,
+        "mean_goal_error_m": 0.15143815196864413,
+        "unsafe_fallback_joint": 0.054166666666666675
+      },
+      "policy_minfallback": {
+        "safe_stage": 0.10625,
+        "safe_episode": 0.0,
+        "episode_risk": 1.0,
+        "accept": 0.88125,
+        "chunk_risk": 0.26875,
+        "unsafe_accepted_joint": 0.22083333333333335,
+        "mean_goal_error_m": 0.14676132576962314,
+        "unsafe_fallback_joint": 0.04791666666666666
+      },
+      "exact": {
+        "safe_stage": 0.89375,
+        "safe_episode": 0.55,
+        "episode_risk": 0.0,
+        "accept": 1.0,
+        "chunk_risk": 0.0,
+        "unsafe_accepted_joint": 0.0,
+        "mean_goal_error_m": 0.024150469336094896,
+        "unsafe_fallback_joint": 0.0
+      },
+      "policy_minfallback_minus_policy_risk": {
+        "safe_stage": [
+          -0.0125,
+          -0.03866280068010386,
+          0.013662800680103854
+        ],
+        "episode_risk": [
+          0.05,
+          -0.05465120272041542,
+          0.15465120272041544
+        ]
+      }
+    },
+    "mass_friction_shift": {
+      "marginal": {
+        "safe_stage": 0.2125,
+        "safe_episode": 0.0,
+        "episode_risk": 1.0,
+        "accept": 0.9416666666666667,
+        "chunk_risk": 0.26041666666666663,
+        "unsafe_accepted_joint": 0.21666666666666662,
+        "mean_goal_error_m": 0.19664629212542778,
+        "unsafe_fallback_joint": 0.04374999999999999
+      },
+      "policy_risk": {
+        "safe_stage": 0.21875,
+        "safe_episode": 0.0,
+        "episode_risk": 0.3,
+        "accept": 0.9833333333333334,
+        "chunk_risk": 0.11041666666666665,
+        "unsafe_accepted_joint": 0.09583333333333333,
+        "mean_goal_error_m": 0.12605699264166983,
+        "unsafe_fallback_joint": 0.014583333333333332
+      },
+      "policy_minfallback": {
+        "safe_stage": 0.21875,
+        "safe_episode": 0.0,
+        "episode_risk": 0.3,
+        "accept": 0.9854166666666666,
+        "chunk_risk": 0.08541666666666667,
+        "unsafe_accepted_joint": 0.07291666666666666,
+        "mean_goal_error_m": 0.11312416886163505,
+        "unsafe_fallback_joint": 0.0125
+      },
+      "exact": {
+        "safe_stage": 1.0,
+        "safe_episode": 1.0,
+        "episode_risk": 0.0,
+        "accept": 1.0,
+        "chunk_risk": 0.0,
+        "unsafe_accepted_joint": 0.0,
+        "mean_goal_error_m": 0.009193496031386635,
+        "unsafe_fallback_joint": 0.0
+      },
+      "policy_minfallback_minus_policy_risk": {
+        "safe_stage": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "episode_risk": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "tether_shift": {
+      "marginal": {
+        "safe_stage": 0.21875,
+        "safe_episode": 0.0,
+        "episode_risk": 0.75,
+        "accept": 0.9708333333333334,
+        "chunk_risk": 0.125,
+        "unsafe_accepted_joint": 0.10833333333333332,
+        "mean_goal_error_m": 0.11020639094500706,
+        "unsafe_fallback_joint": 0.016666666666666666
+      },
+      "policy_risk": {
+        "safe_stage": 0.14375,
+        "safe_episode": 0.0,
+        "episode_risk": 0.5,
+        "accept": 0.9645833333333336,
+        "chunk_risk": 0.15624999999999997,
+        "unsafe_accepted_joint": 0.13749999999999998,
+        "mean_goal_error_m": 0.1284707194200641,
+        "unsafe_fallback_joint": 0.01875
+      },
+      "policy_minfallback": {
+        "safe_stage": 0.14375,
+        "safe_episode": 0.0,
+        "episode_risk": 0.5,
+        "accept": 0.9541666666666666,
+        "chunk_risk": 0.16666666666666666,
+        "unsafe_accepted_joint": 0.14999999999999997,
+        "mean_goal_error_m": 0.12326418792823257,
+        "unsafe_fallback_joint": 0.016666666666666666
+      },
+      "exact": {
+        "safe_stage": 1.0,
+        "safe_episode": 1.0,
+        "episode_risk": 0.0,
+        "accept": 1.0,
+        "chunk_risk": 0.0,
+        "unsafe_accepted_joint": 0.0,
+        "mean_goal_error_m": 0.0164687325030211,
+        "unsafe_fallback_joint": 0.0
+      },
+      "policy_minfallback_minus_policy_risk": {
+        "safe_stage": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "episode_risk": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "status": "retrospective_v9_selection_logic_development",
+  "robot": 1,
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "training_episodes_per_seed": 1832,
+  "quartiles_checked": 21984,
+  "labels_per_episode": 8,
+  "matched_blind_indices": true,
+  "mean_selected_target_motion_mm": {
+    "random": 10.21098264058431,
+    "motion_top": 17.563480377197266,
+    "conditional": 18.425884246826172,
+    "balanced_random": 10.43736457824707,
+    "balanced_conditional": 16.33203887939453
+  },
+  "limits": "Local transcription of V11 selection and numerical helper functions on actual original V9 Push data. Initial inefficient check timed out; optimized one-robot three-seed coverage test passed. No V11 fresh data, model training, performance result or complete repository runtime test."
+}

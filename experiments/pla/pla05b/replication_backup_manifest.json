@@ -1,0 +1,40 @@
+{
+  "regenerated_members": 256,
+  "exact_original_hashes": 140,
+  "different_original_hashes": 116,
+  "original_result_fields_exact": 575,
+  "parts": [
+    {
+      "file": "WorldEvidence_PLA05B_Reexecuted_Part01_of_04.zip",
+      "bytes": 73724130,
+      "sha256": "2e4b98504a7f8556223f550e6c8098a952a749ca83c517763e1214bf2431d948",
+      "md5": "2779d9ef2ef4acdae89147f58adc60cf",
+      "members": 8,
+      "verified": true
+    },
+    {
+      "file": "WorldEvidence_PLA05B_Reexecuted_Part02_of_04.zip",
+      "bytes": 72647846,
+      "sha256": "ae55f1171968ee113a3e8f75a65a3baa720c3a9262b44344c8772bdac70f913f",
+      "md5": "9e596d392151280bce5862fc8ed9893f",
+      "members": 4,
+      "verified": true
+    },
+    {
+      "file": "WorldEvidence_PLA05B_Reexecuted_Part03_of_04.zip",
+      "bytes": 85215396,
+      "sha256": "e6b868fea320c376497b05b7a2a830685a7299dbfcbd2fb851a56812dcfb8abc",
+      "md5": "eea4fca9a7ee3373d74ef0fd716adba9",
+      "members": 186,
+      "verified": true
+    },
+    {
+      "file": "WorldEvidence_PLA05B_Reexecuted_Part04_of_04.zip",
+      "bytes": 8720280,
+      "sha256": "6250dff52e823bc706b06021583ed3a0b86816ef7eb1659d0eb717ce4a9c7008",
+      "md5": "9cf948aebab9c00c42b10e8effbba9f9",
+      "members": 58,
+      "verified": true
+    }
+  ]
+}

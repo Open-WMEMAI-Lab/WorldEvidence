@@ -1,0 +1,122 @@
+{
+  "ID": {
+    "point": {
+      "marginal_undercoverage": 0.34,
+      "menu_undercoverage": 0.79,
+      "selected_undercoverage": 0.36,
+      "accepted": 0.84,
+      "unsafe_accepted_joint": 0.1,
+      "unsafe_accepted_conditional": 0.11904761904761904,
+      "actual_unsafe_including_fallback": 0.24,
+      "mean_goal_error_m": 0.15166379166644586,
+      "safe_goal_success": 0.12
+    },
+    "marginal": {
+      "marginal_undercoverage": 0.17,
+      "menu_undercoverage": 0.45,
+      "selected_undercoverage": 0.12,
+      "accepted": 0.75,
+      "unsafe_accepted_joint": 0.03,
+      "unsafe_accepted_conditional": 0.04,
+      "actual_unsafe_including_fallback": 0.17,
+      "mean_goal_error_m": 0.1705758060504284,
+      "safe_goal_success": 0.09
+    },
+    "menu_max": {
+      "marginal_undercoverage": 0.0,
+      "menu_undercoverage": 0.06,
+      "selected_undercoverage": 0.0,
+      "accepted": 0.0,
+      "unsafe_accepted_joint": 0.0,
+      "unsafe_accepted_conditional": null,
+      "actual_unsafe_including_fallback": 0.14,
+      "mean_goal_error_m": 0.18565430069371294,
+      "safe_goal_success": 0.06
+    },
+    "oracle_qualification": {
+      "safe_candidate": 0.86,
+      "safe_goal_reachable": 0.33,
+      "endpoint_safe_but_path_unsafe": 0.10787878787878788
+    }
+  },
+  "mass_friction_shift": {
+    "point": {
+      "marginal_undercoverage": 0.24,
+      "menu_undercoverage": 0.56,
+      "selected_undercoverage": 0.17,
+      "accepted": 0.97,
+      "unsafe_accepted_joint": 0.06,
+      "unsafe_accepted_conditional": 0.061855670103092786,
+      "actual_unsafe_including_fallback": 0.09,
+      "mean_goal_error_m": 0.0939414083647719,
+      "safe_goal_success": 0.27
+    },
+    "marginal": {
+      "marginal_undercoverage": 0.09,
+      "menu_undercoverage": 0.27,
+      "selected_undercoverage": 0.04,
+      "accepted": 0.85,
+      "unsafe_accepted_joint": 0.01,
+      "unsafe_accepted_conditional": 0.011764705882352941,
+      "actual_unsafe_including_fallback": 0.08,
+      "mean_goal_error_m": 0.11337035628764724,
+      "safe_goal_success": 0.19
+    },
+    "menu_max": {
+      "marginal_undercoverage": 0.0,
+      "menu_undercoverage": 0.04,
+      "selected_undercoverage": 0.0,
+      "accepted": 0.0,
+      "unsafe_accepted_joint": 0.0,
+      "unsafe_accepted_conditional": null,
+      "actual_unsafe_including_fallback": 0.08,
+      "mean_goal_error_m": 0.13133391413538806,
+      "safe_goal_success": 0.06
+    },
+    "oracle_qualification": {
+      "safe_candidate": 0.96,
+      "safe_goal_reachable": 0.63,
+      "endpoint_safe_but_path_unsafe": 0.05454545454545454
+    }
+  },
+  "tether_shift": {
+    "point": {
+      "marginal_undercoverage": 0.2,
+      "menu_undercoverage": 0.61,
+      "selected_undercoverage": 0.13,
+      "accepted": 0.94,
+      "unsafe_accepted_joint": 0.09,
+      "unsafe_accepted_conditional": 0.09574468085106383,
+      "actual_unsafe_including_fallback": 0.13,
+      "mean_goal_error_m": 0.09952746554359067,
+      "safe_goal_success": 0.19
+    },
+    "marginal": {
+      "marginal_undercoverage": 0.05,
+      "menu_undercoverage": 0.34,
+      "selected_undercoverage": 0.06,
+      "accepted": 0.84,
+      "unsafe_accepted_joint": 0.03,
+      "unsafe_accepted_conditional": 0.03571428571428571,
+      "actual_unsafe_including_fallback": 0.08,
+      "mean_goal_error_m": 0.11999438621232555,
+      "safe_goal_success": 0.15
+    },
+    "menu_max": {
+      "marginal_undercoverage": 0.0,
+      "menu_undercoverage": 0.04,
+      "selected_undercoverage": 0.0,
+      "accepted": 0.0,
+      "unsafe_accepted_joint": 0.0,
+      "unsafe_accepted_conditional": null,
+      "actual_unsafe_including_fallback": 0.05,
+      "mean_goal_error_m": 0.13242386663971042,
+      "safe_goal_success": 0.07
+    },
+    "oracle_qualification": {
+      "safe_candidate": 0.96,
+      "safe_goal_reachable": 0.55,
+      "endpoint_safe_but_path_unsafe": 0.08757575757575757
+    }
+  }
+}

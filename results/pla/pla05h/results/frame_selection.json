@@ -1,0 +1,13 @@
+{
+  "test_context_index": 28,
+  "goal_index": 7,
+  "selected_action_index": 1,
+  "oracle_action_index": 0,
+  "source_regret_mm": 94.55214860798004,
+  "selection": "largest false-agreement regret at 120 steps; illustrative, not representative",
+  "horizon_seconds": [
+    0,
+    0.24,
+    0.48
+  ]
+}

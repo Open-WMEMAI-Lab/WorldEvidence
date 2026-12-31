@@ -1,0 +1,10 @@
+{
+  "archive": "WorldEvidence_PLA04A_Complete.zip",
+  "sha256": "043c05715fefdc211cddad6b1104fee073a20080ed93467c2d229b87d0cbe83e",
+  "files": {
+    "summary.json": {
+      "member": "WorldEvidence_PLA04A/native_planning_continuation/planning_analysis.json",
+      "sha256": "13e5b5a49029030a7858700a5cf97557db88fe9e17d4c6907d21856019d1ef51"
+    }
+  }
+}

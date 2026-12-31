@@ -1,0 +1,166 @@
+{
+  "robot_arm_mass": {
+    "paired_kernel__clean__correct minus history_kernel__clean__correct": {
+      "nre": {
+        "difference": -0.15925478165076692,
+        "paired_bootstrap_95ci": [
+          -0.20980202962006536,
+          -0.11247221912238006
+        ]
+      },
+      "endpoint_ratio": {
+        "difference": 0.12848602592601097,
+        "paired_bootstrap_95ci": [
+          0.1008528915770172,
+          0.15975502352618068
+        ]
+      }
+    },
+    "paired_kernel__clean__correct minus paired_kernel__clean__swapped": {
+      "nre": {
+        "difference": -1.7971929257881267,
+        "paired_bootstrap_95ci": [
+          -1.9356488676366626,
+          -1.659305890752814
+        ]
+      },
+      "endpoint_ratio": {
+        "difference": -0.008129787893146117,
+        "paired_bootstrap_95ci": [
+          -0.009237044302102673,
+          -0.007054387248496864
+        ]
+      }
+    },
+    "history_kernel__clean__correct minus history_kernel__clean__swapped": {
+      "nre": {
+        "difference": -2.3391035051548767,
+        "paired_bootstrap_95ci": [
+          -2.5308627626751736,
+          -2.146213132491143
+        ]
+      },
+      "endpoint_ratio": {
+        "difference": -0.010581176391335089,
+        "paired_bootstrap_95ci": [
+          -0.012077008402916593,
+          -0.009174740161661744
+        ]
+      }
+    },
+    "paired_kernel__clean__correct minus paired_kernel__dark_history__correct": {
+      "nre": {
+        "difference": -0.0006799298236484382,
+        "paired_bootstrap_95ci": [
+          -0.0016489399305339302,
+          0.000298877905370928
+        ]
+      },
+      "endpoint_ratio": {
+        "difference": 2.868050502591295e-05,
+        "paired_bootstrap_95ci": [
+          -0.0002576460938559637,
+          0.00032085310122966653
+        ]
+      }
+    },
+    "history_kernel__clean__correct minus history_kernel__dark_history__correct": {
+      "nre": {
+        "difference": 0.0021253560772339945,
+        "paired_bootstrap_95ci": [
+          -0.000114211933538856,
+          0.004455052741740943
+        ]
+      },
+      "endpoint_ratio": {
+        "difference": -0.0004115187206294087,
+        "paired_bootstrap_95ci": [
+          -0.0007716751575583587,
+          -4.9988188599496524e-05
+        ]
+      }
+    }
+  },
+  "cube_gripper_carry": {
+    "paired_kernel__clean__correct minus history_kernel__clean__correct": {
+      "nre": {
+        "difference": 0.004015451424398925,
+        "paired_bootstrap_95ci": [
+          0.001484177279573412,
+          0.006552433719103545
+        ]
+      },
+      "endpoint_ratio": {
+        "difference": 0.017329284923787706,
+        "paired_bootstrap_95ci": [
+          -0.0013799831026368441,
+          0.03792466671256005
+        ]
+      }
+    },
+    "paired_kernel__clean__correct minus paired_kernel__clean__swapped": {
+      "nre": {
+        "difference": -2.9417972039604665,
+        "paired_bootstrap_95ci": [
+          -3.0586629707197073,
+          -2.8301067729872504
+        ]
+      },
+      "endpoint_ratio": {
+        "difference": -0.33960922127695636,
+        "paired_bootstrap_95ci": [
+          -0.37008860954055733,
+          -0.3097931305261156
+        ]
+      }
+    },
+    "history_kernel__clean__correct minus history_kernel__clean__swapped": {
+      "nre": {
+        "difference": -3.0646294722890706,
+        "paired_bootstrap_95ci": [
+          -3.1842375914472307,
+          -2.949122333557003
+        ]
+      },
+      "endpoint_ratio": {
+        "difference": -0.35378931871487623,
+        "paired_bootstrap_95ci": [
+          -0.3851269504596492,
+          -0.3230151922519655
+        ]
+      }
+    },
+    "paired_kernel__clean__correct minus paired_kernel__dark_history__correct": {
+      "nre": {
+        "difference": -0.023217118519557926,
+        "paired_bootstrap_95ci": [
+          -0.026873081671047436,
+          -0.019468395054376666
+        ]
+      },
+      "endpoint_ratio": {
+        "difference": -0.370953179208055,
+        "paired_bootstrap_95ci": [
+          -0.4466435162853952,
+          -0.30280722748935374
+        ]
+      }
+    },
+    "history_kernel__clean__correct minus history_kernel__dark_history__correct": {
+      "nre": {
+        "difference": -0.021869896533443265,
+        "paired_bootstrap_95ci": [
+          -0.026038264976789533,
+          -0.017674724574295246
+        ]
+      },
+      "endpoint_ratio": {
+        "difference": -0.3236000668998567,
+        "paired_bootstrap_95ci": [
+          -0.3860718282739348,
+          -0.26703670806480306
+        ]
+      }
+    }
+  }
+}

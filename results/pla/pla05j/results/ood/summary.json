@@ -1,0 +1,110 @@
+{
+  "contact_friction": {
+    "source_tasks": [
+      "action_strength",
+      "motion_damping"
+    ],
+    "source_train_pairs": 384,
+    "source_dev_pairs": 512,
+    "target_pairs": 512,
+    "selected": "paired_kernel",
+    "metrics": {
+      "persistence": {
+        "accuracy": 0.5,
+        "history_win": 0.0,
+        "nre": 1.0,
+        "endpoint_ratio": 1.0,
+        "pairs": 512,
+        "target_separated": 512
+      },
+      "history_kernel": {
+        "accuracy": 0.4912109375,
+        "history_win": 0.48828125,
+        "nre": 1.449734786592515,
+        "endpoint_ratio": 0.794477396863682,
+        "pairs": 512,
+        "target_separated": 512
+      },
+      "paired_kernel": {
+        "accuracy": 0.4951171875,
+        "history_win": 0.4951171875,
+        "nre": 1.1893267430443892,
+        "endpoint_ratio": 0.9137796276216652,
+        "pairs": 512,
+        "target_separated": 512
+      }
+    }
+  },
+  "action_strength": {
+    "source_tasks": [
+      "contact_friction",
+      "motion_damping"
+    ],
+    "source_train_pairs": 1280,
+    "source_dev_pairs": 512,
+    "target_pairs": 64,
+    "selected": "paired_kernel",
+    "metrics": {
+      "persistence": {
+        "accuracy": 0.5,
+        "history_win": 0.0,
+        "nre": 1.0,
+        "endpoint_ratio": 1.0,
+        "pairs": 64,
+        "target_separated": 64
+      },
+      "history_kernel": {
+        "accuracy": 0.5,
+        "history_win": 0.484375,
+        "nre": 1.134769198344977,
+        "endpoint_ratio": 0.9998077549501183,
+        "pairs": 64,
+        "target_separated": 64
+      },
+      "paired_kernel": {
+        "accuracy": 0.5,
+        "history_win": 0.421875,
+        "nre": 1.0043797369802827,
+        "endpoint_ratio": 0.9246326092326624,
+        "pairs": 64,
+        "target_separated": 64
+      }
+    }
+  },
+  "motion_damping": {
+    "source_tasks": [
+      "contact_friction",
+      "action_strength"
+    ],
+    "source_train_pairs": 1152,
+    "source_dev_pairs": 512,
+    "target_pairs": 128,
+    "selected": "paired_kernel",
+    "metrics": {
+      "persistence": {
+        "accuracy": 0.5,
+        "history_win": 0.0,
+        "nre": 1.0,
+        "endpoint_ratio": 0.9999999999999999,
+        "pairs": 128,
+        "target_separated": 128
+      },
+      "history_kernel": {
+        "accuracy": 0.55859375,
+        "history_win": 0.55078125,
+        "nre": 8.45250296105939,
+        "endpoint_ratio": 5.788329787639626,
+        "pairs": 128,
+        "target_separated": 128
+      },
+      "paired_kernel": {
+        "accuracy": 0.44140625,
+        "history_win": 0.41015625,
+        "nre": 3.7883091589674533,
+        "endpoint_ratio": 3.092118434438449,
+        "pairs": 128,
+        "target_separated": 128
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+ "study":"Learned transition transfer of decision evidence to official DeepMind Control Suite Reacher-hard",
+ "scope":"New simulation study, not a reproduced learned SOTA checkpoint or a hardware result.",
+ "training":{"seeds":"53000-53095","steps_per_seed":100,"physical_regime":"nominal only","policy":"seeded piecewise random action, plus temporally correlated actions; no goal or test knowledge","learner":"ridge regression of joint position/velocity transitions with fixed trigonometric and polynomial state-action features","regularizer":0.0001},
+ "development":{"seeds":"53100-53103","purpose":"technical qualification and method selection only"},
+ "test":{"seeds":"53200-53223","physical_conditions":{"nominal":[1,1],"damping":[2,1],"compound":[2.5,1.6],"harder":[3.5,2.2]},"condition_order":"damping, mass-and-inertia multiplier; hidden from learned predictors"},
+ "arms":["learned_endpoint","learned_hold","learned_joint","aligned_joint","crossed_joint","classical_joint"],
+ "adaptation":"All adaptive arms use same ridge residual fit on newest 24 observed state-action transitions with a minimum of eight; aligned uses true corresponding residuals; crossed cyclically shifts residuals by floor(n/2). No physical parameters or future observations. Fixed coefficient penalty 0.5. Both use identical data amounts and hypothesis forms.",
+ "menu":"Match prior Reacher transfer: 169 action pairs; 12 predicted steps per candidate; 45 replans; 100 actual controls including final eight zero controls; final active pair hold-only universally. Every arm uses same observed state interface and candidate prediction counts. Wall-clock cost separately recorded.",
+ "primary":"Mean maximum distance over final eight zero-command steps, paired by independent test seed; terminal and sustained native success and terminal error as secondary outcomes. Preserve all conditions. No selected favorable subset.",
+ "verification":"Independently replay every recorded action from original seed and hidden regime; recompute every candidate score from stored history and frozen weights. Archive all train transitions, source versions, frozen coefficients, trajectories and paired confidence intervals."
+}

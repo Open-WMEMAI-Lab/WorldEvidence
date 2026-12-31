@@ -1,0 +1,42 @@
+{
+  "worldevidence-real-v10-checkpoint.zip": {
+    "bytes": 153536708,
+    "sha256": "d2b55a8528cf38b6f5e31233c4f4ec98e2323fc311736d792f400c6599c979a6"
+  },
+  "worldevidence-real-v10-results.zip": {
+    "bytes": 153536708,
+    "sha256": "d2b55a8528cf38b6f5e31233c4f4ec98e2323fc311736d792f400c6599c979a6"
+  },
+  "worldevidence-real-v10-results(1).zip": {
+    "bytes": 153536708,
+    "sha256": "d2b55a8528cf38b6f5e31233c4f4ec98e2323fc311736d792f400c6599c979a6"
+  },
+  "worldevidence-v10-independent-audit.zip": {
+    "bytes": 44128,
+    "sha256": "1ca9e632e6b86fb0815d6ddeb9e3f340aad8caaa60b45766d1c17b7b5942bb5c"
+  },
+  "worldevidence-v10-figures.zip": {
+    "bytes": 157530,
+    "sha256": "5e18d522419545a26f91229e65ea7a20994da8eadf75e8fd479a99682c732348"
+  },
+  "worldevidence-v9-figures(1).zip": {
+    "bytes": 274244,
+    "sha256": "51bc931a86e24cd5419d8cccf2003a27d357a43f97941c45bad5246e0ddff5bf"
+  },
+  "worldevidence-v9-independent-audit.zip": {
+    "bytes": 5948,
+    "sha256": "5152b5af4cba706fca178220a1318cedaf299498b98ba417a718a5799808d724"
+  },
+  "v6-v9-backup-receipt.json": {
+    "bytes": 3406,
+    "sha256": "ec0f8c741b7cf67debe480df05589cd278a8ea21a42006393f19fc429ee25f8a"
+  },
+  "evidence-recovery.json": {
+    "bytes": 589,
+    "sha256": "aca01a88fb3bc9ebf24237c09644e68abb48d8dd77713d417ef61b8c16b9f629"
+  },
+  "v9-evidence-recovery.json": {
+    "bytes": 13636,
+    "sha256": "7e760af2c55f420d674dc9844523ff3cb7fb8c8914219734196afae362bd2fc8"
+  }
+}

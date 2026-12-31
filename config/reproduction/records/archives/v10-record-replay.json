@@ -1,0 +1,72 @@
+{
+  "status": "independent_saved_record_replay",
+  "records": 211200,
+  "folds": 10,
+  "unique_target_episodes": 2400,
+  "unique_target_windows": 148801,
+  "candidate_fits": 840,
+  "selected_models": 420,
+  "nonconverged_candidates": 0,
+  "validation_minima_verified": 420,
+  "shared_initial_and_aggregate_budget_checks": 150,
+  "matched_target_bytes_across_scopes": true,
+  "maximum_episode_mean_delta_m": 1.0432314970221235e-8,
+  "crc_passed": 7,
+  "checkpoint_and_two_results_sha256": "d2b55a8528cf38b6f5e31233c4f4ec98e2323fc311736d792f400c6599c979a6",
+  "pooled_motion_counts": [
+    68291,
+    61432,
+    19078
+  ],
+  "pooled_window_seed_mean_mm": {
+    "lift_within": {
+      "persistence": [
+        3.1953415871,
+        8.8677015305,
+        44.927646637
+      ],
+      "random_robust": [
+        3.7460920811,
+        8.4022293091,
+        39.6382217407
+      ],
+      "conditional_robust": [
+        5.3324842453,
+        8.9585943222,
+        35.7764968872
+      ],
+      "gain_robust": [
+        6.41740942,
+        9.8873338699,
+        33.8523521423
+      ]
+    },
+    "push_to_lift": {
+      "persistence": [
+        3.1953415871,
+        8.8677015305,
+        44.927646637
+      ],
+      "random_robust": [
+        4.3280158043,
+        9.1753044128,
+        43.5025482178
+      ],
+      "conditional_robust": [
+        4.7381124496,
+        9.4199542999,
+        43.1869392395
+      ],
+      "gain_robust": [
+        5.7861671448,
+        10.0688581467,
+        42.7446098328
+      ]
+    }
+  },
+  "pooled_within_exceed50_of_seed_mean_error": {
+    "random_robust": 0.02307108151154898,
+    "gain_robust": 0.015967634626111383
+  },
+  "limitations": "Saved target equality, episode error arithmetic, checksums, split indices, aggregate shared budget and validation minima were verified. The prepared Lift archive was unavailable for this check; publisher reconstruction and independent coefficient replay were outside its scope. Pooled window metrics differ from robot-macro estimates and safety certification."
+}

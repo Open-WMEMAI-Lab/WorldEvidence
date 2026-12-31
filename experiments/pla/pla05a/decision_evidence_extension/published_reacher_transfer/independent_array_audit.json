@@ -1,0 +1,23 @@
+{
+  "dev": {
+    "episodes": 36,
+    "paired_contexts": 12,
+    "native_controls": 3600,
+    "candidate_prediction_steps": 3285360,
+    "receipt_sha256": "aa88be87436d2cbb7f7774fb59d46445dca015fc7e00cd237a8e19025e58391a"
+  },
+  "test": {
+    "episodes": 288,
+    "paired_contexts": 96,
+    "native_controls": 28800,
+    "candidate_prediction_steps": 26282880,
+    "receipt_sha256": "f77dce748c10b32e489a2b27fa1d682dd5677760a4ea4ae09ba52f5e5a7bc4d9"
+  },
+  "source_cases": {
+    "episodes": 150,
+    "paired_contexts": 50,
+    "native_controls": 15000,
+    "candidate_prediction_steps": 13689000,
+    "receipt_sha256": "5fbfce463e04012b6ecaa0cdc54ef144fb33569787fbdc6e7de9f70c208128fd"
+  }
+}

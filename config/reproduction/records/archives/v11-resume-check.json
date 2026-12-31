@@ -1,0 +1,32 @@
+{
+  "status": "current_upload_saved_metric_replay",
+  "archive_crc_sha_passed": 6,
+  "manifest_matches": true,
+  "checkpoint_results_byte_identical": true,
+  "jobs": 72,
+  "prediction_rows": 5187480,
+  "metric_groups": 720,
+  "fit_logs": 1152,
+  "per_episode_budget_checks": 805560,
+  "max_episode_mean_discrepancy_m": 2.875471388774642e-10,
+  "exact_cross_cohort_episode_hash_overlap": 0,
+  "prepared": {
+    "weak": {
+      "episodes": 2395,
+      "transitions": 3601731,
+      "windows": 43111
+    },
+    "smooth": {
+      "episodes": 2400,
+      "transitions": 3618065,
+      "windows": 43229
+    }
+  },
+  "primary_balanced_conditional_minus_random_mm": {
+    "aggregate": 1.6520610705081344,
+    "low": 2.75407193435563,
+    "high": -3.2139857196145565
+  },
+  "primary_descriptive_pass": false,
+  "limits": "New local independent metric replay and matching stored target/window identities, held-out source robot checks, and per-episode budget checks; prior coefficient replay separately recorded in v11-independent-current-replay.json. No raw publisher LMDB reconstruction or fresh simulator/hardware run. Archive index is not remote binary backup."
+}

@@ -1,0 +1,10 @@
+{"phase":"separate fresh CPU diagnostic; motivated by zero witness incompatibility and learned failures; not primary",
+"question":"can conventional nominal, online model selection and worst-case model-bank planning explain the failure of learned recovery prediction?",
+"cohorts":["ID","parameter","tether","weak_pad"],"seeds":2100000,"contexts_per_cohort":12,
+"model_bank":"three published-in-this-experiment source physical parameter centers only, no true hidden test parameters. Same 3 candidate dynamics evaluated by each learned-control arm, exact uses true simulator.",
+"planner":"7 first actions, then two actual brake macros in each candidate model; per-path risk and terminal velocity; choose goal endpoint cost from first macro. Nominal center, Bayesian filtered model-weighted cost and risk, robust worst margin and weighted cost. No guarantee outside finite bank.",
+"online_update":"same actual observation and chosen action, posterior likelihood from predicted next full state; uniform reset mixture .1 before each update. No hidden mode labels. Current observation reconstructed as simulator state with solver residual reset; all model-bank arms identical.",
+"rest_interruption":"8 stages each 8 macros. Stages 2 and 5 are external hold commands set to current object position at stage start; active brake available; other stages alternate signed goals. All moves include mandatory brake final 2 macros. Rest success: no risk and max drift<=.035m after first 2 macros and final speed<=.08. Move success tolerance .045m and speed<=.08. This is a specified pause/hold proxy not human-like rest or alignment.",
+"exact_reference":"true-state same action/menu; qualifies scope if >=90% safe stage, not global oracle. Report actual force work, contact counts, risk, rest and move success, episode success.",
+"budget":"all three model-bank arms evaluate same 3 models and same 7 candidate paths on every unforced macro; exact privileged only one."
+}

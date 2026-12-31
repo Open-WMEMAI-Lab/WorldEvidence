@@ -1,0 +1,127 @@
+---
+license: cc-by-4.0
+task_categories:
+  - robotics
+  - reinforcement-learning
+tags:
+  - world-model
+  - ood-benchmark
+  - planning
+  - robotics
+  - mujoco
+  - stable-worldmodel
+configs:
+  - config_name: ogbcube_1b_hard_3d_pickplace
+    data_files:
+      - split: test
+        path: suites/ogbcube_1b_hard_3d_pickplace.json
+    field: tasks
+  - config_name: ogbcube_2b_ood_invisible_3d_wall
+    data_files:
+      - split: test
+        path: suites/ogbcube_2b_ood_invisible_3d_wall.json
+    field: tasks
+  - config_name: ogbcube_2c_ood_2p5x_mass
+    data_files:
+      - split: test
+        path: suites/ogbcube_2c_ood_2p5x_mass.json
+    field: tasks
+  - config_name: pusht_1b_hard_contact
+    data_files:
+      - split: test
+        path: suites/pusht_1b_hard_contact.json
+    field: tasks
+  - config_name: pusht_2b_ood_invisible_bar_truepush
+    data_files:
+      - split: test
+        path: suites/pusht_2b_ood_invisible_bar_truepush.json
+    field: tasks
+  - config_name: pusht_2c_ood_2x_mass
+    data_files:
+      - split: test
+        path: suites/pusht_2c_ood_2x_mass.json
+    field: tasks
+  - config_name: reacher_1b_hard_swing
+    data_files:
+      - split: test
+        path: suites/reacher_1b_hard_swing.json
+    field: tasks
+  - config_name: reacher_2b_ood_invisible_arc
+    data_files:
+      - split: test
+        path: suites/reacher_2b_ood_invisible_arc.json
+    field: tasks
+  - config_name: reacher_2c_ood_2x_damping
+    data_files:
+      - split: test
+        path: suites/reacher_2c_ood_2x_damping.json
+    field: tasks
+  - config_name: tworoom_1b_crosswall
+    default: true
+    data_files:
+      - split: test
+        path: suites/tworoom_1b_crosswall.json
+    field: tasks
+  - config_name: tworoom_2b_ood_red_wall
+    data_files:
+      - split: test
+        path: suites/tworoom_2b_ood_red_wall.json
+    field: tasks
+  - config_name: tworoom_2c_ood_invisible_glass
+    data_files:
+      - split: test
+        path: suites/tworoom_2c_ood_invisible_glass.json
+    field: tasks
+  - config_name: tworoom_2d_compound_crossdoor_glass
+    data_files:
+      - split: test
+        path: suites/tworoom_2d_compound_crossdoor_glass.json
+    field: tasks
+---
+
+# PreplayWM-OOD: 13-Suite / 650-Task Stress-Test Benchmark for Visual World Models
+
+> **GitHub Code & Wrappers:** [Zihan-Zoe/PreplayWM](https://github.com/Zihan-Zoe/PreplayWM) &nbsp;|&nbsp; **Project Page:** [zihan-zoe.github.io/PreplayWM](https://zihan-zoe.github.io/PreplayWM/) &nbsp;|&nbsp; **arXiv:** [2612.21260](https://arxiv.org/abs/2612.21260) &nbsp;|&nbsp; **Paper PDF:** [paper.pdf](https://zihan-zoe.github.io/PreplayWM/paper.pdf) &nbsp;|&nbsp; **IDM Checkpoints (6 MB):** [Zihan-Zoe/preplaywm-v1](https://huggingface.co/Zihan-Zoe/preplaywm-v1)
+
+**PreplayWM-OOD** is a lightweight (`<1 MB`), seed-reproducible, strictly audited out-of-distribution (OOD) and long-horizon planning benchmark spanning all four official `stable-worldmodel` environments (`TwoRoom-v1`, `ReacherDMControl-v0`, `PushT-v1`, and 3D 6-DOF UR5e `OGBCube-v0`).
+
+> **Zero 250 GB Raw HDF5 Download Required:** Each suite JSON stores exact numerical initial/goal environment states (`start/goal` positions, MuJoCo `qpos/qvel`, causal `init_prev_actions`), OOD barrier geometry parameters, mass/damping multipliers, and audit certificates—zero redistributed raw video frames! Any visual world model can evaluate out-of-the-box with our lightweight Gym wrappers.
+
+## Mandatory Five-Guardrail Audit Certificate (Passed by All 13 Suites)
+1. **0/50 Multi-Body Overlap:** Zero barrier intersection with start/goal agent/gripper and full manipulated object polygons/sweeps.
+2. **0/50 Degenerate Goals:** Enforces non-trivial primary manipulation (`>=50 px / 0.5 rad` on Push-T, `>=18 cm` on 3D OGBCube).
+3. **Strict Zero Data Leakage:** Every task is drawn exclusively from held-out episodes (`ep_idx >= 3600` on Push-T, `ep_idx >= 3000` on OGBCube).
+4. **Baseline Collapse Verified:** Nominal planners without OOD adaptation collapse cleanly (`0%` on TwoRoom/Reacher/OGBCube invisible glass and compound cross-doorway glass).
+5. **Full-Body Visual Verification:** Every obstacle geometry audited via top-down + 3D side elevation rendering prior to evaluation.
+
+## Suite Index (`suites/`, 13 Suites × 50 Tasks = 650 Tasks)
+
+| Suite File | Official Env | OOD Axis | Description |
+| :--- | :--- | :--- | :--- |
+| `tworoom_1b_crosswall.json` | `swm/TwoRoom-v1` | Non-Convex Long-Horizon | Opposite-room 340px cross-wall U-turn |
+| `tworoom_2b_ood_red_wall.json` | `swm/TwoRoom-v1` | Unseen Visual Obstacle | 70%-width unseen visible red blocking wall |
+| `tworoom_2c_ood_invisible_glass.json` | `swm/TwoRoom-v1` | 100% Invisible Barrier | 70%-width 0-pixel-change invisible glass wall |
+| `tworoom_2d_compound_crossdoor_glass.json` | `swm/TwoRoom-v1` | Compound Non-Convex + Invisible | 70%-width invisible glass wall + opposite-room doorway crossing (frontier challenge!) |
+| `reacher_1b_hard_swing.json` | `swm/ReacherDMControl-v0` | Non-Convex Long-Horizon | 150° opposite-quadrant swing + elbow flip |
+| `reacher_2b_ood_invisible_arc.json` | `swm/ReacherDMControl-v0` | 100% Invisible Barrier | Invisible outer-arc glass annulus (requires elbow tuck) |
+| `reacher_2c_ood_2x_damping.json` | `swm/ReacherDMControl-v0` | Physical Parameter Shift | 2.0× MuJoCo joint damping (0 pixel change) |
+| `pusht_1b_hard_contact.json` | `swm/PushT-v1` | Non-Convex Long-Horizon | Hard 5D push + rotation (`offset=60`) |
+| `pusht_2b_ood_invisible_bar_truepush.json` | `swm/PushT-v1` | 100% Invisible Barrier | True-push (`med 75px/39°`), `0/50`-overlap glass bar |
+| `pusht_2c_ood_2x_mass.json` | `swm/PushT-v1` | Physical Parameter Shift | 2.0× T-block mass & inertia (0 pixel change) |
+| `ogbcube_1b_hard_3d_pickplace.json` | `swm/OGBCube-v0` | Non-Convex Long-Horizon | 3D UR5e pick-and-place (`>=18 cm`, med `24.5 cm`) |
+| `ogbcube_2b_ood_invisible_3d_wall.json` | `swm/OGBCube-v0` | 100% Invisible Barrier | 40cm-tall 3D invisible glass divider (med `33.7 cm`) |
+| `ogbcube_2c_ood_2p5x_mass.json` | `swm/OGBCube-v0` | Physical Parameter Shift | 2.5× 3D cube mass & inertia (0 pixel change) |
+
+## Citation (BibTeX)
+```bibtex
+@article{jin2026preplay,
+  title   = {Don't Shoot from One End: A Preplay Planner for Frozen {JEPA} World Models},
+  author  = {Jin, Zihan and Li, Shawn and Qin, Yuehan and Cao, Defu and Zhao, Yue},
+  journal = {arXiv preprint arXiv:2612.21260},
+  year    = {2026},
+  url     = {https://arxiv.org/abs/2612.21260}
+}
+```
+
+## License
+Released under **CC-BY-4.0**. Upstream simulator environments (`stable-worldmodel`, `ogbench`, `dm-control`, `mujoco`, `pymunk`) are installed separately under their respective MIT / Apache-2.0 licenses.

@@ -1,0 +1,12 @@
+{
+  "title": "PLA05A independent replication: sequential physical inference and anticipatory feasibility",
+  "source": "December 19 PLA05A report; same documented MuJoCo 3.3.7 planar-contact plant as archived PLA05B",
+  "design": "independent implementation, not recovery of original PLA05A weights, goal seeds or controller code",
+  "train": {"seed": 90500, "modes": 4, "trajectories_per_mode": 120, "macros_per_trajectory": 20},
+  "development": {"seed": 90600, "trajectories_per_mode": 30},
+  "evaluation": {"seeds": [90700,90701,90702,90703,90704,90705,90706,90707,90708,90709,90710,90711], "harder_seeds": [91700,91701,91702,91703,91704,91705,91706,91707,91708,91709,91710,91711], "cohorts": ["ID","cue_shift","parameter_ood","tether_ood","compound_ood"], "mode_schedule": [0,0,1,1,0,0,2,2], "route": "eight scheduled goals around a rectangle on one side of the exclusion region, matched between arms", "macros_per_stage": 28, "tether_macros_per_stage": 44, "pause": 4, "compound_pause": 6, "success": {"goal_error_m": 0.055, "speed_mps": 0.14, "zero_pause": true, "any_microstep_violation": false}},
+  "arms": ["cue_tracker","pooled_tracker","markov_tracker","online_tracker","online_anticipation","exact_tracker","exact_anticipation"],
+  "controls": "Identical simulator settings, initial states, schedules, action menu and microstep risk checks. Cue reversal changes labels only. Exact arms are privileged native-simulator references; learned arms use observed position, velocity, executed commands and scheduled goals only, plus the cue for cue_tracker. Online arms adapt from executed dynamics. Anticipation enumerates 289 two-command sequences before the mandatory zero-force pause; predicted feasible branches are preferred.",
+  "added_harder_test": "Previously unused contexts with compound mass/friction/damping shift, tether and a six-command pause; same physical thresholds. Results reported separately.",
+  "statistics": "paired context-level intervals; terminal safe stage, all eight stages safe, any violation, pause drift. No post-evaluation parameter tuning."
+}

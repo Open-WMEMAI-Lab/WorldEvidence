@@ -1,0 +1,78 @@
+{
+  "train.npz": {
+    "x": {
+      "exact": true,
+      "max_abs": 0.0,
+      "within_1e9": true
+    },
+    "y": {
+      "exact": true,
+      "max_abs": 0.0,
+      "within_1e9": true
+    },
+    "mode": {
+      "exact": true,
+      "max_abs": 0.0,
+      "within_1e9": true
+    },
+    "trace": {
+      "exact": true,
+      "max_abs": 0.0,
+      "within_1e9": true
+    }
+  },
+  "development.npz": {
+    "x": {
+      "exact": true,
+      "max_abs": 0.0,
+      "within_1e9": true
+    },
+    "y": {
+      "exact": true,
+      "max_abs": 0.0,
+      "within_1e9": true
+    },
+    "mode": {
+      "exact": true,
+      "max_abs": 0.0,
+      "within_1e9": true
+    },
+    "trace": {
+      "exact": true,
+      "max_abs": 0.0,
+      "within_1e9": true
+    }
+  },
+  "weights.npz": {
+    "bank": {
+      "exact": true,
+      "max_abs": 0.0,
+      "within_1e9": true
+    },
+    "pooled": {
+      "exact": false,
+      "max_abs": 1.1562865248615495e-11,
+      "within_1e9": true
+    },
+    "scale": {
+      "exact": true,
+      "max_abs": 0.0,
+      "within_1e9": true
+    }
+  },
+  "episodes/compound/expected/93700.npz": {
+    "params": true,
+    "domain": true,
+    "initial": true,
+    "goals": true,
+    "schedule": true,
+    "offsets": true,
+    "physical_mode": true,
+    "actions": true,
+    "traces": true,
+    "stages": true,
+    "pred_calls": true,
+    "length": true,
+    "pause": true
+  }
+}

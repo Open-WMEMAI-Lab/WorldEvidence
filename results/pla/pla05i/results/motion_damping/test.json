@@ -1,0 +1,34 @@
+{
+  "persistence": {
+    "accuracy": 0.5,
+    "history_win": 0.0,
+    "nre": 1.0,
+    "endpoint_ratio": 1.0,
+    "pairs": 256,
+    "target_separated": 256
+  },
+  "query_only_ridge": {
+    "accuracy": 0.5,
+    "history_win": 0.0,
+    "nre": 1.0,
+    "endpoint_ratio": 1.2298205170025809,
+    "pairs": 256,
+    "target_separated": 256
+  },
+  "history_ridge": {
+    "accuracy": 0.544921875,
+    "history_win": 0.568359375,
+    "nre": 0.6653935710030401,
+    "endpoint_ratio": 0.27121730050356,
+    "pairs": 256,
+    "target_separated": 256
+  },
+  "pair_centered": {
+    "accuracy": 0.509765625,
+    "history_win": 0.517578125,
+    "nre": 0.19240066720401214,
+    "endpoint_ratio": 1.6208581472794443,
+    "pairs": 256,
+    "target_separated": 256
+  }
+}

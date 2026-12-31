@@ -1,0 +1,17 @@
+{
+  "study": "Matched-stream retention and multi-step forecasts under recurrent hidden physical shifts",
+  "design": "Independent replacement sub-study of the historical PLA05A forecast and retention questions; new implementation and seed sets, no old numeric outcomes assumed.",
+  "training_lineage": "../run/weights.npz (9600 planar native transitions, 2400 independent development transitions), ../physics.py and ../native.py",
+  "cohorts": ["ID","cue_shift","parameter_ood","tether_ood","compound_ood"],
+  "seeds_nominal": [92700,92701,92702,92703,92704,92705,92706,92707,92708,92709,92710,92711],
+  "seeds_compound": [93700,93701,93702,93703,93704,93705,93706,93707,93708,93709,93710,93711],
+  "shared_stream": "Direct measured-position/velocity feedback reference chooses nearest action to clipped force request 12*(goal-position)-2*velocity. Fixed across all evaluated inference and update methods; no learned controller drives the stream.",
+  "route_and_regimes": "Parent context() and eight-stage recurring schedule, source/parameter/tether/compound physical ranges, 4/6 mandatory zero commands. Cue shift changes only observed cue, not the native stream.",
+  "methods": ["frozen_bank","online_bank","frozen_pool","online_pool","cue_bank"],
+  "bank": "Parent ridge bank, four-way likelihood update using observed transition, 6% prior mixing, clipped log likelihood, posterior-responsibility RLS with forgetting factor .995. Frozen bank updates only belief.",
+  "pool": "Common frozen pooled ridge, versus online pooled RLS with identical covariance initialization and forgetting factor .995.",
+  "forecast": "Start at every fourth executed macro from the shared stream. Freeze weight mixture and current cue at forecast start, recursively predict 1,5,10,20 future steps from the actual future action sequence only. No future observations or mode. Classify switched windows using the physical regime schedule only in evaluation. Report finite median Euclidean endpoint error and extreme frequency (position error >1m or velocity error >2m/s or nonfinite). Context is statistical pairing unit.",
+  "retention": "Nine fixed checkpoints (before stream and after each of eight stages). At each checkpoint evaluate the same independent fixed probe bank per context: four hidden physical regimes x five episodes x 20 commands each. Reset belief uniformly for each probe, assimilate first four actually executed transitions for belief only, then evaluate next 16 one-step predictions; all model weights remain frozen throughout probe. Probe results cannot update checkpoint weights.",
+  "paired_analysis": "Context-level means of repeated probe errors, pre/post changes, paired online-minus-frozen contrasts with t intervals. Forecast medians and failures are descriptive plus context paired contrasts. No action count is an independent statistical unit. Preserve all nonfinite and negative outcomes, and do not change protocol after execution.",
+  "scope": "Actual native planar contact simulation; no robot hardware, visual checkpoint, or universal generalization claim. The purpose is to assess model adaptation independent of policy-induced sampling and evaluate compound-delay shifts."
+}

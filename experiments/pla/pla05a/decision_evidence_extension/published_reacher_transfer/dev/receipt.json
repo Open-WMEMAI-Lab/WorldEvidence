@@ -1,0 +1,1132 @@
+{
+  "protocol_sha256": "6699c4559681875f24cac9986403c7dbeaff42f52fcfebbf4022dea2be430c1e",
+  "code_sha256": "c10fce7feb0975f2bc676bee5d324dde6e35115e8b0c7e9e64a933d2c714993d",
+  "versions": {
+    "dm_control": "1.0.54",
+    "mujoco": "4.2.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1"
+  },
+  "split": "dev",
+  "contexts": 4,
+  "episodes": 36,
+  "native_controls": 3600,
+  "independent_replay_controls": 3600,
+  "candidate_prediction_steps": 3285360,
+  "all_replay_and_candidate_scores_exact": true,
+  "wall_seconds": 192.93234276771545,
+  "results": {
+    "nominal": {
+      "endpoint": {
+        "terminal": 1.0,
+        "sustained": 1.0,
+        "prehold": 1.0,
+        "ever": 1.0,
+        "terminal_mm": 3.588611707618165,
+        "prehold_mm": 7.531084439517654,
+        "maxhold_mm": 5.519401022004125,
+        "drift_mm": 5.838775584539512,
+        "query_count": 91260.0
+      },
+      "hold_only": {
+        "terminal": 1.0,
+        "sustained": 1.0,
+        "prehold": 1.0,
+        "ever": 1.0,
+        "terminal_mm": 1.9711656451033612,
+        "prehold_mm": 16.252716317974876,
+        "maxhold_mm": 13.110146361798538,
+        "drift_mm": 15.690643128754228,
+        "query_count": 91260.0
+      },
+      "joint": {
+        "terminal": 1.0,
+        "sustained": 1.0,
+        "prehold": 1.0,
+        "ever": 1.0,
+        "terminal_mm": 2.9137796981019175,
+        "prehold_mm": 7.884201702363331,
+        "maxhold_mm": 5.632888544809169,
+        "drift_mm": 9.693107761647669,
+        "query_count": 91260.0
+      },
+      "paired": {
+        "joint-endpoint": {
+          "terminal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sustained": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "prehold": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ever": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "terminal_mm": [
+            -0.6748320095162472,
+            -2.6097914877663317,
+            1.2601274687338375
+          ],
+          "prehold_mm": [
+            0.3531172628456771,
+            -4.515022392418869,
+            5.221256918110223
+          ],
+          "maxhold_mm": [
+            0.11348752280504337,
+            -3.367032950620815,
+            3.5940079962309017
+          ],
+          "drift_mm": [
+            3.8543321771081573,
+            -3.516202858260002,
+            11.224867212476317
+          ],
+          "query_count": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "hold_only-endpoint": {
+          "terminal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sustained": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "prehold": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ever": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "terminal_mm": [
+            -1.617446062514804,
+            -3.643716701671071,
+            0.4088245766414629
+          ],
+          "prehold_mm": [
+            8.72163187845722,
+            -3.187322686042517,
+            20.630586442956957
+          ],
+          "maxhold_mm": [
+            7.590745339794412,
+            -2.579456969918705,
+            17.76094764950753
+          ],
+          "drift_mm": [
+            9.851867544214718,
+            -0.414234508694328,
+            20.117969597123764
+          ],
+          "query_count": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "joint-hold_only": {
+          "terminal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sustained": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "prehold": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ever": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "terminal_mm": [
+            0.9426140529985567,
+            -1.8834944819486836,
+            3.7687225879457973
+          ],
+          "prehold_mm": [
+            -8.368514615611542,
+            -17.306537607904875,
+            0.5695083766817923
+          ],
+          "maxhold_mm": [
+            -7.477257816989368,
+            -14.821981062184506,
+            -0.13253457179423034
+          ],
+          "drift_mm": [
+            -5.997535367106559,
+            -13.94736382988878,
+            1.9522930956756603
+          ],
+          "query_count": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "damping_ood": {
+      "endpoint": {
+        "terminal": 1.0,
+        "sustained": 1.0,
+        "prehold": 1.0,
+        "ever": 1.0,
+        "terminal_mm": 4.408561285627239,
+        "prehold_mm": 5.649320587107269,
+        "maxhold_mm": 5.140661419039051,
+        "drift_mm": 1.9760695908469095,
+        "query_count": 91260.0
+      },
+      "hold_only": {
+        "terminal": 1.0,
+        "sustained": 1.0,
+        "prehold": 1.0,
+        "ever": 1.0,
+        "terminal_mm": 8.35622493315418,
+        "prehold_mm": 13.95198577399799,
+        "maxhold_mm": 12.120427587886162,
+        "drift_mm": 5.85966768572071,
+        "query_count": 91260.0
+      },
+      "joint": {
+        "terminal": 1.0,
+        "sustained": 1.0,
+        "prehold": 1.0,
+        "ever": 1.0,
+        "terminal_mm": 1.7454747881342985,
+        "prehold_mm": 2.9032770341599776,
+        "maxhold_mm": 1.9522703014678406,
+        "drift_mm": 4.324201357214886,
+        "query_count": 91260.0
+      },
+      "paired": {
+        "joint-endpoint": {
+          "terminal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sustained": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "prehold": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ever": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "terminal_mm": [
+            -2.663086497492941,
+            -7.821079620264751,
+            2.494906625278869
+          ],
+          "prehold_mm": [
+            -2.746043552947291,
+            -8.221227765607285,
+            2.7291406597127024
+          ],
+          "maxhold_mm": [
+            -3.1883911175712103,
+            -7.613207465680066,
+            1.236425230537646
+          ],
+          "drift_mm": [
+            2.3481317663679757,
+            -4.858939551780934,
+            9.555203084516886
+          ],
+          "query_count": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "hold_only-endpoint": {
+          "terminal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sustained": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "prehold": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ever": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "terminal_mm": [
+            3.9476636475269418,
+            -0.07206902421713757,
+            7.967396319271021
+          ],
+          "prehold_mm": [
+            8.30266518689072,
+            1.4190973406592633,
+            15.186233033122178
+          ],
+          "maxhold_mm": [
+            6.979766168847112,
+            2.5502019582117486,
+            11.409330379482476
+          ],
+          "drift_mm": [
+            3.8835980948738005,
+            -6.9231321010256455,
+            14.690328290773246
+          ],
+          "query_count": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "joint-hold_only": {
+          "terminal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sustained": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "prehold": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ever": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "terminal_mm": [
+            -6.610750145019882,
+            -11.720950250084677,
+            -1.5005500399550868
+          ],
+          "prehold_mm": [
+            -11.048708739838013,
+            -15.077668583631342,
+            -7.019748896044684
+          ],
+          "maxhold_mm": [
+            -10.168157286418321,
+            -13.078123487953183,
+            -7.2581910848834585
+          ],
+          "drift_mm": [
+            -1.5354663285058252,
+            -5.452558406768725,
+            2.3816257497570743
+          ],
+          "query_count": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "compound_ood": {
+      "endpoint": {
+        "terminal": 1.0,
+        "sustained": 1.0,
+        "prehold": 1.0,
+        "ever": 1.0,
+        "terminal_mm": 5.305464512901644,
+        "prehold_mm": 8.874567236544033,
+        "maxhold_mm": 7.544178763540219,
+        "drift_mm": 4.930234957914175,
+        "query_count": 91260.0
+      },
+      "hold_only": {
+        "terminal": 1.0,
+        "sustained": 1.0,
+        "prehold": 1.0,
+        "ever": 1.0,
+        "terminal_mm": 8.037989606444265,
+        "prehold_mm": 11.233039874780072,
+        "maxhold_mm": 10.24585673162419,
+        "drift_mm": 3.57323333536236,
+        "query_count": 91260.0
+      },
+      "joint": {
+        "terminal": 1.0,
+        "sustained": 1.0,
+        "prehold": 1.0,
+        "ever": 1.0,
+        "terminal_mm": 3.686063508065704,
+        "prehold_mm": 4.209703378062621,
+        "maxhold_mm": 3.8818631157023438,
+        "drift_mm": 2.88640118564449,
+        "query_count": 91260.0
+      },
+      "paired": {
+        "joint-endpoint": {
+          "terminal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sustained": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "prehold": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ever": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "terminal_mm": [
+            -1.6194010048359382,
+            -9.721673324361786,
+            6.482871314689911
+          ],
+          "prehold_mm": [
+            -4.664863858481412,
+            -14.341185766148563,
+            5.01145804918574
+          ],
+          "maxhold_mm": [
+            -3.6623156478378744,
+            -12.575688956242605,
+            5.251057660566857
+          ],
+          "drift_mm": [
+            -2.0438337722696853,
+            -5.137058650128579,
+            1.0493911055892085
+          ],
+          "query_count": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "hold_only-endpoint": {
+          "terminal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sustained": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "prehold": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ever": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "terminal_mm": [
+            2.7325250935426215,
+            -5.2242402496948666,
+            10.689290436780109
+          ],
+          "prehold_mm": [
+            2.358472638236038,
+            -4.8288745065205365,
+            9.545819782992613
+          ],
+          "maxhold_mm": [
+            2.701677968083972,
+            -4.61638418009656,
+            10.019740116264504
+          ],
+          "drift_mm": [
+            -1.3570016225518158,
+            -4.43911995707608,
+            1.7251167119724484
+          ],
+          "query_count": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "joint-hold_only": {
+          "terminal": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sustained": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "prehold": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ever": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "terminal_mm": [
+            -4.35192609837856,
+            -5.528010692804106,
+            -3.175841503953015
+          ],
+          "prehold_mm": [
+            -7.02333649671745,
+            -11.102725764280324,
+            -2.943947229154576
+          ],
+          "maxhold_mm": [
+            -6.3639936159218475,
+            -9.256800535218169,
+            -3.4711866966255265
+          ],
+          "drift_mm": [
+            -0.6868321497178694,
+            -3.739611437059403,
+            2.365947137623664
+          ],
+          "query_count": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "seed": 4100,
+      "condition": "nominal",
+      "arm": "endpoint",
+      "file": "4100_nominal_endpoint.npz",
+      "sha256": "5d8c3fc2fcb57bdae2b193216881da79b1294deaa4adf0aa3d03d526cf1de4a0",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 4.198861647650064,
+      "prehold_mm": 9.118294033648628,
+      "maxhold_mm": 6.6271479166376395,
+      "drift_mm": 6.568549813711062,
+      "query_count": 91260
+    },
+    {
+      "seed": 4100,
+      "condition": "nominal",
+      "arm": "hold_only",
+      "file": "4100_nominal_hold_only.npz",
+      "sha256": "6578ff8070b8f6272e857b2c50daa0b43684215d67a6a5fe18f804ee00196ba9",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 3.6200560459997675,
+      "prehold_mm": 20.877269348619787,
+      "maxhold_mm": 17.244734032072977,
+      "drift_mm": 20.071657508333193,
+      "query_count": 91260
+    },
+    {
+      "seed": 4100,
+      "condition": "nominal",
+      "arm": "joint",
+      "file": "4100_nominal_joint.npz",
+      "sha256": "447af8658c38d5beee69cbffa81b65a3a8c242c3a52a9adac82b44f4bfe771ff",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 2.142562273032662,
+      "prehold_mm": 10.432908956444912,
+      "maxhold_mm": 7.362721784088335,
+      "drift_mm": 11.771229194882757,
+      "query_count": 91260
+    },
+    {
+      "seed": 4100,
+      "condition": "damping_ood",
+      "arm": "endpoint",
+      "file": "4100_damping_ood_endpoint.npz",
+      "sha256": "5f438c011809b1572775f92cd834b4a74ac1c1f2d684608964bc3313edc5937e",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 3.8273021809470946,
+      "prehold_mm": 3.9032784024112908,
+      "maxhold_mm": 3.8789889859494435,
+      "drift_mm": 0.34294521625225,
+      "query_count": 91260
+    },
+    {
+      "seed": 4100,
+      "condition": "damping_ood",
+      "arm": "hold_only",
+      "file": "4100_damping_ood_hold_only.npz",
+      "sha256": "3a9e438bba620878c7bb9ec3d02d6cc03f982e007ec2dfec828e7bfdf3936a58",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 5.7035135533514225,
+      "prehold_mm": 18.052397734402465,
+      "maxhold_mm": 14.497067989907974,
+      "drift_mm": 12.42227627013582,
+      "query_count": 91260
+    },
+    {
+      "seed": 4100,
+      "condition": "damping_ood",
+      "arm": "joint",
+      "file": "4100_damping_ood_joint.npz",
+      "sha256": "7f823f4f9f1ca9e483139476c2ba873a651cfdff993772e32e20c27499d163fd",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 3.453794002116568,
+      "prehold_mm": 5.200925615714843,
+      "maxhold_mm": 3.453794002116568,
+      "drift_mm": 8.5641849556103,
+      "query_count": 91260
+    },
+    {
+      "seed": 4100,
+      "condition": "compound_ood",
+      "arm": "endpoint",
+      "file": "4100_compound_ood_endpoint.npz",
+      "sha256": "65b391eaa01a7bf3127afcbe2fe35bb02d076fd4cfc8f312a7c4df1facf399c1",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 15.740023109991164,
+      "prehold_mm": 20.08741172159581,
+      "maxhold_mm": 18.416164336578664,
+      "drift_mm": 6.24815161802748,
+      "query_count": 91260
+    },
+    {
+      "seed": 4100,
+      "condition": "compound_ood",
+      "arm": "hold_only",
+      "file": "4100_compound_ood_hold_only.npz",
+      "sha256": "0d2fa0788c38d38db0193f3214c186a396b43e3023e6905f2d48e4bd362efcc7",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 11.01628497673682,
+      "prehold_mm": 15.91251218376619,
+      "maxhold_mm": 14.412343383490546,
+      "drift_mm": 4.952208831572621,
+      "query_count": 91260
+    },
+    {
+      "seed": 4100,
+      "condition": "compound_ood",
+      "arm": "joint",
+      "file": "4100_compound_ood_joint.npz",
+      "sha256": "0fe4ab8bbf2b0c03f015c1a7083bb33c82090a26494ca36614daf1a68d7858d7",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 6.71493321260123,
+      "prehold_mm": 6.684262277731862,
+      "maxhold_mm": 6.71493321260123,
+      "drift_mm": 3.002681784518773,
+      "query_count": 91260
+    },
+    {
+      "seed": 4101,
+      "condition": "nominal",
+      "arm": "endpoint",
+      "file": "4101_nominal_endpoint.npz",
+      "sha256": "5ed90db30b7fb06d0f7e8d9ee5b1875fdd3a26131be8952ff7beb7bd48104504",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 3.9501515353199053,
+      "prehold_mm": 4.533262824950318,
+      "maxhold_mm": 4.178927495989139,
+      "drift_mm": 0.6091241474439185,
+      "query_count": 91260
+    },
+    {
+      "seed": 4101,
+      "condition": "nominal",
+      "arm": "hold_only",
+      "file": "4101_nominal_hold_only.npz",
+      "sha256": "fe8aa075f2873f25afecc4f2bbe61e07ef156d3bf4faacc5707617da06053c6f",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 3.255928713255316,
+      "prehold_mm": 14.82761720840081,
+      "maxhold_mm": 11.845991345651578,
+      "drift_mm": 13.366811986630822,
+      "query_count": 91260
+    },
+    {
+      "seed": 4101,
+      "condition": "nominal",
+      "arm": "joint",
+      "file": "4101_nominal_joint.npz",
+      "sha256": "741083270ea9542ec29129404a9eb3847d3048c6bbfdf8dd3a107a907fd51a6b",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 4.837706043131708,
+      "prehold_mm": 8.164603473812273,
+      "maxhold_mm": 5.90618622757579,
+      "drift_mm": 10.35714669312399,
+      "query_count": 91260
+    },
+    {
+      "seed": 4101,
+      "condition": "damping_ood",
+      "arm": "endpoint",
+      "file": "4101_damping_ood_endpoint.npz",
+      "sha256": "315098a106242e122ad8e1b70f1cffa22e2d863f3e04aaf6141c442804088b2c",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 4.831900354973181,
+      "prehold_mm": 6.194162073311993,
+      "maxhold_mm": 5.382182093821618,
+      "drift_mm": 1.432118355271275,
+      "query_count": 91260
+    },
+    {
+      "seed": 4101,
+      "condition": "damping_ood",
+      "arm": "hold_only",
+      "file": "4101_damping_ood_hold_only.npz",
+      "sha256": "d02b80bde6c97bf2f26c1f4f5418cdd08c05ce3717230a42fe5b17ca4bdb72b4",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 8.039514213940876,
+      "prehold_mm": 15.201472316532325,
+      "maxhold_mm": 12.94714558090232,
+      "drift_mm": 8.062459091032663,
+      "query_count": 91260
+    },
+    {
+      "seed": 4101,
+      "condition": "damping_ood",
+      "arm": "joint",
+      "file": "4101_damping_ood_joint.npz",
+      "sha256": "08e93a6ba32fb09ac4582e3aa4ce3edc7806700d9f34c5dff3456b97b964a27e",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 1.2863515903650238,
+      "prehold_mm": 3.343630750317535,
+      "maxhold_mm": 1.9240658988074937,
+      "drift_mm": 4.595222738365114,
+      "query_count": 91260
+    },
+    {
+      "seed": 4101,
+      "condition": "compound_ood",
+      "arm": "endpoint",
+      "file": "4101_compound_ood_endpoint.npz",
+      "sha256": "69e9f25ec7f56d6b35f02f7f55d9205cf2c7f1379048eae8e787ae7316c8950f",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 1.9702338998018538,
+      "prehold_mm": 4.8381135178461125,
+      "maxhold_mm": 3.4663546587982648,
+      "drift_mm": 5.066814927373249,
+      "query_count": 91260
+    },
+    {
+      "seed": 4101,
+      "condition": "compound_ood",
+      "arm": "hold_only",
+      "file": "4101_compound_ood_hold_only.npz",
+      "sha256": "ae38185cfb06c7b9ab15f48a67dafd33179f3022da9ccd07a6a5d2077e23c9c4",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 7.444684182852432,
+      "prehold_mm": 10.812594653316976,
+      "maxhold_mm": 9.90538789205752,
+      "drift_mm": 3.9088201095945068,
+      "query_count": 91260
+    },
+    {
+      "seed": 4101,
+      "condition": "compound_ood",
+      "arm": "joint",
+      "file": "4101_compound_ood_joint.npz",
+      "sha256": "92f1cf6721ccd40ec838f9fdce515f15740416895bce95e1f2885e55b21a75c0",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 2.932515739630487,
+      "prehold_mm": 4.415881977832397,
+      "maxhold_mm": 3.715714170177045,
+      "drift_mm": 1.487827239580884,
+      "query_count": 91260
+    },
+    {
+      "seed": 4102,
+      "condition": "nominal",
+      "arm": "endpoint",
+      "file": "4102_nominal_endpoint.npz",
+      "sha256": "4beb3e611bfa45ab67065d05c46207512478f545e4d32c02d458a7e754f5b6b7",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 2.2333271463251996,
+      "prehold_mm": 9.111791474952227,
+      "maxhold_mm": 6.532272197211658,
+      "drift_mm": 6.919990365363212,
+      "query_count": 91260
+    },
+    {
+      "seed": 4102,
+      "condition": "nominal",
+      "arm": "hold_only",
+      "file": "4102_nominal_hold_only.npz",
+      "sha256": "6f52bedc3df4e14d6cc24ce358c051f1253bddb712b379b570364e3776b07b21",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 0.34526849552021316,
+      "prehold_mm": 6.992809282625033,
+      "maxhold_mm": 5.203636084323021,
+      "drift_mm": 7.105815751794596,
+      "query_count": 91260
+    },
+    {
+      "seed": 4102,
+      "condition": "nominal",
+      "arm": "joint",
+      "file": "4102_nominal_joint.npz",
+      "sha256": "4f3916a5eceec95b5a6e777cf9d0dff5ffa6ac3ab45b2f20d4a6a92c9f0bcf2c",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 1.2806246253430382,
+      "prehold_mm": 5.418862543845822,
+      "maxhold_mm": 3.4227918180076067,
+      "drift_mm": 6.261982746758921,
+      "query_count": 91260
+    },
+    {
+      "seed": 4102,
+      "condition": "damping_ood",
+      "arm": "endpoint",
+      "file": "4102_damping_ood_endpoint.npz",
+      "sha256": "fa8f450e34eba4a1f5f4efe52e09b8ecb1228cf5a0ec6a46fb088cd5efdc875d",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 8.664234428540437,
+      "prehold_mm": 8.997977449938299,
+      "maxhold_mm": 8.719984269703197,
+      "drift_mm": 2.6241560231535765,
+      "query_count": 91260
+    },
+    {
+      "seed": 4102,
+      "condition": "damping_ood",
+      "arm": "hold_only",
+      "file": "4102_damping_ood_hold_only.npz",
+      "sha256": "e61df7600e923b1a1d28460febd2c5465778bfd014d5384623dd68b0220f22f4",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 11.742341013371407,
+      "prehold_mm": 14.078902408294372,
+      "maxhold_mm": 12.976046435207634,
+      "drift_mm": 2.4127998982063334,
+      "query_count": 91260
+    },
+    {
+      "seed": 4102,
+      "condition": "damping_ood",
+      "arm": "joint",
+      "file": "4102_damping_ood_joint.npz",
+      "sha256": "90bcf8291c5ed5235ac58fc1f0cb4e761aef452c50b2cb8e5e597c917e6369b1",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 1.796761478428709,
+      "prehold_mm": 1.8951117257133439,
+      "maxhold_mm": 1.796761478428709,
+      "drift_mm": 3.0459808018740437,
+      "query_count": 91260
+    },
+    {
+      "seed": 4102,
+      "condition": "compound_ood",
+      "arm": "endpoint",
+      "file": "4102_compound_ood_endpoint.npz",
+      "sha256": "bf9c9f4e1fb70eacd11bdf8068de7c70335f6fcce386acc510e35b4c2f43f6bf",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 2.90918992803631,
+      "prehold_mm": 6.732874460291256,
+      "maxhold_mm": 5.464827156756355,
+      "drift_mm": 3.987713209682252,
+      "query_count": 91260
+    },
+    {
+      "seed": 4102,
+      "condition": "compound_ood",
+      "arm": "hold_only",
+      "file": "4102_compound_ood_hold_only.npz",
+      "sha256": "3ba3b2eceaf5cd0c7bcbdbb7e587e9a53c317256a705ebedf2294e1d09a742c2",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 7.372090338662035,
+      "prehold_mm": 11.321505540056595,
+      "maxhold_mm": 9.891813774392068,
+      "drift_mm": 4.864803031811063,
+      "query_count": 91260
+    },
+    {
+      "seed": 4102,
+      "condition": "compound_ood",
+      "arm": "joint",
+      "file": "4102_compound_ood_joint.npz",
+      "sha256": "0f52b3407c5909bd1606ffb0cb00dfd39daf5da0f51c41b6022fd4fadcfaacb0",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 2.1792891006427526,
+      "prehold_mm": 2.516556356549139,
+      "maxhold_mm": 2.1792891006427526,
+      "drift_mm": 4.689035797925843,
+      "query_count": 91260
+    },
+    {
+      "seed": 4103,
+      "condition": "nominal",
+      "arm": "endpoint",
+      "file": "4103_nominal_endpoint.npz",
+      "sha256": "0f14636b4669b2588dd7861775210e0f5f8f2b16cf02b434a836cb79604f866b",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 3.9721065011774916,
+      "prehold_mm": 7.360989424519445,
+      "maxhold_mm": 4.739256478178063,
+      "drift_mm": 9.257438011639854,
+      "query_count": 91260
+    },
+    {
+      "seed": 4103,
+      "condition": "nominal",
+      "arm": "hold_only",
+      "file": "4103_nominal_hold_only.npz",
+      "sha256": "b76fa26826ce898d6b5e95f8af3900b48b6a292441b4187d37c0a7c61c0c1daf",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 0.6634093256381481,
+      "prehold_mm": 22.31316943225387,
+      "maxhold_mm": 18.146223985146573,
+      "drift_mm": 22.218287268258305,
+      "query_count": 91260
+    },
+    {
+      "seed": 4103,
+      "condition": "nominal",
+      "arm": "joint",
+      "file": "4103_nominal_joint.npz",
+      "sha256": "a19eaa487def26f57d7fc1743db08774e2412bcc2d1652d19608e399b03f04c4",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 3.3942258509002636,
+      "prehold_mm": 7.52043183535032,
+      "maxhold_mm": 5.839854349564941,
+      "drift_mm": 10.382072411825007,
+      "query_count": 91260
+    },
+    {
+      "seed": 4103,
+      "condition": "damping_ood",
+      "arm": "endpoint",
+      "file": "4103_damping_ood_endpoint.npz",
+      "sha256": "dfca4bfffc49ea549e4aa8a12c55e848cd4db340d6d8758d4446c7cb928c69fb",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 0.31080817804824373,
+      "prehold_mm": 3.501864422767492,
+      "maxhold_mm": 2.5814903266819464,
+      "drift_mm": 3.5050587687105357,
+      "query_count": 91260
+    },
+    {
+      "seed": 4103,
+      "condition": "damping_ood",
+      "arm": "hold_only",
+      "file": "4103_damping_ood_hold_only.npz",
+      "sha256": "e01d8ea9e9676fb7c3b92b341729921975ab7d716ef98ea54cc736bb8f5bb4a1",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 7.939530951953018,
+      "prehold_mm": 8.475170636762801,
+      "maxhold_mm": 8.061450345526723,
+      "drift_mm": 0.5411354835080247,
+      "query_count": 91260
+    },
+    {
+      "seed": 4103,
+      "condition": "damping_ood",
+      "arm": "joint",
+      "file": "4103_damping_ood_joint.npz",
+      "sha256": "984fced72abf696cbef1ef03a2cfdf3fab9319e46e115a944c366a346a20a487",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 0.4449920816268927,
+      "prehold_mm": 1.1734400448941886,
+      "maxhold_mm": 0.6344598265185917,
+      "drift_mm": 1.0914169330100836,
+      "query_count": 91260
+    },
+    {
+      "seed": 4103,
+      "condition": "compound_ood",
+      "arm": "endpoint",
+      "file": "4103_compound_ood_endpoint.npz",
+      "sha256": "7cf9c5270c3323b2e74c9c9d9233ccc5f977f9ff7f59acf45e1bc30f4fde7681",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 0.6024111137772459,
+      "prehold_mm": 3.8398692464429516,
+      "maxhold_mm": 2.829368902027593,
+      "drift_mm": 4.418260076573722,
+      "query_count": 91260
+    },
+    {
+      "seed": 4103,
+      "condition": "compound_ood",
+      "arm": "hold_only",
+      "file": "4103_compound_ood_hold_only.npz",
+      "sha256": "55ec30c0d036e819879b44a05a1a9cf98a52e5a64d49651a707479765e1fa748",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 6.318898927525772,
+      "prehold_mm": 6.8855471219805215,
+      "maxhold_mm": 6.773881876556632,
+      "drift_mm": 0.5671013684712483,
+      "query_count": 91260
+    },
+    {
+      "seed": 4103,
+      "condition": "compound_ood",
+      "arm": "joint",
+      "file": "4103_compound_ood_joint.npz",
+      "sha256": "9b26446b25dd46f73f67ba8ebc8919c8c3c6fb4454e01dd37ea540cdcd5910e7",
+      "terminal": 1.0,
+      "sustained": 1.0,
+      "prehold": 1.0,
+      "ever": 1.0,
+      "terminal_mm": 2.9175159793883485,
+      "prehold_mm": 3.222112900137088,
+      "maxhold_mm": 2.9175159793883485,
+      "drift_mm": 2.3660599205524613,
+      "query_count": 91260
+    }
+  ]
+}

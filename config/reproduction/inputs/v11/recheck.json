@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-30",
+  "scope": "Current local archive integrity and stored metric replay; no refitting",
+  "original_manifest_sha256": "13b617f053f38878f57d8af6c6fa03c00ccf25e5136b5923e05c757746f3bc26",
+  "original_manifest_git_blob": "bac0b6f4729f57aed997cb1276312d60159620f4",
+  "archives": {
+    "size_hash_crc_verified": 6,
+    "checkpoint_results_identical": true
+  },
+  "replay": {
+    "jobs": 72,
+    "metric_groups": 720,
+    "prediction_rows": 5187480,
+    "max_absolute_metric_difference": 2.0712614046125566e-7,
+    "rtol": 0.000002,
+    "atol": 0.000001
+  },
+  "primary_descriptive_pass": false,
+  "remote_binary_backup_verified": false,
+  "continuation_code": "9d041f06dc11bd753d15d39fc4ac504014b53c23",
+  "limits": [
+    "No independent fit or publisher reconstruction in this replay",
+    "V12/V13/V14 not run in this session",
+    "No physical closed-loop deployment"
+  ]
+}

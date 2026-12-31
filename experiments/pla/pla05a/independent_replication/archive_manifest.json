@@ -1,0 +1,249 @@
+{
+  "title": "PLA05A independent replication release",
+  "scope": "New independently implemented experiment protocols. The historical report and verification log remain preserved separately; all numerical findings in the revised manuscript refer to the new executions.",
+  "archives": [
+    {
+      "file": "WorldEvidence_PLA05A_Independent_Source.zip",
+      "bytes": 19081843,
+      "sha256": "b0549cfe23a339f31f120fdb45c7cf269e896cbd6e4e0f43b574c63866649e47",
+      "md5": "73c3c97b18b4a4a63bd53ca6a3f63572",
+      "verified": true
+    },
+    {
+      "file": "WorldEvidence_PLA05A_Independent_Part1.zip",
+      "bytes": 60049046,
+      "sha256": "c38870013e754dbf83f97ac9e4eeca82b081c977d6b8a6044578d74de65f463c",
+      "md5": "0745d43c523e22f157f45dfa927fcb41",
+      "verified": true
+    },
+    {
+      "file": "WorldEvidence_PLA05A_Independent_Part2.zip",
+      "bytes": 78601477,
+      "sha256": "450585e0f412ec29b493a6e4108799f35570948746ae22d39cd0ae3e1868b3a3",
+      "md5": "d2ed1082cee34be27356c4bcd3fd08aa",
+      "verified": true
+    },
+    {
+      "file": "WorldEvidence_PLA05A_Memory_Raw_01_of_02.zip",
+      "bytes": 46714783,
+      "sha256": "ce0e35f4e1e1a936040988b48c24cff45d76ccdef2d96db2f33db00c36d9c2b1",
+      "md5": "91d5f5cba3cdd5fcb5c6b4007de4043f",
+      "verified": true
+    },
+    {
+      "file": "WorldEvidence_PLA05A_Memory_Raw_02_of_02.zip",
+      "bytes": 46485479,
+      "sha256": "eee9aa428b90feda5e2aa9d1724234e30d6a122a0088a574a2b5cc1992d30591",
+      "md5": "bd7f617ea36d51f2fee98a6c145fa3f0",
+      "verified": true
+    },
+    {
+      "file": "WorldEvidence_PLA05A_Memory_Source_Results.zip",
+      "bytes": 256146,
+      "sha256": "f9864bc6fb15cd82186ac210e7626e0c875241d1c93ca8c78264d26a7f528c6c",
+      "md5": "3964d4c4ef39e96fba862abc1b320010",
+      "verified": true
+    },
+    {
+      "file": "WorldEvidence_PLA05A_Memory_Scalar_Original.zip",
+      "bytes": 20958996,
+      "sha256": "42708aba90f09060c2a48babdf38742579e8eac9782cd9ce7102f38fc4ba8138",
+      "md5": "ddfeeec39ca6b749ed9b3aa03d4454b4",
+      "verified": true
+    },
+    {
+      "file": "WorldEvidence_PLA05A_Depth_01_Bundle.zip",
+      "bytes": 61963422,
+      "sha256": "c8c8233866845eaaac6178924cfe01d54ced5dd6fba10bca06f84e68a37a9c43",
+      "md5": "cb9c1a4c713536baaf83c2eabdeff61d",
+      "members": [
+        {
+          "name": "WorldEvidence_PLA05A_Depth_Source.zip",
+          "sha256": "8932d6237d75a4637d6c202044998a17d5983f0bea19c9fd24aa6732f0641919"
+        },
+        {
+          "name": "WorldEvidence_PLA05A_Depth_ID.zip",
+          "sha256": "35132299818c25a9b3b3aaf950bf837f7ec1787cef2ac303f43b7cca6670f89f"
+        },
+        {
+          "name": "WorldEvidence_PLA05A_Depth_cue_shift.zip",
+          "sha256": "4586cd05d15b4b23328595818d84f3e56a17f07f5d3c3be12a074fd6a68a87b7"
+        },
+        {
+          "name": "WorldEvidence_PLA05A_Depth_parameter_ood.zip",
+          "sha256": "748034a9956c7c14d59a1cdc1a2ac55ddc297e92fd960b84e7bc07716d20ebe1"
+        },
+        {
+          "name": "WorldEvidence_PLA05A_Shield_Independent.zip",
+          "sha256": "927edaf28e032891206989f253c0cdbdd27f0b2f26de9850c23d8860101f13ba"
+        },
+        {
+          "name": "manifest.json",
+          "sha256": "7237825228266aa5e4912e8326c473f00ac7b598667d723b77a1026e811d0d6b"
+        },
+        {
+          "name": "manifest_shield.json",
+          "sha256": "7552ae3d5902d8078a58017d4bfe5af9d735236fb0eae0f64da428406b19ae77"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "file": "WorldEvidence_PLA05A_Depth_02_Bundle.zip",
+      "bytes": 65054112,
+      "sha256": "234d1e517364b9528d3677329cdacaa777bd872f5bb3f4e79ee96e4f92ae3ad2",
+      "md5": "1df7a6e869ee604b812e80559de858e9",
+      "members": [
+        {
+          "name": "WorldEvidence_PLA05A_Depth_tether_ood.zip",
+          "sha256": "46204fb0fea68fd75d53ead73ac561f95e979760b4cf7f7fb48e9089ebf301da"
+        },
+        {
+          "name": "WorldEvidence_PLA05A_Depth_compound_ood.zip",
+          "sha256": "246b98377dda690aac005ae2712fa48bcd1b40501a8adb78cfd657995c0bfcb6"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "file": "WorldEvidence_PLA05A_Scaling_01_Bundle.zip",
+      "bytes": 69147888,
+      "sha256": "563a2daaf424b9511312803bd376d950ae2bd5ce9b636b12ee316f073b1386d0",
+      "md5": "7af285ba33f9867eb832eca22393dd81",
+      "members": [
+        {
+          "name": "WorldEvidence_PLA05A_ScalingGuard_source_results.zip",
+          "sha256": "d2a358ef78bb074bd5a605458e059a768f2862dce9857d6a2530fb33bc1737a8"
+        },
+        {
+          "name": "WorldEvidence_PLA05A_ScalingGuard_scaling_id.zip",
+          "sha256": "5516c054bd957e6f0759986d4fb079b36ab8c703db8c47eaad0b3a57fe0ce819"
+        },
+        {
+          "name": "WorldEvidence_PLA05A_ScalingGuard_scaling_compound.zip",
+          "sha256": "cbd2fee4759fa9e9e855a5822c434e3dc16ce1d307ea8fc4dbb9fcd98516a854"
+        },
+        {
+          "name": "archive_manifest.json",
+          "sha256": "0658a467708ecc094f0f4f7b15867c6045cddcd825a32c205473d99f1f0949f0"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "file": "WorldEvidence_PLA05A_Scaling_02_Bundle.zip",
+      "bytes": 79126929,
+      "sha256": "3026a3a8d57c4f79cea1c1d2143f130c48c9b199272b25df38c6214ee2c32451",
+      "md5": "46ba3b42e6da5f77eda417a5efa43c82",
+      "members": [
+        {
+          "name": "WorldEvidence_PLA05A_ScalingGuard_scaling_tether.zip",
+          "sha256": "c34ae67ceffdb039475d89f29b32f4764e13e1c43387b159d88c10802affca07"
+        },
+        {
+          "name": "WorldEvidence_PLA05A_ScalingGuard_guard.zip",
+          "sha256": "079946449ea3ba4034b4a534b5129c0301e9eb91d4ca2a21bfd86279c89f0b46"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "file": "WorldEvidence_PLA05A_PhysicalID_Bundle.zip",
+      "bytes": 81377312,
+      "sha256": "fb9168c6c4b039d7eeba274b1a164ac36a8cc352d2cf00589790630b7eac88d1",
+      "md5": "0c350bad89d50364cd7a0474feb4dcbc",
+      "members": [
+        {
+          "name": "WorldEvidence_PLA05A_PhysicalID_Development.zip",
+          "sha256": "62538e2098f080bec9b030a7f89242a64e8792851a97bb88740bfa87995f2d5d"
+        },
+        {
+          "name": "WorldEvidence_PLA05A_PhysicalID_Test.zip",
+          "sha256": "a6a3acd31c73d201caca43e24a21ccdd5b5e4fa3cbcd6645caa36d4a2d11bcda"
+        }
+      ],
+      "verified": true
+    },
+    {
+      "file": "WorldEvidence_PLA05A_Extra_Deadline_Bundle.zip",
+      "bytes": 88154161,
+      "sha256": "a0052e9b83820efca9e041d105300208867272b24a0eaf7e1531ab54ad52afc4",
+      "md5": "cba31de619490a9f2f0a1cc0770d6404",
+      "members": [
+        {
+          "name": "WorldEvidence_PLA05A_ExtraControls_ID.zip",
+          "sha256": "51d6808aaf60e3a4a51bb14ca2f26c4d0657fa6e5b273ab0773892bf9cb693a9"
+        },
+        {
+          "name": "WorldEvidence_PLA05A_ExtraControls_Source.zip",
+          "sha256": "6cf7b37450be8efef5f9eda52e6a95feb22c5b42e43e00288ec2e7700dd08317"
+        },
+        {
+          "name": "WorldEvidence_PLA05A_ExtraControls_compound_ood.zip",
+          "sha256": "ab9859f7868e67f5b410417bfe3b63922dad048a66fb4ccd41f4b137dfb6774d"
+        },
+        {
+          "name": "WorldEvidence_PLA05A_ExtraControls_cue_shift.zip",
+          "sha256": "fbdfc1b61233684a4ca6c64344311d4649b82be0a98d742489d278630a932d63"
+        },
+        {
+          "name": "WorldEvidence_PLA05A_ExtraControls_parameter_ood.zip",
+          "sha256": "03218f612ff4c27ee0b393ea6c7b7bfb0f503057a835d5b609cd225c3bbeb9a0"
+        },
+        {
+          "name": "WorldEvidence_PLA05A_ExtraControls_tether_ood.zip",
+          "sha256": "9a782bb2d768ad7a9a08dbeae7f30809903ad325b7eb2967f9f2e549d0278b38"
+        },
+        {
+          "name": "manifest.json",
+          "sha256": "d5b994e09427fd3dfd2fcec58477d5adc2034309abf2fc3b228b55fce51b868b"
+        },
+        {
+          "name": "WorldEvidence_PLA05A_Deadline.zip",
+          "sha256": "e127397f157d73b87a32bf832e9b38165b2d984051fafb5d9ba61cd173d04bc4"
+        }
+      ],
+      "verified": true
+    }
+  ],
+  "verified_counts": {
+    "main": {
+      "episodes": 420,
+      "macros": 115584,
+      "microsteps": 3467520
+    },
+    "depth_and_shield": {
+      "episodes": 408,
+      "macros": 112896,
+      "microsteps": 3386880
+    },
+    "extra_controls": {
+      "episodes": 240,
+      "macros": 66048,
+      "microsteps": 1981440
+    },
+    "scaling_guard": {
+      "records": 384,
+      "new_unique_arms": 264,
+      "shared_records": 120,
+      "macros": 116736,
+      "microsteps": 3502080
+    },
+    "memory": {
+      "contexts": 60,
+      "macros": 40512,
+      "microsteps": 1215360
+    },
+    "physical_id": {
+      "test_episodes": 120,
+      "development_episodes": 54,
+      "test_macros": 42240,
+      "test_microsteps": 1267200
+    },
+    "deadline": {
+      "episodes": 36,
+      "macros": 8640,
+      "microsteps": 259200
+    }
+  }
+}

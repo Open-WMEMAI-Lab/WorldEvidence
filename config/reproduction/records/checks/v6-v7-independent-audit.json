@@ -1,0 +1,259 @@
+{
+  "continuous-v6-figures": {
+    "sha256": "2ae993baf4d5f64e46aa30c9311f248a93d32e8599dc5694846f3830aa32763e",
+    "bytes": 12553012,
+    "members": 25
+  },
+  "v6-media": {
+    "sha256": "3edb9a3e39e3275a529e3b4120dccb552415c6773bb80af7a72573259847b0dc",
+    "bytes": 7203498,
+    "members": 21
+  },
+  "v6-highres": {
+    "sha256": "e016fbdc6dd5d415907a019c6c96ef95a70043cec9fe6b9e372cfd0d9b7d24db",
+    "bytes": 32377812,
+    "members": 93
+  },
+  "visual-v7-checkpoint": {
+    "sha256": "72e7b34746d4f73245398c5953fb4212f412df68e5fc65a0f1d72398debaa7ee",
+    "bytes": 190068349,
+    "members": 32
+  },
+  "visual-v7": {
+    "sha256": "e14ed3bf069460a0acef52c8a8cfc9d7732e9bc0020e0bea20f8a5040f0f9fe7",
+    "bytes": 196053865,
+    "members": 56
+  },
+  "continuous-v6": {
+    "sha256": "22154d5914408685f14e863c3d7095c8c3befd0ee228dc7fa308cf5e0098cbdd",
+    "bytes": 55129536,
+    "members": 5149
+  },
+  "continuous-v6-rgb": {
+    "sha256": "a648672eed2414f262a588ef87175a2cd4afc8b8a4ddaf7ff32a020ce2b7843c",
+    "bytes": 272337987,
+    "members": 5138
+  },
+  "droid-real": {
+    "sha256": "c20ff69999bca956a67aa87b146df05831fb43eb31160c4353750582da701a66",
+    "bytes": 21307371,
+    "members": 27
+  },
+  "v7_audit": {
+    "records": 122880,
+    "groups": 1280,
+    "ranks": {
+      "context1-seed11": 1.0002387040725251,
+      "context1-seed22": 1.0001857722918117,
+      "context1-seed33": 1.0001049229128318,
+      "context3-seed11": 1.0002475469588918,
+      "context3-seed22": 1.000065199940378,
+      "context3-seed33": 1.000206038125131
+    },
+    "weights": {
+      "context1-seed11": "89b7467d942d53134e79bfa94118cec92430521cf2186b91f2460f3ec06e8b8c",
+      "context1-seed22": "52e5e063487af07e7dc2c1fa2423cab5bd5a7344934e4d2d5dc1d7e1db9e770d",
+      "context1-seed33": "2a66d8eeea6722be3e73e384a6c9ab17b991351da4db83a0abc2943868923575",
+      "context3-seed11": "2ba1133281544c8bb56d9f2a33cfdc58d2f2da106d3645927e388a6662c2af33",
+      "context3-seed22": "3dca0abc1e30f71f51f501dea116a61654b1a31d6297e52609da50ee97b23d19",
+      "context3-seed33": "d52f7be25b598c1c2487881f9b949930783d2832f3e64fd45025572a54729e80"
+    },
+    "contract_sha": "717899b4429e276ca62cc5eff2be9709d67c293c8e4cae8506eea4c78f409cc0",
+    "checkpoint_members_identical": true
+  },
+  "v6_audit": {
+    "episodes": 2560,
+    "frames": 38400,
+    "highres_episodes": 40,
+    "highres_frames": 600,
+    "videos": 10,
+    "physical_manifest_sha": "af0a5b75f58c3bae9e7546aa882019cd540385999daf7e34247633d408c605d6",
+    "rgb_manifest_sha": "982eae5ece8458a9f6c5278a49a7cd2c926276f1512c2d9775f0b9e9fc815570",
+    "paired_history_current": {
+      "FetchSlide-v4/mass": {
+        "utility": {
+          "mean": -0.006750524440850433,
+          "lo": -0.028230193812983778,
+          "hi": 0.015602999268487489
+        },
+        "success": {
+          "mean": 0,
+          "lo": -0.09375,
+          "hi": 0.09375
+        },
+        "support": {
+          "mean": 0,
+          "lo": 0,
+          "hi": 0
+        }
+      },
+      "FetchSlide-v4/noisy_joint": {
+        "utility": {
+          "mean": -0.03945913738924659,
+          "lo": -0.13866214251840212,
+          "hi": 0.06356150620863626
+        },
+        "success": {
+          "mean": -0.1875,
+          "lo": -0.34375,
+          "hi": -0.03125
+        },
+        "support": {
+          "mean": 0.03125,
+          "lo": -0.0625,
+          "hi": 0.125
+        }
+      },
+      "FetchSlide-v4/joint": {
+        "utility": {
+          "mean": 0.032759687759237,
+          "lo": -0.04084346097999914,
+          "hi": 0.10749832067346039
+        },
+        "success": {
+          "mean": 0.0625,
+          "lo": -0.0625,
+          "hi": 0.1875
+        },
+        "support": {
+          "mean": 0,
+          "lo": 0,
+          "hi": 0
+        }
+      },
+      "FetchSlide-v4/id": {
+        "utility": {
+          "mean": 0.008155163324772563,
+          "lo": -0.01004693871057606,
+          "hi": 0.029310864204507146
+        },
+        "success": {
+          "mean": 0,
+          "lo": -0.09375,
+          "hi": 0.09375
+        },
+        "support": {
+          "mean": 0,
+          "lo": 0,
+          "hi": 0
+        }
+      },
+      "FetchSlide-v4/friction": {
+        "utility": {
+          "mean": 0.005846697048796621,
+          "lo": -0.03763518130658327,
+          "hi": 0.05346717701903321
+        },
+        "success": {
+          "mean": -0.03125,
+          "lo": -0.125,
+          "hi": 0.0625
+        },
+        "support": {
+          "mean": 0,
+          "lo": 0,
+          "hi": 0
+        }
+      },
+      "FetchPush-v4/mass": {
+        "utility": {
+          "mean": -0.00583161305900733,
+          "lo": -0.0191902713024167,
+          "hi": 0.006110483591759157
+        },
+        "success": {
+          "mean": 0.03125,
+          "lo": 0,
+          "hi": 0.09375
+        },
+        "support": {
+          "mean": 0,
+          "lo": 0,
+          "hi": 0
+        }
+      },
+      "FetchPush-v4/noisy_joint": {
+        "utility": {
+          "mean": -0.13231267568234878,
+          "lo": -0.21897711689129098,
+          "hi": -0.04937472042723411
+        },
+        "success": {
+          "mean": -0.1875,
+          "lo": -0.375,
+          "hi": 0
+        },
+        "support": {
+          "mean": -0.0625,
+          "lo": -0.15625,
+          "hi": 0
+        }
+      },
+      "FetchPush-v4/joint": {
+        "utility": {
+          "mean": 0.006055870596532457,
+          "lo": -0.05293082664518667,
+          "hi": 0.0784707660430072
+        },
+        "success": {
+          "mean": 0.03125,
+          "lo": -0.0625,
+          "hi": 0.125
+        },
+        "support": {
+          "mean": 0.03125,
+          "lo": 0,
+          "hi": 0.09375
+        }
+      },
+      "FetchPush-v4/id": {
+        "utility": {
+          "mean": 0.011451944284926654,
+          "lo": 0.0016654599666356756,
+          "hi": 0.02212503782827557
+        },
+        "success": {
+          "mean": 0.125,
+          "lo": 0.03125,
+          "hi": 0.25
+        },
+        "support": {
+          "mean": 0,
+          "lo": 0,
+          "hi": 0
+        }
+      },
+      "FetchPush-v4/friction": {
+        "utility": {
+          "mean": -0.0068875610937289625,
+          "lo": -0.05334344228697616,
+          "hi": 0.042311529441026466
+        },
+        "success": {
+          "mean": -0.0625,
+          "lo": -0.15625,
+          "hi": 0
+        },
+        "support": {
+          "mean": 0,
+          "lo": 0,
+          "hi": 0
+        }
+      }
+    }
+  },
+  "droid_audit": {
+    "episodes": 100,
+    "frames": 32212,
+    "records": 276,
+    "groups": {
+      "episode-1": "evaluated",
+      "episode-4": "evaluated",
+      "episode-16": "evaluated",
+      "task_disjoint-1": "evaluated",
+      "task_disjoint-4": "evaluated",
+      "task_disjoint-16": "evaluated"
+    },
+    "source_files_not_recomputed": true
+  }
+}

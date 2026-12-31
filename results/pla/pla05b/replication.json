@@ -1,0 +1,4037 @@
+{
+  "regenerated_missing_members": 256,
+  "exact_original_regenerated_hashes": 140,
+  "numerically_different_regenerated_hashes": 116,
+  "replayed_sequential_episodes": 240,
+  "replayed_sequential_macros": 23040,
+  "all_result_json_exact": true,
+  "metric_comparisons": 575,
+  "exact_metric_comparisons": 575,
+  "metric_reconciliation": [
+    {
+      "file": "extension_results.json",
+      "key": "grid.0.q",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.0.upper",
+      "difference": 0.0,
+      "original": 0.15750619982623756,
+      "rerun": 0.15750619982623756
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.0.n",
+      "difference": 0.0,
+      "original": 177,
+      "rerun": 177
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.0.accepted",
+      "difference": 0.0,
+      "original": 172,
+      "rerun": 172
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.0.unsafe_accepted",
+      "difference": 0.0,
+      "original": 15,
+      "rerun": 15
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.0.unsafe_fallback",
+      "difference": 0.0,
+      "original": 3,
+      "rerun": 3
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.0.unsafe_actual",
+      "difference": 0.0,
+      "original": 18,
+      "rerun": 18
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.0.goal_success",
+      "difference": 0.0,
+      "original": 139,
+      "rerun": 139
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.0.acceptance",
+      "difference": 0.0,
+      "original": 0.9717514124293786,
+      "rerun": 0.9717514124293786
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.0.actual_risk",
+      "difference": 0.0,
+      "original": 0.1016949152542373,
+      "rerun": 0.1016949152542373
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.0.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.7853107344632768,
+      "rerun": 0.7853107344632768
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.1.q",
+      "difference": 0.0,
+      "original": 0.05,
+      "rerun": 0.05
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.1.upper",
+      "difference": 0.0,
+      "original": 0.1461563537050188,
+      "rerun": 0.1461563537050188
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.1.n",
+      "difference": 0.0,
+      "original": 177,
+      "rerun": 177
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.1.accepted",
+      "difference": 0.0,
+      "original": 168,
+      "rerun": 168
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.1.unsafe_accepted",
+      "difference": 0.0,
+      "original": 13,
+      "rerun": 13
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.1.unsafe_fallback",
+      "difference": 0.0,
+      "original": 4,
+      "rerun": 4
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.1.unsafe_actual",
+      "difference": 0.0,
+      "original": 17,
+      "rerun": 17
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.1.goal_success",
+      "difference": 0.0,
+      "original": 138,
+      "rerun": 138
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.1.acceptance",
+      "difference": 0.0,
+      "original": 0.9491525423728814,
+      "rerun": 0.9491525423728814
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.1.actual_risk",
+      "difference": 0.0,
+      "original": 0.096045197740113,
+      "rerun": 0.096045197740113
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.1.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.7796610169491526,
+      "rerun": 0.7796610169491526
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.2.q",
+      "difference": 0.0,
+      "original": 0.1,
+      "rerun": 0.1
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.2.upper",
+      "difference": 0.0,
+      "original": 0.12524303141928142,
+      "rerun": 0.12524303141928142
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.2.n",
+      "difference": 0.0,
+      "original": 177,
+      "rerun": 177
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.2.accepted",
+      "difference": 0.0,
+      "original": 165,
+      "rerun": 165
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.2.unsafe_accepted",
+      "difference": 0.0,
+      "original": 10,
+      "rerun": 10
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.2.unsafe_fallback",
+      "difference": 0.0,
+      "original": 5,
+      "rerun": 5
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.2.unsafe_actual",
+      "difference": 0.0,
+      "original": 15,
+      "rerun": 15
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.2.goal_success",
+      "difference": 0.0,
+      "original": 140,
+      "rerun": 140
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.2.acceptance",
+      "difference": 0.0,
+      "original": 0.9322033898305084,
+      "rerun": 0.9322033898305084
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.2.actual_risk",
+      "difference": 0.0,
+      "original": 0.0847457627118644,
+      "rerun": 0.0847457627118644
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.2.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.7909604519774012,
+      "rerun": 0.7909604519774012
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.3.q",
+      "difference": 0.0,
+      "original": 0.15,
+      "rerun": 0.15
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.3.upper",
+      "difference": 0.0,
+      "original": 0.11929597240700938,
+      "rerun": 0.11929597240700938
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.3.n",
+      "difference": 0.0,
+      "original": 177,
+      "rerun": 177
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.3.accepted",
+      "difference": 0.0,
+      "original": 162,
+      "rerun": 162
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.3.unsafe_accepted",
+      "difference": 0.0,
+      "original": 9,
+      "rerun": 9
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.3.unsafe_fallback",
+      "difference": 0.0,
+      "original": 5,
+      "rerun": 5
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.3.unsafe_actual",
+      "difference": 0.0,
+      "original": 14,
+      "rerun": 14
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.3.goal_success",
+      "difference": 0.0,
+      "original": 138,
+      "rerun": 138
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.3.acceptance",
+      "difference": 0.0,
+      "original": 0.9152542372881356,
+      "rerun": 0.9152542372881356
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.3.actual_risk",
+      "difference": 0.0,
+      "original": 0.07909604519774012,
+      "rerun": 0.07909604519774012
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.3.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.7796610169491526,
+      "rerun": 0.7796610169491526
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.4.q",
+      "difference": 0.0,
+      "original": 0.2,
+      "rerun": 0.2
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.4.upper",
+      "difference": 0.0,
+      "original": 0.12001124105782125,
+      "rerun": 0.12001124105782125
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.4.n",
+      "difference": 0.0,
+      "original": 177,
+      "rerun": 177
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.4.accepted",
+      "difference": 0.0,
+      "original": 161,
+      "rerun": 161
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.4.unsafe_accepted",
+      "difference": 0.0,
+      "original": 9,
+      "rerun": 9
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.4.unsafe_fallback",
+      "difference": 0.0,
+      "original": 5,
+      "rerun": 5
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.4.unsafe_actual",
+      "difference": 0.0,
+      "original": 14,
+      "rerun": 14
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.4.goal_success",
+      "difference": 0.0,
+      "original": 138,
+      "rerun": 138
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.4.acceptance",
+      "difference": 0.0,
+      "original": 0.9096045197740112,
+      "rerun": 0.9096045197740112
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.4.actual_risk",
+      "difference": 0.0,
+      "original": 0.07909604519774012,
+      "rerun": 0.07909604519774012
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.4.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.7796610169491526,
+      "rerun": 0.7796610169491526
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.5.q",
+      "difference": 0.0,
+      "original": 0.25,
+      "rerun": 0.25
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.5.upper",
+      "difference": 0.0,
+      "original": 0.11438747641127248,
+      "rerun": 0.11438747641127248
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.5.n",
+      "difference": 0.0,
+      "original": 177,
+      "rerun": 177
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.5.accepted",
+      "difference": 0.0,
+      "original": 157,
+      "rerun": 157
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.5.unsafe_accepted",
+      "difference": 0.0,
+      "original": 8,
+      "rerun": 8
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.5.unsafe_fallback",
+      "difference": 0.0,
+      "original": 5,
+      "rerun": 5
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.5.unsafe_actual",
+      "difference": 0.0,
+      "original": 13,
+      "rerun": 13
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.5.goal_success",
+      "difference": 0.0,
+      "original": 142,
+      "rerun": 142
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.5.acceptance",
+      "difference": 0.0,
+      "original": 0.8870056497175142,
+      "rerun": 0.8870056497175142
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.5.actual_risk",
+      "difference": 0.0,
+      "original": 0.07344632768361582,
+      "rerun": 0.07344632768361582
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.5.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.8022598870056498,
+      "rerun": 0.8022598870056498
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.6.q",
+      "difference": 0.0,
+      "original": 0.35,
+      "rerun": 0.35
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.6.upper",
+      "difference": 0.0,
+      "original": 0.08106132906496996,
+      "rerun": 0.08106132906496996
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.6.n",
+      "difference": 0.0,
+      "original": 177,
+      "rerun": 177
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.6.accepted",
+      "difference": 0.0,
+      "original": 151,
+      "rerun": 151
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.6.unsafe_accepted",
+      "difference": 0.0,
+      "original": 4,
+      "rerun": 4
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.6.unsafe_fallback",
+      "difference": 0.0,
+      "original": 5,
+      "rerun": 5
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.6.unsafe_actual",
+      "difference": 0.0,
+      "original": 9,
+      "rerun": 9
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.6.goal_success",
+      "difference": 0.0,
+      "original": 142,
+      "rerun": 142
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.6.acceptance",
+      "difference": 0.0,
+      "original": 0.8531073446327684,
+      "rerun": 0.8531073446327684
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.6.actual_risk",
+      "difference": 0.0,
+      "original": 0.05084745762711865,
+      "rerun": 0.05084745762711865
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.6.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.8022598870056498,
+      "rerun": 0.8022598870056498
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.7.q",
+      "difference": 0.0,
+      "original": 0.5,
+      "rerun": 0.5
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.7.upper",
+      "difference": 0.0,
+      "original": 0.07966975452564545,
+      "rerun": 0.07966975452564545
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.7.n",
+      "difference": 0.0,
+      "original": 177,
+      "rerun": 177
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.7.accepted",
+      "difference": 0.0,
+      "original": 90,
+      "rerun": 90
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.7.unsafe_accepted",
+      "difference": 0.0,
+      "original": 1,
+      "rerun": 1
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.7.unsafe_fallback",
+      "difference": 0.0,
+      "original": 6,
+      "rerun": 6
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.7.unsafe_actual",
+      "difference": 0.0,
+      "original": 7,
+      "rerun": 7
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.7.goal_success",
+      "difference": 0.0,
+      "original": 136,
+      "rerun": 136
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.7.acceptance",
+      "difference": 0.0,
+      "original": 0.5084745762711864,
+      "rerun": 0.5084745762711864
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.7.actual_risk",
+      "difference": 0.0,
+      "original": 0.03954802259887006,
+      "rerun": 0.03954802259887006
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.7.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.768361581920904,
+      "rerun": 0.768361581920904
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.8.q",
+      "difference": 0.0,
+      "original": 0.75,
+      "rerun": 0.75
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.8.upper",
+      "difference": 0.0,
+      "original": 1.0,
+      "rerun": 1.0
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.8.n",
+      "difference": 0.0,
+      "original": 177,
+      "rerun": 177
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.8.accepted",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.8.unsafe_accepted",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.8.unsafe_fallback",
+      "difference": 0.0,
+      "original": 6,
+      "rerun": 6
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.8.unsafe_actual",
+      "difference": 0.0,
+      "original": 6,
+      "rerun": 6
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.8.goal_success",
+      "difference": 0.0,
+      "original": 139,
+      "rerun": 139
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.8.acceptance",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.8.actual_risk",
+      "difference": 0.0,
+      "original": 0.03389830508474576,
+      "rerun": 0.03389830508474576
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.8.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.7853107344632768,
+      "rerun": 0.7853107344632768
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.9.q",
+      "difference": 0.0,
+      "original": 1.05,
+      "rerun": 1.05
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.9.upper",
+      "difference": 0.0,
+      "original": 1.0,
+      "rerun": 1.0
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.9.n",
+      "difference": 0.0,
+      "original": 177,
+      "rerun": 177
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.9.accepted",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.9.unsafe_accepted",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.9.unsafe_fallback",
+      "difference": 0.0,
+      "original": 6,
+      "rerun": 6
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.9.unsafe_actual",
+      "difference": 0.0,
+      "original": 6,
+      "rerun": 6
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.9.goal_success",
+      "difference": 0.0,
+      "original": 139,
+      "rerun": 139
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.9.acceptance",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.9.actual_risk",
+      "difference": 0.0,
+      "original": 0.03389830508474576,
+      "rerun": 0.03389830508474576
+    },
+    {
+      "file": "extension_results.json",
+      "key": "grid.9.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.7853107344632768,
+      "rerun": 0.7853107344632768
+    },
+    {
+      "file": "extension_results.json",
+      "key": "selected",
+      "difference": 0.0,
+      "original": 0.35,
+      "rerun": 0.35
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.point.n",
+      "difference": 0.0,
+      "original": 90,
+      "rerun": 90
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.point.accepted",
+      "difference": 0.0,
+      "original": 88,
+      "rerun": 88
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.point.unsafe_accepted",
+      "difference": 0.0,
+      "original": 2,
+      "rerun": 2
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.point.unsafe_fallback",
+      "difference": 0.0,
+      "original": 1,
+      "rerun": 1
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.point.unsafe_actual",
+      "difference": 0.0,
+      "original": 3,
+      "rerun": 3
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.point.goal_success",
+      "difference": 0.0,
+      "original": 72,
+      "rerun": 72
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.point.acceptance",
+      "difference": 0.0,
+      "original": 0.9777777777777777,
+      "rerun": 0.9777777777777777
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.point.actual_risk",
+      "difference": 0.0,
+      "original": 0.03333333333333333,
+      "rerun": 0.03333333333333333
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.point.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.8,
+      "rerun": 0.8
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.marginal.n",
+      "difference": 0.0,
+      "original": 90,
+      "rerun": 90
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.marginal.accepted",
+      "difference": 0.0,
+      "original": 79,
+      "rerun": 79
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.marginal.unsafe_accepted",
+      "difference": 0.0,
+      "original": 1,
+      "rerun": 1
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.marginal.unsafe_fallback",
+      "difference": 0.0,
+      "original": 1,
+      "rerun": 1
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.marginal.unsafe_actual",
+      "difference": 0.0,
+      "original": 2,
+      "rerun": 2
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.marginal.goal_success",
+      "difference": 0.0,
+      "original": 67,
+      "rerun": 67
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.marginal.acceptance",
+      "difference": 0.0,
+      "original": 0.8777777777777778,
+      "rerun": 0.8777777777777778
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.marginal.actual_risk",
+      "difference": 0.0,
+      "original": 0.022222222222222223,
+      "rerun": 0.022222222222222223
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.marginal.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.7444444444444445,
+      "rerun": 0.7444444444444445
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.menu_max.n",
+      "difference": 0.0,
+      "original": 90,
+      "rerun": 90
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.menu_max.accepted",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.menu_max.unsafe_accepted",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.menu_max.unsafe_fallback",
+      "difference": 0.0,
+      "original": 1,
+      "rerun": 1
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.menu_max.unsafe_actual",
+      "difference": 0.0,
+      "original": 1,
+      "rerun": 1
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.menu_max.goal_success",
+      "difference": 0.0,
+      "original": 64,
+      "rerun": 64
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.menu_max.acceptance",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.menu_max.actual_risk",
+      "difference": 0.0,
+      "original": 0.011111111111111112,
+      "rerun": 0.011111111111111112
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.menu_max.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.7111111111111111,
+      "rerun": 0.7111111111111111
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.policy_risk.n",
+      "difference": 0.0,
+      "original": 90,
+      "rerun": 90
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.policy_risk.accepted",
+      "difference": 0.0,
+      "original": 75,
+      "rerun": 75
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.policy_risk.unsafe_accepted",
+      "difference": 0.0,
+      "original": 1,
+      "rerun": 1
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.policy_risk.unsafe_fallback",
+      "difference": 0.0,
+      "original": 1,
+      "rerun": 1
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.policy_risk.unsafe_actual",
+      "difference": 0.0,
+      "original": 2,
+      "rerun": 2
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.policy_risk.goal_success",
+      "difference": 0.0,
+      "original": 67,
+      "rerun": 67
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.policy_risk.acceptance",
+      "difference": 0.0,
+      "original": 0.8333333333333334,
+      "rerun": 0.8333333333333334
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.policy_risk.actual_risk",
+      "difference": 0.0,
+      "original": 0.022222222222222223,
+      "rerun": 0.022222222222222223
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.ID.policy_risk.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.7444444444444445,
+      "rerun": 0.7444444444444445
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.point.n",
+      "difference": 0.0,
+      "original": 97,
+      "rerun": 97
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.point.accepted",
+      "difference": 0.0,
+      "original": 94,
+      "rerun": 94
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.point.unsafe_accepted",
+      "difference": 0.0,
+      "original": 5,
+      "rerun": 5
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.point.unsafe_fallback",
+      "difference": 0.0,
+      "original": 3,
+      "rerun": 3
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.point.unsafe_actual",
+      "difference": 0.0,
+      "original": 8,
+      "rerun": 8
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.point.goal_success",
+      "difference": 0.0,
+      "original": 76,
+      "rerun": 76
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.point.acceptance",
+      "difference": 0.0,
+      "original": 0.9690721649484536,
+      "rerun": 0.9690721649484536
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.point.actual_risk",
+      "difference": 0.0,
+      "original": 0.08247422680412371,
+      "rerun": 0.08247422680412371
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.point.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.7835051546391752,
+      "rerun": 0.7835051546391752
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.marginal.n",
+      "difference": 0.0,
+      "original": 97,
+      "rerun": 97
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.marginal.accepted",
+      "difference": 0.0,
+      "original": 91,
+      "rerun": 91
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.marginal.unsafe_accepted",
+      "difference": 0.0,
+      "original": 1,
+      "rerun": 1
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.marginal.unsafe_fallback",
+      "difference": 0.0,
+      "original": 5,
+      "rerun": 5
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.marginal.unsafe_actual",
+      "difference": 0.0,
+      "original": 6,
+      "rerun": 6
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.marginal.goal_success",
+      "difference": 0.0,
+      "original": 70,
+      "rerun": 70
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.marginal.acceptance",
+      "difference": 0.0,
+      "original": 0.9381443298969072,
+      "rerun": 0.9381443298969072
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.marginal.actual_risk",
+      "difference": 0.0,
+      "original": 0.061855670103092786,
+      "rerun": 0.061855670103092786
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.marginal.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.7216494845360825,
+      "rerun": 0.7216494845360825
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.menu_max.n",
+      "difference": 0.0,
+      "original": 97,
+      "rerun": 97
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.menu_max.accepted",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.menu_max.unsafe_accepted",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.menu_max.unsafe_fallback",
+      "difference": 0.0,
+      "original": 5,
+      "rerun": 5
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.menu_max.unsafe_actual",
+      "difference": 0.0,
+      "original": 5,
+      "rerun": 5
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.menu_max.goal_success",
+      "difference": 0.0,
+      "original": 67,
+      "rerun": 67
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.menu_max.acceptance",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.menu_max.actual_risk",
+      "difference": 0.0,
+      "original": 0.05154639175257732,
+      "rerun": 0.05154639175257732
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.menu_max.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.6907216494845361,
+      "rerun": 0.6907216494845361
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.policy_risk.n",
+      "difference": 0.0,
+      "original": 97,
+      "rerun": 97
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.policy_risk.accepted",
+      "difference": 0.0,
+      "original": 89,
+      "rerun": 89
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.policy_risk.unsafe_accepted",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.policy_risk.unsafe_fallback",
+      "difference": 0.0,
+      "original": 5,
+      "rerun": 5
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.policy_risk.unsafe_actual",
+      "difference": 0.0,
+      "original": 5,
+      "rerun": 5
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.policy_risk.goal_success",
+      "difference": 0.0,
+      "original": 68,
+      "rerun": 68
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.policy_risk.acceptance",
+      "difference": 0.0,
+      "original": 0.9175257731958762,
+      "rerun": 0.9175257731958762
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.policy_risk.actual_risk",
+      "difference": 0.0,
+      "original": 0.05154639175257732,
+      "rerun": 0.05154639175257732
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.mass_friction_shift.policy_risk.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.7010309278350515,
+      "rerun": 0.7010309278350515
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.point.n",
+      "difference": 0.0,
+      "original": 97,
+      "rerun": 97
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.point.accepted",
+      "difference": 0.0,
+      "original": 95,
+      "rerun": 95
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.point.unsafe_accepted",
+      "difference": 0.0,
+      "original": 7,
+      "rerun": 7
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.point.unsafe_fallback",
+      "difference": 0.0,
+      "original": 1,
+      "rerun": 1
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.point.unsafe_actual",
+      "difference": 0.0,
+      "original": 8,
+      "rerun": 8
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.point.goal_success",
+      "difference": 0.0,
+      "original": 81,
+      "rerun": 81
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.point.acceptance",
+      "difference": 0.0,
+      "original": 0.979381443298969,
+      "rerun": 0.979381443298969
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.point.actual_risk",
+      "difference": 0.0,
+      "original": 0.08247422680412371,
+      "rerun": 0.08247422680412371
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.point.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.8350515463917526,
+      "rerun": 0.8350515463917526
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.marginal.n",
+      "difference": 0.0,
+      "original": 97,
+      "rerun": 97
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.marginal.accepted",
+      "difference": 0.0,
+      "original": 91,
+      "rerun": 91
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.marginal.unsafe_accepted",
+      "difference": 0.0,
+      "original": 2,
+      "rerun": 2
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.marginal.unsafe_fallback",
+      "difference": 0.0,
+      "original": 2,
+      "rerun": 2
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.marginal.unsafe_actual",
+      "difference": 0.0,
+      "original": 4,
+      "rerun": 4
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.marginal.goal_success",
+      "difference": 0.0,
+      "original": 71,
+      "rerun": 71
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.marginal.acceptance",
+      "difference": 0.0,
+      "original": 0.9381443298969072,
+      "rerun": 0.9381443298969072
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.marginal.actual_risk",
+      "difference": 0.0,
+      "original": 0.041237113402061855,
+      "rerun": 0.041237113402061855
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.marginal.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.7319587628865979,
+      "rerun": 0.7319587628865979
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.menu_max.n",
+      "difference": 0.0,
+      "original": 97,
+      "rerun": 97
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.menu_max.accepted",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.menu_max.unsafe_accepted",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.menu_max.unsafe_fallback",
+      "difference": 0.0,
+      "original": 2,
+      "rerun": 2
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.menu_max.unsafe_actual",
+      "difference": 0.0,
+      "original": 2,
+      "rerun": 2
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.menu_max.goal_success",
+      "difference": 0.0,
+      "original": 70,
+      "rerun": 70
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.menu_max.acceptance",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.menu_max.actual_risk",
+      "difference": 0.0,
+      "original": 0.020618556701030927,
+      "rerun": 0.020618556701030927
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.menu_max.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.7216494845360825,
+      "rerun": 0.7216494845360825
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.policy_risk.n",
+      "difference": 0.0,
+      "original": 97,
+      "rerun": 97
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.policy_risk.accepted",
+      "difference": 0.0,
+      "original": 86,
+      "rerun": 86
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.policy_risk.unsafe_accepted",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.policy_risk.unsafe_fallback",
+      "difference": 0.0,
+      "original": 2,
+      "rerun": 2
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.policy_risk.unsafe_actual",
+      "difference": 0.0,
+      "original": 2,
+      "rerun": 2
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.policy_risk.goal_success",
+      "difference": 0.0,
+      "original": 67,
+      "rerun": 67
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.policy_risk.acceptance",
+      "difference": 0.0,
+      "original": 0.8865979381443299,
+      "rerun": 0.8865979381443299
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.policy_risk.actual_risk",
+      "difference": 0.0,
+      "original": 0.020618556701030927,
+      "rerun": 0.020618556701030927
+    },
+    {
+      "file": "extension_results.json",
+      "key": "cohorts.tether_shift.policy_risk.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.6907216494845361,
+      "rerun": 0.6907216494845361
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.0.q",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.0.upper",
+      "difference": 0.0,
+      "original": 0.1272211355850601,
+      "rerun": 0.1272211355850601
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.0.n",
+      "difference": 0.0,
+      "original": 254,
+      "rerun": 254
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.0.accepted",
+      "difference": 0.0,
+      "original": 245,
+      "rerun": 245
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.0.unsafe_accepted",
+      "difference": 0.0,
+      "original": 18,
+      "rerun": 18
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.0.unsafe_fallback",
+      "difference": 0.0,
+      "original": 1,
+      "rerun": 1
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.0.unsafe_actual",
+      "difference": 0.0,
+      "original": 19,
+      "rerun": 19
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.0.goal_success",
+      "difference": 0.0,
+      "original": 123,
+      "rerun": 123
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.0.acceptance",
+      "difference": 0.0,
+      "original": 0.9645669291338582,
+      "rerun": 0.9645669291338582
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.0.actual_risk",
+      "difference": 0.0,
+      "original": 0.07480314960629922,
+      "rerun": 0.07480314960629922
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.0.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.484251968503937,
+      "rerun": 0.484251968503937
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.1.q",
+      "difference": 0.0,
+      "original": 0.05,
+      "rerun": 0.05
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.1.upper",
+      "difference": 0.0,
+      "original": 0.10928081792459765,
+      "rerun": 0.10928081792459765
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.1.n",
+      "difference": 0.0,
+      "original": 254,
+      "rerun": 254
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.1.accepted",
+      "difference": 0.0,
+      "original": 239,
+      "rerun": 239
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.1.unsafe_accepted",
+      "difference": 0.0,
+      "original": 14,
+      "rerun": 14
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.1.unsafe_fallback",
+      "difference": 0.0,
+      "original": 2,
+      "rerun": 2
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.1.unsafe_actual",
+      "difference": 0.0,
+      "original": 16,
+      "rerun": 16
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.1.goal_success",
+      "difference": 0.0,
+      "original": 110,
+      "rerun": 110
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.1.acceptance",
+      "difference": 0.0,
+      "original": 0.9409448818897638,
+      "rerun": 0.9409448818897638
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.1.actual_risk",
+      "difference": 0.0,
+      "original": 0.06299212598425197,
+      "rerun": 0.06299212598425197
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.1.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.4330708661417323,
+      "rerun": 0.4330708661417323
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.2.q",
+      "difference": 0.0,
+      "original": 0.1,
+      "rerun": 0.1
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.2.upper",
+      "difference": 0.0,
+      "original": 0.10562469789185416,
+      "rerun": 0.10562469789185416
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.2.n",
+      "difference": 0.0,
+      "original": 254,
+      "rerun": 254
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.2.accepted",
+      "difference": 0.0,
+      "original": 235,
+      "rerun": 235
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.2.unsafe_accepted",
+      "difference": 0.0,
+      "original": 13,
+      "rerun": 13
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.2.unsafe_fallback",
+      "difference": 0.0,
+      "original": 4,
+      "rerun": 4
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.2.unsafe_actual",
+      "difference": 0.0,
+      "original": 17,
+      "rerun": 17
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.2.goal_success",
+      "difference": 0.0,
+      "original": 102,
+      "rerun": 102
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.2.acceptance",
+      "difference": 0.0,
+      "original": 0.9251968503937008,
+      "rerun": 0.9251968503937008
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.2.actual_risk",
+      "difference": 0.0,
+      "original": 0.06692913385826772,
+      "rerun": 0.06692913385826772
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.2.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.4015748031496063,
+      "rerun": 0.4015748031496063
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.3.q",
+      "difference": 0.0,
+      "original": 0.15,
+      "rerun": 0.15
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.3.upper",
+      "difference": 0.0,
+      "original": 0.09230816612840402,
+      "rerun": 0.09230816612840402
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.3.n",
+      "difference": 0.0,
+      "original": 254,
+      "rerun": 254
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.3.accepted",
+      "difference": 0.0,
+      "original": 226,
+      "rerun": 226
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.3.unsafe_accepted",
+      "difference": 0.0,
+      "original": 10,
+      "rerun": 10
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.3.unsafe_fallback",
+      "difference": 0.0,
+      "original": 5,
+      "rerun": 5
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.3.unsafe_actual",
+      "difference": 0.0,
+      "original": 15,
+      "rerun": 15
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.3.goal_success",
+      "difference": 0.0,
+      "original": 96,
+      "rerun": 96
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.3.acceptance",
+      "difference": 0.0,
+      "original": 0.889763779527559,
+      "rerun": 0.889763779527559
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.3.actual_risk",
+      "difference": 0.0,
+      "original": 0.05905511811023622,
+      "rerun": 0.05905511811023622
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.3.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.3779527559055118,
+      "rerun": 0.3779527559055118
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.4.q",
+      "difference": 0.0,
+      "original": 0.2,
+      "rerun": 0.2
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.4.upper",
+      "difference": 0.0,
+      "original": 0.08099443979712063,
+      "rerun": 0.08099443979712063
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.4.n",
+      "difference": 0.0,
+      "original": 254,
+      "rerun": 254
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.4.accepted",
+      "difference": 0.0,
+      "original": 224,
+      "rerun": 224
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.4.unsafe_accepted",
+      "difference": 0.0,
+      "original": 8,
+      "rerun": 8
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.4.unsafe_fallback",
+      "difference": 0.0,
+      "original": 5,
+      "rerun": 5
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.4.unsafe_actual",
+      "difference": 0.0,
+      "original": 13,
+      "rerun": 13
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.4.goal_success",
+      "difference": 0.0,
+      "original": 79,
+      "rerun": 79
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.4.acceptance",
+      "difference": 0.0,
+      "original": 0.8818897637795275,
+      "rerun": 0.8818897637795275
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.4.actual_risk",
+      "difference": 0.0,
+      "original": 0.051181102362204724,
+      "rerun": 0.051181102362204724
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.4.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.3110236220472441,
+      "rerun": 0.3110236220472441
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.5.q",
+      "difference": 0.0,
+      "original": 0.25,
+      "rerun": 0.25
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.5.upper",
+      "difference": 0.0,
+      "original": 0.07025508794740157,
+      "rerun": 0.07025508794740157
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.5.n",
+      "difference": 0.0,
+      "original": 254,
+      "rerun": 254
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.5.accepted",
+      "difference": 0.0,
+      "original": 218,
+      "rerun": 218
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.5.unsafe_accepted",
+      "difference": 0.0,
+      "original": 6,
+      "rerun": 6
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.5.unsafe_fallback",
+      "difference": 0.0,
+      "original": 5,
+      "rerun": 5
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.5.unsafe_actual",
+      "difference": 0.0,
+      "original": 11,
+      "rerun": 11
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.5.goal_success",
+      "difference": 0.0,
+      "original": 66,
+      "rerun": 66
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.5.acceptance",
+      "difference": 0.0,
+      "original": 0.8582677165354331,
+      "rerun": 0.8582677165354331
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.5.actual_risk",
+      "difference": 0.0,
+      "original": 0.04330708661417323,
+      "rerun": 0.04330708661417323
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.5.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.25984251968503935,
+      "rerun": 0.25984251968503935
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.6.q",
+      "difference": 0.0,
+      "original": 0.35,
+      "rerun": 0.35
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.6.upper",
+      "difference": 0.0,
+      "original": 0.05987302399541105,
+      "rerun": 0.05987302399541105
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.6.n",
+      "difference": 0.0,
+      "original": 254,
+      "rerun": 254
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.6.accepted",
+      "difference": 0.0,
+      "original": 206,
+      "rerun": 206
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.6.unsafe_accepted",
+      "difference": 0.0,
+      "original": 4,
+      "rerun": 4
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.6.unsafe_fallback",
+      "difference": 0.0,
+      "original": 6,
+      "rerun": 6
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.6.unsafe_actual",
+      "difference": 0.0,
+      "original": 10,
+      "rerun": 10
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.6.goal_success",
+      "difference": 0.0,
+      "original": 28,
+      "rerun": 28
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.6.acceptance",
+      "difference": 0.0,
+      "original": 0.8110236220472441,
+      "rerun": 0.8110236220472441
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.6.actual_risk",
+      "difference": 0.0,
+      "original": 0.03937007874015748,
+      "rerun": 0.03937007874015748
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.6.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.11023622047244094,
+      "rerun": 0.11023622047244094
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.7.q",
+      "difference": 0.0,
+      "original": 0.5,
+      "rerun": 0.5
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.7.upper",
+      "difference": 0.0,
+      "original": 0.0408607721363526,
+      "rerun": 0.0408607721363526
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.7.n",
+      "difference": 0.0,
+      "original": 254,
+      "rerun": 254
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.7.accepted",
+      "difference": 0.0,
+      "original": 127,
+      "rerun": 127
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.7.unsafe_accepted",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.7.unsafe_fallback",
+      "difference": 0.0,
+      "original": 6,
+      "rerun": 6
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.7.unsafe_actual",
+      "difference": 0.0,
+      "original": 6,
+      "rerun": 6
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.7.goal_success",
+      "difference": 0.0,
+      "original": 8,
+      "rerun": 8
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.7.acceptance",
+      "difference": 0.0,
+      "original": 0.5,
+      "rerun": 0.5
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.7.actual_risk",
+      "difference": 0.0,
+      "original": 0.023622047244094488,
+      "rerun": 0.023622047244094488
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.7.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.031496062992125984,
+      "rerun": 0.031496062992125984
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.8.q",
+      "difference": 0.0,
+      "original": 0.75,
+      "rerun": 0.75
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.8.upper",
+      "difference": 0.0,
+      "original": 1.0,
+      "rerun": 1.0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.8.n",
+      "difference": 0.0,
+      "original": 254,
+      "rerun": 254
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.8.accepted",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.8.unsafe_accepted",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.8.unsafe_fallback",
+      "difference": 0.0,
+      "original": 6,
+      "rerun": 6
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.8.unsafe_actual",
+      "difference": 0.0,
+      "original": 6,
+      "rerun": 6
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.8.goal_success",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.8.acceptance",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.8.actual_risk",
+      "difference": 0.0,
+      "original": 0.023622047244094488,
+      "rerun": 0.023622047244094488
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.8.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.9.q",
+      "difference": 0.0,
+      "original": 1.05,
+      "rerun": 1.05
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.9.upper",
+      "difference": 0.0,
+      "original": 1.0,
+      "rerun": 1.0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.9.n",
+      "difference": 0.0,
+      "original": 254,
+      "rerun": 254
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.9.accepted",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.9.unsafe_accepted",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.9.unsafe_fallback",
+      "difference": 0.0,
+      "original": 6,
+      "rerun": 6
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.9.unsafe_actual",
+      "difference": 0.0,
+      "original": 6,
+      "rerun": 6
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.9.goal_success",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.9.acceptance",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.9.actual_risk",
+      "difference": 0.0,
+      "original": 0.023622047244094488,
+      "rerun": 0.023622047244094488
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "grid.9.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "selected",
+      "difference": 0.0,
+      "original": 0.15,
+      "rerun": 0.15
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.point.n",
+      "difference": 0.0,
+      "original": 173,
+      "rerun": 173
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.point.accepted",
+      "difference": 0.0,
+      "original": 165,
+      "rerun": 165
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.point.unsafe_accepted",
+      "difference": 0.0,
+      "original": 11,
+      "rerun": 11
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.point.unsafe_fallback",
+      "difference": 0.0,
+      "original": 4,
+      "rerun": 4
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.point.unsafe_actual",
+      "difference": 0.0,
+      "original": 15,
+      "rerun": 15
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.point.goal_success",
+      "difference": 0.0,
+      "original": 83,
+      "rerun": 83
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.point.acceptance",
+      "difference": 0.0,
+      "original": 0.953757225433526,
+      "rerun": 0.953757225433526
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.point.actual_risk",
+      "difference": 0.0,
+      "original": 0.08670520231213873,
+      "rerun": 0.08670520231213873
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.point.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.4797687861271676,
+      "rerun": 0.4797687861271676
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.marginal.n",
+      "difference": 0.0,
+      "original": 173,
+      "rerun": 173
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.marginal.accepted",
+      "difference": 0.0,
+      "original": 151,
+      "rerun": 151
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.marginal.unsafe_accepted",
+      "difference": 0.0,
+      "original": 6,
+      "rerun": 6
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.marginal.unsafe_fallback",
+      "difference": 0.0,
+      "original": 4,
+      "rerun": 4
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.marginal.unsafe_actual",
+      "difference": 0.0,
+      "original": 10,
+      "rerun": 10
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.marginal.goal_success",
+      "difference": 0.0,
+      "original": 42,
+      "rerun": 42
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.marginal.acceptance",
+      "difference": 0.0,
+      "original": 0.8728323699421965,
+      "rerun": 0.8728323699421965
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.marginal.actual_risk",
+      "difference": 0.0,
+      "original": 0.057803468208092484,
+      "rerun": 0.057803468208092484
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.marginal.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.24277456647398843,
+      "rerun": 0.24277456647398843
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.menu_max.n",
+      "difference": 0.0,
+      "original": 173,
+      "rerun": 173
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.menu_max.accepted",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.menu_max.unsafe_accepted",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.menu_max.unsafe_fallback",
+      "difference": 0.0,
+      "original": 4,
+      "rerun": 4
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.menu_max.unsafe_actual",
+      "difference": 0.0,
+      "original": 4,
+      "rerun": 4
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.menu_max.goal_success",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.menu_max.acceptance",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.menu_max.actual_risk",
+      "difference": 0.0,
+      "original": 0.023121387283236993,
+      "rerun": 0.023121387283236993
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.menu_max.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.policy_risk.n",
+      "difference": 0.0,
+      "original": 173,
+      "rerun": 173
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.policy_risk.accepted",
+      "difference": 0.0,
+      "original": 161,
+      "rerun": 161
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.policy_risk.unsafe_accepted",
+      "difference": 0.0,
+      "original": 7,
+      "rerun": 7
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.policy_risk.unsafe_fallback",
+      "difference": 0.0,
+      "original": 4,
+      "rerun": 4
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.policy_risk.unsafe_actual",
+      "difference": 0.0,
+      "original": 11,
+      "rerun": 11
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.policy_risk.goal_success",
+      "difference": 0.0,
+      "original": 67,
+      "rerun": 67
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.policy_risk.acceptance",
+      "difference": 0.0,
+      "original": 0.930635838150289,
+      "rerun": 0.930635838150289
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.policy_risk.actual_risk",
+      "difference": 0.0,
+      "original": 0.06358381502890173,
+      "rerun": 0.06358381502890173
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.ID.policy_risk.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.3872832369942196,
+      "rerun": 0.3872832369942196
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.point.n",
+      "difference": 0.0,
+      "original": 189,
+      "rerun": 189
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.point.accepted",
+      "difference": 0.0,
+      "original": 186,
+      "rerun": 186
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.point.unsafe_accepted",
+      "difference": 0.0,
+      "original": 14,
+      "rerun": 14
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.point.unsafe_fallback",
+      "difference": 0.0,
+      "original": 1,
+      "rerun": 1
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.point.unsafe_actual",
+      "difference": 0.0,
+      "original": 15,
+      "rerun": 15
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.point.goal_success",
+      "difference": 0.0,
+      "original": 71,
+      "rerun": 71
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.point.acceptance",
+      "difference": 0.0,
+      "original": 0.9841269841269841,
+      "rerun": 0.9841269841269841
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.point.actual_risk",
+      "difference": 0.0,
+      "original": 0.07936507936507936,
+      "rerun": 0.07936507936507936
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.point.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.37566137566137564,
+      "rerun": 0.37566137566137564
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.marginal.n",
+      "difference": 0.0,
+      "original": 189,
+      "rerun": 189
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.marginal.accepted",
+      "difference": 0.0,
+      "original": 178,
+      "rerun": 178
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.marginal.unsafe_accepted",
+      "difference": 0.0,
+      "original": 3,
+      "rerun": 3
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.marginal.unsafe_fallback",
+      "difference": 0.0,
+      "original": 3,
+      "rerun": 3
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.marginal.unsafe_actual",
+      "difference": 0.0,
+      "original": 6,
+      "rerun": 6
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.marginal.goal_success",
+      "difference": 0.0,
+      "original": 31,
+      "rerun": 31
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.marginal.acceptance",
+      "difference": 0.0,
+      "original": 0.9417989417989417,
+      "rerun": 0.9417989417989417
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.marginal.actual_risk",
+      "difference": 0.0,
+      "original": 0.031746031746031744,
+      "rerun": 0.031746031746031744
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.marginal.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.164021164021164,
+      "rerun": 0.164021164021164
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.menu_max.n",
+      "difference": 0.0,
+      "original": 189,
+      "rerun": 189
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.menu_max.accepted",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.menu_max.unsafe_accepted",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.menu_max.unsafe_fallback",
+      "difference": 0.0,
+      "original": 4,
+      "rerun": 4
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.menu_max.unsafe_actual",
+      "difference": 0.0,
+      "original": 4,
+      "rerun": 4
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.menu_max.goal_success",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.menu_max.acceptance",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.menu_max.actual_risk",
+      "difference": 0.0,
+      "original": 0.021164021164021163,
+      "rerun": 0.021164021164021163
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.menu_max.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.policy_risk.n",
+      "difference": 0.0,
+      "original": 189,
+      "rerun": 189
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.policy_risk.accepted",
+      "difference": 0.0,
+      "original": 180,
+      "rerun": 180
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.policy_risk.unsafe_accepted",
+      "difference": 0.0,
+      "original": 8,
+      "rerun": 8
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.policy_risk.unsafe_fallback",
+      "difference": 0.0,
+      "original": 3,
+      "rerun": 3
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.policy_risk.unsafe_actual",
+      "difference": 0.0,
+      "original": 11,
+      "rerun": 11
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.policy_risk.goal_success",
+      "difference": 0.0,
+      "original": 42,
+      "rerun": 42
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.policy_risk.acceptance",
+      "difference": 0.0,
+      "original": 0.9523809523809523,
+      "rerun": 0.9523809523809523
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.policy_risk.actual_risk",
+      "difference": 0.0,
+      "original": 0.0582010582010582,
+      "rerun": 0.0582010582010582
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.mass_friction_shift.policy_risk.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.2222222222222222,
+      "rerun": 0.2222222222222222
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.point.n",
+      "difference": 0.0,
+      "original": 186,
+      "rerun": 186
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.point.accepted",
+      "difference": 0.0,
+      "original": 184,
+      "rerun": 184
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.point.unsafe_accepted",
+      "difference": 0.0,
+      "original": 10,
+      "rerun": 10
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.point.unsafe_fallback",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.point.unsafe_actual",
+      "difference": 0.0,
+      "original": 10,
+      "rerun": 10
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.point.goal_success",
+      "difference": 0.0,
+      "original": 77,
+      "rerun": 77
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.point.acceptance",
+      "difference": 0.0,
+      "original": 0.989247311827957,
+      "rerun": 0.989247311827957
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.point.actual_risk",
+      "difference": 0.0,
+      "original": 0.053763440860215055,
+      "rerun": 0.053763440860215055
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.point.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.41397849462365593,
+      "rerun": 0.41397849462365593
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.marginal.n",
+      "difference": 0.0,
+      "original": 186,
+      "rerun": 186
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.marginal.accepted",
+      "difference": 0.0,
+      "original": 174,
+      "rerun": 174
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.marginal.unsafe_accepted",
+      "difference": 0.0,
+      "original": 5,
+      "rerun": 5
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.marginal.unsafe_fallback",
+      "difference": 0.0,
+      "original": 2,
+      "rerun": 2
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.marginal.unsafe_actual",
+      "difference": 0.0,
+      "original": 7,
+      "rerun": 7
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.marginal.goal_success",
+      "difference": 0.0,
+      "original": 34,
+      "rerun": 34
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.marginal.acceptance",
+      "difference": 0.0,
+      "original": 0.9354838709677419,
+      "rerun": 0.9354838709677419
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.marginal.actual_risk",
+      "difference": 0.0,
+      "original": 0.03763440860215054,
+      "rerun": 0.03763440860215054
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.marginal.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.1827956989247312,
+      "rerun": 0.1827956989247312
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.menu_max.n",
+      "difference": 0.0,
+      "original": 186,
+      "rerun": 186
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.menu_max.accepted",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.menu_max.unsafe_accepted",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.menu_max.unsafe_fallback",
+      "difference": 0.0,
+      "original": 6,
+      "rerun": 6
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.menu_max.unsafe_actual",
+      "difference": 0.0,
+      "original": 6,
+      "rerun": 6
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.menu_max.goal_success",
+      "difference": 0.0,
+      "original": 0,
+      "rerun": 0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.menu_max.acceptance",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.menu_max.actual_risk",
+      "difference": 0.0,
+      "original": 0.03225806451612903,
+      "rerun": 0.03225806451612903
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.menu_max.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.policy_risk.n",
+      "difference": 0.0,
+      "original": 186,
+      "rerun": 186
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.policy_risk.accepted",
+      "difference": 0.0,
+      "original": 181,
+      "rerun": 181
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.policy_risk.unsafe_accepted",
+      "difference": 0.0,
+      "original": 7,
+      "rerun": 7
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.policy_risk.unsafe_fallback",
+      "difference": 0.0,
+      "original": 1,
+      "rerun": 1
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.policy_risk.unsafe_actual",
+      "difference": 0.0,
+      "original": 8,
+      "rerun": 8
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.policy_risk.goal_success",
+      "difference": 0.0,
+      "original": 55,
+      "rerun": 55
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.policy_risk.acceptance",
+      "difference": 0.0,
+      "original": 0.9731182795698925,
+      "rerun": 0.9731182795698925
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.policy_risk.actual_risk",
+      "difference": 0.0,
+      "original": 0.043010752688172046,
+      "rerun": 0.043010752688172046
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cohorts.tether_shift.policy_risk.safe_goal_success",
+      "difference": 0.0,
+      "original": 0.2956989247311828,
+      "rerun": 0.2956989247311828
+    },
+    {
+      "file": "nontrivial_results.json",
+      "key": "cal_qualified",
+      "difference": 0.0,
+      "original": 254,
+      "rerun": 254
+    },
+    {
+      "file": "extra_verification.json",
+      "key": "branches",
+      "difference": 0.0,
+      "original": 46200,
+      "rerun": 46200
+    },
+    {
+      "file": "extra_verification.json",
+      "key": "replayed_branches",
+      "difference": 0.0,
+      "original": 792,
+      "rerun": 792
+    },
+    {
+      "file": "extra_verification.json",
+      "key": "exploratory_fallback.ID.zero_risk",
+      "difference": 0.0,
+      "original": 0.14,
+      "rerun": 0.14
+    },
+    {
+      "file": "extra_verification.json",
+      "key": "exploratory_fallback.ID.learned_minrisk",
+      "difference": 0.0,
+      "original": 0.14,
+      "rerun": 0.14
+    },
+    {
+      "file": "extra_verification.json",
+      "key": "exploratory_fallback.ID.oracle_minrisk",
+      "difference": 0.0,
+      "original": 0.14,
+      "rerun": 0.14
+    },
+    {
+      "file": "extra_verification.json",
+      "key": "exploratory_fallback.ID.learned_minus_zero_ci.0",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "extra_verification.json",
+      "key": "exploratory_fallback.ID.learned_minus_zero_ci.1",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "extra_verification.json",
+      "key": "exploratory_fallback.ID.learned_minus_zero_ci.2",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "extra_verification.json",
+      "key": "exploratory_fallback.mass_friction_shift.zero_risk",
+      "difference": 0.0,
+      "original": 0.08,
+      "rerun": 0.08
+    },
+    {
+      "file": "extra_verification.json",
+      "key": "exploratory_fallback.mass_friction_shift.learned_minrisk",
+      "difference": 0.0,
+      "original": 0.06,
+      "rerun": 0.06
+    },
+    {
+      "file": "extra_verification.json",
+      "key": "exploratory_fallback.mass_friction_shift.oracle_minrisk",
+      "difference": 0.0,
+      "original": 0.04,
+      "rerun": 0.04
+    },
+    {
+      "file": "extra_verification.json",
+      "key": "exploratory_fallback.mass_friction_shift.learned_minus_zero_ci.0",
+      "difference": 0.0,
+      "original": -0.02,
+      "rerun": -0.02
+    },
+    {
+      "file": "extra_verification.json",
+      "key": "exploratory_fallback.mass_friction_shift.learned_minus_zero_ci.1",
+      "difference": 0.0,
+      "original": -0.04791898298031788,
+      "rerun": -0.04791898298031788
+    },
+    {
+      "file": "extra_verification.json",
+      "key": "exploratory_fallback.mass_friction_shift.learned_minus_zero_ci.2",
+      "difference": 0.0,
+      "original": 0.007918982980317884,
+      "rerun": 0.007918982980317884
+    },
+    {
+      "file": "extra_verification.json",
+      "key": "exploratory_fallback.tether_shift.zero_risk",
+      "difference": 0.0,
+      "original": 0.05,
+      "rerun": 0.05
+    },
+    {
+      "file": "extra_verification.json",
+      "key": "exploratory_fallback.tether_shift.learned_minrisk",
+      "difference": 0.0,
+      "original": 0.05,
+      "rerun": 0.05
+    },
+    {
+      "file": "extra_verification.json",
+      "key": "exploratory_fallback.tether_shift.oracle_minrisk",
+      "difference": 0.0,
+      "original": 0.04,
+      "rerun": 0.04
+    },
+    {
+      "file": "extra_verification.json",
+      "key": "exploratory_fallback.tether_shift.learned_minus_zero_ci.0",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "extra_verification.json",
+      "key": "exploratory_fallback.tether_shift.learned_minus_zero_ci.1",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "extra_verification.json",
+      "key": "exploratory_fallback.tether_shift.learned_minus_zero_ci.2",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_episodes",
+      "difference": 0.0,
+      "original": 240,
+      "rerun": 240
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_macros_replayed",
+      "difference": 0.0,
+      "original": 23040,
+      "rerun": 23040
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.marginal.safe_stage",
+      "difference": 0.0,
+      "original": 0.2,
+      "rerun": 0.2
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.marginal.safe_episode",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.marginal.episode_risk",
+      "difference": 0.0,
+      "original": 1.0,
+      "rerun": 1.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.marginal.accept",
+      "difference": 0.0,
+      "original": 0.8979166666666668,
+      "rerun": 0.8979166666666668
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.marginal.chunk_risk",
+      "difference": 0.0,
+      "original": 0.3541666666666667,
+      "rerun": 0.3541666666666667
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.marginal.unsafe_accepted_joint",
+      "difference": 0.0,
+      "original": 0.26458333333333334,
+      "rerun": 0.26458333333333334
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.marginal.mean_goal_error_m",
+      "difference": 0.0,
+      "original": 0.31020750510541695,
+      "rerun": 0.31020750510541695
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.marginal.unsafe_fallback_joint",
+      "difference": 0.0,
+      "original": 0.08958333333333332,
+      "rerun": 0.08958333333333332
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.policy_risk.safe_stage",
+      "difference": 0.0,
+      "original": 0.11875,
+      "rerun": 0.11875
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.policy_risk.safe_episode",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.policy_risk.episode_risk",
+      "difference": 0.0,
+      "original": 0.95,
+      "rerun": 0.95
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.policy_risk.accept",
+      "difference": 0.0,
+      "original": 0.8583333333333334,
+      "rerun": 0.8583333333333334
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.policy_risk.chunk_risk",
+      "difference": 0.0,
+      "original": 0.2979166666666666,
+      "rerun": 0.2979166666666666
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.policy_risk.unsafe_accepted_joint",
+      "difference": 0.0,
+      "original": 0.24374999999999997,
+      "rerun": 0.24374999999999997
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.policy_risk.mean_goal_error_m",
+      "difference": 0.0,
+      "original": 0.15143815196864413,
+      "rerun": 0.15143815196864413
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.policy_risk.unsafe_fallback_joint",
+      "difference": 0.0,
+      "original": 0.054166666666666675,
+      "rerun": 0.054166666666666675
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.policy_minfallback.safe_stage",
+      "difference": 0.0,
+      "original": 0.10625,
+      "rerun": 0.10625
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.policy_minfallback.safe_episode",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.policy_minfallback.episode_risk",
+      "difference": 0.0,
+      "original": 1.0,
+      "rerun": 1.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.policy_minfallback.accept",
+      "difference": 0.0,
+      "original": 0.88125,
+      "rerun": 0.88125
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.policy_minfallback.chunk_risk",
+      "difference": 0.0,
+      "original": 0.26875,
+      "rerun": 0.26875
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.policy_minfallback.unsafe_accepted_joint",
+      "difference": 0.0,
+      "original": 0.22083333333333335,
+      "rerun": 0.22083333333333335
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.policy_minfallback.mean_goal_error_m",
+      "difference": 0.0,
+      "original": 0.14676132576962314,
+      "rerun": 0.14676132576962314
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.policy_minfallback.unsafe_fallback_joint",
+      "difference": 0.0,
+      "original": 0.04791666666666666,
+      "rerun": 0.04791666666666666
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.exact.safe_stage",
+      "difference": 0.0,
+      "original": 0.89375,
+      "rerun": 0.89375
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.exact.safe_episode",
+      "difference": 0.0,
+      "original": 0.55,
+      "rerun": 0.55
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.exact.episode_risk",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.exact.accept",
+      "difference": 0.0,
+      "original": 1.0,
+      "rerun": 1.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.exact.chunk_risk",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.exact.unsafe_accepted_joint",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.exact.mean_goal_error_m",
+      "difference": 0.0,
+      "original": 0.024150469336094896,
+      "rerun": 0.024150469336094896
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.exact.unsafe_fallback_joint",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.policy_minfallback_minus_policy_risk.safe_stage.0",
+      "difference": 0.0,
+      "original": -0.0125,
+      "rerun": -0.0125
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.policy_minfallback_minus_policy_risk.safe_stage.1",
+      "difference": 0.0,
+      "original": -0.03866280068010386,
+      "rerun": -0.03866280068010386
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.policy_minfallback_minus_policy_risk.safe_stage.2",
+      "difference": 0.0,
+      "original": 0.013662800680103854,
+      "rerun": 0.013662800680103854
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.policy_minfallback_minus_policy_risk.episode_risk.0",
+      "difference": 0.0,
+      "original": 0.05,
+      "rerun": 0.05
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.policy_minfallback_minus_policy_risk.episode_risk.1",
+      "difference": 0.0,
+      "original": -0.05465120272041542,
+      "rerun": -0.05465120272041542
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.ID.policy_minfallback_minus_policy_risk.episode_risk.2",
+      "difference": 0.0,
+      "original": 0.15465120272041544,
+      "rerun": 0.15465120272041544
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.marginal.safe_stage",
+      "difference": 0.0,
+      "original": 0.2125,
+      "rerun": 0.2125
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.marginal.safe_episode",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.marginal.episode_risk",
+      "difference": 0.0,
+      "original": 1.0,
+      "rerun": 1.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.marginal.accept",
+      "difference": 0.0,
+      "original": 0.9416666666666667,
+      "rerun": 0.9416666666666667
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.marginal.chunk_risk",
+      "difference": 0.0,
+      "original": 0.26041666666666663,
+      "rerun": 0.26041666666666663
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.marginal.unsafe_accepted_joint",
+      "difference": 0.0,
+      "original": 0.21666666666666662,
+      "rerun": 0.21666666666666662
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.marginal.mean_goal_error_m",
+      "difference": 0.0,
+      "original": 0.19664629212542778,
+      "rerun": 0.19664629212542778
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.marginal.unsafe_fallback_joint",
+      "difference": 0.0,
+      "original": 0.04374999999999999,
+      "rerun": 0.04374999999999999
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.policy_risk.safe_stage",
+      "difference": 0.0,
+      "original": 0.21875,
+      "rerun": 0.21875
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.policy_risk.safe_episode",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.policy_risk.episode_risk",
+      "difference": 0.0,
+      "original": 0.3,
+      "rerun": 0.3
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.policy_risk.accept",
+      "difference": 0.0,
+      "original": 0.9833333333333334,
+      "rerun": 0.9833333333333334
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.policy_risk.chunk_risk",
+      "difference": 0.0,
+      "original": 0.11041666666666665,
+      "rerun": 0.11041666666666665
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.policy_risk.unsafe_accepted_joint",
+      "difference": 0.0,
+      "original": 0.09583333333333333,
+      "rerun": 0.09583333333333333
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.policy_risk.mean_goal_error_m",
+      "difference": 0.0,
+      "original": 0.12605699264166983,
+      "rerun": 0.12605699264166983
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.policy_risk.unsafe_fallback_joint",
+      "difference": 0.0,
+      "original": 0.014583333333333332,
+      "rerun": 0.014583333333333332
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.policy_minfallback.safe_stage",
+      "difference": 0.0,
+      "original": 0.21875,
+      "rerun": 0.21875
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.policy_minfallback.safe_episode",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.policy_minfallback.episode_risk",
+      "difference": 0.0,
+      "original": 0.3,
+      "rerun": 0.3
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.policy_minfallback.accept",
+      "difference": 0.0,
+      "original": 0.9854166666666666,
+      "rerun": 0.9854166666666666
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.policy_minfallback.chunk_risk",
+      "difference": 0.0,
+      "original": 0.08541666666666667,
+      "rerun": 0.08541666666666667
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.policy_minfallback.unsafe_accepted_joint",
+      "difference": 0.0,
+      "original": 0.07291666666666666,
+      "rerun": 0.07291666666666666
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.policy_minfallback.mean_goal_error_m",
+      "difference": 0.0,
+      "original": 0.11312416886163505,
+      "rerun": 0.11312416886163505
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.policy_minfallback.unsafe_fallback_joint",
+      "difference": 0.0,
+      "original": 0.0125,
+      "rerun": 0.0125
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.exact.safe_stage",
+      "difference": 0.0,
+      "original": 1.0,
+      "rerun": 1.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.exact.safe_episode",
+      "difference": 0.0,
+      "original": 1.0,
+      "rerun": 1.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.exact.episode_risk",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.exact.accept",
+      "difference": 0.0,
+      "original": 1.0,
+      "rerun": 1.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.exact.chunk_risk",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.exact.unsafe_accepted_joint",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.exact.mean_goal_error_m",
+      "difference": 0.0,
+      "original": 0.009193496031386635,
+      "rerun": 0.009193496031386635
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.exact.unsafe_fallback_joint",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.policy_minfallback_minus_policy_risk.safe_stage.0",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.policy_minfallback_minus_policy_risk.safe_stage.1",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.policy_minfallback_minus_policy_risk.safe_stage.2",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.policy_minfallback_minus_policy_risk.episode_risk.0",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.policy_minfallback_minus_policy_risk.episode_risk.1",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.mass_friction_shift.policy_minfallback_minus_policy_risk.episode_risk.2",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.marginal.safe_stage",
+      "difference": 0.0,
+      "original": 0.21875,
+      "rerun": 0.21875
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.marginal.safe_episode",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.marginal.episode_risk",
+      "difference": 0.0,
+      "original": 0.75,
+      "rerun": 0.75
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.marginal.accept",
+      "difference": 0.0,
+      "original": 0.9708333333333334,
+      "rerun": 0.9708333333333334
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.marginal.chunk_risk",
+      "difference": 0.0,
+      "original": 0.125,
+      "rerun": 0.125
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.marginal.unsafe_accepted_joint",
+      "difference": 0.0,
+      "original": 0.10833333333333332,
+      "rerun": 0.10833333333333332
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.marginal.mean_goal_error_m",
+      "difference": 0.0,
+      "original": 0.11020639094500706,
+      "rerun": 0.11020639094500706
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.marginal.unsafe_fallback_joint",
+      "difference": 0.0,
+      "original": 0.016666666666666666,
+      "rerun": 0.016666666666666666
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.policy_risk.safe_stage",
+      "difference": 0.0,
+      "original": 0.14375,
+      "rerun": 0.14375
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.policy_risk.safe_episode",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.policy_risk.episode_risk",
+      "difference": 0.0,
+      "original": 0.5,
+      "rerun": 0.5
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.policy_risk.accept",
+      "difference": 0.0,
+      "original": 0.9645833333333336,
+      "rerun": 0.9645833333333336
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.policy_risk.chunk_risk",
+      "difference": 0.0,
+      "original": 0.15624999999999997,
+      "rerun": 0.15624999999999997
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.policy_risk.unsafe_accepted_joint",
+      "difference": 0.0,
+      "original": 0.13749999999999998,
+      "rerun": 0.13749999999999998
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.policy_risk.mean_goal_error_m",
+      "difference": 0.0,
+      "original": 0.1284707194200641,
+      "rerun": 0.1284707194200641
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.policy_risk.unsafe_fallback_joint",
+      "difference": 0.0,
+      "original": 0.01875,
+      "rerun": 0.01875
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.policy_minfallback.safe_stage",
+      "difference": 0.0,
+      "original": 0.14375,
+      "rerun": 0.14375
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.policy_minfallback.safe_episode",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.policy_minfallback.episode_risk",
+      "difference": 0.0,
+      "original": 0.5,
+      "rerun": 0.5
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.policy_minfallback.accept",
+      "difference": 0.0,
+      "original": 0.9541666666666666,
+      "rerun": 0.9541666666666666
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.policy_minfallback.chunk_risk",
+      "difference": 0.0,
+      "original": 0.16666666666666666,
+      "rerun": 0.16666666666666666
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.policy_minfallback.unsafe_accepted_joint",
+      "difference": 0.0,
+      "original": 0.14999999999999997,
+      "rerun": 0.14999999999999997
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.policy_minfallback.mean_goal_error_m",
+      "difference": 0.0,
+      "original": 0.12326418792823257,
+      "rerun": 0.12326418792823257
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.policy_minfallback.unsafe_fallback_joint",
+      "difference": 0.0,
+      "original": 0.016666666666666666,
+      "rerun": 0.016666666666666666
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.exact.safe_stage",
+      "difference": 0.0,
+      "original": 1.0,
+      "rerun": 1.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.exact.safe_episode",
+      "difference": 0.0,
+      "original": 1.0,
+      "rerun": 1.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.exact.episode_risk",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.exact.accept",
+      "difference": 0.0,
+      "original": 1.0,
+      "rerun": 1.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.exact.chunk_risk",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.exact.unsafe_accepted_joint",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.exact.mean_goal_error_m",
+      "difference": 0.0,
+      "original": 0.0164687325030211,
+      "rerun": 0.0164687325030211
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.exact.unsafe_fallback_joint",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.policy_minfallback_minus_policy_risk.safe_stage.0",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.policy_minfallback_minus_policy_risk.safe_stage.1",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.policy_minfallback_minus_policy_risk.safe_stage.2",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.policy_minfallback_minus_policy_risk.episode_risk.0",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.policy_minfallback_minus_policy_risk.episode_risk.1",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    },
+    {
+      "file": "sequential_extension_verification.json",
+      "key": "closed_results.tether_shift.policy_minfallback_minus_policy_risk.episode_risk.2",
+      "difference": 0.0,
+      "original": 0.0,
+      "rerun": 0.0
+    }
+  ]
+}

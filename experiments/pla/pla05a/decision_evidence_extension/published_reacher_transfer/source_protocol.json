@@ -1,0 +1,12 @@
+{
+ "study":"Independent criterion transfer using publisher-released source contexts; custom direct dm_control execution and endpoint-plus-hold scoring, not the original PreplayWM wrapper/paper evaluator or new unseen benchmark.",
+ "source":"https://huggingface.co/datasets/Zihan-Zoe/PreplayWM-OOD/resolve/cd14112f9adcca4af9fe2e5caf6893c565f4214d/suites/reacher_2c_ood_2x_damping.json",
+ "git_blob_sha1":"c241685b08c020fbf01712d71f08cd1dadfa233e",
+ "source_cases":"All 50 numbered cases, original start_qpos/start_qvel and goal_qpos; publisher doubled joint damping. These cases have appeared in prior WorldEvidence analyses. No fitting or tuning on them.",
+ "execution":"Direct native dm_control Reacher-hard 1.0.54 with MuJoCo 4.2.0; official published wrapper typically repeats native steps twice, here 100 individual native controls (same budget all arms), final 8 torque-zero controls; only original start and goal plus damping multiplier transferred. Target rendered at forward kinematic position of original goal.",
+ "predictor":"Same frozen nominal model; receives observed joint qpos,qvel and task goal_qpos. No OOD dynamics given to predictor.",
+ "candidate_menu":"Same 169 candidate pairs of two repeated actions, each block two native steps; 8 zero-control prediction continuation; same 45 replans, final active pair scored hold-only for all arms.",
+ "ranking":"Endpoint wrapped joint-space error at control 4; hold-only error at control 12; joint arithmetic mean of both. Identical prediction budget. Exact same objective principle as independent official environment experiment.",
+ "primary":"Terminal wrapped joint-angle error <= 0.15 rad and sustained error <= 0.15 rad at all final 8 zero controls (local criterion in prior WorldEvidence source audits, not official PreplayWM success criterion). Secondary mean terminal angle error and prehold angle error, sustained native reward and endpoint distance reported separately.",
+ "analysis":"All source cases paired across arms, no exclusion based on results, 95% context-level paired t confidence intervals. Exact replay of every native integration state and candidate cost. Development verified on independent official source seeds, no tuning on source case outcomes."
+}

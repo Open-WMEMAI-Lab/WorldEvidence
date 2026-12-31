@@ -1,0 +1,10 @@
+{
+  "archive": "worldevidence-live-v5-evaluation.zip",
+  "sha256": "f689b0d580a50c63761e834499774c49f8d75339b7a919d722d357c6dccc8b65",
+  "members": {
+    "summary.json": "ddb867ce6e59d1fe828c1bd158f45b934f34b35914990ba823c65f634eaded20",
+    "records.csv": "d1fe93be37d56926204b89862dec22898e96eaa33baffc8a7d22dcae72a20809",
+    "settings.json": "ecbfd3f5132a6a984b42bba2e270b54d51c14024790fe9803ac611d9ed6c981a"
+  },
+  "source_path": "config/reproduction/reports/worldevidence-live-v5-evaluation.zip"
+}

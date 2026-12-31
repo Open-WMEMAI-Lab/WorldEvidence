@@ -1,0 +1,55 @@
+{
+  "model": "GAWM",
+  "checkpoint_sha256": "fad66d19c888b01a483d1571d967aa5c67c6c69d1d11a563bea2d1c5e5bc19a4",
+  "frozen_state_sha256": "746f016865717e6430662a93b19a8f5cf8ce9ffd12931d517f8563065507f7e2",
+  "branch_sha256": "8007ba39652843a24bc8a5c5104b66c5ec644346ecaca22befbe8b24c4f21b52",
+  "source_units": "Euclidean terminal position error px, criterion <16px; no hardware or full CEM claim",
+  "methods": {
+    "native_author_state": {
+      "terminal_error_source_units": 74.17274455898246,
+      "regret_source_units": 1.0091309897163807,
+      "oracle_error_source_units": 73.16361356926606,
+      "spearman_rho": 0.873182002825805,
+      "success_count_lt16px": 0
+    },
+    "native_latent": {
+      "terminal_error_source_units": 85.67445232521962,
+      "regret_source_units": 12.51083875595356,
+      "oracle_error_source_units": 73.16361356926606,
+      "spearman_rho": 0.618892979742509,
+      "success_count_lt16px": 0
+    },
+    "observed_gain_author_state": {
+      "terminal_error_source_units": 74.17274455898246,
+      "regret_source_units": 1.0091309897163807,
+      "oracle_error_source_units": 73.16361356926606,
+      "spearman_rho": 0.8757303204756293,
+      "success_count_lt16px": 0
+    },
+    "observed_gain_latent": {
+      "terminal_error_source_units": 85.67445232521962,
+      "regret_source_units": 12.51083875595356,
+      "oracle_error_source_units": 73.16361356926606,
+      "spearman_rho": 0.6197102225369822,
+      "success_count_lt16px": 0
+    }
+  },
+  "paired_regret_reduction_latent": {
+    "mean": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "improved": 0,
+    "worsened": 0
+  },
+  "paired_regret_reduction_author_state": {
+    "mean": 0.0,
+    "ci95": [
+      0.0,
+      0.0
+    ],
+    "improved": 0,
+    "worsened": 0
+  }
+}

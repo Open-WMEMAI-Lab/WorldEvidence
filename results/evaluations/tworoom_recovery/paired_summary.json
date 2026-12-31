@@ -1,0 +1,52 @@
+{
+  "terminal_success": {
+    "nominal_mean": 0.2,
+    "source_ood_mean": 0.04,
+    "paired_ood_minus_nominal": -0.16,
+    "paired_case_bootstrap_95pct": [
+      -0.26,
+      -0.06
+    ],
+    "n_pairs": 50
+  },
+  "ever_success": {
+    "nominal_mean": 0.44,
+    "source_ood_mean": 0.1,
+    "paired_ood_minus_nominal": -0.34,
+    "paired_case_bootstrap_95pct": [
+      -0.48,
+      -0.22
+    ],
+    "n_pairs": 50
+  },
+  "sustained_final10": {
+    "nominal_mean": 0.16,
+    "source_ood_mean": 0.04,
+    "paired_ood_minus_nominal": -0.12,
+    "paired_case_bootstrap_95pct": [
+      -0.22,
+      -0.04
+    ],
+    "n_pairs": 50
+  },
+  "terminal_joint_position_error_px": {
+    "nominal_mean": 59.42288239716513,
+    "source_ood_mean": 120.15879125008004,
+    "paired_ood_minus_nominal": 60.73590885291492,
+    "paired_case_bootstrap_95pct": [
+      36.739747449428364,
+      84.0427665207771
+    ],
+    "n_pairs": 50
+  },
+  "barrier_hits": {
+    "nominal_mean": 0.0,
+    "source_ood_mean": 34.26,
+    "paired_ood_minus_nominal": 34.26,
+    "paired_case_bootstrap_95pct": [
+      23.76,
+      45.500499999999995
+    ],
+    "n_pairs": 50
+  }
+}

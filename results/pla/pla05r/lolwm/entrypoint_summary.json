@@ -1,0 +1,34 @@
+{
+  "completed_episodes": 4,
+  "frozen_tensor_hash_match": true,
+  "metrics": {
+    "1.0x_native_hierarchy": {
+      "mean_final_rad": 3.195837550940425,
+      "mean_minimum_rad": 3.141085062938403,
+      "ever_0p15": 0,
+      "terminal_0p15": 0,
+      "high_level_replans": 1
+    },
+    "1.0x_low_level_only": {
+      "mean_final_rad": 3.215372142723662,
+      "mean_minimum_rad": 3.0848425198196723,
+      "ever_0p15": 0,
+      "terminal_0p15": 0,
+      "high_level_replans": 0
+    },
+    "2.0x_native_hierarchy": {
+      "mean_final_rad": 3.073106136606403,
+      "mean_minimum_rad": 3.073106136606403,
+      "ever_0p15": 0,
+      "terminal_0p15": 0,
+      "high_level_replans": 1
+    },
+    "2.0x_low_level_only": {
+      "mean_final_rad": 3.1953018194158984,
+      "mean_minimum_rad": 3.103861451789123,
+      "ever_0p15": 0,
+      "terminal_0p15": 0,
+      "high_level_replans": 0
+    }
+  }
+}

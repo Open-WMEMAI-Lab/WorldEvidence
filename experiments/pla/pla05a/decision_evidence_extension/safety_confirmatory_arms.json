@@ -1,0 +1,16 @@
+{
+  "endpoint": {
+    "score": "endpoint"
+  },
+  "phase": {
+    "score": "joint",
+    "phase": true
+  },
+  "adaptive_robust": {
+    "score": "joint",
+    "phase": true,
+    "speed_buffer": 0.04,
+    "adaptive": true,
+    "robust": true
+  }
+}

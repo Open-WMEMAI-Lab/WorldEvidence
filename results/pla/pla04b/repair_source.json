@@ -1,0 +1,14 @@
+{
+  "archive": "WorldEvidence_PLA04B_ReachabilityRepair_Complete.zip",
+  "sha256": "49864c87d5f1d25f28c612a2c108079c9d7364f78dbccd22e0b4703ec4eac24f",
+  "files": {
+    "repair/summary.json": {
+      "member": "repair/evaluation.json",
+      "sha256": "1583511588b888d0a9ea7b5b8309d085c26ec5cac920eb88ef605f4035630b67"
+    },
+    "repair/verification.json": {
+      "member": "repair/verification.json",
+      "sha256": "8ec9c65350a962ef25fa44b1dc8b4297af2c3009c83aaa676606e68c2a8e4cd2"
+    }
+  }
+}

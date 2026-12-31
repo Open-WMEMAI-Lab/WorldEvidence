@@ -1,0 +1,11 @@
+{
+  "title":"Decision value of passive-settling evidence at identical interaction budget",
+  "development_seeds":[98700,98701,98702,98703,98704,98705,98706,98707],
+  "test_seeds":[99700,99701,99702,99703,99704,99705,99706,99707,99708,99709,99710,99711,99712,99713,99714,99715,99716,99717,99718,99719,99720,99721,99722,99723,99724,99725,99726,99727,99728,99729,99730,99731],
+  "domains":["cylinder","tether"],
+  "controls":"Identical sample of mass/friction/damping and object shape across the two domains; the only mechanism contrast is restoring stiffness 0 or 2 N/m. Identical reset state, same four fixed active commands and four zeros with identical force norm and duration budgets; pre-wait, interleaved and settling differ only in ordering. Source-only has no probe and is not an equal-data comparator. The batch update is order invariant given the collected transition rows. All arms evaluate the same 289 active action pairs and six subsequent zeros for four goal queries specified independently of acquired transitions, with the same trained source bank and fit strength. The actual menu is executed in a copied native state, independent of the probe. No target outcomes or hidden dynamics enter fitting. No task data is presented as hardware data.",
+  "ridge":0.05,
+  "primary":"tether domain paired actual finite-menu regret (goal-cost position error plus 0.12 velocity norm plus 5 times observed microstep constraint violation), settling versus both pre-wait and interleaved",
+  "secondary":"terminal position error, safe goal fraction, selected path risk, actual probe risk, same-optimal-action query count across matched mechanism pair; context is interval unit",
+  "analysis":"No parameter selection or test tuning. All modes, arms and fixed goals reported. Native counterfactual finite-menu value is not online long-horizon completion; source-only is a reference, not matched sample comparator."
+}

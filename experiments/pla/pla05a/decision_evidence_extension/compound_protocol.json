@@ -1,0 +1,22 @@
+{
+  "title":"Causal residual calibration and phase-specific constraint scoring in compound physical shift",
+  "design":"Source bank is the exact prior WorldEvidence PLA05A bank. Candidate sequence enumeration, four mode hypotheses, number of predicted transitions, observations and physical control budgets are matched. Local residual correction uses recent position, velocity and action observations only; scores are changed without using true dynamics.",
+  "dev_seeds":[96700,96701,96702,96703,96704,96705,96706,96707,96708,96709,96710,96711],
+  "test_seeds":[97700,97701,97702,97703,97704,97705,97706,97707,97708,97709,97710,97711,97712,97713,97714,97715,97716,97717,97718,97719,97720,97721,97722,97723,97724,97725,97726,97727,97728,97729,97730,97731,97732,97733,97734,97735,97736,97737,97738,97739],
+  "dev_cohorts":["compound"],
+  "test_cohorts":["compound","parameter"],
+  "development_arms":{
+    "endpoint":{"score":"endpoint"},
+    "joint":{"score":"joint"},
+    "phase":{"score":"joint","phase":true},
+    "local8":{"score":"joint","local":true,"lambda":0.05,"window":8},
+    "local24":{"score":"joint","local":true,"lambda":0.05,"window":24},
+    "phase_local8":{"score":"joint","local":true,"lambda":0.05,"window":8,"phase":true},
+    "phase_local24":{"score":"joint","local":true,"lambda":0.05,"window":24,"phase":true},
+    "phase_local24_margin":{"score":"joint","local":true,"lambda":0.05,"window":24,"phase":true,"margin":0.012}
+  },
+  "selection_rule":"Use development cohort only. Select highest mean safe stage fraction among candidates with risk rate at most endpoint plus one development episode; break ties by full episode fraction then terminal error then name. If none qualifies, use maximum safe stages and report constraint regression. Include endpoint, joint, selected candidate and the constituent phase-only or local-only ablations as applicable. Freeze selected arms before viewing test.",
+  "primary":"compound safe stage fraction paired contrast between selected arm and both endpoint and joint",
+  "secondary":"full eight-stage completion, any native microstep violation, terminal error, pause drift, prediction count, actual selection time on compound and parameter shifts",
+  "analysis":"paired Student-t 95% intervals across independently seeded contexts; all confirmed arm results preserved, no test retuning. Phase-specific score screens only predicted executed prefix prior to mandatory actual hold; hold loss remains in score. At the last active pair all arms screen full mandatory hold. No hardware safety claim."
+}

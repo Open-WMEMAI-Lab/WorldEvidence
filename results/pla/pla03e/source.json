@@ -1,0 +1,18 @@
+{
+  "archive": "WorldEvidence_PLA03E_Complete.zip",
+  "sha256": "ad466a2d6a547106a660b7d43cd069ccbe2d046b9c57e45363351bae13478f6a",
+  "files": {
+    "summary.json": {
+      "member": "WorldEvidence_PLA03E/results/analysis.json",
+      "sha256": "e6a409f51a48571e2f61f15996b358b1ac890c9771fb1c2210cc0331ea0652b9"
+    },
+    "probe_sensitivity.json": {
+      "member": "WorldEvidence_PLA03E/results/balanced_probe_sensitivity.json",
+      "sha256": "186f77a1fb8b906c5955d4d2ba215485814a8f79bce22228bb8e9cd3d69815b9"
+    },
+    "metrics.csv": {
+      "member": "WorldEvidence_PLA03E/results/metrics.csv",
+      "sha256": "d2a328a70aa44664cb3edff9a94c4dd1a5fbafe39f15e05c539838a73d10dc76"
+    }
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "contexts": 64,
+  "methods": {
+    "fixed_nominal": {
+      "mean_terminal_mm": 20.80847471278048,
+      "success_10mm": 0.328125,
+      "mean_replan_error_mm": 39.43192978342136,
+      "fallback_replans": 0,
+      "mean_tau_error_s": 0.056835479180240324,
+      "mean_activation_error_N": 0.5349792541676127
+    },
+    "all_history": {
+      "mean_terminal_mm": 20.91772304621482,
+      "success_10mm": 0.28125,
+      "mean_replan_error_mm": 39.582131524034146,
+      "fallback_replans": 0,
+      "mean_tau_error_s": 0.07474035409746617,
+      "mean_activation_error_N": 0.379779772975172
+    },
+    "recent_unmasked": {
+      "mean_terminal_mm": 22.07036725705877,
+      "success_10mm": 0.28125,
+      "mean_replan_error_mm": 39.02515725926478,
+      "fallback_replans": 0,
+      "mean_tau_error_s": 0.06379044223932995,
+      "mean_activation_error_N": 0.5541378424841374
+    },
+    "recent_contact_free": {
+      "mean_terminal_mm": 20.267968137000928,
+      "success_10mm": 0.3125,
+      "mean_replan_error_mm": 38.96526098167161,
+      "fallback_replans": 135,
+      "mean_tau_error_s": 0.05116500717627526,
+      "mean_activation_error_N": 0.196278722972583
+    },
+    "recent_ensemble": {
+      "mean_terminal_mm": 20.267968137000928,
+      "success_10mm": 0.3125,
+      "mean_replan_error_mm": 38.96526098167161,
+      "fallback_replans": 135,
+      "mean_tau_error_s": 0.05108953108587896,
+      "mean_activation_error_N": 0.1960874360218486
+    },
+    "oracle": {
+      "mean_terminal_mm": 17.712756470488937,
+      "success_10mm": 0.375,
+      "mean_replan_error_mm": 38.04857888457996,
+      "fallback_replans": 0,
+      "mean_tau_error_s": 1.951563910473908e-18,
+      "mean_activation_error_N": 4.233455412706847e-17
+    }
+  },
+  "comparison_to_fixed": {
+    "all_history": {
+      "fixed_minus_method_mm": -0.10924833343434043,
+      "paired_ci95_mm": [
+        -1.6551131248344397,
+        1.8084460578485284
+      ]
+    },
+    "recent_unmasked": {
+      "fixed_minus_method_mm": -1.261892544278291,
+      "paired_ci95_mm": [
+        -3.2878252984221104,
+        0.7746157622500004
+      ]
+    },
+    "recent_contact_free": {
+      "fixed_minus_method_mm": 0.5405065757795496,
+      "paired_ci95_mm": [
+        -0.9061428765429748,
+        2.0024807017264257
+      ]
+    },
+    "recent_ensemble": {
+      "fixed_minus_method_mm": 0.5405065757795496,
+      "paired_ci95_mm": [
+        -0.9061428765429748,
+        2.0024807017264257
+      ]
+    },
+    "oracle": {
+      "fixed_minus_method_mm": 3.0957182422915395,
+      "paired_ci95_mm": [
+        1.6867507345989756,
+        4.564768062685361
+      ]
+    }
+  },
+  "planning_rollouts": 57600,
+  "mujoco": "3.3.0"
+}

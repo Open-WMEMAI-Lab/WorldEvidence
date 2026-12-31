@@ -1,0 +1,7 @@
+{
+  "episodes": 36,
+  "macros": 8640,
+  "microsteps": 259200,
+  "python_checks": 576,
+  "exact_replay": true
+}

@@ -1,0 +1,1298 @@
+[
+  {
+    "task": "push-v3",
+    "context": 0,
+    "repeat": 1,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.009972263094856416
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.014780333392683247
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.021416534755554363
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0015950766177171229,
+    "sampled_peak_contact_N": 745.9931386987017,
+    "steps": 380
+  },
+  {
+    "task": "push-v3",
+    "context": 0,
+    "repeat": 4,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.01142269017559373
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.014245664544355776
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.021648973039732598
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0013375201220457097,
+    "sampled_peak_contact_N": 704.8645793939008,
+    "steps": 380
+  },
+  {
+    "task": "push-v3",
+    "context": 1,
+    "repeat": 1,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.0066043025003330105
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.003041702177232842
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.016189591338849566
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.000878552580770002,
+    "sampled_peak_contact_N": 767.3224616558506,
+    "steps": 380
+  },
+  {
+    "task": "push-v3",
+    "context": 1,
+    "repeat": 4,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.009226118013663187
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.005843210337733339
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.017122595243580018
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0009350348843072807,
+    "sampled_peak_contact_N": 752.6595387799878,
+    "steps": 380
+  },
+  {
+    "task": "push-v3",
+    "context": 2,
+    "repeat": 1,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.017850726502029783
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.007738019606557935
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.006512288040939621
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0008015879640729875,
+    "sampled_peak_contact_N": 720.8491888669515,
+    "steps": 380
+  },
+  {
+    "task": "push-v3",
+    "context": 2,
+    "repeat": 4,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.019451919982469174
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.008011100799956674
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.00637789307578776
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0006857911268399579,
+    "sampled_peak_contact_N": 704.9388471872302,
+    "steps": 380
+  },
+  {
+    "task": "push-v3",
+    "context": 3,
+    "repeat": 1,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.008059699680597148
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.009580455132139343
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.0030875232295288677
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0018526072712553316,
+    "sampled_peak_contact_N": 742.7109090354861,
+    "steps": 380
+  },
+  {
+    "task": "push-v3",
+    "context": 3,
+    "repeat": 4,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.010447941184374858
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.012267517819578964
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.005245471156633426
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0017411472835104538,
+    "sampled_peak_contact_N": 751.9736591717547,
+    "steps": 380
+  },
+  {
+    "task": "push-v3",
+    "context": 4,
+    "repeat": 1,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.022344289422991784
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.006555027127910372
+      },
+      {
+        "ever": true,
+        "final": false,
+        "final_distance": 0.059726608965133696
+      }
+    ],
+    "all_final": false,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0009783307591028278,
+    "sampled_peak_contact_N": 769.6665561455043,
+    "steps": 380
+  },
+  {
+    "task": "push-v3",
+    "context": 4,
+    "repeat": 4,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.024346079889884978
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.007371575397577294
+      },
+      {
+        "ever": true,
+        "final": false,
+        "final_distance": 0.05858002728866574
+      }
+    ],
+    "all_final": false,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0008628795056756973,
+    "sampled_peak_contact_N": 705.6643370369515,
+    "steps": 380
+  },
+  {
+    "task": "push-v3",
+    "context": 5,
+    "repeat": 1,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.007494749878902926
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.011966393338894495
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.007252941683986676
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.00251398308530555,
+    "sampled_peak_contact_N": 763.5428825651653,
+    "steps": 380
+  },
+  {
+    "task": "push-v3",
+    "context": 5,
+    "repeat": 4,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.008970473231009841
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.010166608148979472
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.006029687537158754
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.002150910300309218,
+    "sampled_peak_contact_N": 787.4260990148729,
+    "steps": 380
+  },
+  {
+    "task": "push-v3",
+    "context": 6,
+    "repeat": 1,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.00770363113943538
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.01584155044119484
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.003140230191626504
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0026466453318419974,
+    "sampled_peak_contact_N": 718.5185651624114,
+    "steps": 380
+  },
+  {
+    "task": "push-v3",
+    "context": 6,
+    "repeat": 4,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.009999277261021476
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.018580347746018352
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.004080305721081467
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0024886030605335064,
+    "sampled_peak_contact_N": 787.2516007145176,
+    "steps": 380
+  },
+  {
+    "task": "push-v3",
+    "context": 7,
+    "repeat": 1,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.01609496971807308
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.01195169169362486
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.011829925252191873
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0006963186848235698,
+    "sampled_peak_contact_N": 739.6391284628447,
+    "steps": 380
+  },
+  {
+    "task": "push-v3",
+    "context": 7,
+    "repeat": 4,
+    "stages": [
+      {
+        "ever": true,
+        "final": false,
+        "final_distance": 0.12621535847428855
+      },
+      {
+        "ever": false,
+        "final": false,
+        "final_distance": 0.07059767434307956
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04353695974696394
+      }
+    ],
+    "all_final": false,
+    "all_ever": false,
+    "pause_max_obj_drift_m": 0.04447416300611366,
+    "sampled_peak_contact_N": 719.8620083945032,
+    "steps": 380
+  },
+  {
+    "task": "push-v3",
+    "context": 8,
+    "repeat": 1,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.00792143538799262
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.009990284888990224
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.029634009783000206
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.002143388646092132,
+    "sampled_peak_contact_N": 735.5703469248463,
+    "steps": 380
+  },
+  {
+    "task": "push-v3",
+    "context": 8,
+    "repeat": 4,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.009382814948395705
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.012679756567479971
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.030633138770873643
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.001795601813988812,
+    "sampled_peak_contact_N": 786.8012952872948,
+    "steps": 380
+  },
+  {
+    "task": "push-v3",
+    "context": 9,
+    "repeat": 1,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.033371452032563496
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.0127994997731013
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.012144455732385262
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0017124098106952137,
+    "sampled_peak_contact_N": 714.4076051394953,
+    "steps": 380
+  },
+  {
+    "task": "push-v3",
+    "context": 9,
+    "repeat": 4,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.03554501188835247
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.013969146238386987
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.012820753836978277
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.001767800957324732,
+    "sampled_peak_contact_N": 726.2747627079613,
+    "steps": 380
+  },
+  {
+    "task": "push-v3",
+    "context": 10,
+    "repeat": 1,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.01114408054443849
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.010257402251643252
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.029379479463109967
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.001743587268987802,
+    "sampled_peak_contact_N": 723.6945651979388,
+    "steps": 380
+  },
+  {
+    "task": "push-v3",
+    "context": 10,
+    "repeat": 4,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.014380338233479312
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.00904457266244434
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.02901619344590661
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0015335260180792596,
+    "sampled_peak_contact_N": 791.4460549816506,
+    "steps": 380
+  },
+  {
+    "task": "push-v3",
+    "context": 11,
+    "repeat": 1,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.015204035891667713
+      },
+      {
+        "ever": true,
+        "final": false,
+        "final_distance": 0.123130969349765
+      },
+      {
+        "ever": false,
+        "final": false,
+        "final_distance": 0.2853545204879901
+      }
+    ],
+    "all_final": false,
+    "all_ever": false,
+    "pause_max_obj_drift_m": 0.0010935734989182327,
+    "sampled_peak_contact_N": 732.9172312143635,
+    "steps": 380
+  },
+  {
+    "task": "push-v3",
+    "context": 11,
+    "repeat": 4,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.029104445868877806
+      },
+      {
+        "ever": false,
+        "final": false,
+        "final_distance": 0.05641916433094096
+      },
+      {
+        "ever": true,
+        "final": false,
+        "final_distance": 0.05236810452538867
+      }
+    ],
+    "all_final": false,
+    "all_ever": false,
+    "pause_max_obj_drift_m": 0.02220525411417729,
+    "sampled_peak_contact_N": 723.8709679535226,
+    "steps": 380
+  },
+  {
+    "task": "pick-place-v3",
+    "context": 0,
+    "repeat": 1,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.042260555712930775
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.044747323699758104
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.03835606777463125
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0007430675926502138,
+    "sampled_peak_contact_N": 1294.2862179012893,
+    "steps": 380
+  },
+  {
+    "task": "pick-place-v3",
+    "context": 0,
+    "repeat": 4,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.033365974108317584
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.03578278002327047
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.03298828103761325
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0005492012391238523,
+    "sampled_peak_contact_N": 1345.9666691872092,
+    "steps": 380
+  },
+  {
+    "task": "pick-place-v3",
+    "context": 1,
+    "repeat": 1,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.041862269727391384
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04504387933783627
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.029911856271283285
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0012336586165306567,
+    "sampled_peak_contact_N": 1310.7151325410584,
+    "steps": 380
+  },
+  {
+    "task": "pick-place-v3",
+    "context": 1,
+    "repeat": 4,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.036536555435689615
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.0401490142449179
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.027689451605684177
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.001830843925861281,
+    "sampled_peak_contact_N": 1334.2889695988322,
+    "steps": 380
+  },
+  {
+    "task": "pick-place-v3",
+    "context": 2,
+    "repeat": 1,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04386734191657077
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04577479754147605
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04829812382098121
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0021963506127816684,
+    "sampled_peak_contact_N": 1255.762543986922,
+    "steps": 380
+  },
+  {
+    "task": "pick-place-v3",
+    "context": 2,
+    "repeat": 4,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.03851848274715322
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.040248977509089796
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04280515331179072
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0019515891597255372,
+    "sampled_peak_contact_N": 1297.4361532964674,
+    "steps": 380
+  },
+  {
+    "task": "pick-place-v3",
+    "context": 3,
+    "repeat": 1,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04059271448709767
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04460765786388341
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04700988783737098
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0007050240052411191,
+    "sampled_peak_contact_N": 1316.3533096970857,
+    "steps": 380
+  },
+  {
+    "task": "pick-place-v3",
+    "context": 3,
+    "repeat": 4,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.03592868362784322
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04006067020068786
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04247313747048159
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0005296679211546898,
+    "sampled_peak_contact_N": 1307.243707242283,
+    "steps": 380
+  },
+  {
+    "task": "pick-place-v3",
+    "context": 4,
+    "repeat": 1,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04427830925750438
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.03076942895196151
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04186676381572806
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.003844234847158434,
+    "sampled_peak_contact_N": 1251.2499359349383,
+    "steps": 380
+  },
+  {
+    "task": "pick-place-v3",
+    "context": 4,
+    "repeat": 4,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.03821822348707625
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.030471978288666282
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.040746072145560884
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0037074804340263045,
+    "sampled_peak_contact_N": 1266.7970081838778,
+    "steps": 380
+  },
+  {
+    "task": "pick-place-v3",
+    "context": 5,
+    "repeat": 1,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04172719744561273
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04512574865578721
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04771093469610066
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0005209121592505454,
+    "sampled_peak_contact_N": 1301.7592731827053,
+    "steps": 380
+  },
+  {
+    "task": "pick-place-v3",
+    "context": 5,
+    "repeat": 4,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.03666314218247781
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.039893615985811905
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04230365614892755
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0004273179175629167,
+    "sampled_peak_contact_N": 1317.4698464211872,
+    "steps": 380
+  },
+  {
+    "task": "pick-place-v3",
+    "context": 6,
+    "repeat": 1,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04331411119603756
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04636099997844571
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.048488026619050745
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0005298856249505906,
+    "sampled_peak_contact_N": 1257.459221239293,
+    "steps": 380
+  },
+  {
+    "task": "pick-place-v3",
+    "context": 6,
+    "repeat": 4,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.03816378109910579
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04136012408318531
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04322684023903206
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0007257498029214899,
+    "sampled_peak_contact_N": 1315.638693897386,
+    "steps": 380
+  },
+  {
+    "task": "pick-place-v3",
+    "context": 7,
+    "repeat": 1,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04435789849619079
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04655783246402492
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.048955053611628135
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0016437526275378059,
+    "sampled_peak_contact_N": 1268.2808489253894,
+    "steps": 380
+  },
+  {
+    "task": "pick-place-v3",
+    "context": 7,
+    "repeat": 4,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.03886221529129755
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.040942231968502774
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04386804349693773
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.001436250972680187,
+    "sampled_peak_contact_N": 1283.4759080965537,
+    "steps": 380
+  },
+  {
+    "task": "pick-place-v3",
+    "context": 8,
+    "repeat": 1,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04410985657369813
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04383807649588678
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.047089528509543656
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0010980530072008114,
+    "sampled_peak_contact_N": 1234.3572328798984,
+    "steps": 380
+  },
+  {
+    "task": "pick-place-v3",
+    "context": 8,
+    "repeat": 4,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.03982533357437297
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.0392386465311795
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04291538422776683
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0009058039490022111,
+    "sampled_peak_contact_N": 1271.648305054246,
+    "steps": 380
+  },
+  {
+    "task": "pick-place-v3",
+    "context": 9,
+    "repeat": 1,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04559012718589094
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.047509566100847084
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.05002482769246346
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0015234893749941864,
+    "sampled_peak_contact_N": 1250.0229306752933,
+    "steps": 380
+  },
+  {
+    "task": "pick-place-v3",
+    "context": 9,
+    "repeat": 4,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.03682045220106306
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.03823745894322134
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04126315741193612
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.001407859141884767,
+    "sampled_peak_contact_N": 1335.5144335940895,
+    "steps": 380
+  },
+  {
+    "task": "pick-place-v3",
+    "context": 10,
+    "repeat": 1,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04293113051000147
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.044573536143233325
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04721856997203243
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.001212608725887644,
+    "sampled_peak_contact_N": 1322.4954235753808,
+    "steps": 380
+  },
+  {
+    "task": "pick-place-v3",
+    "context": 10,
+    "repeat": 4,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.036318891099317074
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.03710160928949535
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.03964023501843257
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.001049577177020829,
+    "sampled_peak_contact_N": 1338.6060365268886,
+    "steps": 380
+  },
+  {
+    "task": "pick-place-v3",
+    "context": 11,
+    "repeat": 1,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04493276892832392
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04671269742876839
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04901604093338713
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.001399813067082769,
+    "sampled_peak_contact_N": 1216.4345000214628,
+    "steps": 380
+  },
+  {
+    "task": "pick-place-v3",
+    "context": 11,
+    "repeat": 4,
+    "stages": [
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.03959372074886745
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.041319056426783414
+      },
+      {
+        "ever": true,
+        "final": true,
+        "final_distance": 0.04369399522666164
+      }
+    ],
+    "all_final": true,
+    "all_ever": true,
+    "pause_max_obj_drift_m": 0.0009763459905257105,
+    "sampled_peak_contact_N": 1217.2638911160798,
+    "steps": 380
+  }
+]

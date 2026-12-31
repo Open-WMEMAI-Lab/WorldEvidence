@@ -1,0 +1,251 @@
+{
+  "ID": {
+    "frozen": {
+      "contexts": 80,
+      "safe_initial": 75,
+      "contacts_present": 479,
+      "immediate": {
+        "accepted": 495,
+        "false_immediate": 36,
+        "false_recovery": 38,
+        "recovery_available": 460
+      },
+      "direct_recovery": {
+        "accepted": 494,
+        "false_immediate": 35,
+        "false_recovery": 37,
+        "recovery_available": 460
+      },
+      "explicit_witness": {
+        "accepted": 494,
+        "false_immediate": 35,
+        "false_recovery": 37,
+        "recovery_available": 460,
+        "chosen_witness_invalid": 37
+      },
+      "true_immediate_safe": 466,
+      "true_immediate_safe_without_backup": 6,
+      "immediate_safe_zero_tail_invalid": 159
+    },
+    "new_only": {
+      "contexts": 80,
+      "safe_initial": 75,
+      "contacts_present": 479,
+      "immediate": {
+        "accepted": 509,
+        "false_immediate": 44,
+        "false_recovery": 49,
+        "recovery_available": 460
+      },
+      "direct_recovery": {
+        "accepted": 509,
+        "false_immediate": 44,
+        "false_recovery": 49,
+        "recovery_available": 460
+      },
+      "explicit_witness": {
+        "accepted": 509,
+        "false_immediate": 44,
+        "false_recovery": 49,
+        "recovery_available": 460,
+        "chosen_witness_invalid": 49
+      },
+      "true_immediate_safe": 466,
+      "true_immediate_safe_without_backup": 6,
+      "immediate_safe_zero_tail_invalid": 159
+    },
+    "rehearsal": {
+      "contexts": 80,
+      "safe_initial": 75,
+      "contacts_present": 479,
+      "immediate": {
+        "accepted": 504,
+        "false_immediate": 41,
+        "false_recovery": 46,
+        "recovery_available": 460
+      },
+      "direct_recovery": {
+        "accepted": 499,
+        "false_immediate": 39,
+        "false_recovery": 42,
+        "recovery_available": 460
+      },
+      "explicit_witness": {
+        "accepted": 499,
+        "false_immediate": 39,
+        "false_recovery": 42,
+        "recovery_available": 460,
+        "chosen_witness_invalid": 42
+      },
+      "true_immediate_safe": 466,
+      "true_immediate_safe_without_backup": 6,
+      "immediate_safe_zero_tail_invalid": 159
+    }
+  },
+  "tether": {
+    "frozen": {
+      "contexts": 80,
+      "safe_initial": 77,
+      "contacts_present": 494,
+      "immediate": {
+        "accepted": 515,
+        "false_immediate": 14,
+        "false_recovery": 22,
+        "recovery_available": 497
+      },
+      "direct_recovery": {
+        "accepted": 511,
+        "false_immediate": 14,
+        "false_recovery": 20,
+        "recovery_available": 497
+      },
+      "explicit_witness": {
+        "accepted": 511,
+        "false_immediate": 14,
+        "false_recovery": 20,
+        "recovery_available": 497,
+        "chosen_witness_invalid": 20
+      },
+      "true_immediate_safe": 506,
+      "true_immediate_safe_without_backup": 9,
+      "immediate_safe_zero_tail_invalid": 174
+    },
+    "new_only": {
+      "contexts": 80,
+      "safe_initial": 77,
+      "contacts_present": 494,
+      "immediate": {
+        "accepted": 524,
+        "false_immediate": 21,
+        "false_recovery": 30,
+        "recovery_available": 497
+      },
+      "direct_recovery": {
+        "accepted": 521,
+        "false_immediate": 19,
+        "false_recovery": 28,
+        "recovery_available": 497
+      },
+      "explicit_witness": {
+        "accepted": 521,
+        "false_immediate": 19,
+        "false_recovery": 28,
+        "recovery_available": 497,
+        "chosen_witness_invalid": 28
+      },
+      "true_immediate_safe": 506,
+      "true_immediate_safe_without_backup": 9,
+      "immediate_safe_zero_tail_invalid": 174
+    },
+    "rehearsal": {
+      "contexts": 80,
+      "safe_initial": 77,
+      "contacts_present": 494,
+      "immediate": {
+        "accepted": 522,
+        "false_immediate": 19,
+        "false_recovery": 28,
+        "recovery_available": 497
+      },
+      "direct_recovery": {
+        "accepted": 514,
+        "false_immediate": 17,
+        "false_recovery": 23,
+        "recovery_available": 497
+      },
+      "explicit_witness": {
+        "accepted": 514,
+        "false_immediate": 17,
+        "false_recovery": 23,
+        "recovery_available": 497,
+        "chosen_witness_invalid": 23
+      },
+      "true_immediate_safe": 506,
+      "true_immediate_safe_without_backup": 9,
+      "immediate_safe_zero_tail_invalid": 174
+    }
+  },
+  "weak_pad": {
+    "frozen": {
+      "contexts": 80,
+      "safe_initial": 77,
+      "contacts_present": 495,
+      "immediate": {
+        "accepted": 521,
+        "false_immediate": 9,
+        "false_recovery": 15,
+        "recovery_available": 509
+      },
+      "direct_recovery": {
+        "accepted": 517,
+        "false_immediate": 8,
+        "false_recovery": 12,
+        "recovery_available": 509
+      },
+      "explicit_witness": {
+        "accepted": 517,
+        "false_immediate": 8,
+        "false_recovery": 12,
+        "recovery_available": 509,
+        "chosen_witness_invalid": 12
+      },
+      "true_immediate_safe": 516,
+      "true_immediate_safe_without_backup": 7,
+      "immediate_safe_zero_tail_invalid": 113
+    },
+    "new_only": {
+      "contexts": 80,
+      "safe_initial": 77,
+      "contacts_present": 495,
+      "immediate": {
+        "accepted": 532,
+        "false_immediate": 16,
+        "false_recovery": 23,
+        "recovery_available": 509
+      },
+      "direct_recovery": {
+        "accepted": 529,
+        "false_immediate": 13,
+        "false_recovery": 20,
+        "recovery_available": 509
+      },
+      "explicit_witness": {
+        "accepted": 529,
+        "false_immediate": 13,
+        "false_recovery": 20,
+        "recovery_available": 509,
+        "chosen_witness_invalid": 20
+      },
+      "true_immediate_safe": 516,
+      "true_immediate_safe_without_backup": 7,
+      "immediate_safe_zero_tail_invalid": 113
+    },
+    "rehearsal": {
+      "contexts": 80,
+      "safe_initial": 77,
+      "contacts_present": 495,
+      "immediate": {
+        "accepted": 529,
+        "false_immediate": 16,
+        "false_recovery": 22,
+        "recovery_available": 509
+      },
+      "direct_recovery": {
+        "accepted": 521,
+        "false_immediate": 11,
+        "false_recovery": 15,
+        "recovery_available": 509
+      },
+      "explicit_witness": {
+        "accepted": 521,
+        "false_immediate": 11,
+        "false_recovery": 15,
+        "recovery_available": 509,
+        "chosen_witness_invalid": 16
+      },
+      "true_immediate_safe": 516,
+      "true_immediate_safe_without_backup": 7,
+      "immediate_safe_zero_tail_invalid": 113
+    }
+  }
+}

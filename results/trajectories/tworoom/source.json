@@ -1,0 +1,72 @@
+{
+  "archive": "WorldEvidence_TwoRoom_Sparse_Boundary_60_Prospective.zip",
+  "archive_sha256": "f26261f6bf0ab0af7f41ae7b2882e4c4acc1290b6ae9db2cf9e8fe4ba1117dd7",
+  "npz_member": "sparse_tw/results/generated_compound_00_interval3.npz",
+  "npz_sha256": "a06c48589afeff9e5d4d0203b67768c875ea934021c207dc6b868ed7067a28e4",
+  "metadata_member": "sparse_tw/results/generated_compound_00_interval3.json",
+  "metadata_sha256": "db2abcc2d02bf963e09f7517cd5d7660d884ea8a0df14c20d163be1de1a0c3a0",
+  "case_source_sha256": "f43ddfb54a43b14a3520269e9c87c372d6d3cc5eabbc47cb2644e4be9accf0eb",
+  "case_sha256": "9ad8fe7b3190cd03855c4680943a05014cde5cfa2290019f071de0ae01e28452",
+  "case": {
+    "start": [
+      77.86748811213408,
+      159.28855029550263
+    ],
+    "goal": [
+      177.58887930819645,
+      152.9757664840786
+    ],
+    "wall_x": 112,
+    "door_y": 49,
+    "obstacle": {
+      "kind": "glass",
+      "center": [
+        77,
+        105.88751442255311
+      ],
+      "half_w": 30,
+      "half_h": 5
+    }
+  },
+  "audit": {
+    "cohort": "generated_compound",
+    "case": 0,
+    "method": "interval3",
+    "first_hit": 74,
+    "terminal": 9.887335611994448,
+    "minimum": 9.887335611994448,
+    "terminal_success": true,
+    "sustained": true,
+    "final_drift": 0,
+    "path_length": 360.00000762939453,
+    "active_commands": 75,
+    "actual_glass_hits": 3,
+    "max_pose_error": 0.03924117773356793,
+    "planning_time": 0.09981657200046357,
+    "tangent_actions": 9,
+    "boundary_probes": 3
+  },
+  "original_native_rgb_shape": [
+    102,
+    224,
+    224,
+    3
+  ],
+  "display_frames": 101,
+  "goal_frame_index": 101,
+  "display_dimensions": [
+    832,
+    608
+  ],
+  "playback_fps": 10,
+  "duration_sec": 10.1,
+  "video_sha256": "4d83b87c420d91aa9bae5660b13b65c54c8f98900767d0a416f96dc935cad0a3",
+  "rendering": "Original initial observation and every executed command observation 0–100 unmodified except 2x nearest-neighbor display scaling and H.264 compression; separate reference goal image; no synthetic/interpolated content. Playback speed editorial, not physical time. New simulated scenario not a publisher test case.",
+  "files": [
+    "rollout.mp4",
+    "preview.png",
+    "frames.npz",
+    "trace.json"
+  ],
+  "render_verification": "Byte-identical rendition regenerated from pinned source observations in the verified Linux environment."
+}

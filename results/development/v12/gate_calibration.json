@@ -1,0 +1,7274 @@
+[
+  {
+    "scope": "push_within",
+    "robot": 1,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "global",
+    "alpha": [
+      0.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.0066673978186372555,
+        0.0031555342112997427,
+        0.043259706969062485
+      ],
+      "selected": [
+        0.0066673978186372555,
+        0.0031555342112997427,
+        0.043259706969062485
+      ],
+      "calibration_low": 1899,
+      "calibration_high": 159
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 1,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      0.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.0066673978186372555,
+        0.0031555342112997422,
+        0.043259706969062485
+      ],
+      "selected": [
+        0.006636808502846887,
+        0.003128520745216282,
+        0.043208400250277806
+      ],
+      "calibration_low": 1899,
+      "calibration_high": 159
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 1,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "residual_only",
+    "alpha": [
+      0.0,
+      0.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.006667397818637255,
+        0.0031555342112997427,
+        0.043259706969062485
+      ],
+      "selected": [
+        0.006667397818637255,
+        0.0031555342112997427,
+        0.043259706969062485
+      ],
+      "calibration_low": 1899,
+      "calibration_high": 159
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 1,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "local",
+    "alpha": [
+      0.75,
+      0.5,
+      0.0,
+      0.25
+    ],
+    "calibration": {
+      "baseline": [
+        0.0066673978186372555,
+        0.0031555342112997427,
+        0.04325970696906249
+      ],
+      "selected": [
+        0.0066198028144905646,
+        0.003112961136023445,
+        0.04325935696749568
+      ],
+      "calibration_low": 1899,
+      "calibration_high": 159
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 1,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.006668475659732092,
+        0.0031146081057121526,
+        0.04391050699559398
+      ],
+      "selected": [
+        0.006622624936865881,
+        0.0030959407532689534,
+        0.043709687314599566
+      ],
+      "calibration_low": 1899,
+      "calibration_high": 159
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 1,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.006668475659732093,
+        0.003114608105712152,
+        0.04391050699559397
+      ],
+      "selected": [
+        0.006622624936865881,
+        0.0030959407532689534,
+        0.043709687314599566
+      ],
+      "calibration_low": 1899,
+      "calibration_high": 159
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 1,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "residual_only",
+    "alpha": [
+      0.5,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.006668475659732092,
+        0.003114608105712152,
+        0.04391050699559398
+      ],
+      "selected": [
+        0.0066226249368658814,
+        0.0030959407532689534,
+        0.043709687314599566
+      ],
+      "calibration_low": 1899,
+      "calibration_high": 159
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 1,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "local",
+    "alpha": [
+      0.75,
+      0.5,
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.006668475659732091,
+        0.003114608105712152,
+        0.043910506995593984
+      ],
+      "selected": [
+        0.006620907873613963,
+        0.00310045111050498,
+        0.043637423688229524
+      ],
+      "calibration_low": 1899,
+      "calibration_high": 159
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 1,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.006672423824011276,
+        0.003101056874827472,
+        0.04391477354831478
+      ],
+      "selected": [
+        0.0066336956997980045,
+        0.0030879181686472718,
+        0.043856088751517
+      ],
+      "calibration_low": 1899,
+      "calibration_high": 159
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 1,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.006672423824011278,
+        0.0031010568748274722,
+        0.04391477354831479
+      ],
+      "selected": [
+        0.0066336956997980045,
+        0.0030879181686472718,
+        0.043856088751517
+      ],
+      "calibration_low": 1899,
+      "calibration_high": 159
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 1,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "residual_only",
+    "alpha": [
+      0.5,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.006672423824011276,
+        0.0031010568748274722,
+        0.04391477354831479
+      ],
+      "selected": [
+        0.006633695699798005,
+        0.0030879181686472718,
+        0.043856088751516996
+      ],
+      "calibration_low": 1899,
+      "calibration_high": 159
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 1,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "local",
+    "alpha": [
+      0.5,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.006672423824011276,
+        0.003101056874827472,
+        0.04391477354831478
+      ],
+      "selected": [
+        0.0066336956997980045,
+        0.0030879181686472718,
+        0.043856088751517
+      ],
+      "calibration_low": 1899,
+      "calibration_high": 159
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 1,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.01557624933686586,
+        0.004174018077361719,
+        0.05956656485702842
+      ],
+      "selected": [
+        0.015332305224516556,
+        0.004163315346163158,
+        0.05886968492716551
+      ],
+      "calibration_low": 1461,
+      "calibration_high": 500
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 1,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.015576249336865862,
+        0.004174018077361719,
+        0.05956656485702842
+      ],
+      "selected": [
+        0.015332305224516556,
+        0.004163315346163158,
+        0.0588696849271655
+      ],
+      "calibration_low": 1461,
+      "calibration_high": 500
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 1,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.015576249336865862,
+        0.004174018077361719,
+        0.05956656485702843
+      ],
+      "selected": [
+        0.015306211048623985,
+        0.004221631706337534,
+        0.05866003835201263
+      ],
+      "calibration_low": 1461,
+      "calibration_high": 500
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 1,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.75,
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.015576249336865862,
+        0.004174018077361719,
+        0.05956656485702842
+      ],
+      "selected": [
+        0.015306211048623987,
+        0.0042216317063375345,
+        0.05866003835201263
+      ],
+      "calibration_low": 1461,
+      "calibration_high": 500
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 1,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.01562948762980341,
+        0.0042875700776045635,
+        0.05993290438596159
+      ],
+      "selected": [
+        0.015385758605801433,
+        0.0042207336427080066,
+        0.05938117287238129
+      ],
+      "calibration_low": 1461,
+      "calibration_high": 500
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 1,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.015629487629803405,
+        0.0042875700776045635,
+        0.05993290438596159
+      ],
+      "selected": [
+        0.01538575860580143,
+        0.0042207336427080066,
+        0.05938117287238129
+      ],
+      "calibration_low": 1461,
+      "calibration_high": 500
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 1,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.015629487629803405,
+        0.004287570077604563,
+        0.05993290438596159
+      ],
+      "selected": [
+        0.015347453901813425,
+        0.004263114492390764,
+        0.059121803621295835
+      ],
+      "calibration_low": 1461,
+      "calibration_high": 500
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 1,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.75,
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.01562948762980341,
+        0.0042875700776045635,
+        0.05993290438596159
+      ],
+      "selected": [
+        0.015347453901813423,
+        0.004263114492390764,
+        0.05912180362129584
+      ],
+      "calibration_low": 1461,
+      "calibration_high": 500
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 1,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "global",
+    "alpha": [
+      0.25
+    ],
+    "calibration": {
+      "baseline": [
+        0.015311519559074643,
+        0.004020750868413247,
+        0.058519818175584076
+      ],
+      "selected": [
+        0.015187293048681265,
+        0.0039500588380484945,
+        0.05847925538662821
+      ],
+      "calibration_low": 1461,
+      "calibration_high": 500
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 1,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "motion_only",
+    "alpha": [
+      0.25,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.01531151955907464,
+        0.004020750868413247,
+        0.058519818175584076
+      ],
+      "selected": [
+        0.015168250173529586,
+        0.003963845720088994,
+        0.05848262171214447
+      ],
+      "calibration_low": 1461,
+      "calibration_high": 500
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 1,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.015311519559074636,
+        0.004020750868413247,
+        0.058519818175584076
+      ],
+      "selected": [
+        0.015144567845770023,
+        0.003971590236724022,
+        0.05839344284124673
+      ],
+      "calibration_low": 1461,
+      "calibration_high": 500
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 1,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.015311519559074643,
+        0.004020750868413247,
+        0.058519818175584076
+      ],
+      "selected": [
+        0.015144567845770021,
+        0.003971590236724022,
+        0.05839344284124673
+      ],
+      "calibration_low": 1461,
+      "calibration_high": 500
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 3,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "global",
+    "alpha": [
+      0.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.00602092621094117,
+        0.0029730202477995004,
+        0.0415768318486457
+      ],
+      "selected": [
+        0.00602092621094117,
+        0.0029730202477995004,
+        0.0415768318486457
+      ],
+      "calibration_low": 1970,
+      "calibration_high": 147
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 3,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      0.25
+    ],
+    "calibration": {
+      "baseline": [
+        0.006020926210941172,
+        0.0029730202477995004,
+        0.0415768318486457
+      ],
+      "selected": [
+        0.005987117890152958,
+        0.0029558844425594958,
+        0.041550702922248925
+      ],
+      "calibration_low": 1970,
+      "calibration_high": 147
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 3,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "residual_only",
+    "alpha": [
+      0.0,
+      0.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.006020926210941172,
+        0.0029730202477995004,
+        0.0415768318486457
+      ],
+      "selected": [
+        0.006020926210941172,
+        0.0029730202477995004,
+        0.0415768318486457
+      ],
+      "calibration_low": 1970,
+      "calibration_high": 147
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 3,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "local",
+    "alpha": [
+      0.5,
+      0.5,
+      0.5,
+      0.25
+    ],
+    "calibration": {
+      "baseline": [
+        0.006020926210941172,
+        0.0029730202477995004,
+        0.0415768318486457
+      ],
+      "selected": [
+        0.005984708601060144,
+        0.0029548732677683225,
+        0.041564454666661976
+      ],
+      "calibration_low": 1970,
+      "calibration_high": 147
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 3,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.00605876711707525,
+        0.002985144621083338,
+        0.04206408167473313
+      ],
+      "selected": [
+        0.006026087745764623,
+        0.0029753991067326784,
+        0.042036041921498825
+      ],
+      "calibration_low": 1970,
+      "calibration_high": 147
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 3,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.00605876711707525,
+        0.002985144621083338,
+        0.04206408167473313
+      ],
+      "selected": [
+        0.006026087745764622,
+        0.0029753991067326784,
+        0.042036041921498825
+      ],
+      "calibration_low": 1970,
+      "calibration_high": 147
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 3,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "residual_only",
+    "alpha": [
+      0.5,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.00605876711707525,
+        0.002985144621083338,
+        0.04206408167473313
+      ],
+      "selected": [
+        0.006026087745764623,
+        0.0029753991067326784,
+        0.04203604192149882
+      ],
+      "calibration_low": 1970,
+      "calibration_high": 147
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 3,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "local",
+    "alpha": [
+      0.5,
+      0.5,
+      0.75,
+      0.25
+    ],
+    "calibration": {
+      "baseline": [
+        0.00605876711707525,
+        0.002985144621083338,
+        0.04206408167473313
+      ],
+      "selected": [
+        0.006024293985471256,
+        0.002974867958886913,
+        0.04201413149989787
+      ],
+      "calibration_low": 1970,
+      "calibration_high": 147
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 3,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "global",
+    "alpha": [
+      0.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.006029068468018926,
+        0.0029764457518319945,
+        0.04149982822286028
+      ],
+      "selected": [
+        0.006029068468018926,
+        0.0029764457518319945,
+        0.04149982822286028
+      ],
+      "calibration_low": 1970,
+      "calibration_high": 147
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 3,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      0.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.006029068468018928,
+        0.0029764457518319945,
+        0.04149982822286028
+      ],
+      "selected": [
+        0.0060101251197213264,
+        0.0029674370924565176,
+        0.04148084596813131
+      ],
+      "calibration_low": 1970,
+      "calibration_high": 147
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 3,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "residual_only",
+    "alpha": [
+      0.0,
+      0.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.006029068468018926,
+        0.0029764457518319945,
+        0.04149982822286028
+      ],
+      "selected": [
+        0.006029068468018926,
+        0.0029764457518319945,
+        0.04149982822286028
+      ],
+      "calibration_low": 1970,
+      "calibration_high": 147
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 3,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "local",
+    "alpha": [
+      0.5,
+      0.5,
+      0.25,
+      0.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.006029068468018926,
+        0.0029764457518319945,
+        0.04149982822286029
+      ],
+      "selected": [
+        0.006004566015781166,
+        0.0029618937624553403,
+        0.04149593362191907
+      ],
+      "calibration_low": 1970,
+      "calibration_high": 147
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 3,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "global",
+    "alpha": [
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.015278131566224654,
+        0.0037365369485980846,
+        0.06901341459914029
+      ],
+      "selected": [
+        0.01489880951293243,
+        0.004184588634877294,
+        0.06495949593852601
+      ],
+      "calibration_low": 1598,
+      "calibration_high": 456
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 3,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.015278131566224649,
+        0.003736536948598084,
+        0.06901341459914029
+      ],
+      "selected": [
+        0.014898062953367723,
+        0.003991327426542448,
+        0.06571349907531648
+      ],
+      "calibration_low": 1598,
+      "calibration_high": 456
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 3,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.01527813156622465,
+        0.0037365369485980846,
+        0.06901341459914029
+      ],
+      "selected": [
+        0.014779613505374479,
+        0.004177411055886691,
+        0.06406746319446124
+      ],
+      "calibration_low": 1598,
+      "calibration_high": 456
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 3,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      1.0,
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.01527813156622465,
+        0.0037365369485980846,
+        0.06901341459914029
+      ],
+      "selected": [
+        0.014779613505374475,
+        0.004177411055886691,
+        0.06406746319446124
+      ],
+      "calibration_low": 1598,
+      "calibration_high": 456
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 3,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "global",
+    "alpha": [
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.01543414216902319,
+        0.003852635084368604,
+        0.06942821301064421
+      ],
+      "selected": [
+        0.015062775703477705,
+        0.0041289076161569686,
+        0.06610801227808431
+      ],
+      "calibration_low": 1598,
+      "calibration_high": 456
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 3,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "motion_only",
+    "alpha": [
+      0.75,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.01543414216902319,
+        0.003852635084368604,
+        0.06942821301064422
+      ],
+      "selected": [
+        0.015062775703477707,
+        0.0041289076161569686,
+        0.06610801227808433
+      ],
+      "calibration_low": 1598,
+      "calibration_high": 456
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 3,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.015434142169023186,
+        0.003852635084368604,
+        0.06942821301064421
+      ],
+      "selected": [
+        0.014995859973462049,
+        0.004134495601161308,
+        0.06551305474784928
+      ],
+      "calibration_low": 1598,
+      "calibration_high": 456
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 3,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      1.0,
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.015434142169023187,
+        0.0038526350843686046,
+        0.06942821301064422
+      ],
+      "selected": [
+        0.014994039167555054,
+        0.004143897956932921,
+        0.0654575183329973
+      ],
+      "calibration_low": 1598,
+      "calibration_high": 456
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 3,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "global",
+    "alpha": [
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.015450233872555447,
+        0.00383542300733325,
+        0.06962408436351995
+      ],
+      "selected": [
+        0.015012098351500452,
+        0.004112653887393899,
+        0.06607310431233297
+      ],
+      "calibration_low": 1598,
+      "calibration_high": 456
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 3,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "motion_only",
+    "alpha": [
+      0.75,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.01545023387255545,
+        0.0038354230073332505,
+        0.06962408436351994
+      ],
+      "selected": [
+        0.015012098351500455,
+        0.004112653887393899,
+        0.06607310431233297
+      ],
+      "calibration_low": 1598,
+      "calibration_high": 456
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 3,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.015450233872555449,
+        0.0038354230073332505,
+        0.06962408436351995
+      ],
+      "selected": [
+        0.014910202781917785,
+        0.004106714958453246,
+        0.06528321074948876
+      ],
+      "calibration_low": 1598,
+      "calibration_high": 456
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 3,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      1.0,
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.015450233872555449,
+        0.0038354230073332496,
+        0.06962408436351994
+      ],
+      "selected": [
+        0.014908713434392158,
+        0.004117019955666639,
+        0.06523614726642049
+      ],
+      "calibration_low": 1598,
+      "calibration_high": 456
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 5,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "global",
+    "alpha": [
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.007660306483517667,
+        0.0033989706388657926,
+        0.03648653025871941
+      ],
+      "selected": [
+        0.00753440319050848,
+        0.0033339894017503638,
+        0.03636177850088903
+      ],
+      "calibration_low": 1390,
+      "calibration_high": 175
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 5,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "motion_only",
+    "alpha": [
+      0.75,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.007660306483517667,
+        0.0033989706388657926,
+        0.03648653025871941
+      ],
+      "selected": [
+        0.00753440319050848,
+        0.0033339894017503638,
+        0.03636177850088903
+      ],
+      "calibration_low": 1390,
+      "calibration_high": 175
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 5,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "residual_only",
+    "alpha": [
+      0.75,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.007660306483517667,
+        0.0033989706388657926,
+        0.03648653025871941
+      ],
+      "selected": [
+        0.007534403190508481,
+        0.0033339894017503638,
+        0.03636177850088903
+      ],
+      "calibration_low": 1390,
+      "calibration_high": 175
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 5,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "local",
+    "alpha": [
+      0.75,
+      1.0,
+      0.75,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.0076603064835176655,
+        0.003398970638865793,
+        0.03648653025871941
+      ],
+      "selected": [
+        0.007534284801623572,
+        0.0033495565783504644,
+        0.03632534532142537
+      ],
+      "calibration_low": 1390,
+      "calibration_high": 175
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 5,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "global",
+    "alpha": [
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.007713805327582828,
+        0.0034014680434567785,
+        0.036802724248596604
+      ],
+      "selected": [
+        0.0075472556393631545,
+        0.003382051420769078,
+        0.03650469977940832
+      ],
+      "calibration_low": 1390,
+      "calibration_high": 175
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 5,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "motion_only",
+    "alpha": [
+      1.0,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.007713805327582829,
+        0.0034014680434567785,
+        0.0368027242485966
+      ],
+      "selected": [
+        0.0075472556393631545,
+        0.003382051420769078,
+        0.03650469977940832
+      ],
+      "calibration_low": 1390,
+      "calibration_high": 175
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 5,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "residual_only",
+    "alpha": [
+      1.0,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.00771380532758283,
+        0.0034014680434567785,
+        0.036802724248596604
+      ],
+      "selected": [
+        0.007547255639363157,
+        0.003382051420769078,
+        0.03650469977940832
+      ],
+      "calibration_low": 1390,
+      "calibration_high": 175
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 5,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "local",
+    "alpha": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.00771380532758283,
+        0.0034014680434567785,
+        0.0368027242485966
+      ],
+      "selected": [
+        0.007547255639363155,
+        0.0033820514207690785,
+        0.03650469977940832
+      ],
+      "calibration_low": 1390,
+      "calibration_high": 175
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 5,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "global",
+    "alpha": [
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.007696507095099351,
+        0.0034130845583427577,
+        0.03664679847657681
+      ],
+      "selected": [
+        0.007560443238121984,
+        0.0034081696854902617,
+        0.03631826071866921
+      ],
+      "calibration_low": 1390,
+      "calibration_high": 175
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 5,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "motion_only",
+    "alpha": [
+      0.75,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.007696507095099353,
+        0.0034130845583427577,
+        0.03664679847657681
+      ],
+      "selected": [
+        0.007560240035541534,
+        0.00338859261520686,
+        0.03634125560522079
+      ],
+      "calibration_low": 1390,
+      "calibration_high": 175
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 5,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "residual_only",
+    "alpha": [
+      0.75,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.007696507095099352,
+        0.0034130845583427577,
+        0.03664679847657681
+      ],
+      "selected": [
+        0.0075600515542191705,
+        0.003399724228378375,
+        0.03632296257253204
+      ],
+      "calibration_low": 1390,
+      "calibration_high": 175
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 5,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "local",
+    "alpha": [
+      0.75,
+      0.75,
+      0.75,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.007696507095099354,
+        0.0034130845583427577,
+        0.0366467984765768
+      ],
+      "selected": [
+        0.007559858022846634,
+        0.0033847649674904495,
+        0.036343179547360965
+      ],
+      "calibration_low": 1390,
+      "calibration_high": 175
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 5,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "global",
+    "alpha": [
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.02053821424226246,
+        0.005866963993969986,
+        0.06118718158123233
+      ],
+      "selected": [
+        0.01951475634294992,
+        0.005853711396963567,
+        0.05718024811038988
+      ],
+      "calibration_low": 884,
+      "calibration_high": 620
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 5,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "motion_only",
+    "alpha": [
+      1.0,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.02053821424226246,
+        0.005866963993969986,
+        0.06118718158123233
+      ],
+      "selected": [
+        0.01951475634294992,
+        0.005853711396963567,
+        0.05718024811038988
+      ],
+      "calibration_low": 884,
+      "calibration_high": 620
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 5,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "residual_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.020538214242262452,
+        0.005866963993969986,
+        0.06118718158123233
+      ],
+      "selected": [
+        0.0194678596906619,
+        0.005737283402706609,
+        0.05720905775256876
+      ],
+      "calibration_low": 884,
+      "calibration_high": 620
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 5,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "local",
+    "alpha": [
+      0.5,
+      1.0,
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.02053821424226246,
+        0.005866963993969986,
+        0.06118718158123233
+      ],
+      "selected": [
+        0.019467859690661903,
+        0.0057372834027066095,
+        0.05720905775256876
+      ],
+      "calibration_low": 884,
+      "calibration_high": 620
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 5,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "global",
+    "alpha": [
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.02064026217543768,
+        0.005816204823461773,
+        0.06166109569265597
+      ],
+      "selected": [
+        0.019464570115653463,
+        0.0056448858297481076,
+        0.05758582623375039
+      ],
+      "calibration_low": 884,
+      "calibration_high": 620
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 5,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "motion_only",
+    "alpha": [
+      1.0,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.020640262175437678,
+        0.005816204823461773,
+        0.06166109569265597
+      ],
+      "selected": [
+        0.019464570115653463,
+        0.0056448858297481076,
+        0.05758582623375039
+      ],
+      "calibration_low": 884,
+      "calibration_high": 620
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 5,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "residual_only",
+    "alpha": [
+      1.0,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.020640262175437685,
+        0.005816204823461773,
+        0.06166109569265597
+      ],
+      "selected": [
+        0.019464570115653463,
+        0.0056448858297481076,
+        0.05758582623375039
+      ],
+      "calibration_low": 884,
+      "calibration_high": 620
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 5,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "local",
+    "alpha": [
+      0.75,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.020640262175437685,
+        0.005816204823461774,
+        0.06166109569265597
+      ],
+      "selected": [
+        0.01946126212350363,
+        0.005601704109244668,
+        0.057608072521285185
+      ],
+      "calibration_low": 884,
+      "calibration_high": 620
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 5,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "global",
+    "alpha": [
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.020418137229090562,
+        0.0056549530135645695,
+        0.061210695835160873
+      ],
+      "selected": [
+        0.01940498917629662,
+        0.005693876858899024,
+        0.05671734643777111
+      ],
+      "calibration_low": 884,
+      "calibration_high": 620
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 5,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "motion_only",
+    "alpha": [
+      1.0,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.020418137229090562,
+        0.0056549530135645695,
+        0.061210695835160873
+      ],
+      "selected": [
+        0.01940498917629662,
+        0.005693876858899024,
+        0.05671734643777111
+      ],
+      "calibration_low": 884,
+      "calibration_high": 620
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 5,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "residual_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.020418137229090565,
+        0.0056549530135645695,
+        0.061210695835160873
+      ],
+      "selected": [
+        0.019372873682262554,
+        0.005564715087941739,
+        0.05682983138155372
+      ],
+      "calibration_low": 884,
+      "calibration_high": 620
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 5,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "local",
+    "alpha": [
+      0.5,
+      1.0,
+      0.75,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.020418137229090562,
+        0.0056549530135645695,
+        0.06121069583516087
+      ],
+      "selected": [
+        0.019371391372737887,
+        0.0055723577242466965,
+        0.056816268607508394
+      ],
+      "calibration_low": 884,
+      "calibration_high": 620
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 6,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "global",
+    "alpha": [
+      0.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.007413947953813881,
+        0.003204851461245196,
+        0.044731975006205696
+      ],
+      "selected": [
+        0.007413947953813881,
+        0.003204851461245196,
+        0.044731975006205696
+      ],
+      "calibration_low": 1606,
+      "calibration_high": 175
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 6,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      0.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.007413947953813881,
+        0.0032048514612451956,
+        0.044731975006205696
+      ],
+      "selected": [
+        0.007393102884169719,
+        0.0031967843050000307,
+        0.044722573171768865
+      ],
+      "calibration_low": 1606,
+      "calibration_high": 175
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 6,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "residual_only",
+    "alpha": [
+      0.0,
+      0.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.00741394795381388,
+        0.0032048514612451956,
+        0.044731975006205696
+      ],
+      "selected": [
+        0.00741394795381388,
+        0.0032048514612451956,
+        0.044731975006205696
+      ],
+      "calibration_low": 1606,
+      "calibration_high": 175
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 6,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.75,
+      0.25,
+      0.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.007413947953813881,
+        0.0032048514612451956,
+        0.044731975006205696
+      ],
+      "selected": [
+        0.007385329947879249,
+        0.0031936932075906435,
+        0.04473008813602584
+      ],
+      "calibration_low": 1606,
+      "calibration_high": 175
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 6,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "global",
+    "alpha": [
+      0.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.007444437945347698,
+        0.0032218321344003624,
+        0.045048666367573396
+      ],
+      "selected": [
+        0.007444437945347698,
+        0.0032218321344003624,
+        0.045048666367573396
+      ],
+      "calibration_low": 1606,
+      "calibration_high": 175
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 6,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "motion_only",
+    "alpha": [
+      0.0,
+      0.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.007444437945347697,
+        0.0032218321344003624,
+        0.045048666367573396
+      ],
+      "selected": [
+        0.007444437945347697,
+        0.0032218321344003624,
+        0.045048666367573396
+      ],
+      "calibration_low": 1606,
+      "calibration_high": 175
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 6,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "residual_only",
+    "alpha": [
+      0.0,
+      0.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.007444437945347698,
+        0.0032218321344003624,
+        0.0450486663675734
+      ],
+      "selected": [
+        0.007444437945347698,
+        0.0032218321344003624,
+        0.0450486663675734
+      ],
+      "calibration_low": 1606,
+      "calibration_high": 175
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 6,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "local",
+    "alpha": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.007444437945347698,
+        0.0032218321344003624,
+        0.045048666367573396
+      ],
+      "selected": [
+        0.007444437945347698,
+        0.0032218321344003624,
+        0.045048666367573396
+      ],
+      "calibration_low": 1606,
+      "calibration_high": 175
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 6,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.00744524456073729,
+        0.0031608153824631536,
+        0.04580744114837476
+      ],
+      "selected": [
+        0.00739784815854768,
+        0.003147585114889232,
+        0.04575589627027512
+      ],
+      "calibration_low": 1606,
+      "calibration_high": 175
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 6,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.007445244560737288,
+        0.0031608153824631536,
+        0.04580744114837476
+      ],
+      "selected": [
+        0.0073978481585476805,
+        0.0031475851148892323,
+        0.04575589627027512
+      ],
+      "calibration_low": 1606,
+      "calibration_high": 175
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 6,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "residual_only",
+    "alpha": [
+      0.5,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.007445244560737288,
+        0.003160815382463153,
+        0.04580744114837476
+      ],
+      "selected": [
+        0.0073978481585476805,
+        0.003147585114889232,
+        0.04575589627027511
+      ],
+      "calibration_low": 1606,
+      "calibration_high": 175
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 6,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.5,
+      0.5,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.007445244560737288,
+        0.0031608153824631536,
+        0.04580744114837476
+      ],
+      "selected": [
+        0.007396975832317467,
+        0.003146042584637754,
+        0.04575392777366298
+      ],
+      "calibration_low": 1606,
+      "calibration_high": 175
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 6,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "global",
+    "alpha": [
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.016446098538891517,
+        0.003801791935346868,
+        0.06447382984852577
+      ],
+      "selected": [
+        0.01605084937566264,
+        0.004141425247597821,
+        0.06116599143778746
+      ],
+      "calibration_low": 1278,
+      "calibration_high": 516
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 6,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "motion_only",
+    "alpha": [
+      0.75,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.01644609853889152,
+        0.003801791935346868,
+        0.06447382984852577
+      ],
+      "selected": [
+        0.016050849375662642,
+        0.004141425247597821,
+        0.06116599143778746
+      ],
+      "calibration_low": 1278,
+      "calibration_high": 516
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 6,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.01644609853889152,
+        0.003801791935346868,
+        0.06447382984852577
+      ],
+      "selected": [
+        0.01600891379034187,
+        0.0040287718965742285,
+        0.061316744116669195
+      ],
+      "calibration_low": 1278,
+      "calibration_high": 516
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 6,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "local",
+    "alpha": [
+      0.5,
+      1.0,
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.01644609853889152,
+        0.003801791935346868,
+        0.06447382984852577
+      ],
+      "selected": [
+        0.015989934140644542,
+        0.0041361035499603346,
+        0.06086257937122425
+      ],
+      "calibration_low": 1278,
+      "calibration_high": 516
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 6,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "global",
+    "alpha": [
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.016320411977378376,
+        0.0038400034866815343,
+        0.06381235103927871
+      ],
+      "selected": [
+        0.015844021415735675,
+        0.004141279022210804,
+        0.06016663499826262
+      ],
+      "calibration_low": 1278,
+      "calibration_high": 516
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 6,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "motion_only",
+    "alpha": [
+      0.75,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.01632041197737838,
+        0.0038400034866815343,
+        0.06381235103927871
+      ],
+      "selected": [
+        0.015844021415735675,
+        0.004141279022210804,
+        0.06016663499826262
+      ],
+      "calibration_low": 1278,
+      "calibration_high": 516
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 6,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "residual_only",
+    "alpha": [
+      0.5,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.016320411977378373,
+        0.0038400034866815343,
+        0.0638123510392787
+      ],
+      "selected": [
+        0.01580907109982945,
+        0.004048172755471863,
+        0.06025839614313702
+      ],
+      "calibration_low": 1278,
+      "calibration_high": 516
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 6,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "local",
+    "alpha": [
+      0.5,
+      1.0,
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.016320411977378376,
+        0.003840003486681534,
+        0.06381235103927871
+      ],
+      "selected": [
+        0.01579691103794782,
+        0.004134106077968889,
+        0.05985849207450361
+      ],
+      "calibration_low": 1278,
+      "calibration_high": 516
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 6,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "global",
+    "alpha": [
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.016265947489581677,
+        0.0037912261179830157,
+        0.06377439519441001
+      ],
+      "selected": [
+        0.015913071376396852,
+        0.004218059320449873,
+        0.060471749966494855
+      ],
+      "calibration_low": 1278,
+      "calibration_high": 516
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 6,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "motion_only",
+    "alpha": [
+      0.75,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.016265947489581677,
+        0.003791226117983016,
+        0.06377439519441
+      ],
+      "selected": [
+        0.015911633683400494,
+        0.004117410507719747,
+        0.060971153622525635
+      ],
+      "calibration_low": 1278,
+      "calibration_high": 516
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 6,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.016265947489581677,
+        0.003791226117983016,
+        0.06377439519441
+      ],
+      "selected": [
+        0.015867854585283368,
+        0.004082020446073325,
+        0.06064688982469094
+      ],
+      "calibration_low": 1278,
+      "calibration_high": 516
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 6,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.75,
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.016265947489581677,
+        0.003791226117983016,
+        0.06377439519441
+      ],
+      "selected": [
+        0.015867854585283364,
+        0.004082020446073325,
+        0.06064688982469095
+      ],
+      "calibration_low": 1278,
+      "calibration_high": 516
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 7,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.006512143243293798,
+        0.0030047767230401835,
+        0.047207794398726785
+      ],
+      "selected": [
+        0.006484054068672171,
+        0.0030065568972434146,
+        0.047052083988947904
+      ],
+      "calibration_low": 1882,
+      "calibration_high": 136
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 7,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "motion_only",
+    "alpha": [
+      0.25,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.0065121432432938,
+        0.003004776723040184,
+        0.047207794398726785
+      ],
+      "selected": [
+        0.006482744908291555,
+        0.0029972234286001573,
+        0.047098538345273805
+      ],
+      "calibration_low": 1882,
+      "calibration_high": 136
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 7,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.006512143243293798,
+        0.003004776723040184,
+        0.047207794398726785
+      ],
+      "selected": [
+        0.0064825028131862295,
+        0.003003535713935761,
+        0.04706297306727399
+      ],
+      "calibration_low": 1882,
+      "calibration_high": 136
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 7,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "local",
+    "alpha": [
+      0.5,
+      0.25,
+      0.0,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.0065121432432938,
+        0.0030047767230401835,
+        0.047207794398726785
+      ],
+      "selected": [
+        0.006478906673328311,
+        0.0030048635832984672,
+        0.0470658588798388
+      ],
+      "calibration_low": 1882,
+      "calibration_high": 136
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 7,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.00657135104912009,
+        0.0030218754098480334,
+        0.047933813540593666
+      ],
+      "selected": [
+        0.006531594074011891,
+        0.0030093783453390434,
+        0.04765506516046384
+      ],
+      "calibration_low": 1882,
+      "calibration_high": 136
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 7,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.00657135104912009,
+        0.0030218754098480334,
+        0.047933813540593666
+      ],
+      "selected": [
+        0.0065295590703095124,
+        0.0030163229728078244,
+        0.047567386659519637
+      ],
+      "calibration_low": 1882,
+      "calibration_high": 136
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 7,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "residual_only",
+    "alpha": [
+      0.5,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.00657135104912009,
+        0.0030218754098480334,
+        0.047933813540593666
+      ],
+      "selected": [
+        0.00653159407401189,
+        0.0030093783453390434,
+        0.04765506516046384
+      ],
+      "calibration_low": 1882,
+      "calibration_high": 136
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 7,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "local",
+    "alpha": [
+      0.5,
+      0.5,
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.00657135104912009,
+        0.0030218754098480334,
+        0.047933813540593666
+      ],
+      "selected": [
+        0.006526537606421496,
+        0.003013755774073992,
+        0.04755808144588681
+      ],
+      "calibration_low": 1882,
+      "calibration_high": 136
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 7,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "global",
+    "alpha": [
+      0.25
+    ],
+    "calibration": {
+      "baseline": [
+        0.006484270948239001,
+        0.002981783500266042,
+        0.04710956213667112
+      ],
+      "selected": [
+        0.006472111486770397,
+        0.0029815764341130507,
+        0.04706987196250873
+      ],
+      "calibration_low": 1882,
+      "calibration_high": 136
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 7,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "motion_only",
+    "alpha": [
+      0.25,
+      0.25
+    ],
+    "calibration": {
+      "baseline": [
+        0.006484270948238999,
+        0.002981783500266042,
+        0.047109562136671126
+      ],
+      "selected": [
+        0.0064721114867703974,
+        0.0029815764341130507,
+        0.04706987196250874
+      ],
+      "calibration_low": 1882,
+      "calibration_high": 136
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 7,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      0.25
+    ],
+    "calibration": {
+      "baseline": [
+        0.006484270948238998,
+        0.002981783500266042,
+        0.04710956213667112
+      ],
+      "selected": [
+        0.006472111486770397,
+        0.0029815764341130507,
+        0.04706987196250873
+      ],
+      "calibration_low": 1882,
+      "calibration_high": 136
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 7,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.25,
+      0.0,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.006484270948239,
+        0.002981783500266042,
+        0.047109562136671126
+      ],
+      "selected": [
+        0.006471480218169745,
+        0.002986532333133768,
+        0.04707874328938916
+      ],
+      "calibration_low": 1882,
+      "calibration_high": 136
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 7,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.017202121843476765,
+        0.0036955778351798717,
+        0.07303011050984548
+      ],
+      "selected": [
+        0.017002471651509643,
+        0.003996505530889473,
+        0.07074308144835657
+      ],
+      "calibration_low": 1513,
+      "calibration_high": 498
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 7,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.01720212184347676,
+        0.0036955778351798717,
+        0.07303011050984548
+      ],
+      "selected": [
+        0.017002471651509646,
+        0.003996505530889473,
+        0.07074308144835659
+      ],
+      "calibration_low": 1513,
+      "calibration_high": 498
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 7,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "residual_only",
+    "alpha": [
+      0.0,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.01720212184347676,
+        0.0036955778351798717,
+        0.07303011050984547
+      ],
+      "selected": [
+        0.016898314265351173,
+        0.00404621966438099,
+        0.06979673045470443
+      ],
+      "calibration_low": 1513,
+      "calibration_high": 498
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 7,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "local",
+    "alpha": [
+      0.0,
+      0.75,
+      0.0,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.017202121843476765,
+        0.0036955778351798717,
+        0.07303011050984548
+      ],
+      "selected": [
+        0.016898314265351173,
+        0.00404621966438099,
+        0.06979673045470443
+      ],
+      "calibration_low": 1513,
+      "calibration_high": 498
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 7,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.017082140493504185,
+        0.0035561905731862535,
+        0.07272926120491452
+      ],
+      "selected": [
+        0.016858477864176772,
+        0.003789791309118384,
+        0.07065467145219145
+      ],
+      "calibration_low": 1513,
+      "calibration_high": 498
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 7,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.01708214049350419,
+        0.0035561905731862535,
+        0.07272926120491452
+      ],
+      "selected": [
+        0.01685847786417677,
+        0.003789791309118384,
+        0.07065467145219145
+      ],
+      "calibration_low": 1513,
+      "calibration_high": 498
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 7,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "residual_only",
+    "alpha": [
+      0.0,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.017082140493504188,
+        0.0035561905731862535,
+        0.0727292612049145
+      ],
+      "selected": [
+        0.016800642791521464,
+        0.003877871320217445,
+        0.06983371776524916
+      ],
+      "calibration_low": 1513,
+      "calibration_high": 498
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 7,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "local",
+    "alpha": [
+      0.0,
+      0.75,
+      0.0,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.017082140493504185,
+        0.003556190573186254,
+        0.07272926120491452
+      ],
+      "selected": [
+        0.0167985280125524,
+        0.003818369337597798,
+        0.07016798158748501
+      ],
+      "calibration_low": 1513,
+      "calibration_high": 498
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 7,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.017154380936881354,
+        0.0036238520540452764,
+        0.07294078029871705
+      ],
+      "selected": [
+        0.01689684595560013,
+        0.0037905984924684827,
+        0.07088237884454429
+      ],
+      "calibration_low": 1513,
+      "calibration_high": 498
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 7,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.01715438093688135,
+        0.0036238520540452764,
+        0.07294078029871706
+      ],
+      "selected": [
+        0.01689684595560013,
+        0.0037905984924684827,
+        0.07088237884454429
+      ],
+      "calibration_low": 1513,
+      "calibration_high": 498
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 7,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "residual_only",
+    "alpha": [
+      0.0,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.017154380936881354,
+        0.0036238520540452764,
+        0.07294078029871705
+      ],
+      "selected": [
+        0.016824092577765747,
+        0.003888808189956988,
+        0.07001245166941819
+      ],
+      "calibration_low": 1513,
+      "calibration_high": 498
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 7,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "local",
+    "alpha": [
+      0.0,
+      0.75,
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.017154380936881354,
+        0.003623852054045276,
+        0.07294078029871706
+      ],
+      "selected": [
+        0.016822889003601123,
+        0.0038896310702935767,
+        0.07000523921566076
+      ],
+      "calibration_low": 1513,
+      "calibration_high": 498
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 8,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.007946600732692686,
+        0.00336870429283611,
+        0.04438741076109785
+      ],
+      "selected": [
+        0.00791664827040424,
+        0.0033435189093357597,
+        0.04435026263713502
+      ],
+      "calibration_low": 1390,
+      "calibration_high": 178
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 8,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.007946600732692686,
+        0.00336870429283611,
+        0.04438741076109784
+      ],
+      "selected": [
+        0.00791664827040424,
+        0.0033435189093357597,
+        0.04435026263713502
+      ],
+      "calibration_low": 1390,
+      "calibration_high": 178
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 8,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.007946600732692686,
+        0.00336870429283611,
+        0.04438741076109785
+      ],
+      "selected": [
+        0.007914567486255287,
+        0.0033404528928867028,
+        0.04434500543630859
+      ],
+      "calibration_low": 1390,
+      "calibration_high": 178
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 8,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.007946600732692686,
+        0.00336870429283611,
+        0.04438741076109784
+      ],
+      "selected": [
+        0.007914567486255289,
+        0.0033404528928867028,
+        0.04434500543630859
+      ],
+      "calibration_low": 1390,
+      "calibration_high": 178
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 8,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "global",
+    "alpha": [
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.008037974730824418,
+        0.0034032636208178326,
+        0.044764443405307414
+      ],
+      "selected": [
+        0.007955524757719306,
+        0.0033751289847557325,
+        0.04423884062745263
+      ],
+      "calibration_low": 1390,
+      "calibration_high": 178
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 8,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008037974730824416,
+        0.003403263620817833,
+        0.04476444340530741
+      ],
+      "selected": [
+        0.007949711866816263,
+        0.0033757764322008173,
+        0.04411288168741746
+      ],
+      "calibration_low": 1390,
+      "calibration_high": 178
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 8,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "residual_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008037974730824418,
+        0.003403263620817833,
+        0.04476444340530741
+      ],
+      "selected": [
+        0.00795259981113203,
+        0.003392864407644031,
+        0.044101891850822424
+      ],
+      "calibration_low": 1390,
+      "calibration_high": 178
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 8,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "local",
+    "alpha": [
+      0.5,
+      0.5,
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008037974730824418,
+        0.003403263620817833,
+        0.04476444340530741
+      ],
+      "selected": [
+        0.007947108955482285,
+        0.0033721535740061765,
+        0.044132276804427086
+      ],
+      "calibration_low": 1390,
+      "calibration_high": 178
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 8,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.00796185248994637,
+        0.0033519372773664945,
+        0.04458523471054904
+      ],
+      "selected": [
+        0.007934139696681088,
+        0.0033424176882304213,
+        0.04429500740481896
+      ],
+      "calibration_low": 1390,
+      "calibration_high": 178
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 8,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "motion_only",
+    "alpha": [
+      0.25,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.007961852489946372,
+        0.0033519372773664945,
+        0.04458523471054904
+      ],
+      "selected": [
+        0.007933791035045741,
+        0.0033354808896337803,
+        0.044319383862815545
+      ],
+      "calibration_low": 1390,
+      "calibration_high": 178
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 8,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.007961852489946374,
+        0.0033519372773664945,
+        0.04458523471054904
+      ],
+      "selected": [
+        0.00793226807614297,
+        0.0033391213957421322,
+        0.044304087119742055
+      ],
+      "calibration_low": 1390,
+      "calibration_high": 178
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 8,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.007961852489946372,
+        0.0033519372773664945,
+        0.04458523471054903
+      ],
+      "selected": [
+        0.007932268076142971,
+        0.0033391213957421322,
+        0.044304087119742055
+      ],
+      "calibration_low": 1390,
+      "calibration_high": 178
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 8,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.016684670836932328,
+        0.004007338059016888,
+        0.060748836337742244
+      ],
+      "selected": [
+        0.016395973449410423,
+        0.004105850476501502,
+        0.059179991514391295
+      ],
+      "calibration_low": 1181,
+      "calibration_high": 546
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 8,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.016684670836932328,
+        0.004007338059016888,
+        0.060748836337742244
+      ],
+      "selected": [
+        0.016380382845545688,
+        0.004216609588227054,
+        0.05874933549902324
+      ],
+      "calibration_low": 1181,
+      "calibration_high": 546
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 8,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.016684670836932328,
+        0.004007338059016888,
+        0.06074883633774224
+      ],
+      "selected": [
+        0.016329440680546113,
+        0.004176606037313411,
+        0.05855032222024796
+      ],
+      "calibration_low": 1181,
+      "calibration_high": 546
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 8,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "local",
+    "alpha": [
+      0.0,
+      0.75,
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.01668467083693233,
+        0.004007338059016888,
+        0.060748836337742244
+      ],
+      "selected": [
+        0.016328023597957833,
+        0.004173583869473767,
+        0.058559293938875746
+      ],
+      "calibration_low": 1181,
+      "calibration_high": 546
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 8,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "global",
+    "alpha": [
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.016668161531530737,
+        0.003995023918312294,
+        0.06046626955013203
+      ],
+      "selected": [
+        0.016349647963084458,
+        0.004318627958405001,
+        0.05789937636914796
+      ],
+      "calibration_low": 1181,
+      "calibration_high": 546
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 8,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.01666816153153074,
+        0.003995023918312294,
+        0.06046626955013204
+      ],
+      "selected": [
+        0.016339473977556432,
+        0.004206604318711811,
+        0.0581646910408041
+      ],
+      "calibration_low": 1181,
+      "calibration_high": 546
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 8,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.016668161531530737,
+        0.003995023918312294,
+        0.06046626955013204
+      ],
+      "selected": [
+        0.016309322728567267,
+        0.004195747902672257,
+        0.05803166337984174
+      ],
+      "calibration_low": 1181,
+      "calibration_high": 546
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 8,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.75,
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.01666816153153074,
+        0.003995023918312294,
+        0.06046626955013204
+      ],
+      "selected": [
+        0.01630448267495821,
+        0.004300358069595936,
+        0.057567367782422274
+      ],
+      "calibration_low": 1181,
+      "calibration_high": 546
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 8,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.016527807367795806,
+        0.003971134354714281,
+        0.06022824188600543
+      ],
+      "selected": [
+        0.016376547055986318,
+        0.004045992540917143,
+        0.05933341880980538
+      ],
+      "calibration_low": 1181,
+      "calibration_high": 546
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 8,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.016527807367795806,
+        0.003971134354714281,
+        0.06022824188600543
+      ],
+      "selected": [
+        0.016376547055986315,
+        0.004045992540917143,
+        0.059333418809805374
+      ],
+      "calibration_low": 1181,
+      "calibration_high": 546
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 8,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.01652780736779581,
+        0.003971134354714281,
+        0.06022824188600544
+      ],
+      "selected": [
+        0.01636255166778129,
+        0.004003260510149164,
+        0.05939376686832735
+      ],
+      "calibration_low": 1181,
+      "calibration_high": 546
+    }
+  },
+  {
+    "scope": "push_within",
+    "robot": 8,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.016527807367795806,
+        0.003971134354714281,
+        0.06022824188600543
+      ],
+      "selected": [
+        0.01636255166778129,
+        0.004003260510149163,
+        0.05939376686832735
+      ],
+      "calibration_low": 1181,
+      "calibration_high": 546
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 1,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "global",
+    "alpha": [
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.008129827718562353,
+        0.003441617375495253,
+        0.033627133167798244
+      ],
+      "selected": [
+        0.007885822440586712,
+        0.003475506396245184,
+        0.03227332605521625
+      ],
+      "calibration_low": 2247,
+      "calibration_high": 402
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 1,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008129827718562355,
+        0.003441617375495253,
+        0.033627133167798244
+      ],
+      "selected": [
+        0.007847378581509417,
+        0.0034389512414830974,
+        0.032111981021824165
+      ],
+      "calibration_low": 2247,
+      "calibration_high": 402
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 1,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008129827718562355,
+        0.003441617375495253,
+        0.033627133167798244
+      ],
+      "selected": [
+        0.007850653186079293,
+        0.0034891145780645673,
+        0.031940043625880536
+      ],
+      "calibration_low": 2247,
+      "calibration_high": 402
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 1,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.5,
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008129827718562355,
+        0.003441617375495253,
+        0.03362713316779825
+      ],
+      "selected": [
+        0.007831142519672126,
+        0.003405344441548528,
+        0.032132027309332324
+      ],
+      "calibration_low": 2247,
+      "calibration_high": 402
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 1,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "global",
+    "alpha": [
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.008087457977500462,
+        0.0034107715786761833,
+        0.033337117710257345
+      ],
+      "selected": [
+        0.007857266021217715,
+        0.003450633162852981,
+        0.03207369102396775
+      ],
+      "calibration_low": 2247,
+      "calibration_high": 402
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 1,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008087457977500462,
+        0.0034107715786761833,
+        0.03333711771025735
+      ],
+      "selected": [
+        0.007809527642104663,
+        0.0034004995565337466,
+        0.0319450484248184
+      ],
+      "calibration_low": 2247,
+      "calibration_high": 402
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 1,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008087457977500462,
+        0.0034107715786761833,
+        0.033337117710257345
+      ],
+      "selected": [
+        0.007837046794887208,
+        0.003467961300537902,
+        0.031796507297584146
+      ],
+      "calibration_low": 2247,
+      "calibration_high": 402
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 1,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.5,
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008087457977500462,
+        0.0034107715786761833,
+        0.033337117710257345
+      ],
+      "selected": [
+        0.007795968696267136,
+        0.003364897835524896,
+        0.03197449399505867
+      ],
+      "calibration_low": 2247,
+      "calibration_high": 402
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 1,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "global",
+    "alpha": [
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.008023314883982956,
+        0.0033588829560287302,
+        0.03341063803330583
+      ],
+      "selected": [
+        0.007821585075673963,
+        0.0034570754288742794,
+        0.03201436174139195
+      ],
+      "calibration_low": 2247,
+      "calibration_high": 402
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 1,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008023314883982956,
+        0.0033588829560287302,
+        0.03341063803330583
+      ],
+      "selected": [
+        0.0077756227703983305,
+        0.0034103864201738146,
+        0.03186097419681723
+      ],
+      "calibration_low": 2247,
+      "calibration_high": 402
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 1,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.008023314883982955,
+        0.0033588829560287307,
+        0.03341063803330583
+      ],
+      "selected": [
+        0.007797888155697157,
+        0.0033995758593829,
+        0.03203793845732525
+      ],
+      "calibration_low": 2247,
+      "calibration_high": 402
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 1,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.5,
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008023314883982956,
+        0.00335888295602873,
+        0.03341063803330583
+      ],
+      "selected": [
+        0.007758195832467018,
+        0.003371871775213711,
+        0.0318791539864661
+      ],
+      "calibration_low": 2247,
+      "calibration_high": 402
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 1,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.017056746123119693,
+        0.0032060438670095002,
+        0.054589780272971046
+      ],
+      "selected": [
+        0.01623729978649378,
+        0.00350344621487478,
+        0.050928661816009815
+      ],
+      "calibration_low": 1806,
+      "calibration_high": 913
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 1,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "motion_only",
+    "alpha": [
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.0170567461231197,
+        0.0032060438670095002,
+        0.05458978027297104
+      ],
+      "selected": [
+        0.016051902035036567,
+        0.003565009626919473,
+        0.04979911748027105
+      ],
+      "calibration_low": 1806,
+      "calibration_high": 913
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 1,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.0170567461231197,
+        0.0032060438670095002,
+        0.054589780272971046
+      ],
+      "selected": [
+        0.015918832395735272,
+        0.003580553056503974,
+        0.049363547051682465
+      ],
+      "calibration_low": 1806,
+      "calibration_high": 913
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 1,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "local",
+    "alpha": [
+      0.0,
+      0.75,
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.0170567461231197,
+        0.0032060438670095,
+        0.054589780272971046
+      ],
+      "selected": [
+        0.015784110902614525,
+        0.0036338677624977818,
+        0.04854206397118575
+      ],
+      "calibration_low": 1806,
+      "calibration_high": 913
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 1,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.017039271812105104,
+        0.0033076619815131897,
+        0.054168766152791
+      ],
+      "selected": [
+        0.016197572056197655,
+        0.003543921723438219,
+        0.05065974344928858
+      ],
+      "calibration_low": 1806,
+      "calibration_high": 913
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 1,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.0170392718121051,
+        0.0033076619815131897,
+        0.054168766152790995
+      ],
+      "selected": [
+        0.015963722643936612,
+        0.0037885700724232564,
+        0.04897463560203316
+      ],
+      "calibration_low": 1806,
+      "calibration_high": 913
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 1,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.0170392718121051,
+        0.0033076619815131892,
+        0.054168766152791
+      ],
+      "selected": [
+        0.015897236580135515,
+        0.0036284039522682865,
+        0.04918798829835859
+      ],
+      "calibration_low": 1806,
+      "calibration_high": 913
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 1,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.75,
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.0170392718121051,
+        0.0033076619815131897,
+        0.054168766152790995
+      ],
+      "selected": [
+        0.015780778929799275,
+        0.0036961394304137344,
+        0.04843001159878095
+      ],
+      "calibration_low": 1806,
+      "calibration_high": 913
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 1,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.016972013517608613,
+        0.0031405528572208538,
+        0.05444434040755458
+      ],
+      "selected": [
+        0.016171433813976895,
+        0.00346445429503459,
+        0.050829360610422925
+      ],
+      "calibration_low": 1806,
+      "calibration_high": 913
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 1,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "motion_only",
+    "alpha": [
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.016972013517608613,
+        0.0031405528572208538,
+        0.054444340407554574
+      ],
+      "selected": [
+        0.016000478824443623,
+        0.0035282437526227717,
+        0.04971912766853705
+      ],
+      "calibration_low": 1806,
+      "calibration_high": 913
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 1,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.016972013517608613,
+        0.0031405528572208538,
+        0.054444340407554574
+      ],
+      "selected": [
+        0.015863112200396517,
+        0.0035473752719727128,
+        0.04929040354673484
+      ],
+      "calibration_low": 1806,
+      "calibration_high": 913
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 1,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "local",
+    "alpha": [
+      0.0,
+      0.75,
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.016972013517608617,
+        0.0031405528572208538,
+        0.05444434040755458
+      ],
+      "selected": [
+        0.015735380681765325,
+        0.0036003207320856405,
+        0.04848472920230101
+      ],
+      "calibration_low": 1806,
+      "calibration_high": 913
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 3,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "global",
+    "alpha": [
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008750377904941355,
+        0.0031732989932901157,
+        0.0398162858322116
+      ],
+      "selected": [
+        0.008487564887921894,
+        0.0033174103987867886,
+        0.037691151138321666
+      ],
+      "calibration_low": 2117,
+      "calibration_high": 406
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 3,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008750377904941353,
+        0.0031732989932901157,
+        0.03981628583221159
+      ],
+      "selected": [
+        0.0084544790164795,
+        0.003206041255766708,
+        0.03791388031554046
+      ],
+      "calibration_low": 2117,
+      "calibration_high": 406
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 3,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "residual_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008750377904941355,
+        0.0031732989932901157,
+        0.0398162858322116
+      ],
+      "selected": [
+        0.008447517768546874,
+        0.003223010766264995,
+        0.03773217406032121
+      ],
+      "calibration_low": 2117,
+      "calibration_high": 406
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 3,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "local",
+    "alpha": [
+      0.5,
+      0.75,
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008750377904941353,
+        0.0031732989932901157,
+        0.0398162858322116
+      ],
+      "selected": [
+        0.008443422347692816,
+        0.00319704824573314,
+        0.03783559175483479
+      ],
+      "calibration_low": 2117,
+      "calibration_high": 406
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 3,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "global",
+    "alpha": [
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008786614129424188,
+        0.0032361263696817077,
+        0.03957879878901716
+      ],
+      "selected": [
+        0.008531330902817255,
+        0.003369351508292507,
+        0.03766255502088977
+      ],
+      "calibration_low": 2117,
+      "calibration_high": 406
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 3,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008786614129424187,
+        0.0032361263696817077,
+        0.039578798789017156
+      ],
+      "selected": [
+        0.008500824289786265,
+        0.0032578733888387976,
+        0.037876203667666086
+      ],
+      "calibration_low": 2117,
+      "calibration_high": 406
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 3,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "residual_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008786614129424188,
+        0.0032361263696817077,
+        0.03957879878901716
+      ],
+      "selected": [
+        0.008486630273681857,
+        0.003269431937243589,
+        0.037692435675305246
+      ],
+      "calibration_low": 2117,
+      "calibration_high": 406
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 3,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.75,
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008786614129424188,
+        0.0032361263696817077,
+        0.03957879878901716
+      ],
+      "selected": [
+        0.008483783379061114,
+        0.0032344497231467212,
+        0.03779736016487033
+      ],
+      "calibration_low": 2117,
+      "calibration_high": 406
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 3,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "global",
+    "alpha": [
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008741051672707636,
+        0.003185762548921467,
+        0.03947292862625178
+      ],
+      "selected": [
+        0.008488271653207138,
+        0.0033565003470772633,
+        0.03754272312499363
+      ],
+      "calibration_low": 2117,
+      "calibration_high": 406
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 3,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008741051672707634,
+        0.0031857625489214673,
+        0.03947292862625178
+      ],
+      "selected": [
+        0.008439278590785781,
+        0.0032217028326524074,
+        0.03774666450596575
+      ],
+      "calibration_low": 2117,
+      "calibration_high": 406
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 3,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "residual_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008741051672707632,
+        0.003185762548921467,
+        0.03947292862625178
+      ],
+      "selected": [
+        0.00843542283519623,
+        0.0032443994321779204,
+        0.03756852193478623
+      ],
+      "calibration_low": 2117,
+      "calibration_high": 406
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 3,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.75,
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008741051672707634,
+        0.0031857625489214673,
+        0.03947292862625178
+      ],
+      "selected": [
+        0.008425536148319788,
+        0.0032014345404073677,
+        0.03766841937333639
+      ],
+      "calibration_low": 2117,
+      "calibration_high": 406
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 3,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.019422719332937745,
+        0.003081420118438213,
+        0.06340684757747315
+      ],
+      "selected": [
+        0.018523214638022454,
+        0.0032853627721104225,
+        0.05956726551858528
+      ],
+      "calibration_low": 1820,
+      "calibration_high": 919
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 3,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.019422719332937752,
+        0.003081420118438213,
+        0.06340684757747315
+      ],
+      "selected": [
+        0.01815733666310087,
+        0.0034633568622146928,
+        0.057551819784516095
+      ],
+      "calibration_low": 1820,
+      "calibration_high": 919
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 3,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.01942271933293776,
+        0.003081420118438213,
+        0.06340684757747315
+      ],
+      "selected": [
+        0.0178083600344022,
+        0.0033743913485323193,
+        0.056323018567525134
+      ],
+      "calibration_low": 1820,
+      "calibration_high": 919
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 3,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      1.0,
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.019422719332937752,
+        0.0030814201184382133,
+        0.06340684757747315
+      ],
+      "selected": [
+        0.0178083600344022,
+        0.0033743913485323193,
+        0.056323018567525134
+      ],
+      "calibration_low": 1820,
+      "calibration_high": 919
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 3,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.019412930596302558,
+        0.0030996296844562864,
+        0.06328636914049807
+      ],
+      "selected": [
+        0.018556662472694614,
+        0.003309805804035552,
+        0.05961388313557073
+      ],
+      "calibration_low": 1820,
+      "calibration_high": 919
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 3,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.01941293059630256,
+        0.0030996296844562864,
+        0.06328636914049807
+      ],
+      "selected": [
+        0.018202766472060046,
+        0.0034854514537373386,
+        0.057664039564015945
+      ],
+      "calibration_low": 1820,
+      "calibration_high": 919
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 3,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.019412930596302558,
+        0.0030996296844562864,
+        0.06328636914049808
+      ],
+      "selected": [
+        0.01786007970481369,
+        0.0033810724476147644,
+        0.056529097896478704
+      ],
+      "calibration_low": 1820,
+      "calibration_high": 919
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 3,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      1.0,
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.019412930596302558,
+        0.0030996296844562864,
+        0.06328636914049807
+      ],
+      "selected": [
+        0.017860079704813694,
+        0.0033810724476147644,
+        0.05652909789647871
+      ],
+      "calibration_low": 1820,
+      "calibration_high": 919
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 3,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.019405341797124786,
+        0.003078994212969869,
+        0.06332066952493103
+      ],
+      "selected": [
+        0.01849359944562801,
+        0.003286649590754078,
+        0.059437637761543316
+      ],
+      "calibration_low": 1820,
+      "calibration_high": 919
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 3,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.01940534179712479,
+        0.003078994212969869,
+        0.06332066952493103
+      ],
+      "selected": [
+        0.018113170636679016,
+        0.0034637014597627474,
+        0.05738124788826954
+      ],
+      "calibration_low": 1820,
+      "calibration_high": 919
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 3,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.019405341797124782,
+        0.003078994212969869,
+        0.06332066952493103
+      ],
+      "selected": [
+        0.01776307546596893,
+        0.003360218870063993,
+        0.05619213251311887
+      ],
+      "calibration_low": 1820,
+      "calibration_high": 919
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 3,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      1.0,
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.019405341797124782,
+        0.003078994212969869,
+        0.06332066952493103
+      ],
+      "selected": [
+        0.017763075465968926,
+        0.003360218870063993,
+        0.05619213251311887
+      ],
+      "calibration_low": 1820,
+      "calibration_high": 919
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 5,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "global",
+    "alpha": [
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.008668973874460867,
+        0.0033689650935150106,
+        0.03271404979750514
+      ],
+      "selected": [
+        0.008408088700313962,
+        0.0034056963466423725,
+        0.0314655933314218
+      ],
+      "calibration_low": 1912,
+      "calibration_high": 442
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 5,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008668973874460867,
+        0.0033689650935150106,
+        0.03271404979750514
+      ],
+      "selected": [
+        0.008377457133699277,
+        0.003406107264241069,
+        0.03126673746066025
+      ],
+      "calibration_low": 1912,
+      "calibration_high": 442
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 5,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "residual_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008668973874460865,
+        0.0033689650935150106,
+        0.03271404979750514
+      ],
+      "selected": [
+        0.008359207305395066,
+        0.003404246434922745,
+        0.031129765628765408
+      ],
+      "calibration_low": 1912,
+      "calibration_high": 442
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 5,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.75,
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008668973874460865,
+        0.0033689650935150106,
+        0.03271404979750514
+      ],
+      "selected": [
+        0.008354142133481297,
+        0.0033750072689905956,
+        0.031184580199192888
+      ],
+      "calibration_low": 1912,
+      "calibration_high": 442
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 5,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "global",
+    "alpha": [
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008727303913162489,
+        0.0034418660480890493,
+        0.03282650836060726
+      ],
+      "selected": [
+        0.008473374848689813,
+        0.0035677813896323627,
+        0.031246545758283787
+      ],
+      "calibration_low": 1912,
+      "calibration_high": 442
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 5,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.00872730391316249,
+        0.0034418660480890493,
+        0.03282650836060726
+      ],
+      "selected": [
+        0.008441658067303247,
+        0.003462274913354845,
+        0.03138408663880704
+      ],
+      "calibration_low": 1912,
+      "calibration_high": 442
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 5,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "residual_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.00872730391316249,
+        0.0034418660480890493,
+        0.03282650836060726
+      ],
+      "selected": [
+        0.008428996463610219,
+        0.003469387457603623,
+        0.03124986677662347
+      ],
+      "calibration_low": 1912,
+      "calibration_high": 442
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 5,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.75,
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.00872730391316249,
+        0.0034418660480890493,
+        0.03282650836060726
+      ],
+      "selected": [
+        0.008423796829936298,
+        0.0034369905190040633,
+        0.03131643931667965
+      ],
+      "calibration_low": 1912,
+      "calibration_high": 442
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 5,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "global",
+    "alpha": [
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.00870160276297986,
+        0.003384090003115588,
+        0.032871031407814694
+      ],
+      "selected": [
+        0.00841918513801324,
+        0.003545387380395806,
+        0.030985415541794473
+      ],
+      "calibration_low": 1912,
+      "calibration_high": 442
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 5,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008701602762979863,
+        0.003384090003115588,
+        0.032871031407814694
+      ],
+      "selected": [
+        0.008394175601802691,
+        0.003439055251402507,
+        0.031172054214508388
+      ],
+      "calibration_low": 1912,
+      "calibration_high": 442
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 5,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "residual_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008701602762979863,
+        0.003384090003115588,
+        0.032871031407814694
+      ],
+      "selected": [
+        0.008380188226416337,
+        0.003450817201475242,
+        0.030999628495639905
+      ],
+      "calibration_low": 1912,
+      "calibration_high": 442
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 5,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "local",
+    "alpha": [
+      0.5,
+      0.75,
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008701602762979863,
+        0.003384090003115588,
+        0.032871031407814694
+      ],
+      "selected": [
+        0.008378320434216189,
+        0.0034232351777691633,
+        0.031087470187687597
+      ],
+      "calibration_low": 1912,
+      "calibration_high": 442
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 5,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.01783561564164413,
+        0.0032727794620000823,
+        0.05835828003202118
+      ],
+      "selected": [
+        0.016935926964009126,
+        0.003526099896220034,
+        0.054335243125015975
+      ],
+      "calibration_low": 1644,
+      "calibration_high": 892
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 5,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "motion_only",
+    "alpha": [
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.017835615641644126,
+        0.0032727794620000823,
+        0.058358280032021176
+      ],
+      "selected": [
+        0.016726902462360353,
+        0.0036814333386297185,
+        0.05280841528615526
+      ],
+      "calibration_low": 1644,
+      "calibration_high": 892
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 5,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.017835615641644126,
+        0.0032727794620000823,
+        0.058358280032021176
+      ],
+      "selected": [
+        0.016322817991622576,
+        0.0036045534895189726,
+        0.051218899763022206
+      ],
+      "calibration_low": 1644,
+      "calibration_high": 892
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 5,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      1.0,
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.017835615641644126,
+        0.003272779462000082,
+        0.058358280032021176
+      ],
+      "selected": [
+        0.01632281799162258,
+        0.0036045534895189726,
+        0.0512188997630222
+      ],
+      "calibration_low": 1644,
+      "calibration_high": 892
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 5,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.017840221777719094,
+        0.0032856700494882612,
+        0.05834491087871316
+      ],
+      "selected": [
+        0.016917933105545308,
+        0.003567710800174003,
+        0.05419081223360159
+      ],
+      "calibration_low": 1644,
+      "calibration_high": 892
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 5,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "motion_only",
+    "alpha": [
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.017840221777719094,
+        0.0032856700494882617,
+        0.05834491087871316
+      ],
+      "selected": [
+        0.01665160195290579,
+        0.0037055050508831393,
+        0.05250919821036295
+      ],
+      "calibration_low": 1644,
+      "calibration_high": 892
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 5,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.01784022177771909,
+        0.0032856700494882612,
+        0.05834491087871316
+      ],
+      "selected": [
+        0.01623320705091049,
+        0.0036049459141326745,
+        0.05091552143982265
+      ],
+      "calibration_low": 1644,
+      "calibration_high": 892
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 5,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "local",
+    "alpha": [
+      0.0,
+      1.0,
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.017840221777719094,
+        0.0032856700494882612,
+        0.05834491087871315
+      ],
+      "selected": [
+        0.01622436385673826,
+        0.0035654163885116127,
+        0.05092950946637827
+      ],
+      "calibration_low": 1644,
+      "calibration_high": 892
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 5,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.0178493077948501,
+        0.0032633850961023433,
+        0.05848186277322922
+      ],
+      "selected": [
+        0.0169942016488421,
+        0.0035860566052880395,
+        0.05444356562849552
+      ],
+      "calibration_low": 1644,
+      "calibration_high": 892
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 5,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "motion_only",
+    "alpha": [
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.017849307794850097,
+        0.0032633850961023433,
+        0.058481862773229226
+      ],
+      "selected": [
+        0.016805497498311017,
+        0.0037390397722816783,
+        0.052997354645127503
+      ],
+      "calibration_low": 1644,
+      "calibration_high": 892
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 5,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.017849307794850097,
+        0.0032633850961023437,
+        0.058481862773229226
+      ],
+      "selected": [
+        0.0163468779939158,
+        0.0036265926179895646,
+        0.05125114855705238
+      ],
+      "calibration_low": 1644,
+      "calibration_high": 892
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 5,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "local",
+    "alpha": [
+      0.0,
+      1.0,
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.0178493077948501,
+        0.0032633850961023433,
+        0.05848186277322922
+      ],
+      "selected": [
+        0.01633836331102189,
+        0.003586495226620721,
+        0.05126413029374245
+      ],
+      "calibration_low": 1644,
+      "calibration_high": 892
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 6,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "global",
+    "alpha": [
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.010383836320671516,
+        0.003300810904508046,
+        0.04259094513456283
+      ],
+      "selected": [
+        0.010112922954168132,
+        0.0033898908601063117,
+        0.040887072253279574
+      ],
+      "calibration_low": 1784,
+      "calibration_high": 484
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 6,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.010383836320671514,
+        0.003300810904508046,
+        0.04259094513456283
+      ],
+      "selected": [
+        0.010085373479002967,
+        0.003397693787817256,
+        0.04059164979868407
+      ],
+      "calibration_low": 1784,
+      "calibration_high": 484
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 6,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "residual_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.010383836320671516,
+        0.003300810904508046,
+        0.04259094513456284
+      ],
+      "selected": [
+        0.010079678530886893,
+        0.003436587304574129,
+        0.04044931715793045
+      ],
+      "calibration_low": 1784,
+      "calibration_high": 484
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 6,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.5,
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.010383836320671518,
+        0.0033008109045080457,
+        0.04259094513456283
+      ],
+      "selected": [
+        0.010065529242705519,
+        0.003355399931970495,
+        0.04060469473969992
+      ],
+      "calibration_low": 1784,
+      "calibration_high": 484
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 6,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "global",
+    "alpha": [
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.01038390620167315,
+        0.003352639910047446,
+        0.042283348321591405
+      ],
+      "selected": [
+        0.010134263353040482,
+        0.0034282753663584555,
+        0.040911045932780554
+      ],
+      "calibration_low": 1784,
+      "calibration_high": 484
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 6,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.010383906201673152,
+        0.003352639910047446,
+        0.042283348321591405
+      ],
+      "selected": [
+        0.010107660267810879,
+        0.0034391929043257295,
+        0.040683110575538035
+      ],
+      "calibration_low": 1784,
+      "calibration_high": 484
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 6,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.010383906201673147,
+        0.003352639910047446,
+        0.042283348321591405
+      ],
+      "selected": [
+        0.010099227407359225,
+        0.0034474402182852505,
+        0.04053281338823852
+      ],
+      "calibration_low": 1784,
+      "calibration_high": 484
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 6,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.5,
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.01038390620167315,
+        0.003352639910047446,
+        0.042283348321591405
+      ],
+      "selected": [
+        0.010085446581759794,
+        0.0033865031862521876,
+        0.0406753870654728
+      ],
+      "calibration_low": 1784,
+      "calibration_high": 484
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 6,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "global",
+    "alpha": [
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.010333521624001201,
+        0.0033585169595373105,
+        0.04194731583476282
+      ],
+      "selected": [
+        0.010077187946132334,
+        0.0034256560373030743,
+        0.04052496201181707
+      ],
+      "calibration_low": 1784,
+      "calibration_high": 484
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 6,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.0103335216240012,
+        0.0033585169595373105,
+        0.04194731583476282
+      ],
+      "selected": [
+        0.01005024906602902,
+        0.0034327082336242593,
+        0.040269429753111166
+      ],
+      "calibration_low": 1784,
+      "calibration_high": 484
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 6,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "residual_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.010333521624001196,
+        0.0033585169595373105,
+        0.04194731583476282
+      ],
+      "selected": [
+        0.01005129406963565,
+        0.00346345849363547,
+        0.04016289682981889
+      ],
+      "calibration_low": 1784,
+      "calibration_high": 484
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 6,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.5,
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.010333521624001201,
+        0.00335851695953731,
+        0.04194731583476283
+      ],
+      "selected": [
+        0.010035302107263151,
+        0.0033910387126508852,
+        0.04027625171213665
+      ],
+      "calibration_low": 1784,
+      "calibration_high": 484
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 6,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.019615919135961366,
+        0.003270925287738827,
+        0.0574950101950264
+      ],
+      "selected": [
+        0.018478276801913423,
+        0.00359862135603929,
+        0.05297840989646418
+      ],
+      "calibration_low": 1491,
+      "calibration_high": 994
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 6,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "motion_only",
+    "alpha": [
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.019615919135961366,
+        0.003270925287738827,
+        0.05749501019502639
+      ],
+      "selected": [
+        0.018257621435234784,
+        0.0036118552174819237,
+        0.05199911751432094
+      ],
+      "calibration_low": 1491,
+      "calibration_high": 994
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 6,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.019615919135961366,
+        0.003270925287738827,
+        0.0574950101950264
+      ],
+      "selected": [
+        0.018041745881240717,
+        0.0036913681359406333,
+        0.051095285732580174
+      ],
+      "calibration_low": 1491,
+      "calibration_high": 994
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 6,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.5,
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.019615919135961366,
+        0.003270925287738827,
+        0.0574950101950264
+      ],
+      "selected": [
+        0.01785461480355434,
+        0.003653569801368249,
+        0.05032795811516103
+      ],
+      "calibration_low": 1491,
+      "calibration_high": 994
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 6,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.019661700809992994,
+        0.0032421445601804356,
+        0.05767702435047724
+      ],
+      "selected": [
+        0.018571936738872176,
+        0.003568112582711148,
+        0.05339231131592732
+      ],
+      "calibration_low": 1491,
+      "calibration_high": 994
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 6,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "motion_only",
+    "alpha": [
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.01966170080999299,
+        0.0032421445601804356,
+        0.05767702435047724
+      ],
+      "selected": [
+        0.01835438804667365,
+        0.003587652116171931,
+        0.052419278606485716
+      ],
+      "calibration_low": 1491,
+      "calibration_high": 994
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 6,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.019661700809992994,
+        0.0032421445601804356,
+        0.05767702435047724
+      ],
+      "selected": [
+        0.018142056881232254,
+        0.0036393829751687934,
+        0.051609900174521925
+      ],
+      "calibration_low": 1491,
+      "calibration_high": 994
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 6,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.75,
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.019661700809992987,
+        0.003242144560180436,
+        0.05767702435047724
+      ],
+      "selected": [
+        0.017905181472044267,
+        0.003739506178560506,
+        0.05041479842945319
+      ],
+      "calibration_low": 1491,
+      "calibration_high": 994
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 6,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.01957378179221983,
+        0.0032300848802459493,
+        0.05750444032517927
+      ],
+      "selected": [
+        0.018483054890647804,
+        0.0036180333283676444,
+        0.05306201977317992
+      ],
+      "calibration_low": 1491,
+      "calibration_high": 994
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 6,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "motion_only",
+    "alpha": [
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.01957378179221984,
+        0.0032300848802459493,
+        0.057504440325179276
+      ],
+      "selected": [
+        0.018254419168220914,
+        0.003629009519063207,
+        0.052075210405219445
+      ],
+      "calibration_low": 1491,
+      "calibration_high": 994
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 6,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.019573781792219833,
+        0.0032300848802459493,
+        0.057504440325179276
+      ],
+      "selected": [
+        0.01806184984251874,
+        0.003721509812153641,
+        0.051224992888083895
+      ],
+      "calibration_low": 1491,
+      "calibration_high": 994
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 6,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.5,
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.019573781792219837,
+        0.0032300848802459497,
+        0.057504440325179276
+      ],
+      "selected": [
+        0.017868587912993922,
+        0.003674080583115754,
+        0.05045648423909871
+      ],
+      "calibration_low": 1491,
+      "calibration_high": 994
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 7,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "global",
+    "alpha": [
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.008584064988742172,
+        0.0033193887984867445,
+        0.03935201175801166
+      ],
+      "selected": [
+        0.008431752251689668,
+        0.0033795572488384625,
+        0.03818138241525981
+      ],
+      "calibration_low": 2150,
+      "calibration_high": 385
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 7,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008584064988742174,
+        0.003319388798486744,
+        0.03935201175801166
+      ],
+      "selected": [
+        0.0084049172343276,
+        0.0033662605707040923,
+        0.03797231714253302
+      ],
+      "calibration_low": 2150,
+      "calibration_high": 385
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 7,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.008584064988742176,
+        0.003319388798486745,
+        0.03935201175801166
+      ],
+      "selected": [
+        0.008425498388663903,
+        0.003361707608849027,
+        0.03818599840795452
+      ],
+      "calibration_low": 2150,
+      "calibration_high": 385
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 7,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.5,
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008584064988742174,
+        0.0033193887984867445,
+        0.03935201175801166
+      ],
+      "selected": [
+        0.008399730746276436,
+        0.003353120514995765,
+        0.037976545608275895
+      ],
+      "calibration_low": 2150,
+      "calibration_high": 385
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 7,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.008582612653229037,
+        0.0032846813648126933,
+        0.0395877885886214
+      ],
+      "selected": [
+        0.008453711621466688,
+        0.0033188133585391306,
+        0.03864775476614376
+      ],
+      "calibration_low": 2150,
+      "calibration_high": 385
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 7,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "motion_only",
+    "alpha": [
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008582612653229037,
+        0.0032846813648126933,
+        0.0395877885886214
+      ],
+      "selected": [
+        0.008417866037630046,
+        0.0033526688125959147,
+        0.03805513034586783
+      ],
+      "calibration_low": 2150,
+      "calibration_high": 385
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 7,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.008582612653229035,
+        0.0032846813648126933,
+        0.0395877885886214
+      ],
+      "selected": [
+        0.008452677599189214,
+        0.0033992475648221107,
+        0.03822562538038988
+      ],
+      "calibration_low": 2150,
+      "calibration_high": 385
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 7,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.25,
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.008582612653229035,
+        0.0032846813648126933,
+        0.0395877885886214
+      ],
+      "selected": [
+        0.008413217600600403,
+        0.0033427487509893683,
+        0.038060491251481046
+      ],
+      "calibration_low": 2150,
+      "calibration_high": 385
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 7,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.008502174197524763,
+        0.0032703092412110744,
+        0.03904625783347851
+      ],
+      "selected": [
+        0.008383863755343508,
+        0.003289112109977882,
+        0.038271596236759194
+      ],
+      "calibration_low": 2150,
+      "calibration_high": 385
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 7,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "motion_only",
+    "alpha": [
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.008502174197524762,
+        0.0032703092412110744,
+        0.03904625783347851
+      ],
+      "selected": [
+        0.008355907989857891,
+        0.0032716366140169177,
+        0.03807442261075432
+      ],
+      "calibration_low": 2150,
+      "calibration_high": 385
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 7,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.00850217419752476,
+        0.0032703092412110744,
+        0.03904625783347851
+      ],
+      "selected": [
+        0.00838383039220211,
+        0.0032847586049370705,
+        0.0382735032273771
+      ],
+      "calibration_low": 2150,
+      "calibration_high": 385
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 7,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.25,
+      0.5,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.008502174197524762,
+        0.0032703092412110744,
+        0.039046257833478516
+      ],
+      "selected": [
+        0.008355421431773934,
+        0.0032692064533787132,
+        0.03807627475252012
+      ],
+      "calibration_low": 2150,
+      "calibration_high": 385
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 7,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.017434882033334813,
+        0.003296178357070992,
+        0.05939906010608295
+      ],
+      "selected": [
+        0.016741538360063847,
+        0.003575031199106436,
+        0.05594579679869758
+      ],
+      "calibration_low": 1849,
+      "calibration_high": 858
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 7,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "motion_only",
+    "alpha": [
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.017434882033334813,
+        0.003296178357070992,
+        0.05939906010608295
+      ],
+      "selected": [
+        0.016569257771384426,
+        0.0036756900227802422,
+        0.054722953347884344
+      ],
+      "calibration_low": 1849,
+      "calibration_high": 858
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 7,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.017434882033334813,
+        0.003296178357070992,
+        0.05939906010608295
+      ],
+      "selected": [
+        0.01671394782576485,
+        0.0035210152561901,
+        0.05594890000459267
+      ],
+      "calibration_low": 1849,
+      "calibration_high": 858
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 7,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "local",
+    "alpha": [
+      0.0,
+      0.5,
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.017434882033334813,
+        0.003296178357070992,
+        0.05939906010608295
+      ],
+      "selected": [
+        0.016476421808933585,
+        0.0037639765549282887,
+        0.05412403355723806
+      ],
+      "calibration_low": 1849,
+      "calibration_high": 858
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 7,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.017389896215684493,
+        0.0032700360125312157,
+        0.05933796306789824
+      ],
+      "selected": [
+        0.016722118541698874,
+        0.003527263358900293,
+        0.0560237519011023
+      ],
+      "calibration_low": 1849,
+      "calibration_high": 858
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 7,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "motion_only",
+    "alpha": [
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.017389896215684496,
+        0.003270036012531216,
+        0.05933796306789825
+      ],
+      "selected": [
+        0.01658261368695921,
+        0.003646109547936864,
+        0.05483183436126107
+      ],
+      "calibration_low": 1849,
+      "calibration_high": 858
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 7,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.0173898962156845,
+        0.003270036012531216,
+        0.05933796306789824
+      ],
+      "selected": [
+        0.016694719490916846,
+        0.0034722831124733107,
+        0.05602453289757589
+      ],
+      "calibration_low": 1849,
+      "calibration_high": 858
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 7,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.5,
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.017389896215684493,
+        0.0032700360125312157,
+        0.05933796306789825
+      ],
+      "selected": [
+        0.016490083776439648,
+        0.0037382734029855038,
+        0.05424472412239925
+      ],
+      "calibration_low": 1849,
+      "calibration_high": 858
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 7,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.017407812580391438,
+        0.003338896468805709,
+        0.05914456577155314
+      ],
+      "selected": [
+        0.0166792978811293,
+        0.003564740214569571,
+        0.05574411724744004
+      ],
+      "calibration_low": 1849,
+      "calibration_high": 858
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 7,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "motion_only",
+    "alpha": [
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.01740781258039143,
+        0.003338896468805709,
+        0.05914456577155314
+      ],
+      "selected": [
+        0.016531896095932495,
+        0.003684339668040956,
+        0.05454078258508013
+      ],
+      "calibration_low": 1849,
+      "calibration_high": 858
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 7,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.017407812580391438,
+        0.0033388964688057096,
+        0.05914456577155314
+      ],
+      "selected": [
+        0.016654596848528224,
+        0.00351460544034406,
+        0.05574491259474785
+      ],
+      "calibration_low": 1849,
+      "calibration_high": 858
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 7,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.5,
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.017407812580391428,
+        0.0033388964688057096,
+        0.05914456577155314
+      ],
+      "selected": [
+        0.016431171196449282,
+        0.003765485882306718,
+        0.05394672388579948
+      ],
+      "calibration_low": 1849,
+      "calibration_high": 858
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 8,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "global",
+    "alpha": [
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.009967535203504591,
+        0.003528344112865534,
+        0.03703600337350189
+      ],
+      "selected": [
+        0.009723628435551466,
+        0.0036217469889967646,
+        0.03556958355449631
+      ],
+      "calibration_low": 1262,
+      "calibration_high": 364
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 8,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.009967535203504591,
+        0.003528344112865534,
+        0.03703600337350188
+      ],
+      "selected": [
+        0.00969792494055033,
+        0.003642373552346468,
+        0.035267663904680654
+      ],
+      "calibration_low": 1262,
+      "calibration_high": 364
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 8,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.009967535203504591,
+        0.003528344112865534,
+        0.03703600337350188
+      ],
+      "selected": [
+        0.009687736252115385,
+        0.003595568074117597,
+        0.035211222197676265
+      ],
+      "calibration_low": 1262,
+      "calibration_high": 364
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 8,
+    "horizon": 16,
+    "seed": 11,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.75,
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.009967535203504591,
+        0.003528344112865534,
+        0.03703600337350188
+      ],
+      "selected": [
+        0.009671367236705444,
+        0.0035763870611164733,
+        0.03524306311865675
+      ],
+      "calibration_low": 1262,
+      "calibration_high": 364
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 8,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "global",
+    "alpha": [
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.009991147419745522,
+        0.0035567066439922985,
+        0.03710289888728697
+      ],
+      "selected": [
+        0.009707200007630841,
+        0.0036157348860102623,
+        0.03560585097747517
+      ],
+      "calibration_low": 1262,
+      "calibration_high": 364
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 8,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "motion_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.00999114741974552,
+        0.0035567066439922985,
+        0.03710289888728696
+      ],
+      "selected": [
+        0.009662963635214798,
+        0.003633049019162577,
+        0.03525834601208731
+      ],
+      "calibration_low": 1262,
+      "calibration_high": 364
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 8,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "residual_only",
+    "alpha": [
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.00999114741974552,
+        0.0035567066439922985,
+        0.03710289888728697
+      ],
+      "selected": [
+        0.00966285946317888,
+        0.0036087587478590196,
+        0.03523119519321392
+      ],
+      "calibration_low": 1262,
+      "calibration_high": 364
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 8,
+    "horizon": 16,
+    "seed": 22,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.5,
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.009991147419745522,
+        0.0035567066439922985,
+        0.03710289888728697
+      ],
+      "selected": [
+        0.009644970428292536,
+        0.0035616483486716147,
+        0.0352918624693712
+      ],
+      "calibration_low": 1262,
+      "calibration_high": 364
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 8,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "global",
+    "alpha": [
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.009951529483913943,
+        0.003481056606630417,
+        0.03694548836786423
+      ],
+      "selected": [
+        0.009724635300519579,
+        0.0036032114482656154,
+        0.03554171934764791
+      ],
+      "calibration_low": 1262,
+      "calibration_high": 364
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 8,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "motion_only",
+    "alpha": [
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.00995152948391394,
+        0.003481056606630417,
+        0.036945488367864224
+      ],
+      "selected": [
+        0.009690706783702733,
+        0.003599832268179396,
+        0.0352590419659084
+      ],
+      "calibration_low": 1262,
+      "calibration_high": 364
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 8,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.009951529483913944,
+        0.0034810566066304166,
+        0.036945488367864224
+      ],
+      "selected": [
+        0.009683842934466879,
+        0.0035757253959318534,
+        0.03516745475980525
+      ],
+      "calibration_low": 1262,
+      "calibration_high": 364
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 8,
+    "horizon": 16,
+    "seed": 33,
+    "arm": "local",
+    "alpha": [
+      0.25,
+      0.5,
+      0.5,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.009951529483913944,
+        0.003481056606630417,
+        0.03694548836786423
+      ],
+      "selected": [
+        0.009661906907356646,
+        0.00353633586138619,
+        0.035229062441490835
+      ],
+      "calibration_low": 1262,
+      "calibration_high": 364
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 8,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.020290928113025717,
+        0.0034326529227193575,
+        0.05786224375837124
+      ],
+      "selected": [
+        0.01919639285336636,
+        0.003895964515358436,
+        0.05355637210561021
+      ],
+      "calibration_low": 1069,
+      "calibration_high": 793
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 8,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "motion_only",
+    "alpha": [
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.020290928113025727,
+        0.003432652922719358,
+        0.05786224375837125
+      ],
+      "selected": [
+        0.01893900710231755,
+        0.0038822790732175125,
+        0.052518290028323665
+      ],
+      "calibration_low": 1069,
+      "calibration_high": 793
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 8,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.020290928113025727,
+        0.0034326529227193575,
+        0.05786224375837124
+      ],
+      "selected": [
+        0.01869339613735265,
+        0.0038086180654417555,
+        0.051745333367063745
+      ],
+      "calibration_low": 1069,
+      "calibration_high": 793
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 8,
+    "horizon": 64,
+    "seed": 11,
+    "arm": "local",
+    "alpha": [
+      0.0,
+      0.75,
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.020290928113025727,
+        0.003432652922719358,
+        0.05786224375837125
+      ],
+      "selected": [
+        0.018428618306267075,
+        0.003841198418769459,
+        0.05051854843611995
+      ],
+      "calibration_low": 1069,
+      "calibration_high": 793
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 8,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.02027594001673021,
+        0.003394307867357929,
+        0.057816212851211225
+      ],
+      "selected": [
+        0.019166348697458604,
+        0.0038779393748946092,
+        0.05346571629418326
+      ],
+      "calibration_low": 1069,
+      "calibration_high": 793
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 8,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "motion_only",
+    "alpha": [
+      0.0,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.020275940016730214,
+        0.003394307867357929,
+        0.05781621285121122
+      ],
+      "selected": [
+        0.019079036906365726,
+        0.0038144159524919775,
+        0.05297842304824768
+      ],
+      "calibration_low": 1069,
+      "calibration_high": 793
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 8,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.020275940016730214,
+        0.003394307867357929,
+        0.05781621285121122
+      ],
+      "selected": [
+        0.018641989184599618,
+        0.0037736509016965897,
+        0.05165308881034278
+      ],
+      "calibration_low": 1069,
+      "calibration_high": 793
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 8,
+    "horizon": 64,
+    "seed": 22,
+    "arm": "local",
+    "alpha": [
+      0.0,
+      0.75,
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.020275940016730217,
+        0.003394307867357929,
+        0.05781621285121122
+      ],
+      "selected": [
+        0.018388376888248105,
+        0.0038152562796945834,
+        0.05044788050125876
+      ],
+      "calibration_low": 1069,
+      "calibration_high": 793
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 8,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "global",
+    "alpha": [
+      0.5
+    ],
+    "calibration": {
+      "baseline": [
+        0.02028974128195684,
+        0.0033937464000722978,
+        0.057896972285092704
+      ],
+      "selected": [
+        0.019133656806033298,
+        0.0038713496588945904,
+        0.053343762391132934
+      ],
+      "calibration_low": 1069,
+      "calibration_high": 793
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 8,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "motion_only",
+    "alpha": [
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.02028974128195684,
+        0.0033937464000722978,
+        0.057896972285092704
+      ],
+      "selected": [
+        0.0188858953002334,
+        0.0038883843728528687,
+        0.05227376013162721
+      ],
+      "calibration_low": 1069,
+      "calibration_high": 793
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 8,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "residual_only",
+    "alpha": [
+      0.25,
+      0.75
+    ],
+    "calibration": {
+      "baseline": [
+        0.020289741281956836,
+        0.0033937464000722978,
+        0.057896972285092704
+      ],
+      "selected": [
+        0.018602577925877824,
+        0.0037885043733102905,
+        0.05144256593666567
+      ],
+      "calibration_low": 1069,
+      "calibration_high": 793
+    }
+  },
+  {
+    "scope": "lift_to_push",
+    "robot": 8,
+    "horizon": 64,
+    "seed": 33,
+    "arm": "local",
+    "alpha": [
+      0.0,
+      0.75,
+      0.25,
+      1.0
+    ],
+    "calibration": {
+      "baseline": [
+        0.020289741281956836,
+        0.0033937464000722973,
+        0.057896972285092704
+      ],
+      "selected": [
+        0.01832560107163915,
+        0.0038386893214344704,
+        0.05014666290378285
+      ],
+      "calibration_low": 1069,
+      "calibration_high": 793
+    }
+  }
+]

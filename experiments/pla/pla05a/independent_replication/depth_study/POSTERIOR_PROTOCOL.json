@@ -1,0 +1,12 @@
+{
+  "study": "Within-ensemble cue association intervention",
+  "locked_before": "Any cue-arm evaluation outcomes; fixed supervised ensemble and parent-seed cohorts.",
+  "question": "Can executed physical transitions replace an unreliable categorical cue in a fixed learned dynamics predictor?",
+  "control": "neural_cue_tracker from PROTOCOL.json; same trained ensemble, same action menu, same tracker objective, same physical trajectories/conditions at reset",
+  "intervention": "Replace supplied cue with a four-state Markov likelihood belief (6% uniform refresh). At each actual transition, compute all four cue-specific neural output errors and update likelihood weights, using mode-specific residual scales fitted on development trajectories before test. No oracle physical parameters or true cue at evaluation. Same network weights; no gradient updates. Prediction equals weighted mean four cue-conditioned predicted next states, not a new backbone.",
+  "cohorts": "All five cohorts, twelve matched seeds each via parent protocol; learned transition likelihood calibration on 2400 source development rows.",
+  "primary": "paired safe-stage percentage-point gain vs supplied cue on cue_shift; risk-any and whole safe episode reported; same exact initial physical contexts.",
+  "secondary": "ID, parameter_ood, tether_ood, compound_ood; check for loss from adaptation in familiar conditions. No tuning on evaluation.",
+  "compute": "Intervention evaluates four cue inputs per candidate whereas control evaluates one, so no equal-computation superiority interpretation.",
+  "interpretation": "Evidence-to-decision controlled test of cue use, using an established Bayesian filter."
+}

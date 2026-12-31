@@ -1,0 +1,11 @@
+{
+  "context": 0,
+  "every_replan_matches": true,
+  "steps": [
+    0,
+    120,
+    240,
+    360
+  ],
+  "sha256": "5294a8a7074c2895303cdf0bc31d08ba2219016f9aa3552ca6caa90151294cc6"
+}

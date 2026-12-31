@@ -1,0 +1,153 @@
+{
+  "stage": "PLA-05F",
+  "question": "Does supervising a decision with delayed, physically executed consequences rather than immediate consequences improve the same native policy under hidden changes?",
+  "hypothesis": "Delayed-utility training may improve continuous goal maintenance relative to immediate-utility training when choosing whether to apply conventional actuator compensation. This is not a new learning architecture or a claimed new theorem.",
+  "training_seeds": [
+    12101,
+    12102,
+    12103,
+    12104,
+    12105,
+    12106,
+    12107,
+    12108,
+    12109,
+    12110,
+    12111,
+    12112,
+    12113,
+    12114,
+    12115,
+    12116
+  ],
+  "branch_test_seeds": [
+    12201,
+    12202,
+    12203,
+    12204,
+    12205,
+    12206,
+    12207,
+    12208,
+    12209,
+    12210,
+    12211,
+    12212
+  ],
+  "execution_seeds": [
+    12301,
+    12302,
+    12303,
+    12304,
+    12305,
+    12306,
+    12307,
+    12308,
+    12309,
+    12310,
+    12311,
+    12312,
+    12313,
+    12314,
+    12315,
+    12316
+  ],
+  "training_conditions": [
+    "nominal",
+    "switch"
+  ],
+  "branch_test_conditions": [
+    "nominal",
+    "ood"
+  ],
+  "execution_conditions": [
+    "nominal",
+    "switch",
+    "ood",
+    "ood_contrast"
+  ],
+  "horizon": 230,
+  "decision_times": [
+    35,
+    105,
+    170
+  ],
+  "intervention_steps": 20,
+  "branch_steps": 60,
+  "observational_hold_steps": [
+    [
+      80,
+      90
+    ],
+    [
+      150,
+      160
+    ]
+  ],
+  "input": "native VQ-BeT actual RGB and agent position; gate sees 8x8 pooled observed RGB, pusher location, past command/pusher-motion residual histories, estimated actuator response; no hidden physical parameters, simulator goal overlap or future labels",
+  "branches": "replay same physical prefix, clone actual native policy queues and Torch RNG state before first command; compare native versus conventional estimated-gain compensation for twenty steps; both use native policy without compensation for forty subsequent steps; equal native query counts. Actual randomized behavior selects each source prefix continuation independently, same for both branches.",
+  "label_short": "difference in actual coverage at step 20 of branch",
+  "label_delayed": "difference in mean actual coverage of final ten steps of sixty-step branch",
+  "methods": [
+    "native",
+    "always",
+    "early",
+    "delayed",
+    "delayed_state"
+  ],
+  "learning": "ExtraTreesRegressor(n_estimators=96,min_samples_leaf=4,max_features=0.75,random_state=20261221,n_jobs=1), gate positive predicted delta, identical train rows, model capacity and settings for early and delayed; delayed_state removes camera features diagnostic",
+  "primary": "per-independent-seed mean final-20-step coverage difference delayed minus early in ood condition; fixed cohort, paired 95% bootstrap CI, prespecified +0.05 practical point threshold; require CI lower >0 and point >=0.05; exploratory other comparisons",
+  "qualification": "source/branch test/execution seeds disjoint; identical paired initial states, official native query count 46 per 230-step episode, exact same-action physical replay; OOD physics changes passive object trajectories in at least 75% of contexts by >1 px; contrast changes image input only, not physics; reference nominal native ever-success measured, require >=40% before claims of reliable control; no filtering contexts by success",
+  "scope": "restricted PushT simulation. Continuing after first official success, no resets across 230 steps. Human-requested hold is scheduled and not voluntary rest. Boundary excursion/velocity proxy only, not certified safety, lifelong learning or general intelligence. No GPU. All estimates exploratory without multiple-testing correction.",
+  "execution_seeds_by_condition": {
+    "ood": [
+      12301,
+      12302,
+      12303,
+      12304,
+      12305,
+      12306,
+      12307,
+      12308,
+      12309,
+      12310,
+      12311,
+      12312,
+      12313,
+      12314,
+      12315,
+      12316
+    ],
+    "nominal": [
+      12301,
+      12302,
+      12303,
+      12304,
+      12305,
+      12306,
+      12307,
+      12308
+    ],
+    "switch": [
+      12301,
+      12302,
+      12303,
+      12304,
+      12305,
+      12306,
+      12307,
+      12308
+    ],
+    "ood_contrast": [
+      12301,
+      12302,
+      12303,
+      12304,
+      12305,
+      12306,
+      12307,
+      12308
+    ]
+  },
+  "scope_amendment": "Before generating or inspecting any closed-loop deployment trajectory, reduced secondary conditions from 16 to 8 paired seeds due to worker memory kills and CPU cost; keep all 16 primary OOD seeds and all five methods. Original protocol preserved. This is not a power claim, and secondary results are exploratory. No change to branch data, primary contrast, thresholds, or intervention. Original planned 320, amended CPU scope 200."
+}

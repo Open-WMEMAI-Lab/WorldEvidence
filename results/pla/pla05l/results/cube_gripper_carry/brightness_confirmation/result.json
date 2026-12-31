@@ -1,0 +1,152 @@
+{
+  "source": {
+    "bytes": 20375108,
+    "component": "cube_gripper_carry",
+    "path": "components/cube-gripper-carry/training/data/0001000010010010111001103028a84833ae935c05b459e61d.lance",
+    "role": "dataset_payload",
+    "sha256": "c9e31550498a471e6a25800423c54cb6530802b723ae05ea323c59f97345c915",
+    "split": "training"
+  },
+  "pairs": 256,
+  "train_attenuation": 0.6,
+  "fresh_attenuation": 0.72,
+  "metrics": {
+    "duplicate_clean__clean": {
+      "accuracy": 0.822265625,
+      "history_win": 0.87890625,
+      "nre": 0.16782329045644284,
+      "endpoint_ratio": 0.4988607133290368,
+      "pairs": 256,
+      "target_separated": 256,
+      "official": {
+        "response_gain": 0.7670872493516552,
+        "response_alignment": 0.9155390899199256,
+        "normalized_response_error": 0.16782329045644287,
+        "calibrated_response_success_rate": 0.984375,
+        "calibrated_response_success_baseline": {
+          "name": "no_history_response",
+          "prediction_response": "zero",
+          "normalized_response_error": 1.0,
+          "pair_success_criterion": "normalized_response_error < 1.0"
+        },
+        "target_latent_separation": {
+          "passed": true,
+          "criterion": "finite_and_nonidentical_for_every_pair",
+          "zero_separation_pair_count": 0,
+          "minimum_target_response_mse": 4.605051686136442e-09,
+          "median_target_response_mse": 1.7333729836835865e-07,
+          "mean_target_response_mse": 2.353704868039647e-07
+        },
+        "ideal_values": {
+          "response_gain": 1.0,
+          "response_alignment": 1.0,
+          "normalized_response_error": 0.0,
+          "calibrated_response_success_rate": 1.0
+        }
+      }
+    },
+    "duplicate_clean__dark_history": {
+      "accuracy": 0.76953125,
+      "history_win": 0.82421875,
+      "nre": 0.1827164970096687,
+      "endpoint_ratio": 0.6602145422350406,
+      "pairs": 256,
+      "target_separated": 256,
+      "official": {
+        "response_gain": 0.7131176527996071,
+        "response_alignment": 0.9138390810846891,
+        "normalized_response_error": 0.1827164970096687,
+        "calibrated_response_success_rate": 0.9921875,
+        "calibrated_response_success_baseline": {
+          "name": "no_history_response",
+          "prediction_response": "zero",
+          "normalized_response_error": 1.0,
+          "pair_success_criterion": "normalized_response_error < 1.0"
+        },
+        "target_latent_separation": {
+          "passed": true,
+          "criterion": "finite_and_nonidentical_for_every_pair",
+          "zero_separation_pair_count": 0,
+          "minimum_target_response_mse": 4.605051686136442e-09,
+          "median_target_response_mse": 1.7333729836835865e-07,
+          "mean_target_response_mse": 2.353704868039647e-07
+        },
+        "ideal_values": {
+          "response_gain": 1.0,
+          "response_alignment": 1.0,
+          "normalized_response_error": 0.0,
+          "calibrated_response_success_rate": 1.0
+        }
+      }
+    },
+    "augment_dark__clean": {
+      "accuracy": 0.818359375,
+      "history_win": 0.876953125,
+      "nre": 0.169548586196808,
+      "endpoint_ratio": 0.4973578646419651,
+      "pairs": 256,
+      "target_separated": 256,
+      "official": {
+        "response_gain": 0.762302425576822,
+        "response_alignment": 0.9149546367487846,
+        "normalized_response_error": 0.16954858619680796,
+        "calibrated_response_success_rate": 0.98828125,
+        "calibrated_response_success_baseline": {
+          "name": "no_history_response",
+          "prediction_response": "zero",
+          "normalized_response_error": 1.0,
+          "pair_success_criterion": "normalized_response_error < 1.0"
+        },
+        "target_latent_separation": {
+          "passed": true,
+          "criterion": "finite_and_nonidentical_for_every_pair",
+          "zero_separation_pair_count": 0,
+          "minimum_target_response_mse": 4.605051686136442e-09,
+          "median_target_response_mse": 1.7333729836835865e-07,
+          "mean_target_response_mse": 2.353704868039647e-07
+        },
+        "ideal_values": {
+          "response_gain": 1.0,
+          "response_alignment": 1.0,
+          "normalized_response_error": 0.0,
+          "calibrated_response_success_rate": 1.0
+        }
+      }
+    },
+    "augment_dark__dark_history": {
+      "accuracy": 0.791015625,
+      "history_win": 0.841796875,
+      "nre": 0.17712710697042877,
+      "endpoint_ratio": 0.6212386726864658,
+      "pairs": 256,
+      "target_separated": 256,
+      "official": {
+        "response_gain": 0.7329544035210406,
+        "response_alignment": 0.9140276712598197,
+        "normalized_response_error": 0.17712710697042877,
+        "calibrated_response_success_rate": 0.9921875,
+        "calibrated_response_success_baseline": {
+          "name": "no_history_response",
+          "prediction_response": "zero",
+          "normalized_response_error": 1.0,
+          "pair_success_criterion": "normalized_response_error < 1.0"
+        },
+        "target_latent_separation": {
+          "passed": true,
+          "criterion": "finite_and_nonidentical_for_every_pair",
+          "zero_separation_pair_count": 0,
+          "minimum_target_response_mse": 4.605051686136442e-09,
+          "median_target_response_mse": 1.7333729836835865e-07,
+          "mean_target_response_mse": 2.353704868039647e-07
+        },
+        "ideal_values": {
+          "response_gain": 1.0,
+          "response_alignment": 1.0,
+          "normalized_response_error": 0.0,
+          "calibrated_response_success_rate": 1.0
+        }
+      }
+    }
+  },
+  "scope": "fresh within-task publisher fragment, novel photometric stress only; not physical OOD or original paper protocol"
+}

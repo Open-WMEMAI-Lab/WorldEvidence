@@ -1,0 +1,15 @@
+{
+  "case": 0,
+  "ep_idx": 9463,
+  "step_idx": 11,
+  "mode": "detour",
+  "wall": true,
+  "success": true,
+  "first_success": 63,
+  "terminal_distance": 0.03416581316814383,
+  "initial_eff_error": 0.0004527747770445434,
+  "initial_cube_error": 0.0,
+  "hits": 3,
+  "detours": 1,
+  "phase": "lower"
+}

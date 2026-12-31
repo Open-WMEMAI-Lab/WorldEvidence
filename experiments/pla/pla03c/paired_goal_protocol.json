@@ -1,0 +1,9 @@
+{
+ "scope":"New prospective goal-feasibility cohort generated after the original reversal oracle audit. Not used in any native MPC result in this package. Goals selected before any model execution by simulator-only matching; selection defines scope, not an unbiased random-world benchmark.",
+ "seeds":[304301,304302,304303,304304,304305,304306,304307,304308,304309,304310,304311,304312],
+ "shapes":["T","I"],"initial_seed_rule":"direct per-seed random start; same start in both branches","raw_horizon":40,
+ "amplitudes":[0.14,0.21,0.28,0.35],"durations":[16,24,32,40],
+ "direction_offsets_deg":[-15,15],"minimum_goal_translation_px":35,
+ "matching_limits":{"object_xy_px":10,"object_angle_rad":0.17453292519943295,"agent_and_object_joint_px":20},
+ "selection":"Among stable and reversal endpoint pairs satisfying all criteria, select largest minimum branch translation; ties deterministic. Keep all seed attempts, including no feasible match. Target is actual stable reference observation; both branches must demonstrate native joint pose tolerance. No model-dependent screening."
+}

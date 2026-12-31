@@ -1,0 +1,913 @@
+{
+  "suite_name": "reacher_2c_ood_2x_damping",
+  "env_id": "swm/ReacherDMControl-v0",
+  "ood_axis": "physical_parameter_shift",
+  "num_tasks": 50,
+  "audit_certificate": {
+    "multi_body_overlaps": 0,
+    "degenerate_tasks": 0,
+    "zero_data_leakage": true
+  },
+  "tasks": [
+    {
+      "start_qpos": [
+        -1.8147369637432167,
+        -1.170324829075114
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        0.4682974034012717,
+        1.0102618860988088
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        -1.9348572288854458,
+        -1.524554377576073
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        1.5142764496831216,
+        2.0556555167665578
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        -0.5149590690528174,
+        0.9403903732741006
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        1.757995924889709,
+        -2.155200041513897
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        2.903811388209461,
+        2.0166449413740013
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        0.2011105909814317,
+        -2.030732296395755
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        0.1820224088907172,
+        -1.3561594339174103
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        2.5861871939805425,
+        0.9222646098314814
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        2.247272760272782,
+        -1.8872164435387622
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        -0.4582275348873335,
+        2.0437552416231357
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        2.7446828882619165,
+        0.9365119604650298
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        -0.8037832446106865,
+        -1.411953134851982
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        1.7171792708713678,
+        0.9974775650398882
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        -0.9644282795998853,
+        -1.3779089149482227
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        -2.721002340642695,
+        -1.5915067331038122
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        -0.1959026392219978,
+        1.498969964035075
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        0.8051450238976705,
+        -0.9506216959924503
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        -1.739525206137654,
+        1.6449268873063236
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        1.8516834896909256,
+        1.941498659848277
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        -2.0037179891391865,
+        -1.6259391806564887
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        1.8176777364733585,
+        1.6636282424174134
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        -1.0492323334935785,
+        -1.475908909766647
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        -1.3287105960623362,
+        -1.456723981004191
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        1.1360358953917071,
+        2.130398075164528
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        0.22420478364453267,
+        -1.6510972743664523
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        -2.4760788454756213,
+        0.9259694240223352
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        1.444291286458709,
+        1.8294345339344016
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        -2.009665725553818,
+        -1.1475107304429228
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        0.17052815691384593,
+        1.8758480772261135
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        -2.1356697782854184,
+        -1.3575084063778742
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        -2.46788762486257,
+        -1.62374879994828
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        -0.027375267334908582,
+        1.7119072804386501
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        0.3706292732542438,
+        -1.6237842283834079
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        -1.9067726363181956,
+        1.6288696188655367
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        -2.0913777748492066,
+        1.7104147217160648
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        0.8098623679462356,
+        -1.4102636836045912
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        1.1012010948147886,
+        2.101611053051535
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        -1.80299492734886,
+        -1.071627987052768
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        1.8209463173385405,
+        -1.2185968755350391
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        -1.8964721005679,
+        1.9236988746745367
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        1.1268102818758807,
+        -1.7531622464566832
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        -1.6919761501550554,
+        2.174693262894382
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        0.6798335054680216,
+        1.691392346976641
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        3.006642748122035,
+        -1.9924791614542292
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        -0.9144711848103828,
+        1.0355730026948915
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        2.4528887886224187,
+        -1.2864680336523873
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        2.7667058359285335,
+        -0.9441108602504349
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        -0.8453578660477099,
+        1.5880033681679926
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        -0.9204259334653351,
+        -0.9545654178800449
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        2.610999252604352,
+        1.2915582585409167
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        -1.270052136268735,
+        1.2312465117582565
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        1.4529786846215238,
+        -1.953379977497661
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        -2.8086160479861095,
+        1.367429700592357
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        0.7915157487565487,
+        -1.5649748434339545
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        -1.91172795818394,
+        -1.4795157660474456
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        0.4194792854499161,
+        1.6511897628549688
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        2.695243064036613,
+        -1.5702224463805232
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        0.2685619930674936,
+        1.8019126904720986
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        0.19911736947365677,
+        1.2536529587348952
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        3.0375922857098905,
+        -1.541381775001132
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        0.5805180977610003,
+        2.05254268567433
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        -1.9026242925081625,
+        -2.126747898376936
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        1.9033505238928248,
+        -0.9281792184546735
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        -2.012352874381783,
+        1.4977218426397545
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        -2.317291642232745,
+        -1.4455451071281962
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        1.321740107658436,
+        1.1329967486239156
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        1.8887320172448119,
+        1.3724243303597223
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        -2.028267922740957,
+        -2.046238522148682
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        1.0314878598575117,
+        1.0084963695101388
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        -1.4910167434984287,
+        -0.9933194965977568
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        -0.5749802608540735,
+        -1.3176035018816104
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        2.3182031889232064,
+        1.8854739261992823
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        -1.1098420157040048,
+        -1.6022109659763792
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        2.3808855397575988,
+        1.686608185720122
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        -2.16917872758358,
+        2.091357429795819
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        0.3293455835773216,
+        -1.2106051229259949
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        -0.9818974258100526,
+        1.6909931194796903
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        2.5812119117540764,
+        -1.8169179974320921
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        2.4951171923653996,
+        -1.999028495963113
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        -1.3155607194491825,
+        1.9818380919802325
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        1.8078930593459042,
+        -1.2047248043094951
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        -0.6259056259749523,
+        1.9522599853814557
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        -0.3766838992145889,
+        1.1620205598405864
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        2.278502915202967,
+        -1.3160874426489864
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        2.953730937858799,
+        1.6201691972966654
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        0.6334255514592364,
+        -1.022711891789752
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        -1.8039077254067024,
+        -1.4764352878475464
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        0.4990702493930361,
+        1.200649021344107
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        1.6053595724771235,
+        -2.1895970396326807
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        -0.8499864843408784,
+        1.995872296911882
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        0.20429771014771836,
+        1.4987724003543141
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        2.9200051790363046,
+        -1.2821338950139345
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        1.3522425523718624,
+        1.2456368543585243
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        -1.1175917346353166,
+        -0.913060696844771
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        -3.118010466403563,
+        -1.2538125764061336
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        -0.4670466154524062,
+        1.7514588756693825
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    },
+    {
+      "start_qpos": [
+        -1.803750055633864,
+        -1.106880928763015
+      ],
+      "start_qvel": [
+        0.0,
+        0.0
+      ],
+      "goal_qpos": [
+        1.814856896171225,
+        1.6279899561954398
+      ],
+      "stop_center": null,
+      "stop_half": 0.0,
+      "barrier_r_min": 0.115,
+      "damping_mult": 2.0
+    }
+  ]
+}

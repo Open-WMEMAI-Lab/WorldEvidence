@@ -1,0 +1,10 @@
+{
+  "archive": "worldevidence-droid-real.zip",
+  "sha256": "c20ff69999bca956a67aa87b146df05831fb43eb31160c4353750582da701a66",
+  "files": {
+    "summary.json": {
+      "member": "summary.json",
+      "sha256": "3736730e95aa667925065e9e49a0dc649566fb5d11e47de431812c9ae6fa8c89"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "status": "software_check_on_observed_v11_source_validation",
+  "checks": {
+    "global": {
+      "alpha": [
+        0.25
+      ],
+      "calibration_rows": 4194,
+      "feasible_candidates": 2,
+      "absolute_objective_replay_difference_m": 0
+    },
+    "motion": {
+      "alpha": [
+        0,
+        0.5
+      ],
+      "calibration_rows": 4194,
+      "feasible_candidates": 5,
+      "absolute_objective_replay_difference_m": 6.938893903907228e-18
+    },
+    "support": {
+      "alpha": [
+        0.25,
+        0.25
+      ],
+      "calibration_rows": 4194,
+      "feasible_candidates": 4,
+      "absolute_objective_replay_difference_m": 1.0408340855860843e-17
+    },
+    "local": {
+      "alpha": [
+        0.25,
+        0,
+        0.25,
+        0.75
+      ],
+      "calibration_rows": 4194,
+      "feasible_candidates": 45,
+      "absolute_objective_replay_difference_m": 3.469446951953614e-18
+    }
+  },
+  "limits": "Direct transcription of V12 choose_gate on genuine V11 saved source validation inputs and coefficients, independently enumerating full row errors. Previously fitted V11 models; not V12 performance or independent calibration. No target outcomes used in this check."
+}

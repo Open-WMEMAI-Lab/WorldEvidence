@@ -1,0 +1,56 @@
+{
+  "title": "PLA05A independent replication: data scaling, anticipatory control, and predicted-risk guard",
+  "source": "Historical December 19 PLA05A report sections 8-9; independent reconstruction using the parent PLA05A archived-plant replication. Results are not a recovery of historical numerical values.",
+  "training": {
+    "data": "../run/train.npz",
+    "development": "../run/development.npz",
+    "sizes_macros": [
+      1200,
+      2400,
+      4800,
+      9600
+    ],
+    "nested_complete_trajectories_per_mode": [
+      15,
+      30,
+      60,
+      120
+    ],
+    "macro_count_per_source_trajectory": 20,
+    "selection": "First independently generated complete trajectories in each physical mode; no subset selection using held-out outcomes.",
+    "regression": "Parent ridge fit, lambda=0.03; fixed independent development residual calibration per size."
+  },
+  "evaluation": {
+    "cohorts_scaling": [
+      "ID",
+      "tether_ood",
+      "compound_ood"
+    ],
+    "cohorts_guard": [
+      "ID",
+      "parameter_ood",
+      "tether_ood",
+      "compound_ood"
+    ],
+    "contexts_per_cohort": 12,
+    "seeds": "Identical parent protocol held-out seeds; disjoint from training/development. Same per-context exact native reference and task qualification.",
+    "arms_scaling": [
+      "online_tracker",
+      "online_anticipation"
+    ],
+    "arms_guard": [
+      "soft_guard",
+      "hard_guard"
+    ],
+    "guard_source_size": 9600,
+    "goal_qualification": "At least 90% safe-stage success for the matched privileged exact-anticipation reference. Otherwise descriptive, not attainable-task performance inference.",
+    "compound_shift": "Parent compound_ood additional heavier mass, increased damping, tether spring, six-action mandatory zero-force pause, identical constraints."
+  },
+  "controls": {
+    "scaling": "Same parent observed-state Markov bank, RLS updates, 17-action menu, source model class, route, thresholds, compute budget for each size; anticipation uses the fixed 289 final two-active-action menu followed by mandated zeros, predicted endpoint and midpoint risk screening.",
+    "guard": "Matched frozen Markov model bank with posterior update from identical types of observed executed transitions; beam horizon 10, width 6, 17-action menu, shared cumulative goal/velocity and 5-point predicted-risk score (shared C beam with the independent depth study; guard only adds instrumentation). Scheduled zeros enforced for every candidate. Hard guard excludes any nonfinite, predicted endpoint/midpoint unsafe branch. If no next-depth feasible expansion, return best shorter feasible prefix; if no first-step feasible action, choose lowest predicted risk margin. No true physical parameters used in the learned controllers.",
+    "guard_score": "Cumulative sum of predicted distance-to-current-scheduled-goal in meters + 0.12 times predicted speed in m/s + 5 times indicator of predicted constraint violation; stable action-index tie-break. Terminal exact goal qualification remains separately measured."
+  },
+  "statistics": "All outcomes from native MuJoCo execution; use per-context paired Student-t 95% intervals comparing anticipation minus tracker per size, full minus smallest size under each controller, and hard minus soft guard. Safe stage, full safe episode, any violation, mean terminal error, pause drift. Archive predicted fallback counts and chosen actions. No test-derived tuning.",
+  "archive_strategy": "Full-size 9600 source model is bit-identical to the parent reference. Soft H10 uses the depth study shared C beam. To avoid double-counting matched controls, import those already-executed native recordings with SHA-256 provenance and exact policy verification. Where independently executed duplicates already exist, verify exact arrays against originals and retain one counted observation. This amendment changes no scientific protocol or results."
+}

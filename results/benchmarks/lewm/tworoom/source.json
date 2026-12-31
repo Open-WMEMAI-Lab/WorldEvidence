@@ -1,0 +1,8 @@
+{
+  "archive": "worldevidence-lewm-original.zip",
+  "sha256": "bf1d7ffe4efab3105a0ecfd700a5855d8b2ef57a8a1b158c028e7089d4da185d",
+  "members": {
+    "tworoom_results.txt": "126b7243634c3ccebe66787b01aa275d79b967c92df25a0f05fe5e63ae39c1fd"
+  },
+  "source_path": "config/reproduction/reports/worldevidence-lewm-original.zip"
+}

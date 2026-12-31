@@ -1,0 +1,14 @@
+{
+  "contexts": 60,
+  "stream_macros": 16512,
+  "probe_macros": 24000,
+  "python_checks": 3360,
+  "probe_rows": 864000,
+  "forecast_rows": 77760,
+  "cue_pairs": 12,
+  "raw_native_exact": true,
+  "source_weight_refit": true,
+  "weight_and_prediction_replay_exact": true,
+  "metrics_recomputed": true,
+  "results_sha256": "720ac75c4f32ce2a3ac60a80a1de47801a5763fc4c5d707a04cca4f46bc49b10"
+}

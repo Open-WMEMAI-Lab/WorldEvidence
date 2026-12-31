@@ -1,0 +1,10 @@
+{
+  "archive": "WorldEvidence_PLA05A_Independent_Source.zip",
+  "bytes": 19081843,
+  "sha256": "b0549cfe23a339f31f120fdb45c7cf269e896cbd6e4e0f43b574c63866649e47",
+  "md5": "73c3c97b18b4a4a63bd53ca6a3f63572",
+  "train_transitions": 9600,
+  "development_transitions": 2400,
+  "source_runtime": "MuJoCo 3.3.7 CPU",
+  "scope": "Independent implementation; source code and training/development trajectories preserved before completion."
+}

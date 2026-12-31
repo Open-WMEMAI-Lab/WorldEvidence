@@ -1,0 +1,17 @@
+{
+  "status": "archived_v8_geometry_and_numeric_helper_check",
+  "geometries": 640,
+  "initial_triangle_failures": 40,
+  "revised_geometry_failures": 0,
+  "numeric_rows": 512,
+  "planner_modes": [
+    "random",
+    "reactive",
+    "greedy",
+    "lookahead",
+    "guarded"
+  ],
+  "source_sha256": "23cf6f87690d3897a7908bbcfbdefdf1f6794032244422d02d0dc7e0af8601f1",
+  "git_blob": "6fa00bf6c1117e965f839784aad7c0c059f8a8b8",
+  "limits": "Actual archived V8 geometries and averaged recorded commands only; six-dimensional test inputs rather than new 25-dimensional V13 states. No V13 simulator execution, fresh data, benchmark result, or reachable-goal guarantee."
+}

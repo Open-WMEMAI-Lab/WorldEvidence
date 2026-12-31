@@ -1,0 +1,41 @@
+{
+  "train_pairs": 64,
+  "dev_pairs": 256,
+  "dev": {
+    "persistence": {
+      "accuracy": 0.5,
+      "history_win": 0.0,
+      "nre": 1.0,
+      "endpoint_ratio": 1.0,
+      "pairs": 256,
+      "target_separated": 256
+    },
+    "query_only_ridge": {
+      "accuracy": 0.5,
+      "history_win": 0.0,
+      "nre": 1.0,
+      "endpoint_ratio": 0.6618530013758374,
+      "pairs": 256,
+      "target_separated": 256,
+      "alpha": 10.0
+    },
+    "history_ridge": {
+      "accuracy": 0.681640625,
+      "history_win": 0.85546875,
+      "nre": 2.7465236791907888,
+      "endpoint_ratio": 1.2750932515999271,
+      "pairs": 256,
+      "target_separated": 256,
+      "alpha": 100.0
+    },
+    "pair_centered": {
+      "accuracy": 0.63671875,
+      "history_win": 0.8046875,
+      "nre": 2.6711277871315975,
+      "endpoint_ratio": 1.2806449340277781,
+      "pairs": 256,
+      "target_separated": 256,
+      "alpha": 100.0
+    }
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "source": "../../../config/reproduction/reports/v4-evaluation-20261126.json",
+  "contexts": 192,
+  "neural_rows": 580608,
+  "empirical_rows": 18432,
+  "primary": "40 steps, mean of two contact probes; pointwise context bootstrap; values in [0,1]",
+  "cohorts": {
+    "id": {
+      "contexts": 32,
+      "utility": {
+        "gru_blind": 0.8415398646397921,
+        "gru_history": 0.838988963757735,
+        "emp_history_expectation": 0.863668122156648,
+        "bayes": 0.8893543177046654,
+        "evidence_gap": 3.565506393278352e-7,
+        "history_minus_blind": {
+          "mean": -0.002550900882057193,
+          "lo": -0.007019706386710008,
+          "hi": 0.0015467781268195667
+        },
+        "history_minus_empirical": {
+          "mean": -0.02467915839891296,
+          "lo": -0.033766826480885255,
+          "hi": -0.015997972593792525
+        }
+      },
+      "success": {
+        "gru_blind": 0.7038690476190477,
+        "gru_history": 0.7151537698412698,
+        "emp_history_expectation": 0.8119419642857143
+      }
+    },
+    "mass": {
+      "contexts": 32,
+      "utility": {
+        "gru_blind": 0.8470105355962344,
+        "gru_history": 0.8499384619182146,
+        "emp_history_expectation": 0.8790571982650469,
+        "bayes": 0.8941005579377079,
+        "evidence_gap": 0.00001010095951846145,
+        "history_minus_blind": {
+          "mean": 0.0029279263219803564,
+          "lo": -0.0006250801120794142,
+          "hi": 0.006474377554009292
+        },
+        "history_minus_empirical": {
+          "mean": -0.02911873634683218,
+          "lo": -0.035554712895547465,
+          "hi": -0.023188833581747535
+        }
+      },
+      "success": {
+        "gru_blind": 0.7206101190476191,
+        "gru_history": 0.7265625,
+        "emp_history_expectation": 0.8307291666666667
+      }
+    },
+    "friction": {
+      "contexts": 32,
+      "utility": {
+        "gru_blind": 0.5964046867825193,
+        "gru_history": 0.7360916178332934,
+        "emp_history_expectation": 0.6868247308299036,
+        "bayes": 0.8849768767228414,
+        "evidence_gap": 0,
+        "history_minus_blind": {
+          "mean": 0.139686931050774,
+          "lo": 0.12462625506306178,
+          "hi": 0.15435768640967013
+        },
+        "history_minus_empirical": {
+          "mean": 0.04926688700338972,
+          "lo": 0.039523487192199315,
+          "hi": 0.05913438800898887
+        }
+      },
+      "success": {
+        "gru_blind": 0.4950396825396825,
+        "gru_history": 0.6506696428571428,
+        "emp_history_expectation": 0.5403645833333333
+      }
+    },
+    "joint": {
+      "contexts": 32,
+      "utility": {
+        "gru_blind": 0.6010948254978347,
+        "gru_history": 0.7372347134680339,
+        "emp_history_expectation": 0.699845430172769,
+        "bayes": 0.8869985336179558,
+        "evidence_gap": 0,
+        "history_minus_blind": {
+          "mean": 0.13613988797019932,
+          "lo": 0.1242413884593673,
+          "hi": 0.1477019811187993
+        },
+        "history_minus_empirical": {
+          "mean": 0.03738928329526492,
+          "lo": 0.02806619272557679,
+          "hi": 0.04689546521232112
+        }
+      },
+      "success": {
+        "gru_blind": 0.49925595238095244,
+        "gru_history": 0.6482514880952381,
+        "emp_history_expectation": 0.5422247023809523
+      }
+    },
+    "interpolation": {
+      "contexts": 32,
+      "utility": {
+        "gru_blind": 0.8537632901047345,
+        "gru_history": 0.8566620768882045,
+        "emp_history_expectation": 0.8598125478227328,
+        "bayes": 0.891690618706833,
+        "evidence_gap": 0.000029827563969983606,
+        "history_minus_blind": {
+          "mean": 0.0028987867834699976,
+          "lo": 0.00010428013627030945,
+          "hi": 0.005416150869738983
+        },
+        "history_minus_empirical": {
+          "mean": -0.0031504709345283495,
+          "lo": -0.013021556814567558,
+          "hi": 0.008072403024449152
+        }
+      },
+      "success": {
+        "gru_blind": 0.7377232142857142,
+        "gru_history": 0.7464037698412698,
+        "emp_history_expectation": 0.7996651785714286
+      }
+    },
+    "new_joint": {
+      "contexts": 32,
+      "utility": {
+        "gru_blind": 0.6927745490405381,
+        "gru_history": 0.7860067970675502,
+        "emp_history_expectation": 0.7959061485639354,
+        "bayes": 0.8864589570435017,
+        "evidence_gap": 0,
+        "history_minus_blind": {
+          "mean": 0.09323224802701208,
+          "lo": 0.08143507963601591,
+          "hi": 0.10466077971327065
+        },
+        "history_minus_empirical": {
+          "mean": -0.009899351496385055,
+          "lo": -0.01948162919907868,
+          "hi": -0.0008187347114106972
+        }
+      },
+      "success": {
+        "gru_blind": 0.5389384920634921,
+        "gru_history": 0.6684027777777778,
+        "emp_history_expectation": 0.6322544642857143
+      }
+    }
+  }
+}

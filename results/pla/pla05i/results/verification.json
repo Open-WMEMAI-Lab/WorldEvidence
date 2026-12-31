@@ -1,0 +1,130 @@
+{
+  "source_files_verified": 21,
+  "source_files": [
+    {
+      "path": "components/pusht-motion-damping/test/_versions/18446744073709551614.manifest",
+      "sha256": "981d86585fa8fec701da39e829fdeba037f94b7745dea1a1df7e15041760ac41",
+      "bytes": 1813
+    },
+    {
+      "path": "components/pusht-motion-damping/test/_transactions/0-ab87e025-5d64-4034-8ee5-1a883e94ffce.txn",
+      "sha256": "145e2ccaddebb7d6a49bd2d4b77c5227f23a82ec0cb6307a32e09428c8ce7e73",
+      "bytes": 868
+    },
+    {
+      "path": "components/pusht-motion-damping/test/data/0010100101110001000000105ded194391a159fe9642225d3b.lance",
+      "sha256": "85d9c97f58a0a16e57c0197de9d5c6a760f94d62e858b21574f0e5e0dd05abe2",
+      "bytes": 56073040
+    },
+    {
+      "path": "components/pusht-motion-damping/training/data/000000001000010000001111900d4e425db8b79e04cee4d79f.lance",
+      "sha256": "ed7468cdacccae5548afd58b1888330c87acdab8967bbdcda6d6cd55951ac20d",
+      "bytes": 25926189
+    },
+    {
+      "path": "components/pusht-motion-damping/development/_versions/18446744073709551614.manifest",
+      "sha256": "d97d8429de0c055ed61769059d6be75f56f11d301e857464ea898c823232a5b3",
+      "bytes": 1813
+    },
+    {
+      "path": "components/pusht-motion-damping/development/_transactions/0-bcf24b8b-3c3c-4eac-8a7a-4dc562862aa4.txn",
+      "sha256": "ace580760fb6802934f6812a719d98a211a90e94a121a02e09cc04b797a272a7",
+      "bytes": 868
+    },
+    {
+      "path": "components/pusht-motion-damping/development/data/000110000101111010001000e44ddc4d8887168854bcd96002.lance",
+      "sha256": "fbc92b3d1fc99dcb8f721bf48d362e5194d98385a1da41deed217213a9c66a46",
+      "bytes": 56165648
+    },
+    {
+      "path": "components/pusht-contact-friction/test/_versions/18446744073709551614.manifest",
+      "sha256": "5e91c768ba8f62987d711d437859bd2023d05754014e82d0c9131e245774ebc5",
+      "bytes": 1817
+    },
+    {
+      "path": "components/pusht-contact-friction/test/_transactions/0-04932a6d-500a-4d8e-b220-5a67a7e24031.txn",
+      "sha256": "8e8c29b5e0fb68717d1806119bad141957e7490a8e4390fc1acb7459186e23e4",
+      "bytes": 870
+    },
+    {
+      "path": "components/pusht-contact-friction/test/data/1100011011000011110110118e2d2e408996596576493b3934.lance",
+      "sha256": "6719657f2c68e14ce02a89ea1758ab67b6983f4a218c19402e91e33309b324ee",
+      "bytes": 28202266
+    },
+    {
+      "path": "components/pusht-contact-friction/training/data/0000101000100110001110103291a5437698a861f2dd996180.lance",
+      "sha256": "daac9c386a7758a9037ce753174756cc7adcd3786b06e85fda7e67c220feece2",
+      "bytes": 56264177
+    },
+    {
+      "path": "components/pusht-contact-friction/development/_versions/18446744073709551614.manifest",
+      "sha256": "ca7fa295664fa31bcd27f372a0d2f82df2d21e865708149d9a7c2379ca946951",
+      "bytes": 1817
+    },
+    {
+      "path": "components/pusht-contact-friction/development/_transactions/0-f4ab4ac0-85fe-48de-9f98-5afc84f6faf6.txn",
+      "sha256": "287052fd94ab9a2ec86652393345126fe26b02729652ab850216216289d7bd48",
+      "bytes": 870
+    },
+    {
+      "path": "components/pusht-contact-friction/development/data/100000100101000111000001f1d22c4a298c8b1d2c71f04958.lance",
+      "sha256": "7e8e0aaaf67da51de88bbfbd9e0df5ded60708fe0b1908a7a5b00f4743cfe40e",
+      "bytes": 28110426
+    },
+    {
+      "path": "components/pusht-action-strength/test/_versions/18446744073709551614.manifest",
+      "sha256": "c9a17962e5e17507170c2916d597c0b217a2b0b39103ad0424ec08d3a4ef7d2a",
+      "bytes": 2233
+    },
+    {
+      "path": "components/pusht-action-strength/test/_transactions/0-6e813c2e-8063-48e3-bd7c-13646be8199d.txn",
+      "sha256": "b7751b5e167b4990047a152be2f66fed0f02f82b236b41f75d25f7e24560fc54",
+      "bytes": 1076
+    },
+    {
+      "path": "components/pusht-action-strength/test/data/011010000001101011000100250e0b477e94746b61dce4d086.lance",
+      "sha256": "16699a9aff2d69482a64b624b54ef382b65a79518cab1625ca3f958d44fee992",
+      "bytes": 65375938
+    },
+    {
+      "path": "components/pusht-action-strength/training/data/000000000100101000101000982d2842fc89248525d6be8969.lance",
+      "sha256": "c2903b67bd05babbdb6546e0f7e131a5d335d77d53857b0d3c12aaf44a4eb839",
+      "bytes": 16291422
+    },
+    {
+      "path": "components/pusht-action-strength/development/_versions/18446744073709551614.manifest",
+      "sha256": "a7fe1e104b051cff944e240c805a1840bb4bd50840defa46d1ef50d2759db3e8",
+      "bytes": 2233
+    },
+    {
+      "path": "components/pusht-action-strength/development/_transactions/0-2b18a456-f995-4781-8d5e-0cf0970a0864.txn",
+      "sha256": "dbaa18915201c6f88e973d0800a4beb56cc745115dc30ccfb4ca40e7c2af0604",
+      "bytes": 1076
+    },
+    {
+      "path": "components/pusht-action-strength/development/data/0001001000000011010110004243d9464dbdff7edc95d47391.lance",
+      "sha256": "b9892a68433be142bf18671f7f4aed801c5c2d32857395598a423f70965a3cd3",
+      "bytes": 64576194
+    }
+  ],
+  "tasks": {
+    "contact_friction": {
+      "weights_sha256": "3b69421ca73051e95c80245dd69293da48f1da33565c495cbafc737879c8581b",
+      "recomputed_methods": 4,
+      "official_scorer_match": true,
+      "pairs": 256
+    },
+    "action_strength": {
+      "weights_sha256": "2b2c08cecf9bc515cad9d0caa065ebcbe1fc801a3a622a0d788655d49589e3fe",
+      "recomputed_methods": 4,
+      "official_scorer_match": true,
+      "pairs": 256
+    },
+    "motion_damping": {
+      "weights_sha256": "efef8f7011855180cc8df72e3057964a8c767d724f27efa023894c3869bd6e14",
+      "recomputed_methods": 4,
+      "official_scorer_match": true,
+      "pairs": 256
+    }
+  }
+}

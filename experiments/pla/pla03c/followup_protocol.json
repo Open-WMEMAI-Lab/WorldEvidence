@@ -1,0 +1,61 @@
+{
+  "stage": "PLA-03B follow-up (PLA-03C internal label)",
+  "scope": "Prospective internal protocol; no new result has been inspected. All accepted cases of archived independently generated paired-goal cohort.",
+  "receipt_sha256": "c4fcd885fd1281c0baa8e949b8c042bd43d807a64ffc45f67eaa1e63d8b6e068",
+  "input_hashes": {
+    "304301": "56ec43b23a1d5ba42a21bbb100514c9c77bd22570d2edb8c73625104b5d9b265",
+    "304302": "3f17c04c67ef1f190ea8f30a314c569a1b89c93eb547ea665a954268f935235c",
+    "304303": "95502feed229e6dc7079361ce43c04d47349bfdd2784190aac012291d5d6a6d7",
+    "304304": "14c585a5cd6ed30cf589e308d18a2acd7d10de28ddc83ff8fc2c2ca60a3ea681",
+    "304305": "fc29a759415755964bc0fd967c6881c3ae35fbb025ffa7fc807b85ba744dafa0",
+    "304306": "65a949c2c6a996bc7a0d1d61d56818094570f01a0556099b2c78d59c89108b10",
+    "304307": "a3082794b770bdc544488c394cb7db64f69e2309eb4162c916c44116d3f8e725",
+    "304308": "7a7165d5e9f6978e0ec4f8f2a694c63eff44957d16cc759a2ccbc590fc987c96",
+    "304309": "45fac66a9002487c3fc1cac55a5c474fd92751cbe8275a9d2a91020014f9c8e1",
+    "304310": "4832338dbf587e04e5a085178830f8f16f72bfe674397b6ebf8a2944af595ee3",
+    "304311": "4ac06e991c29e3e130930f8acdebfb2511d0505404f23177a53030784c1919d1",
+    "304312": "7a902fd665e5dce95625c788d68adda755e214f315daee83e133fcb1fe2d6aa3"
+  },
+  "base_arms": [
+    "frozen",
+    "adajepa",
+    "optta"
+  ],
+  "base_budget": {
+    "num_samples": 24,
+    "topk": 6,
+    "opt_steps": 3,
+    "horizon": 5
+  },
+  "high_budget": {
+    "num_samples": 48,
+    "topk": 12,
+    "opt_steps": 3,
+    "horizon": 5
+  },
+  "high_budget_seeds": [
+    304301,
+    304302
+  ],
+  "high_budget_arms": [
+    "frozen",
+    "adajepa",
+    "optta"
+  ],
+  "primary": "Context-paired final object position error AdaJEPA minus frozen, mean across branches. Negative favors adaptation.",
+  "secondary": [
+    "OpTTA minus frozen",
+    "object and native pose success",
+    "high-budget paired error difference on first accepted context per shape",
+    "zero and random action controls",
+    "fixed candidate menu frozen latent ranking vs privileged physical object error"
+  ],
+  "analysis": "Treat context as unit; percentile paired bootstrap 10000 seed 304399, exploratory only; high-budget n=2 descriptive. All failures retained, report missing rows, no selective reruns or changing outcomes.",
+  "limitations": [
+    "Same checkpoint and simulator family, not independent external replication",
+    "Same CEM search budget, unequal total compute with adaptation and OpTTA optimism",
+    "Fixed menu uses true outcomes only for scoring; no causal learning inference from frozen initial ranking",
+    "Two physical variables changed jointly",
+    "No claim of novel method or real-robot validation"
+  ]
+}

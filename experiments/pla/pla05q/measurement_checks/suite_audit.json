@@ -1,0 +1,265 @@
+{
+  "source_revision": "cd14112f9adcca4af9fe2e5caf6893c565f4214d",
+  "suites": 13,
+  "total_cases": 650,
+  "manifest_sha256": "ed0ee11b05bd2c704ea29c00e8ba7ef89508b5ad69fa8df725e396c8110a11f9",
+  "records": [
+    {
+      "name": "tworoom_1b_crosswall",
+      "env": "swm/TwoRoom-v1",
+      "axis": "non_convex_long_horizon",
+      "sha256": "c85cb965a3fb1b29727be4886212acb6941bd6a2fa8b9649095de2d8519bf1a5",
+      "bytes": 11049,
+      "count": 50,
+      "distinct_task_records": 50,
+      "publisher_certificate": {
+        "multi_body_overlaps": 0,
+        "degenerate_tasks": 0,
+        "zero_data_leakage": true
+      }
+    },
+    {
+      "name": "tworoom_2b_ood_red_wall",
+      "env": "swm/TwoRoom-v1",
+      "axis": "unseen_visual_obstacle",
+      "sha256": "90768a043f94f63b21a4541005cb9f27a9313ea7830ba5dc45615a08aa321c31",
+      "bytes": 17811,
+      "count": 50,
+      "distinct_task_records": 50,
+      "publisher_certificate": {
+        "multi_body_overlaps": 0,
+        "degenerate_tasks": 0,
+        "zero_data_leakage": true,
+        "visual_audit_verified": true
+      }
+    },
+    {
+      "name": "tworoom_2c_ood_invisible_glass",
+      "env": "swm/TwoRoom-v1",
+      "axis": "invisible_rigid_barrier",
+      "sha256": "b3f9a131dcaf3157b182f31cae028f00922be8b18363e16fcef2cdf72176d716",
+      "bytes": 17669,
+      "count": 50,
+      "distinct_task_records": 50,
+      "publisher_certificate": {
+        "multi_body_overlaps": 0,
+        "degenerate_tasks": 0,
+        "zero_data_leakage": true,
+        "visual_audit_verified": true
+      }
+    },
+    {
+      "name": "tworoom_2d_compound_crossdoor_glass",
+      "env": "swm/TwoRoom-v1",
+      "axis": "compound_nonconvex_plus_invisible_barrier",
+      "sha256": "d88e1a0212e1912c53b6fb4659575f45198855edb3bb778fddbca92a08a6d1b1",
+      "bytes": 19925,
+      "count": 50,
+      "distinct_task_records": 50,
+      "publisher_certificate": {
+        "multi_body_overlaps": 0,
+        "degenerate_tasks": 0,
+        "zero_data_leakage": true,
+        "visual_audit_verified": true
+      }
+    },
+    {
+      "name": "reacher_1b_hard_swing",
+      "env": "swm/ReacherDMControl-v0",
+      "axis": "non_convex_long_horizon",
+      "sha256": "9bee278643e474a14a7c9f4908525811c115a1863cbbdc84ae77dd7c6b367d3a",
+      "bytes": 12277,
+      "count": 50,
+      "distinct_task_records": 50,
+      "publisher_certificate": {
+        "multi_body_overlaps": 0,
+        "degenerate_tasks": 0,
+        "zero_data_leakage": true
+      },
+      "first_joint_displacement_deg": {
+        "min": 130.6437442012016,
+        "max": 168.6108975682667
+      },
+      "damping_multiplier": [
+        1
+      ]
+    },
+    {
+      "name": "reacher_2b_ood_invisible_arc",
+      "env": "swm/ReacherDMControl-v0",
+      "axis": "invisible_rigid_barrier",
+      "sha256": "a90b082555d631b61d23b9d263fc0b4f250c146fdd3821142c336323363d1c0c",
+      "bytes": 18533,
+      "count": 50,
+      "distinct_task_records": 50,
+      "publisher_certificate": {
+        "multi_body_overlaps": 0,
+        "degenerate_tasks": 0,
+        "zero_data_leakage": true
+      },
+      "first_joint_displacement_deg": {
+        "min": 95.11110940523803,
+        "max": 132.9394489394718
+      },
+      "damping_multiplier": [
+        1.0
+      ]
+    },
+    {
+      "name": "reacher_2c_ood_2x_damping",
+      "env": "swm/ReacherDMControl-v0",
+      "axis": "physical_parameter_shift",
+      "sha256": "23a298c05343cd55a57784c72c36df5bf3e88875eb09feea7e45aaec70b0c799",
+      "bytes": 17671,
+      "count": 50,
+      "distinct_task_records": 50,
+      "publisher_certificate": {
+        "multi_body_overlaps": 0,
+        "degenerate_tasks": 0,
+        "zero_data_leakage": true
+      },
+      "first_joint_displacement_deg": {
+        "min": 130.23072817609037,
+        "max": 167.0644854210155
+      },
+      "damping_multiplier": [
+        2.0
+      ]
+    },
+    {
+      "name": "pusht_1b_hard_contact",
+      "env": "swm/PushT-v1",
+      "axis": "non_convex_long_horizon",
+      "sha256": "cb86bc45217c1178368de0861cd815bae50d691b67187bf7a760f1e07e718e3b",
+      "bytes": 45643,
+      "count": 50,
+      "distinct_task_records": 50,
+      "publisher_certificate": {
+        "multi_body_overlaps": 0,
+        "degenerate_tasks": 0,
+        "zero_data_leakage": true
+      },
+      "block_goal_translation_px": {
+        "min": 9.133291947585635,
+        "median": 102.87303964899363
+      },
+      "mass_multipliers": [
+        1
+      ]
+    },
+    {
+      "name": "pusht_2b_ood_invisible_bar_truepush",
+      "env": "swm/PushT-v1",
+      "axis": "invisible_rigid_barrier",
+      "sha256": "6ace16a732ecf724134bdcacb0496a0d6d3367409ad48c61487fc590acaefd92",
+      "bytes": 57402,
+      "count": 50,
+      "distinct_task_records": 50,
+      "publisher_certificate": {
+        "multi_body_overlaps": 0,
+        "degenerate_tasks": 0,
+        "zero_data_leakage": true
+      },
+      "block_goal_translation_px": {
+        "min": 0.22710728916329712,
+        "median": 74.99890750159425
+      },
+      "mass_multipliers": [
+        1.0
+      ],
+      "pusht_wrapper_agent_start_overlap_count": 0
+    },
+    {
+      "name": "pusht_2c_ood_2x_mass",
+      "env": "swm/PushT-v1",
+      "axis": "physical_parameter_shift",
+      "sha256": "139e7a8e9cafc7c135777580a67434c1a99c060a4d78629bfc6508318d02d679",
+      "bytes": 49338,
+      "count": 50,
+      "distinct_task_records": 50,
+      "publisher_certificate": {
+        "multi_body_overlaps": 0,
+        "degenerate_tasks": 0,
+        "zero_data_leakage": true
+      },
+      "block_goal_translation_px": {
+        "min": 3.126088359672436,
+        "median": 95.6898061907979
+      },
+      "mass_multipliers": [
+        2.0
+      ]
+    },
+    {
+      "name": "ogbcube_1b_hard_3d_pickplace",
+      "env": "swm/OGBCube-v0",
+      "axis": "non_convex_long_horizon",
+      "sha256": "c4b9c24c93d3c5a50e15203893fef222496a5446d833af76c6636c51ec0ddae7",
+      "bytes": 206881,
+      "count": 50,
+      "distinct_task_records": 50,
+      "publisher_certificate": {
+        "multi_body_overlaps": 0,
+        "degenerate_tasks": 0,
+        "zero_data_leakage": true
+      },
+      "cube_goal_displacement_m": {
+        "min": 0.18290637526908707,
+        "median": 0.24478935417354905,
+        "max": 0.4196240961275478
+      },
+      "mass_multipliers": [
+        1
+      ]
+    },
+    {
+      "name": "ogbcube_2b_ood_invisible_3d_wall",
+      "env": "swm/OGBCube-v0",
+      "axis": "invisible_rigid_barrier",
+      "sha256": "becf7a641ca1a5ed9bf898f95cc95af231c9505b6605903c3545fc369b2b3c16",
+      "bytes": 221959,
+      "count": 50,
+      "distinct_task_records": 50,
+      "publisher_certificate": {
+        "multi_body_overlaps": 0,
+        "degenerate_tasks": 0,
+        "zero_data_leakage": true
+      },
+      "cube_goal_displacement_m": {
+        "min": 0.1803948198041801,
+        "median": 0.3366440709391647,
+        "max": 0.5654788367376729
+      },
+      "cube_wrapper_start_overlap_count": {
+        "start_cube_pos": 0,
+        "start_eff_pos": 0
+      },
+      "mass_multipliers": [
+        1.0
+      ]
+    },
+    {
+      "name": "ogbcube_2c_ood_2p5x_mass",
+      "env": "swm/OGBCube-v0",
+      "axis": "physical_parameter_shift",
+      "sha256": "298a8c6e577f23089b934644eb6854001a8cf0832c4ff49157c263a7527e0a8d",
+      "bytes": 207545,
+      "count": 50,
+      "distinct_task_records": 50,
+      "publisher_certificate": {
+        "multi_body_overlaps": 0,
+        "degenerate_tasks": 0,
+        "zero_data_leakage": true
+      },
+      "cube_goal_displacement_m": {
+        "min": 0.18076127109517612,
+        "median": 0.24067637180671014,
+        "max": 0.5221976653300615
+      },
+      "mass_multipliers": [
+        2.5
+      ]
+    }
+  ],
+  "limitations": "Independent record/schema/geometry checks; publisher certificate of train/test independence is not itself independently verified. No full physics, control or planning runs in this script."
+}

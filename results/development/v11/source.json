@@ -1,0 +1,10 @@
+{
+  "archive": "worldevidence-v11-independent-audit.zip",
+  "sha256": "d63bab14bb4524ef8e9bb3d11d41540037989c97db8d03ecf046a5e7bb93c24a",
+  "files": {
+    "summary.json": {
+      "member": "audit.json",
+      "sha256": "8ce338dcdafddec6397e1d5b412e2927c4c240461871896e4d19535d3f7e14c1"
+    }
+  }
+}

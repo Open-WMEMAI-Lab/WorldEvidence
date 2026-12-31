@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-27",
+  "status": "private author-review backup; no public submission",
+  "archive_records": [
+    {
+      "name": "prospective_source",
+      "bytes": 19194902,
+      "md5": "0d505633ebc33abc89cfab8a4bc25709",
+      "sha256": "1a073f574b51fbb570afb75013a65b7beabe8cb8a79ee1db07ac6b097825c6a0"
+    },
+    {
+      "name": "prospective_nominal",
+      "bytes": 29227779,
+      "md5": "aed8e927675a8aaeac8a139202bd8dcd",
+      "sha256": "3820d8e7909ef68d1a423c43d4fb1f88c32f10caf5b4aa0ca2da75d8095891ea"
+    },
+    {
+      "name": "prospective_parameter",
+      "bytes": 28065699,
+      "md5": "e2dc36e5c626d5d365ae3cd44656de64",
+      "sha256": "77227152e741cb9b16c1d22abf2772629d6b718ac3d6cb12bf9c9b89eb095f4a"
+    },
+    {
+      "name": "prospective_compound",
+      "bytes": 58369335,
+      "md5": "41e56abb6d7e8747d26f0d454dca25c8",
+      "sha256": "0423b77dee6a96ebb7d60274612491b4d8296f09e5469775e1cd92ba8c3b22d5"
+    },
+    {
+      "name": "pause_source",
+      "bytes": 112023,
+      "md5": "da873593c391a3801dc162061f9255f8",
+      "sha256": "4bfd4a0bd9a41631883b59e0d514d9e5c902d76d20a31886fb663aad5d1db64d"
+    },
+    {
+      "name": "pause_nominal",
+      "bytes": 31842808,
+      "md5": "2fefd18c0b917073b7fc04e0156ddf21",
+      "sha256": "d3766ab2426247f0c21b67e90cbd8c534c0cd16efc73c3ef439bc8309b0cf6f0"
+    },
+    {
+      "name": "pause_parameter",
+      "bytes": 31747625,
+      "md5": "11a15c1d29973e0bdb6cb13acc292bdb",
+      "sha256": "e768db835e7bcdfd4acaded6b4a0775717de124ab6dad36d4c35d901af6d2c19"
+    },
+    {
+      "name": "pause_compound",
+      "bytes": 59193468,
+      "md5": "d5d265a696774bd6d79fa81193a2e042",
+      "sha256": "291075f6e54322b4367d56f854905abafae1608f3969d1c10afc28e82c7da843"
+    }
+  ],
+  "source_bank_shared": "pause_results uses the same hashed source training/development/weights arrays in prospective_source.zip",
+  "sha256_weights": "040a77869f3295dbffac2a1081ebb4a25a12aa4fac23e9aee92f38b2077679d2",
+  "verification": {
+    "episodes": 720,
+    "native_controls": 192000,
+    "integration_steps": 5760000,
+    "max_abs_state_error": 0
+  }
+}

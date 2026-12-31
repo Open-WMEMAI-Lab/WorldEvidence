@@ -1,0 +1,89 @@
+{
+  "status": "independent_v9_recomputed_and_exploratory_calibration",
+  "archives": {
+    "data": {
+      "bytes": 110017405,
+      "sha256": "02ee7dc780762ffef4f571fc75f41318b8a5cfbdc5a460b7de6a917bbcba2d25"
+    },
+    "results": {
+      "bytes": 68543636,
+      "sha256": "58191ec4f735fb2c54e79922bf3b35c7cc5b93632d7266a1483269eba1a8d242"
+    },
+    "checkpoint": {
+      "bytes": 68543636,
+      "sha256": "58191ec4f735fb2c54e79922bf3b35c7cc5b93632d7266a1483269eba1a8d242"
+    }
+  },
+  "crc_passed": 3,
+  "records_recomputed": 60800,
+  "max_record_delta_m": 0,
+  "max_summary_delta_m": 0,
+  "window_count": 99200,
+  "episodes": 3200,
+  "transitions": 2410084,
+  "pooled_motion_strata_mm": {
+    "le5": {
+      "n": 47074,
+      "persistence": 3.1962965,
+      "full": 5.48096157,
+      "conditional": 8.76870005
+    },
+    "gt5_le20": {
+      "n": 41963,
+      "persistence": 8.6668053,
+      "full": 9.47175812,
+      "conditional": 11.73967123
+    },
+    "gt20": {
+      "n": 10163,
+      "persistence": 52.44370617,
+      "full": 42.36180095,
+      "conditional": 39.68624039
+    }
+  },
+  "calibration_per_robot_mm": {
+    "1": [
+      11.398681640625,
+      11.521946907043457,
+      13.435171127319336,
+      10.981349346275755,
+      10.731614232270472
+    ],
+    "3": [
+      10.68172836303711,
+      11.397229194641113,
+      13.518163681030273,
+      10.407855930051378,
+      10.571696295020452
+    ],
+    "5": [
+      9.155970573425293,
+      9.434321403503418,
+      11.682040214538574,
+      8.845977526789806,
+      8.474926042794312
+    ],
+    "7": [
+      9.309404373168945,
+      9.90605354309082,
+      12.484725952148438,
+      9.088695360366964,
+      8.78038557546121
+    ],
+    "8": [
+      12.21978759765625,
+      11.949662208557129,
+      13.561888694763184,
+      11.68954993948534,
+      11.663951729467474
+    ]
+  },
+  "calibration_columns": [
+    "persistence",
+    "full_ensemble",
+    "conditional_ensemble",
+    "global_blend",
+    "binned_blend"
+  ],
+  "limitations": "Retrospective analysis after V9 outcomes were observed. Validation robot alone fits convex weights and quartile bins; not a fresh confirmatory experiment, novel estimator, causal planning, or safety guarantee. No original raw LMDB independently downloaded. No binary GitHub upload."
+}

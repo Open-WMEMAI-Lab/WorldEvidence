@@ -1,0 +1,9 @@
+{
+ "date":"2026-12-18",
+ "classification":"Exploratory additional scoring of frozen existing confirmatory cohort, not preregistered primary, no data refitting or model changes. Analyze only all 48 contexts; refuse inference on partial.",
+ "source":"Exact native AdaJEPA archived predictions, actual held-out query outcomes and physical state, SHA-linked.",
+ "goals":"All 16 query endpoints across four regimes and four action sequences, each as an image embedding and a physical object XY goal. Current phase regime explicitly used only by evaluator. No goal is used in adaptation. Every arm sees same latent target as decision score. Cross-regime goals may be unreachable; regret relative to oracle best in finite candidate set rather than zero error.",
+ "methods":"For frozen, matched_carry, swapped_actions, pre, and other existing arms, choose action by lowest final visual-embedding squared error. Compare privileged measured pusher-position nearest goal control, and uniform-action expected regret. Proprioception-latent-only decisions also reported, not a sensory ablation. Diagnostic only; not official native planner or deployment.",
+ "unit":"Context seed, average over four phases and sixteen target images. Report context bootstrap intervals descriptively; no hypothesis significance or priority. Include raw results, report matching-action goal retrieval separately and upper bound ceiling (oracle).",
+ "verification":"No changes to primary protocol; check raw data hashes, shape, finiteness, identical goal menus, nonnegative regret and oracle minimum; retain every context."
+}

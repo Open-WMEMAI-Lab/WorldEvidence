@@ -1,0 +1,114 @@
+{
+  "kind": "Cube",
+  "title": "WorldEvidence | OGBench Cube",
+  "subtitle": "State-feedback retained detour · invisible wall · source case 00",
+  "steps": [
+    0,
+    16,
+    32,
+    47,
+    63
+  ],
+  "errors": [
+    259.5390945419114,
+    254.45888952779183,
+    271.4066060741838,
+    273.12569651429,
+    34.16581316814383
+  ],
+  "unit": "mm",
+  "precision": 1,
+  "total": 63,
+  "method": "Retained detour feedback",
+  "result1": "First hit: command 63",
+  "result2": "3 analytic wall interventions",
+  "result3": "Direct comparator: 115 controls",
+  "case_sha256": "7fd52e72a2ddb326adee242efdeccf53041a163e211ababc6220fcc4e5ef6e13",
+  "archive_sha256": "627261a1a4092016f2880608201914bd48635253cc97e6c69be9945df8a6edd7",
+  "archive": "WorldEvidence_PLA05Q_Reproduction.zip",
+  "archive_members": {
+    "pla05q_cube/figures/wall_detour_replay_frames.npz": {
+      "sha256": "6992b9a30bc746042a2d59ba003b071bc9bbc44bc8511d500b0f1c5b70efe8a5",
+      "file": "wall_detour_replay_frames.npz"
+    },
+    "pla05q_cube/results/00_detour_wall1.npz": {
+      "sha256": "0cab4ca263927f3d4a2597000a1e273af730a7740d9caec48e57970a099299ac",
+      "file": "00_detour_wall1.npz"
+    },
+    "pla05q_cube/results/00_detour_wall1.json": {
+      "sha256": "65e4b1646aa60f2bebed22bd377c518d19f16666b76e75fcd3f4f4e634a86c32",
+      "file": "00_detour_wall1.json"
+    },
+    "pla05q_cube/suites/ogbcube_2b_ood_invisible_3d_wall.json": {
+      "sha256": "becf7a641ca1a5ed9bf898f95cc95af231c9505b6605903c3545fc369b2b3c16",
+      "file": "ogbcube_2b_ood_invisible_3d_wall.json"
+    },
+    "pla05q_cube/figures/replay_receipt.json": {
+      "sha256": "d63bc4d55d56d4c5e20fde8b3fda675c256c403c327b4607cb661185dcb4e31b",
+      "file": "replay_receipt.json"
+    },
+    "pla05q_cube/replay_frames.py": {
+      "sha256": "050cf0105a21f3965926a3e580bbeebadbc94cec30a8445781400b166d51ce0a",
+      "file": "replay_frames.py"
+    },
+    "pla05q_cube/run.py": {
+      "sha256": "a3851c30160e17bcc7b74c8d0bf2047db3db0ef5b1850dc4f2f442d480c16da1",
+      "file": "run.py"
+    }
+  },
+  "goal_source_archive": "WorldEvidence_LeWAM_Cube_Local_Pair00_Exact_Qualification.zip",
+  "goal_source_archive_sha256": "a7cca7a5dd573bbdb2d5dbf45be185f473f63d022a3d4f07edda22f22db9db60",
+  "goal_source_archive_members": {
+    "results/LeWAM_ogbcube_2b_ood_invisible_3d_wall/00_wall.npz": {
+      "sha256": "d1e5e4a3c7f17548bdc6c0f09976b708c41bac74d0935191d105c4b4e338cc78",
+      "file": "00_wall.npz"
+    },
+    "results/LeWAM_ogbcube_2b_ood_invisible_3d_wall/00_wall.json": {
+      "sha256": "00c9e52c5fba7ae5ed3fdf9569dea52756b7f33a58cc6744906585c7afe6d97f",
+      "file": "00_wall.json"
+    },
+    "suites/ogbcube_2b_ood_invisible_3d_wall.json": {
+      "sha256": "becf7a641ca1a5ed9bf898f95cc95af231c9505b6605903c3545fc369b2b3c16",
+      "file": "ogbcube_2b_ood_invisible_3d_wall.json"
+    },
+    "results/LeWAM_ogbcube_2b_ood_invisible_3d_wall/PHYSICAL_REPLAY.json": {
+      "sha256": "75de2508d0e4e17f6f2db959e9992f7189ab7ec50638ece3bf24ca75d255415a",
+      "file": "PHYSICAL_REPLAY.json"
+    }
+  },
+  "description": "Five exact native replay samples, stored/replayed positions equal. The goal RGB reference is independently rendered by the separate LeWAM archive for the exact same published source case, not a frame from this retained-detour trajectory. Task-specific state-feedback controller, not learned model. First-hit completion, not hardware safety certification.",
+  "source_suite_sha256": "becf7a641ca1a5ed9bf898f95cc95af231c9505b6605903c3545fc369b2b3c16",
+  "end_goal_error_mm": 34.16581316814383,
+  "replay_scope": "Recorded native physical replay exact effector and cube positions, source case index 0",
+  "video_sha256": "b8ac5e39fa3a58bf438082c243957e7c1c0e995cac11aca8ad87b28a46437e9f",
+  "width": 832,
+  "height": 608,
+  "fps": 10,
+  "display_hold_frames": 12,
+  "duration_seconds": 6,
+  "source_rgb_frame_sha256": [
+    "1f88aeced3e324574e1ff2408137138d6901de3610359d49decb3fb6f4cf09b4",
+    "4a8cfe279b293cd267b2f6f7b2caebcccb29c07df3c5cca9fc78b64c10dc9ed0",
+    "174d0dfabeded082d10bcc52496d795bf52a0e86f2ddbe40305803247916feae",
+    "bca8d85eec58f407f22905046927f32e61b0f20b99d11a1ea2475b0b9e811525",
+    "16b9a8d0f39bd20fb56763bcdca968e5f544b16aaac4e78113b5e4fc282164ce"
+  ],
+  "goal_rgb_sha256": "7787d0eb9f543b94e04795b1ee854f6948736c753e14ee354588b85c3d45e608",
+  "files": [
+    "rollout.mp4",
+    "preview.png",
+    "frames.npz",
+    "trace.json",
+    "trace.npz",
+    "goal.png",
+    "replay.json"
+  ],
+  "included_source_names": {
+    "frames": "frames.npz",
+    "trace": "trace.json",
+    "replay": "replay.json",
+    "trace_array": "trace.npz",
+    "goal": "goal.png"
+  },
+  "render_verification": "Byte-identical rendition regenerated from pinned source observations in the verified Linux environment."
+}

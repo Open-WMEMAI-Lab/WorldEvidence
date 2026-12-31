@@ -1,0 +1,27 @@
+{
+  "fragment_index_zero_based": 4,
+  "interventions_on_middle_frame": {
+    "clean": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "attenuation_0.4": [
+      0.4,
+      0.4,
+      0.4
+    ],
+    "attenuation_0.25": [
+      0.25,
+      0.25,
+      0.25
+    ],
+    "color_gain": [
+      0.8,
+      0.55,
+      0.75
+    ]
+  },
+  "frozen_weight_hash": "fd3f528d4c7126c20aca6019d7c4e57691c42156594f71c72505480ba44344d8",
+  "scope": "photometric-only stress on genuine source records, not physical OOD"
+}

@@ -1,0 +1,386 @@
+{
+  "25": {
+    "high": {
+      "state_blind": {
+        "mean": 0.3302413196712695,
+        "episodes": 15,
+        "p95_window": 0.6884810224512513
+      },
+      "state_action": {
+        "mean": 0.06947367362247037,
+        "episodes": 15,
+        "p95_window": 0.17134575663420834
+      },
+      "blind": {
+        "mean": 0.3404003879378795,
+        "episodes": 15,
+        "p95_window": 0.6223598407774132
+      },
+      "action": {
+        "mean": 0.08509944835565901,
+        "episodes": 15,
+        "p95_window": 0.16829442403348063
+      },
+      "persistence": {
+        "mean": 0.41976591511625344,
+        "episodes": 15,
+        "p95_window": 0.9146063472863862
+      },
+      "global_mix": {
+        "mean": 0.08509944835565901,
+        "episodes": 15,
+        "p95_window": 0.16829442403348063
+      },
+      "local": {
+        "mean": 0.08509944835565901,
+        "episodes": 15,
+        "p95_window": 0.16829442403348063
+      },
+      "wrong_action": {
+        "mean": 0.7238127398340743,
+        "episodes": 15,
+        "p95_window": 1.3054825267272099
+      }
+    },
+    "wrist": {
+      "state_blind": {
+        "mean": 0.3302413196712695,
+        "episodes": 15,
+        "p95_window": 0.6884810224512513
+      },
+      "state_action": {
+        "mean": 0.06947367362247037,
+        "episodes": 15,
+        "p95_window": 0.17134575663420834
+      },
+      "blind": {
+        "mean": 0.9101450526500596,
+        "episodes": 15,
+        "p95_window": 1.5134290171556533
+      },
+      "action": {
+        "mean": 0.21669182110915347,
+        "episodes": 15,
+        "p95_window": 0.39616752605571326
+      },
+      "persistence": {
+        "mean": 0.41976591511625344,
+        "episodes": 15,
+        "p95_window": 0.9146063472863862
+      },
+      "global_mix": {
+        "mean": 0.2166918211091535,
+        "episodes": 15,
+        "p95_window": 0.39616752605571326
+      },
+      "local": {
+        "mean": 0.2166918211091535,
+        "episodes": 15,
+        "p95_window": 0.39616752605571326
+      },
+      "wrong_action": {
+        "mean": 0.7579413168707247,
+        "episodes": 15,
+        "p95_window": 1.3432003123054386
+      }
+    },
+    "stale_wrist": {
+      "state_blind": {
+        "mean": 0.3302413196712695,
+        "episodes": 15,
+        "p95_window": 0.6884810224512513
+      },
+      "state_action": {
+        "mean": 0.06947367362247037,
+        "episodes": 15,
+        "p95_window": 0.17134575663420834
+      },
+      "blind": {
+        "mean": 0.9077770239011463,
+        "episodes": 15,
+        "p95_window": 1.5039476552857067
+      },
+      "action": {
+        "mean": 0.2138717865526278,
+        "episodes": 15,
+        "p95_window": 0.4043841994955316
+      },
+      "persistence": {
+        "mean": 0.41976591511625344,
+        "episodes": 15,
+        "p95_window": 0.9146063472863862
+      },
+      "global_mix": {
+        "mean": 0.2138717865526278,
+        "episodes": 15,
+        "p95_window": 0.4043841994955316
+      },
+      "local": {
+        "mean": 0.2138717865526278,
+        "episodes": 15,
+        "p95_window": 0.4043841994955316
+      },
+      "wrong_action": {
+        "mean": 0.7536778435702143,
+        "episodes": 15,
+        "p95_window": 1.3294850236237548
+      }
+    }
+  },
+  "100": {
+    "high": {
+      "state_blind": {
+        "mean": 0.6175877980775404,
+        "episodes": 15,
+        "p95_window": 1.064960210911875
+      },
+      "state_action": {
+        "mean": 0.09680180374343773,
+        "episodes": 15,
+        "p95_window": 0.20628518404921534
+      },
+      "blind": {
+        "mean": 0.5750834550325739,
+        "episodes": 15,
+        "p95_window": 0.9924462348927661
+      },
+      "action": {
+        "mean": 0.1182536221133649,
+        "episodes": 15,
+        "p95_window": 0.21756574278604637
+      },
+      "persistence": {
+        "mean": 1.0542827157973533,
+        "episodes": 15,
+        "p95_window": 1.8302829872706459
+      },
+      "global_mix": {
+        "mean": 0.1182536221133649,
+        "episodes": 15,
+        "p95_window": 0.21756574278604637
+      },
+      "local": {
+        "mean": 0.1182536221133649,
+        "episodes": 15,
+        "p95_window": 0.21756574278604637
+      },
+      "wrong_action": {
+        "mean": 0.8867642932441083,
+        "episodes": 15,
+        "p95_window": 1.5893886830769308
+      }
+    },
+    "wrist": {
+      "state_blind": {
+        "mean": 0.6175877980775404,
+        "episodes": 15,
+        "p95_window": 1.064960210911875
+      },
+      "state_action": {
+        "mean": 0.09680180374343773,
+        "episodes": 15,
+        "p95_window": 0.20628518404921534
+      },
+      "blind": {
+        "mean": 1.4318792527038282,
+        "episodes": 15,
+        "p95_window": 2.245974952893159
+      },
+      "action": {
+        "mean": 0.39036021688444955,
+        "episodes": 15,
+        "p95_window": 0.6174429249931618
+      },
+      "persistence": {
+        "mean": 1.0542827157973533,
+        "episodes": 15,
+        "p95_window": 1.8302829872706459
+      },
+      "global_mix": {
+        "mean": 0.39036021688444955,
+        "episodes": 15,
+        "p95_window": 0.6174429249931618
+      },
+      "local": {
+        "mean": 0.39036021688444955,
+        "episodes": 15,
+        "p95_window": 0.6174429249931618
+      },
+      "wrong_action": {
+        "mean": 0.9753431980386471,
+        "episodes": 15,
+        "p95_window": 1.6586874791449482
+      }
+    },
+    "stale_wrist": {
+      "state_blind": {
+        "mean": 0.6175877980775404,
+        "episodes": 15,
+        "p95_window": 1.064960210911875
+      },
+      "state_action": {
+        "mean": 0.09680180374343773,
+        "episodes": 15,
+        "p95_window": 0.20628518404921534
+      },
+      "blind": {
+        "mean": 1.4103116221431042,
+        "episodes": 15,
+        "p95_window": 2.217544011786416
+      },
+      "action": {
+        "mean": 0.3846456887655628,
+        "episodes": 15,
+        "p95_window": 0.6191893113044658
+      },
+      "persistence": {
+        "mean": 1.0542827157973533,
+        "episodes": 15,
+        "p95_window": 1.8302829872706459
+      },
+      "global_mix": {
+        "mean": 0.3846456887655628,
+        "episodes": 15,
+        "p95_window": 0.6191893113044658
+      },
+      "local": {
+        "mean": 0.3846456887655628,
+        "episodes": 15,
+        "p95_window": 0.6191893113044658
+      },
+      "wrong_action": {
+        "mean": 0.9741902181615582,
+        "episodes": 15,
+        "p95_window": 1.6618552246365805
+      }
+    }
+  },
+  "250": {
+    "high": {
+      "state_blind": {
+        "mean": 0.6104739803829192,
+        "episodes": 15,
+        "p95_window": 0.9752253604133618
+      },
+      "state_action": {
+        "mean": 0.21483155722197148,
+        "episodes": 15,
+        "p95_window": 0.4174817455787979
+      },
+      "blind": {
+        "mean": 0.6313343602790731,
+        "episodes": 15,
+        "p95_window": 1.098595949304907
+      },
+      "action": {
+        "mean": 0.26851733376593756,
+        "episodes": 15,
+        "p95_window": 0.4852455555965479
+      },
+      "persistence": {
+        "mean": 1.2100992315041759,
+        "episodes": 15,
+        "p95_window": 2.0048941050019002
+      },
+      "global_mix": {
+        "mean": 0.26851733376593756,
+        "episodes": 15,
+        "p95_window": 0.4852455555965479
+      },
+      "local": {
+        "mean": 0.26851733376593756,
+        "episodes": 15,
+        "p95_window": 0.4852455555965479
+      },
+      "wrong_action": {
+        "mean": 0.8634603055344692,
+        "episodes": 15,
+        "p95_window": 1.5778905844520061
+      }
+    },
+    "wrist": {
+      "state_blind": {
+        "mean": 0.6104739803829192,
+        "episodes": 15,
+        "p95_window": 0.9752253604133618
+      },
+      "state_action": {
+        "mean": 0.21483155722197148,
+        "episodes": 15,
+        "p95_window": 0.4174817455787979
+      },
+      "blind": {
+        "mean": 1.5466247659898211,
+        "episodes": 15,
+        "p95_window": 2.5185181159049637
+      },
+      "action": {
+        "mean": 0.5543942788526505,
+        "episodes": 15,
+        "p95_window": 0.92721389489597
+      },
+      "persistence": {
+        "mean": 1.2100992315041759,
+        "episodes": 15,
+        "p95_window": 2.0048941050019002
+      },
+      "global_mix": {
+        "mean": 0.5543942788526505,
+        "episodes": 15,
+        "p95_window": 0.92721389489597
+      },
+      "local": {
+        "mean": 0.5543942788526505,
+        "episodes": 15,
+        "p95_window": 0.92721389489597
+      },
+      "wrong_action": {
+        "mean": 1.0255690609906767,
+        "episodes": 15,
+        "p95_window": 1.71875589672816
+      }
+    },
+    "stale_wrist": {
+      "state_blind": {
+        "mean": 0.6104739803829192,
+        "episodes": 15,
+        "p95_window": 0.9752253604133618
+      },
+      "state_action": {
+        "mean": 0.21483155722197148,
+        "episodes": 15,
+        "p95_window": 0.4174817455787979
+      },
+      "blind": {
+        "mean": 1.5203366424942837,
+        "episodes": 15,
+        "p95_window": 2.4695430642953413
+      },
+      "action": {
+        "mean": 0.5486959115135275,
+        "episodes": 15,
+        "p95_window": 0.9196142219274392
+      },
+      "persistence": {
+        "mean": 1.2100992315041759,
+        "episodes": 15,
+        "p95_window": 2.0048941050019002
+      },
+      "global_mix": {
+        "mean": 0.5486959115135275,
+        "episodes": 15,
+        "p95_window": 0.9196142219274391
+      },
+      "local": {
+        "mean": 0.5486959115135275,
+        "episodes": 15,
+        "p95_window": 0.9196142219274391
+      },
+      "wrong_action": {
+        "mean": 1.019820604601349,
+        "episodes": 15,
+        "p95_window": 1.7146326017168017
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "study": "Prequential validity check of retained dynamics updates",
+  "timing": "Added after observing ID retention degradation, before inspecting parameter, tether or compound OOD metrics. ID and cue-shift are motivating/reused cohorts; OOD cohorts are predeclared confirmatory evaluation of this addition, not a pristine study-wide holdout.",
+  "mechanism": "Within each fixed independent probe and adaptation checkpoint, compare the source-weight and updated-weight Markov-bank predictors on the first four observed transitions. Each predictor starts with uniform belief and updates belief only after computing each prediction.",
+  "score": "Unweighted mean of Euclidean position prediction error plus 0.12 times Euclidean velocity prediction error over the four calibration transitions (meters). No margin tuned on test data; use updated bank only if its observed score is strictly lower, otherwise use frozen bank.",
+  "evaluation": "Freeze gate choice after four calibration commands; score the same remaining 16 actually executed probe transitions. Compare matched gated, frozen, and always-updated bank, report adaptation selection fraction, per-context paired mean changes from pre to final checkpoint, and one-step errors. No future observations used in selection. No hidden physical parameters provided to the gate.",
+  "scope": "This is a known prequential model-selection control applied to the reconstructed continuous physical evidence setting, not a new learned architecture or hardware safety result. A correction is supported only if uncertainty intervals support improvement on the specified setting."
+}

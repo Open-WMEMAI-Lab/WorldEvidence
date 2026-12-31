@@ -1,0 +1,53 @@
+{
+  "compound": {
+    "episodes": 336,
+    "controls": 102912,
+    "microsteps": 3087360,
+    "aggregate_matches": 560,
+    "verified_raw_file_hashes": 336
+  },
+  "safety": {
+    "episodes": 204,
+    "controls": 71808,
+    "microsteps": 2154240,
+    "aggregate_matches": 406,
+    "verified_raw_file_hashes": 204
+  },
+  "settling": {
+    "mechanism_contexts": 80,
+    "controls": 186880,
+    "microsteps": 5606400,
+    "aggregate_matches": 260,
+    "verified_raw_file_hashes": 80
+  },
+  "branches": {
+    "actual_native_branch_queries": 160,
+    "native_menu_candidates": 46240,
+    "aggregate_matches": 25,
+    "differing_selected_pairs": 6
+  },
+  "reacher": {
+    "dev": {
+      "episodes": 36,
+      "paired_contexts": 12,
+      "native_controls": 3600,
+      "candidate_prediction_steps": 3285360,
+      "receipt_sha256": "aa88be87436d2cbb7f7774fb59d46445dca015fc7e00cd237a8e19025e58391a"
+    },
+    "test": {
+      "episodes": 288,
+      "paired_contexts": 96,
+      "native_controls": 28800,
+      "candidate_prediction_steps": 26282880,
+      "receipt_sha256": "f77dce748c10b32e489a2b27fa1d682dd5677760a4ea4ae09ba52f5e5a7bc4d9"
+    },
+    "source_cases": {
+      "episodes": 150,
+      "paired_contexts": 50,
+      "native_controls": 15000,
+      "candidate_prediction_steps": 13689000,
+      "receipt_sha256": "5fbfce463e04012b6ecaa0cdc54ef144fb33569787fbdc6e7de9f70c208128fd"
+    }
+  },
+  "scope": "Independent raw array/aggregate and candidate-selection reanalysis; archive-level hashes verified separately, prior native exact replay receipts preserved. No new simulator execution."
+}

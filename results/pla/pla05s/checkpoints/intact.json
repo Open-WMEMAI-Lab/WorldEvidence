@@ -1,0 +1,55 @@
+{
+  "source_suite": "tworoom_2d_compound_crossdoor_glass",
+  "source_suite_sha256": "d88e1a0212e1912c53b6fb4659575f45198855edb3bb778fddbca92a08a6d1b1",
+  "scaler_sha256": "9f2dd4f5758b160435fcb344dd35c7657bc1ebef4b08b2ba720168c25daaa87d",
+  "source_checkpoint_sha256": "4e773fbad91ff8c649ec7adeee9edf1accc83049a9c4fed38a66ad3a52ee5be0",
+  "frozen_model_hash": "e9b15f9b34118ddcb6cc6f696d5bdf973c47726c56123a91a5303fe57a33ed32",
+  "tasks": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "budget": {
+    "plans": 4,
+    "blocks_per_plan": 5,
+    "steps_per_block": 5,
+    "candidate_search": 0
+  },
+  "methods": {
+    "native_direct": {
+      "final_goal_error_px": 98.47847925522757,
+      "min_goal_error_px": 84.28282135222724,
+      "final_success_at_16px": 0.0,
+      "ever_success_at_16px": 0.0,
+      "glass_hits": 11.5,
+      "wall_crossed": 0.0,
+      "native_transition_mse": 0.03958546696230769,
+      "corrected_transition_mse": 0.039585466921562326
+    },
+    "observed_gain": {
+      "final_goal_error_px": 99.36683031908723,
+      "min_goal_error_px": 86.62599319271266,
+      "final_success_at_16px": 0.0,
+      "ever_success_at_16px": 0.0,
+      "glass_hits": 15.75,
+      "wall_crossed": 0.0,
+      "native_transition_mse": 0.04171064738184214,
+      "corrected_transition_mse": 0.026316947046143468
+    }
+  },
+  "note": "First four PreplayWM compound crossdoor-glass source tasks; history-free release actor from manifest [z,m,z*m] loaded strictly with source modules; uses PreplayWM published LeWM action scaling, not independently recomputed from raw HDF5; 16px is native StableWM success radius (strictly below 16; recomputed on committed state, not stale returned info); no hardware, no original task-distribution replication. Native Direct H5/RH5 (4 plans) and gain variant; same physical calls and additional diagnostic compute. Not the LeWM candidate-search selector. Actor predictions clip to simulator [-1,1]. Current StableWM TwoRoom source uses agent_position; exact author wrapper needs agent_pos alias sharing tensor backing memory, restoring committed state after collisions. No other physics code change.",
+  "paired_reduction_px": {
+    "mean": -0.888351063859659,
+    "ci95": [
+      -5.759698824555443,
+      3.452364988983959
+    ],
+    "all_pairs": [
+      0.0,
+      -0.7154387120149863,
+      -7.67959843274059,
+      4.841632889316941
+    ]
+  }
+}

@@ -1,0 +1,333 @@
+{
+  "all_reported_hashes": {
+    "worldevidence-calibration-v2.zip": "737f22f6504ceede88ac0a380182ec993c703bf7f911cc0c943837f1e34623a5",
+    "worldevidence-channel-analysis.zip": "492c18eb49528a5d11e9374fa3b018d7fd2983337aab667ad930b35de5e5132a",
+    "worldevidence-confirm-v4-checkpoint.zip": "3941738b670537a4945ad8665dd24d1ee17c0de654cd5b689d90d19402b8f9f0",
+    "worldevidence-confirm-v4-evaluation.zip": "6e0a46d750c10a2f9129c3a70563245289fde61003dba87793a0529363e25e5e",
+    "worldevidence-confirm-v4.zip": "3941738b670537a4945ad8665dd24d1ee17c0de654cd5b689d90d19402b8f9f0",
+    "worldevidence-continuous-v6-checkpoint.zip": "25744da9056dcd0b9a224a08fa4a4e870a4698cf5335a8b996b8910c523ec601",
+    "worldevidence-continuous-v6-figures.zip": "2ae993baf4d5f64e46aa30c9311f248a93d32e8599dc5694846f3830aa32763e",
+    "worldevidence-continuous-v6-rgb-checkpoint.zip": "a648672eed2414f262a588ef87175a2cd4afc8b8a4ddaf7ff32a020ce2b7843c",
+    "worldevidence-continuous-v6-rgb.zip": "a648672eed2414f262a588ef87175a2cd4afc8b8a4ddaf7ff32a020ce2b7843c",
+    "worldevidence-continuous-v6.zip": "22154d5914408685f14e863c3d7095c8c3befd0ee228dc7fa308cf5e0098cbdd",
+    "worldevidence-droid-checkpoint.zip": "c20ff69999bca956a67aa87b146df05831fb43eb31160c4353750582da701a66",
+    "worldevidence-droid-real.zip": "c20ff69999bca956a67aa87b146df05831fb43eb31160c4353750582da701a66",
+    "worldevidence-interventions-v8-checkpoint.zip": "07bdb341ad13721ead50553cb7ed6c2e9516ca972389a8e6ed73565901267b2f",
+    "worldevidence-interventions-v8.zip": "07bdb341ad13721ead50553cb7ed6c2e9516ca972389a8e6ed73565901267b2f",
+    "worldevidence-learned-v3.zip": "403c4a32de7917ea74af9bb9752de2dd65d47c501bfe85ee2fcd316375f80f57",
+    "worldevidence-lewm-evidence.zip": "ea0ab61c74661a6ab09934b5dd0b24a8113434ca8d740b9e2065cea274375ee9",
+    "worldevidence-lewm-original.zip": "bf1d7ffe4efab3105a0ecfd700a5855d8b2ef57a8a1b158c028e7089d4da185d",
+    "worldevidence-live-v5-evaluation.zip": "f689b0d580a50c63761e834499774c49f8d75339b7a919d722d357c6dccc8b65",
+    "worldevidence-live-v5-rgb-checkpoint.zip": "7f33b8a644fd6ed689fd7522445d7f4548297d0d0552d3163a254c52f6607720",
+    "worldevidence-live-v5-rgb.zip": "7f33b8a644fd6ed689fd7522445d7f4548297d0d0552d3163a254c52f6607720",
+    "worldevidence-live-v5.zip": "41e435ce3b1e8592f0f6b2580212e68d3b5dbf1e52ab14b93554d6511de0b0ca",
+    "worldevidence-original-v9-bundle.zip": "6d5ffb35b198269fc52da0f4530246a576c934cab40c6d55d321e15517440a8a",
+    "worldevidence-pilot.zip": "b88d5488fb966477575a4b4d7da249d3363edca3ca574974714a3a1cc2a5e42e",
+    "worldevidence-real-v10-checkpoint.zip": "d2b55a8528cf38b6f5e31233c4f4ec98e2323fc311736d792f400c6599c979a6",
+    "worldevidence-real-v10-lift-data.zip": "b9be318928c87b18cc05787707f4d7c9628a8ed022e629c307c9518ef92750c3",
+    "worldevidence-real-v10-results.zip": "d2b55a8528cf38b6f5e31233c4f4ec98e2323fc311736d792f400c6599c979a6",
+    "worldevidence-real-v9-checkpoint.zip": "58191ec4f735fb2c54e79922bf3b35c7cc5b93632d7266a1483269eba1a8d242",
+    "worldevidence-real-v9-data.zip": "02ee7dc780762ffef4f571fc75f41318b8a5cfbdc5a460b7de6a917bbcba2d25",
+    "worldevidence-real-v9-results.zip": "58191ec4f735fb2c54e79922bf3b35c7cc5b93632d7266a1483269eba1a8d242",
+    "worldevidence-review-analysis.zip": "a1127d1c09ae43fbbf2f8f5f8f7c689e0a7cb3b01e37fc0ba45040ba960100fb",
+    "worldevidence-training-checkpoint.zip": "272ff3d84649755d4ca1dfb253fe039707b63cad1c46c9f8a4de6f02cb105bb9",
+    "worldevidence-v10-figures.zip": "5e18d522419545a26f91229e65ea7a20994da8eadf75e8fd479a99682c732348",
+    "worldevidence-v10-independent-audit.zip": "1ca9e632e6b86fb0815d6ddeb9e3f340aad8caaa60b45766d1c17b7b5942bb5c",
+    "worldevidence-v11-checkpoint.zip": "e5f41009825c0ff55c72d642c29b3150e9db8593d88a5858ce2b8ea19dbf3bf2",
+    "worldevidence-v11-figures.zip": "797c47ce1e610324f27c79d333454e2ff4e287d64ae5d1d70cfb5742e7524069",
+    "worldevidence-v11-independent-audit.zip": "d63bab14bb4524ef8e9bb3d11d41540037989c97db8d03ecf046a5e7bb93c24a",
+    "worldevidence-v11-results.zip": "e5f41009825c0ff55c72d642c29b3150e9db8593d88a5858ce2b8ea19dbf3bf2",
+    "worldevidence-v11-smooth-expert-data.zip": "b0001e8a97857f69043821f18bd4b57f187604d1fc02d1deef350ebd9c62ee0a",
+    "worldevidence-v11-weak-n-expert-data.zip": "185d1b57d6b7b81bf98fe79d5f2e14cd5fd38d467adf74420d5169f16153d06a",
+    "worldevidence-v12-checkpoint.zip": "eaf33705c54d44aa99d06e0fdeab9296089791352a1a053adf5a639fd390c89f",
+    "worldevidence-v12-figures.zip": "f5e3f99e9c8cbf9f53dc7983c782e2518b102f7057b3e04f3ddfb80d5103a2d1",
+    "worldevidence-v12-independent-audit.zip": "7e78b67014d9d6a04acaefa34f23e44cf6702bb2d2912531b3ba140c26ab640f",
+    "worldevidence-v12-lift-data.zip": "591cdb21a252f94c3af26182e86f35f45bc45709582f77c7ef4e1a0fe60203e0",
+    "worldevidence-v12-negative-controls.zip": "89632b3b6d31adaed31d67dac20bcf91613fcdc20777baded67a1ad60ba6518f",
+    "worldevidence-v12-push-data.zip": "e1fd094157fcbd6be6548113d1211988ce11a0adf83dfbafb5add006309bda29",
+    "worldevidence-v12-results.zip": "eaf33705c54d44aa99d06e0fdeab9296089791352a1a053adf5a639fd390c89f",
+    "worldevidence-v13-checkpoint.zip": "10482487bcaf37633c5ea94e1100254a97e2a43d5168185bcb3eeeb85a4e8b95",
+    "worldevidence-v13-fitted.zip": "3d21d24271a795aee0e1929c8815e8a54d1c6cf137678e362575d41587eb7caf",
+    "worldevidence-v13-media.zip": "c65b732ace75ba34eb02447bdae6013132b78e0adb7b6c22230a7efb29bfdb58",
+    "worldevidence-v13-results.zip": "812673bd1714f65dd37975e1d16930a793d2890dc4ffb9db1661e8cc16a1ab2a",
+    "worldevidence-v13-source.zip": "098d6dadfaea84e663f01a9a71f3ab70bc1306a3696c62654d7dfe59e7972f18",
+    "worldevidence-v14-checkpoint.zip": "f4c87b1c76e15cca6137daf4f2d9f4ded81efe3a20fbf8126a65daa197ec59f9",
+    "worldevidence-v14-results.zip": "4fcdfccd4a0b6d61de32db4de578d9cdf4ed64a7fa20ccecd800778a4ff5277c",
+    "worldevidence-v15-features.zip": "b477025c7207be79712c6ec7a0692202d07abbd3a0b0b6655cb20ddcfe81052b",
+    "worldevidence-v15-results.zip": "391b522cbd45a14240226b666fccf57ea50e83e573f3bfc49f330a3fd2cd3fec",
+    "worldevidence-v3-six-checkpoints.zip": "d69abaad741fda6653754279fbf704d251a6d7d40be891e178088876859c51c6",
+    "worldevidence-v6-highres.zip": "e016fbdc6dd5d415907a019c6c96ef95a70043cec9fe6b9e372cfd0d9b7d24db",
+    "worldevidence-v6-media.zip": "3edb9a3e39e3275a529e3b4120dccb552415c6773bb80af7a72573259847b0dc",
+    "worldevidence-v8-features.zip": "5d4d3f01aa2048a09bb2c52c54525b46d94b1f45d4e1b6eb5949852a188310e5",
+    "worldevidence-v8-model-checkpoint.zip": "a3fc6cdc4d06fc2806e0913dcba0fca1d4be81d63a2792b18b8ee7055c2f30aa",
+    "worldevidence-v8-results.zip": "5c4c52cd810bbf5675dd37174652f88d2c608d7c9b64110115d2895e6567b2df",
+    "worldevidence-v9-figures-2.zip": "d821c0e2b02e0c3a4f407bc59d8cfc53f6f6a839b412252687596f2cd39e5d4d",
+    "worldevidence-v9-figures.zip": "51bc931a86e24cd5419d8cccf2003a27d357a43f97941c45bad5246e0ddff5bf",
+    "worldevidence-v9-independent-audit.zip": "5152b5af4cba706fca178220a1318cedaf299498b98ba417a718a5799808d724",
+    "worldevidence-visual-v7-checkpoint.zip": "72e7b34746d4f73245398c5953fb4212f412df68e5fc65a0f1d72398debaa7ee",
+    "worldevidence-visual-v7.zip": "e14ed3bf069460a0acef52c8a8cfc9d7732e9bc0020e0bea20f8a5040f0f9fe7"
+  },
+  "pinned_archive_expectations": {
+    "worldevidence-v12-checkpoint.zip": {
+      "bytes": 47036050,
+      "sha256": "eaf33705c54d44aa99d06e0fdeab9296089791352a1a053adf5a639fd390c89f"
+    },
+    "worldevidence-v12-figures.zip": {
+      "bytes": 219650,
+      "sha256": "f5e3f99e9c8cbf9f53dc7983c782e2518b102f7057b3e04f3ddfb80d5103a2d1"
+    },
+    "worldevidence-v12-independent-audit.zip": {
+      "bytes": 52105,
+      "sha256": "7e78b67014d9d6a04acaefa34f23e44cf6702bb2d2912531b3ba140c26ab640f"
+    },
+    "worldevidence-v12-lift-data.zip": {
+      "bytes": 118948200,
+      "sha256": "591cdb21a252f94c3af26182e86f35f45bc45709582f77c7ef4e1a0fe60203e0"
+    },
+    "worldevidence-v12-negative-controls.zip": {
+      "bytes": 8958153,
+      "sha256": "89632b3b6d31adaed31d67dac20bcf91613fcdc20777baded67a1ad60ba6518f"
+    },
+    "worldevidence-v12-push-data.zip": {
+      "bytes": 93077902,
+      "sha256": "e1fd094157fcbd6be6548113d1211988ce11a0adf83dfbafb5add006309bda29"
+    },
+    "worldevidence-v12-results.zip": {
+      "bytes": 47036050,
+      "sha256": "eaf33705c54d44aa99d06e0fdeab9296089791352a1a053adf5a639fd390c89f"
+    },
+    "worldevidence-v13-checkpoint.zip": {
+      "bytes": 186470739,
+      "sha256": "10482487bcaf37633c5ea94e1100254a97e2a43d5168185bcb3eeeb85a4e8b95"
+    },
+    "worldevidence-v13-fitted.zip": {
+      "bytes": 31817564,
+      "sha256": "3d21d24271a795aee0e1929c8815e8a54d1c6cf137678e362575d41587eb7caf"
+    },
+    "worldevidence-v13-media.zip": {
+      "bytes": 6495227,
+      "sha256": "c65b732ace75ba34eb02447bdae6013132b78e0adb7b6c22230a7efb29bfdb58"
+    },
+    "worldevidence-v13-results.zip": {
+      "bytes": 186494518,
+      "sha256": "812673bd1714f65dd37975e1d16930a793d2890dc4ffb9db1661e8cc16a1ab2a"
+    },
+    "worldevidence-v13-source.zip": {
+      "bytes": 31424885,
+      "sha256": "098d6dadfaea84e663f01a9a71f3ab70bc1306a3696c62654d7dfe59e7972f18"
+    },
+    "worldevidence-v14-checkpoint.zip": {
+      "bytes": 15764314,
+      "sha256": "f4c87b1c76e15cca6137daf4f2d9f4ded81efe3a20fbf8126a65daa197ec59f9"
+    },
+    "worldevidence-v14-results.zip": {
+      "bytes": 16100707,
+      "sha256": "4fcdfccd4a0b6d61de32db4de578d9cdf4ed64a7fa20ccecd800778a4ff5277c"
+    },
+    "worldevidence-v15-features.zip": {
+      "bytes": 19967672,
+      "sha256": "b477025c7207be79712c6ec7a0692202d07abbd3a0b0b6655cb20ddcfe81052b"
+    },
+    "worldevidence-v15-results.zip": {
+      "bytes": 27895747,
+      "sha256": "391b522cbd45a14240226b666fccf57ea50e83e573f3bfc49f330a3fd2cd3fec"
+    },
+    "worldevidence-calibration-v2.zip": {
+      "bytes": 2031907,
+      "sha256": "737f22f6504ceede88ac0a380182ec993c703bf7f911cc0c943837f1e34623a5"
+    },
+    "worldevidence-confirm-v4.zip": {
+      "bytes": 49695443,
+      "sha256": "3941738b670537a4945ad8665dd24d1ee17c0de654cd5b689d90d19402b8f9f0"
+    },
+    "worldevidence-continuous-v6.zip": {
+      "bytes": 55129536,
+      "sha256": "22154d5914408685f14e863c3d7095c8c3befd0ee228dc7fa308cf5e0098cbdd"
+    },
+    "worldevidence-interventions-v8.zip": {
+      "bytes": 99247021,
+      "sha256": "07bdb341ad13721ead50553cb7ed6c2e9516ca972389a8e6ed73565901267b2f"
+    },
+    "worldevidence-learned-v3.zip": {
+      "bytes": 34906998,
+      "sha256": "403c4a32de7917ea74af9bb9752de2dd65d47c501bfe85ee2fcd316375f80f57"
+    },
+    "worldevidence-live-v5-evaluation.zip": {
+      "bytes": 24948,
+      "sha256": "f689b0d580a50c63761e834499774c49f8d75339b7a919d722d357c6dccc8b65"
+    },
+    "worldevidence-live-v5.zip": {
+      "bytes": 85524778,
+      "sha256": "41e435ce3b1e8592f0f6b2580212e68d3b5dbf1e52ab14b93554d6511de0b0ca"
+    },
+    "worldevidence-pilot.zip": {
+      "bytes": 590029,
+      "sha256": "b88d5488fb966477575a4b4d7da249d3363edca3ca574974714a3a1cc2a5e42e"
+    },
+    "worldevidence-real-v9-results.zip": {
+      "bytes": 68543636,
+      "sha256": "58191ec4f735fb2c54e79922bf3b35c7cc5b93632d7266a1483269eba1a8d242"
+    },
+    "worldevidence-v11-results.zip": {
+      "bytes": 70718516,
+      "sha256": "e5f41009825c0ff55c72d642c29b3150e9db8593d88a5858ce2b8ea19dbf3bf2"
+    },
+    "worldevidence-v11-weak-n-expert-data.zip": {
+      "bytes": 118727432,
+      "sha256": "185d1b57d6b7b81bf98fe79d5f2e14cd5fd38d467adf74420d5169f16153d06a"
+    },
+    "worldevidence-visual-v7.zip": {
+      "bytes": 196053865,
+      "sha256": "e14ed3bf069460a0acef52c8a8cfc9d7732e9bc0020e0bea20f8a5040f0f9fe7"
+    },
+    "worldevidence-real-v10-checkpoint.zip": {
+      "bytes": 153536708,
+      "sha256": "d2b55a8528cf38b6f5e31233c4f4ec98e2323fc311736d792f400c6599c979a6"
+    },
+    "worldevidence-real-v10-results.zip": {
+      "bytes": 153536708,
+      "sha256": "d2b55a8528cf38b6f5e31233c4f4ec98e2323fc311736d792f400c6599c979a6"
+    },
+    "worldevidence-real-v10-results(1).zip": {
+      "bytes": 153536708,
+      "sha256": "d2b55a8528cf38b6f5e31233c4f4ec98e2323fc311736d792f400c6599c979a6"
+    },
+    "worldevidence-v10-independent-audit.zip": {
+      "bytes": 44128,
+      "sha256": "1ca9e632e6b86fb0815d6ddeb9e3f340aad8caaa60b45766d1c17b7b5942bb5c"
+    },
+    "worldevidence-v10-figures.zip": {
+      "bytes": 157530,
+      "sha256": "5e18d522419545a26f91229e65ea7a20994da8eadf75e8fd479a99682c732348"
+    },
+    "worldevidence-v9-figures(1).zip": {
+      "bytes": 274244,
+      "sha256": "51bc931a86e24cd5419d8cccf2003a27d357a43f97941c45bad5246e0ddff5bf"
+    },
+    "worldevidence-v9-independent-audit.zip": {
+      "bytes": 5948,
+      "sha256": "5152b5af4cba706fca178220a1318cedaf299498b98ba417a718a5799808d724"
+    },
+    "worldevidence-v11-smooth-expert-data.zip": {
+      "bytes": 116595582,
+      "sha256": "b0001e8a97857f69043821f18bd4b57f187604d1fc02d1deef350ebd9c62ee0a"
+    },
+    "worldevidence-v11-checkpoint.zip": {
+      "bytes": 70718516,
+      "sha256": "e5f41009825c0ff55c72d642c29b3150e9db8593d88a5858ce2b8ea19dbf3bf2"
+    },
+    "worldevidence-v11-independent-audit.zip": {
+      "bytes": 60370,
+      "sha256": "d63bab14bb4524ef8e9bb3d11d41540037989c97db8d03ecf046a5e7bb93c24a"
+    },
+    "worldevidence-v11-figures.zip": {
+      "bytes": 238643,
+      "sha256": "797c47ce1e610324f27c79d333454e2ff4e287d64ae5d1d70cfb5742e7524069"
+    },
+    "worldevidence-continuous-v6-figures.zip": {
+      "bytes": 12553012,
+      "sha256": "2ae993baf4d5f64e46aa30c9311f248a93d32e8599dc5694846f3830aa32763e"
+    },
+    "worldevidence-v6-highres.zip": {
+      "bytes": 32377812,
+      "sha256": "e016fbdc6dd5d415907a019c6c96ef95a70043cec9fe6b9e372cfd0d9b7d24db"
+    },
+    "worldevidence-v6-media.zip": {
+      "bytes": 7203498,
+      "sha256": "3edb9a3e39e3275a529e3b4120dccb552415c6773bb80af7a72573259847b0dc"
+    },
+    "worldevidence-visual-v7-checkpoint.zip": {
+      "bytes": 190068349,
+      "sha256": "72e7b34746d4f73245398c5953fb4212f412df68e5fc65a0f1d72398debaa7ee"
+    },
+    "worldevidence-interventions-v8-checkpoint.zip": {
+      "bytes": 99247021,
+      "sha256": "07bdb341ad13721ead50553cb7ed6c2e9516ca972389a8e6ed73565901267b2f"
+    },
+    "worldevidence-v8-features.zip": {
+      "bytes": 57806789,
+      "sha256": "5d4d3f01aa2048a09bb2c52c54525b46d94b1f45d4e1b6eb5949852a188310e5"
+    },
+    "worldevidence-v8-model-checkpoint.zip": {
+      "bytes": 43783931,
+      "sha256": "a3fc6cdc4d06fc2806e0913dcba0fca1d4be81d63a2792b18b8ee7055c2f30aa"
+    },
+    "worldevidence-v8-results.zip": {
+      "bytes": 67973607,
+      "sha256": "5c4c52cd810bbf5675dd37174652f88d2c608d7c9b64110115d2895e6567b2df"
+    },
+    "worldevidence-real-v9-checkpoint.zip": {
+      "bytes": 68543636,
+      "sha256": "58191ec4f735fb2c54e79922bf3b35c7cc5b93632d7266a1483269eba1a8d242"
+    },
+    "worldevidence-real-v9-data.zip": {
+      "bytes": 110017405,
+      "sha256": "02ee7dc780762ffef4f571fc75f41318b8a5cfbdc5a460b7de6a917bbcba2d25"
+    }
+  },
+  "exact_matches": [
+    "worldevidence-v12-checkpoint.zip",
+    "worldevidence-v12-figures.zip",
+    "worldevidence-v12-independent-audit.zip",
+    "worldevidence-v12-lift-data.zip",
+    "worldevidence-v12-negative-controls.zip",
+    "worldevidence-v12-push-data.zip",
+    "worldevidence-v12-results.zip",
+    "worldevidence-v13-checkpoint.zip",
+    "worldevidence-v13-fitted.zip",
+    "worldevidence-v13-media.zip",
+    "worldevidence-v13-results.zip",
+    "worldevidence-v13-source.zip",
+    "worldevidence-v14-checkpoint.zip",
+    "worldevidence-v14-results.zip",
+    "worldevidence-v15-features.zip",
+    "worldevidence-v15-results.zip",
+    "worldevidence-calibration-v2.zip",
+    "worldevidence-confirm-v4.zip",
+    "worldevidence-continuous-v6.zip",
+    "worldevidence-interventions-v8.zip",
+    "worldevidence-learned-v3.zip",
+    "worldevidence-live-v5-evaluation.zip",
+    "worldevidence-live-v5.zip",
+    "worldevidence-pilot.zip",
+    "worldevidence-real-v9-results.zip",
+    "worldevidence-v11-results.zip",
+    "worldevidence-v11-weak-n-expert-data.zip",
+    "worldevidence-visual-v7.zip",
+    "worldevidence-real-v10-checkpoint.zip",
+    "worldevidence-real-v10-results.zip",
+    "worldevidence-v10-independent-audit.zip",
+    "worldevidence-v10-figures.zip",
+    "worldevidence-v9-independent-audit.zip",
+    "worldevidence-v11-smooth-expert-data.zip",
+    "worldevidence-v11-checkpoint.zip",
+    "worldevidence-v11-independent-audit.zip",
+    "worldevidence-v11-figures.zip",
+    "worldevidence-continuous-v6-figures.zip",
+    "worldevidence-v6-highres.zip",
+    "worldevidence-v6-media.zip",
+    "worldevidence-visual-v7-checkpoint.zip",
+    "worldevidence-interventions-v8-checkpoint.zip",
+    "worldevidence-v8-features.zip",
+    "worldevidence-v8-model-checkpoint.zip",
+    "worldevidence-v8-results.zip",
+    "worldevidence-real-v9-checkpoint.zip",
+    "worldevidence-real-v9-data.zip"
+  ],
+  "same_hash_aliases": [
+    [
+      "worldevidence-real-v10-results(1).zip",
+      [
+        "worldevidence-real-v10-checkpoint.zip",
+        "worldevidence-real-v10-results.zip"
+      ]
+    ],
+    [
+      "worldevidence-v9-figures(1).zip",
+      [
+        "worldevidence-v9-figures.zip"
+      ]
+    ]
+  ],
+  "unmatched_pinned": []
+}

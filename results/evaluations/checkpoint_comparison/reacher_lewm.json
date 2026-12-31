@@ -1,0 +1,27 @@
+{
+  "LeWM": {
+    "native": {
+      "terminal_error_rad": 3.1502493582161875,
+      "regret_rad": 2.3958317799782276,
+      "oracle_error_rad": 0.7544175782379599,
+      "rho": -0.13346153846153846,
+      "success_count": 0
+    },
+    "gain": {
+      "terminal_error_rad": 1.5529024843008468,
+      "regret_rad": 0.7984849060628868,
+      "oracle_error_rad": 0.7544175782379599,
+      "rho": 0.36628205128205127,
+      "success_count": 0
+    },
+    "paired_regret_reduction": {
+      "mean_rad": 1.5973468739153407,
+      "ci95_rad": [
+        0.9765728480344152,
+        2.1210582004857113
+      ],
+      "improved": 10,
+      "worsened": 2
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "train_sha256": "958f73e3750c6c39bbcf51fff92aab1dc3249bb8f30813361790620fc5031ea1",
+  "development_sha256": "b9d483f009fd7a9b6cf33ac474ec7195f844d941c93ae61d624de29c1b82e3ce",
+  "bank_sha256": "040a77869f3295dbffac2a1081ebb4a25a12aa4fac23e9aee92f38b2077679d2",
+  "protocol_sha256": "91b8de45dd8e3191b03243f321937b0e895ec4c862e26b2aa9f0144966bd6768",
+  "train_rows": 9600,
+  "development_rows": 2400,
+  "training": [
+    {
+      "seed": 81,
+      "epochs": 120,
+      "final_train_loss": 0.0005677174507611407,
+      "warnings": [
+        "Stochastic Optimizer: Maximum iterations (120) reached and the optimization hasn't converged yet."
+      ],
+      "seconds": 27.872992753982544
+    },
+    {
+      "seed": 82,
+      "epochs": 120,
+      "final_train_loss": 0.0005731069828645028,
+      "warnings": [
+        "Stochastic Optimizer: Maximum iterations (120) reached and the optimization hasn't converged yet."
+      ],
+      "seconds": 21.185298204421997
+    },
+    {
+      "seed": 83,
+      "epochs": 120,
+      "final_train_loss": 0.0005633931629327862,
+      "warnings": [
+        "Stochastic Optimizer: Maximum iterations (120) reached and the optimization hasn't converged yet."
+      ],
+      "seconds": 97.76004600524902
+    }
+  ],
+  "development_metrics": {
+    "rmse_outputs": [
+      0.0015769160158436444,
+      0.0015807402971103294,
+      0.01762575782211171,
+      0.017905067334035383
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "training_sha256": "958f73e3750c6c39bbcf51fff92aab1dc3249bb8f30813361790620fc5031ea1",
+  "development_sha256": "b9d483f009fd7a9b6cf33ac474ec7195f844d941c93ae61d624de29c1b82e3ce",
+  "weights": {
+    "1200": {
+      "samples": 1200,
+      "complete_source_trajectories_per_mode": 15,
+      "weights_sha256": "10a46bb62c5ed5a88eba1b26ff3fb6cef7ba3b99a94f8c268a282a454a90a381"
+    },
+    "2400": {
+      "samples": 2400,
+      "complete_source_trajectories_per_mode": 30,
+      "weights_sha256": "ec5f9299069bd3ac16d07d9e0c7c13d170d5488302e81166588a5ff299c04419"
+    },
+    "4800": {
+      "samples": 4800,
+      "complete_source_trajectories_per_mode": 60,
+      "weights_sha256": "28ddc0e99c9a4b7eb0fb90ef613214e4bab289b229dcddc4dd1074f891459ae7"
+    },
+    "9600": {
+      "samples": 9600,
+      "complete_source_trajectories_per_mode": 120,
+      "weights_sha256": "9e2efa788a2ff54a28d0b28fc6e361704a9f4b2921256554c50bd9bb13e5e52f"
+    }
+  }
+}

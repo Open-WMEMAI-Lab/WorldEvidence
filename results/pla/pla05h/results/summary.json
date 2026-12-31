@@ -1,0 +1,709 @@
+{
+  "horizons_steps": [
+    20,
+    60,
+    120
+  ],
+  "n_calibration": 64,
+  "n_test": 96,
+  "pair_threshold_mm": [
+    7.105427357601002e-15,
+    37.83961309980488,
+    160.24763218196983
+  ],
+  "endpoint_threshold_mm": [
+    9.215718466126788e-16,
+    65.15759136045014,
+    272.64137071325194
+  ],
+  "tolerance_mm": 0.5,
+  "native": {
+    "zero": [
+      {
+        "queries": 864,
+        "selected": 864,
+        "coverage": 1.0,
+        "coverage_ci": [
+          1.0,
+          1.0
+        ],
+        "wrong": 0,
+        "risk": 0.0,
+        "risk_ci": [
+          0.0,
+          0.0
+        ],
+        "mean_regret_mm": 0.0
+      },
+      {
+        "queries": 864,
+        "selected": 864,
+        "coverage": 1.0,
+        "coverage_ci": [
+          1.0,
+          1.0
+        ],
+        "wrong": 213,
+        "risk": 0.2465277777777778,
+        "risk_ci": [
+          0.19328703703703703,
+          0.30092592592592593
+        ],
+        "mean_regret_mm": 0.8738576643802861
+      },
+      {
+        "queries": 864,
+        "selected": 864,
+        "coverage": 1.0,
+        "coverage_ci": [
+          1.0,
+          1.0
+        ],
+        "wrong": 359,
+        "risk": 0.41550925925925924,
+        "risk_ci": [
+          0.3599537037037037,
+          0.47225115740740725
+        ],
+        "mean_regret_mm": 6.565411370277159
+      }
+    ],
+    "last_control": [
+      {
+        "queries": 864,
+        "selected": 864,
+        "coverage": 1.0,
+        "coverage_ci": [
+          1.0,
+          1.0
+        ],
+        "wrong": 0,
+        "risk": 0.0,
+        "risk_ci": [
+          0.0,
+          0.0
+        ],
+        "mean_regret_mm": 0.0
+      },
+      {
+        "queries": 864,
+        "selected": 864,
+        "coverage": 1.0,
+        "coverage_ci": [
+          1.0,
+          1.0
+        ],
+        "wrong": 384,
+        "risk": 0.4444444444444444,
+        "risk_ci": [
+          0.3784722222222222,
+          0.5115740740740741
+        ],
+        "mean_regret_mm": 2.337233885387096
+      },
+      {
+        "queries": 864,
+        "selected": 864,
+        "coverage": 1.0,
+        "coverage_ci": [
+          1.0,
+          1.0
+        ],
+        "wrong": 560,
+        "risk": 0.6481481481481481,
+        "risk_ci": [
+          0.59375,
+          0.7002314814814815
+        ],
+        "mean_regret_mm": 20.40437927335247
+      }
+    ],
+    "mean": [
+      {
+        "queries": 864,
+        "selected": 864,
+        "coverage": 1.0,
+        "coverage_ci": [
+          1.0,
+          1.0
+        ],
+        "wrong": 0,
+        "risk": 0.0,
+        "risk_ci": [
+          0.0,
+          0.0
+        ],
+        "mean_regret_mm": 0.0
+      },
+      {
+        "queries": 864,
+        "selected": 864,
+        "coverage": 1.0,
+        "coverage_ci": [
+          1.0,
+          1.0
+        ],
+        "wrong": 289,
+        "risk": 0.33449074074074076,
+        "risk_ci": [
+          0.2743055555555556,
+          0.39239004629629615
+        ],
+        "mean_regret_mm": 1.678182934473439
+      },
+      {
+        "queries": 864,
+        "selected": 864,
+        "coverage": 1.0,
+        "coverage_ci": [
+          1.0,
+          1.0
+        ],
+        "wrong": 379,
+        "risk": 0.4386574074074074,
+        "risk_ci": [
+          0.38657407407407407,
+          0.49655671296296283
+        ],
+        "mean_regret_mm": 5.644736629398573
+      }
+    ],
+    "consensus": [
+      {
+        "queries": 864,
+        "selected": 864,
+        "coverage": 1.0,
+        "coverage_ci": [
+          1.0,
+          1.0
+        ],
+        "wrong": 0,
+        "risk": 0.0,
+        "risk_ci": [
+          0.0,
+          0.0
+        ],
+        "mean_regret_mm": 0.0
+      },
+      {
+        "queries": 864,
+        "selected": 339,
+        "coverage": 0.3923611111111111,
+        "coverage_ci": [
+          0.32407407407407407,
+          0.4595196759259258
+        ],
+        "wrong": 51,
+        "risk": 0.1504424778761062,
+        "risk_ci": [
+          0.08287211088953544,
+          0.2219085010344178
+        ],
+        "mean_regret_mm": 0.4425542639637999
+      },
+      {
+        "queries": 864,
+        "selected": 189,
+        "coverage": 0.21875,
+        "coverage_ci": [
+          0.18168402777777778,
+          0.25925925925925924
+        ],
+        "wrong": 56,
+        "risk": 0.2962962962962963,
+        "risk_ci": [
+          0.21844660194174756,
+          0.3817204301075269
+        ],
+        "mean_regret_mm": 5.582847864609198
+      }
+    ],
+    "pair_calibration": [
+      {
+        "queries": 864,
+        "selected": 0,
+        "coverage": 0.0,
+        "coverage_ci": [
+          0.0,
+          0.0
+        ],
+        "wrong": 0,
+        "risk": null,
+        "risk_ci": null,
+        "mean_regret_mm": null
+      },
+      {
+        "queries": 864,
+        "selected": 0,
+        "coverage": 0.0,
+        "coverage_ci": [
+          0.0,
+          0.0
+        ],
+        "wrong": 0,
+        "risk": null,
+        "risk_ci": null,
+        "mean_regret_mm": null
+      },
+      {
+        "queries": 864,
+        "selected": 0,
+        "coverage": 0.0,
+        "coverage_ci": [
+          0.0,
+          0.0
+        ],
+        "wrong": 0,
+        "risk": null,
+        "risk_ci": null,
+        "mean_regret_mm": null
+      }
+    ],
+    "endpoint_calibration": [
+      {
+        "queries": 864,
+        "selected": 0,
+        "coverage": 0.0,
+        "coverage_ci": [
+          0.0,
+          0.0
+        ],
+        "wrong": 0,
+        "risk": null,
+        "risk_ci": null,
+        "mean_regret_mm": null
+      },
+      {
+        "queries": 864,
+        "selected": 0,
+        "coverage": 0.0,
+        "coverage_ci": [
+          0.0,
+          0.0
+        ],
+        "wrong": 0,
+        "risk": null,
+        "risk_ci": null,
+        "mean_regret_mm": null
+      },
+      {
+        "queries": 864,
+        "selected": 0,
+        "coverage": 0.0,
+        "coverage_ci": [
+          0.0,
+          0.0
+        ],
+        "wrong": 0,
+        "risk": null,
+        "risk_ci": null,
+        "mean_regret_mm": null
+      }
+    ]
+  },
+  "exact_restore": true,
+  "archived": {
+    "horizons": [
+      16,
+      32,
+      64,
+      128
+    ],
+    "contexts": 30,
+    "tasks": 10,
+    "queries_per_context_horizon": 18,
+    "source": "archived CF64k recorded end-effector trajectories, not independent source verification except 2 original NPZ",
+    "analysis": {
+      "zero": [
+        {
+          "queries": 540,
+          "selected": 540,
+          "coverage": 1.0,
+          "coverage_ci": [
+            1.0,
+            1.0
+          ],
+          "wrong": 79,
+          "risk": 0.14629629629629629,
+          "risk_ci": [
+            0.08148148148148149,
+            0.23148148148148148
+          ],
+          "mean_regret_mm": 1.7023589219782682
+        },
+        {
+          "queries": 540,
+          "selected": 540,
+          "coverage": 1.0,
+          "coverage_ci": [
+            1.0,
+            1.0
+          ],
+          "wrong": 85,
+          "risk": 0.1574074074074074,
+          "risk_ci": [
+            0.07037037037037037,
+            0.28888888888888886
+          ],
+          "mean_regret_mm": 1.3332411625746887
+        },
+        {
+          "queries": 540,
+          "selected": 540,
+          "coverage": 1.0,
+          "coverage_ci": [
+            1.0,
+            1.0
+          ],
+          "wrong": 62,
+          "risk": 0.11481481481481481,
+          "risk_ci": [
+            0.04439814814814815,
+            0.18703703703703703
+          ],
+          "mean_regret_mm": 0.8704172721918708
+        },
+        {
+          "queries": 540,
+          "selected": 540,
+          "coverage": 1.0,
+          "coverage_ci": [
+            1.0,
+            1.0
+          ],
+          "wrong": 101,
+          "risk": 0.18703703703703703,
+          "risk_ci": [
+            0.09814814814814815,
+            0.2759259259259259
+          ],
+          "mean_regret_mm": 1.8813276783344686
+        }
+      ],
+      "last_control": [
+        {
+          "queries": 540,
+          "selected": 540,
+          "coverage": 1.0,
+          "coverage_ci": [
+            1.0,
+            1.0
+          ],
+          "wrong": 91,
+          "risk": 0.1685185185185185,
+          "risk_ci": [
+            0.06851851851851852,
+            0.27226851851851824
+          ],
+          "mean_regret_mm": 6.0753026746547265
+        },
+        {
+          "queries": 540,
+          "selected": 540,
+          "coverage": 1.0,
+          "coverage_ci": [
+            1.0,
+            1.0
+          ],
+          "wrong": 45,
+          "risk": 0.08333333333333333,
+          "risk_ci": [
+            0.024074074074074074,
+            0.15925925925925927
+          ],
+          "mean_regret_mm": 0.7264684512154217
+        },
+        {
+          "queries": 540,
+          "selected": 540,
+          "coverage": 1.0,
+          "coverage_ci": [
+            1.0,
+            1.0
+          ],
+          "wrong": 54,
+          "risk": 0.1,
+          "risk_ci": [
+            0.03148148148148148,
+            0.17967592592592568
+          ],
+          "mean_regret_mm": 1.1333274781743001
+        },
+        {
+          "queries": 540,
+          "selected": 540,
+          "coverage": 1.0,
+          "coverage_ci": [
+            1.0,
+            1.0
+          ],
+          "wrong": 84,
+          "risk": 0.15555555555555556,
+          "risk_ci": [
+            0.07777777777777778,
+            0.2462962962962963
+          ],
+          "mean_regret_mm": 1.9925595988297629
+        }
+      ],
+      "mean": [
+        {
+          "queries": 540,
+          "selected": 540,
+          "coverage": 1.0,
+          "coverage_ci": [
+            1.0,
+            1.0
+          ],
+          "wrong": 74,
+          "risk": 0.13703703703703704,
+          "risk_ci": [
+            0.07037037037037037,
+            0.2074074074074074
+          ],
+          "mean_regret_mm": 1.9925495258818033
+        },
+        {
+          "queries": 540,
+          "selected": 540,
+          "coverage": 1.0,
+          "coverage_ci": [
+            1.0,
+            1.0
+          ],
+          "wrong": 62,
+          "risk": 0.11481481481481481,
+          "risk_ci": [
+            0.03148148148148148,
+            0.25555555555555554
+          ],
+          "mean_regret_mm": 0.8918611775689809
+        },
+        {
+          "queries": 540,
+          "selected": 540,
+          "coverage": 1.0,
+          "coverage_ci": [
+            1.0,
+            1.0
+          ],
+          "wrong": 41,
+          "risk": 0.07592592592592592,
+          "risk_ci": [
+            0.03148148148148148,
+            0.1259259259259259
+          ],
+          "mean_regret_mm": 0.5703162145607141
+        },
+        {
+          "queries": 540,
+          "selected": 540,
+          "coverage": 1.0,
+          "coverage_ci": [
+            1.0,
+            1.0
+          ],
+          "wrong": 101,
+          "risk": 0.18703703703703703,
+          "risk_ci": [
+            0.1037037037037037,
+            0.27037037037037037
+          ],
+          "mean_regret_mm": 1.6924228842000433
+        }
+      ],
+      "consensus": [
+        {
+          "queries": 540,
+          "selected": 329,
+          "coverage": 0.6092592592592593,
+          "coverage_ci": [
+            0.45,
+            0.7481944444444442
+          ],
+          "wrong": 7,
+          "risk": 0.02127659574468085,
+          "risk_ci": [
+            0.0,
+            0.042822058294350485
+          ],
+          "mean_regret_mm": 0.13598613730480977
+        },
+        {
+          "queries": 540,
+          "selected": 398,
+          "coverage": 0.737037037037037,
+          "coverage_ci": [
+            0.6777777777777778,
+            0.7981944444444442
+          ],
+          "wrong": 22,
+          "risk": 0.05527638190954774,
+          "risk_ci": [
+            0.0,
+            0.1534625221325988
+          ],
+          "mean_regret_mm": 0.1915796988948845
+        },
+        {
+          "queries": 540,
+          "selected": 426,
+          "coverage": 0.7888888888888889,
+          "coverage_ci": [
+            0.7129629629629629,
+            0.8666666666666667
+          ],
+          "wrong": 11,
+          "risk": 0.025821596244131457,
+          "risk_ci": [
+            0.0,
+            0.07246376811594203
+          ],
+          "mean_regret_mm": 0.030550247712202418
+        },
+        {
+          "queries": 540,
+          "selected": 419,
+          "coverage": 0.7759259259259259,
+          "coverage_ci": [
+            0.7018518518518518,
+            0.8462962962962963
+          ],
+          "wrong": 37,
+          "risk": 0.0883054892601432,
+          "risk_ci": [
+            0.02132701421800948,
+            0.17705871560879816
+          ],
+          "mean_regret_mm": 0.31623049977163725
+        }
+      ],
+      "pair_calibration": [
+        {
+          "queries": 540,
+          "selected": 19,
+          "coverage": 0.03518518518518519,
+          "coverage_ci": [
+            0.0,
+            0.09814814814814815
+          ],
+          "wrong": 0,
+          "risk": 0.0,
+          "risk_ci": [
+            0.0,
+            0.0
+          ],
+          "mean_regret_mm": 0.0
+        },
+        {
+          "queries": 540,
+          "selected": 95,
+          "coverage": 0.17592592592592593,
+          "coverage_ci": [
+            0.08518518518518518,
+            0.26666666666666666
+          ],
+          "wrong": 0,
+          "risk": 0.0,
+          "risk_ci": [
+            0.0,
+            0.0
+          ],
+          "mean_regret_mm": 0.0
+        },
+        {
+          "queries": 540,
+          "selected": 125,
+          "coverage": 0.23148148148148148,
+          "coverage_ci": [
+            0.13148148148148148,
+            0.3
+          ],
+          "wrong": 0,
+          "risk": 0.0,
+          "risk_ci": [
+            0.0,
+            0.0
+          ],
+          "mean_regret_mm": 0.0
+        },
+        {
+          "queries": 540,
+          "selected": 88,
+          "coverage": 0.16296296296296298,
+          "coverage_ci": [
+            0.04259259259259259,
+            0.3055555555555556
+          ],
+          "wrong": 0,
+          "risk": 0.0,
+          "risk_ci": [
+            0.0,
+            0.0
+          ],
+          "mean_regret_mm": 0.0
+        }
+      ],
+      "endpoint_calibration": [
+        {
+          "queries": 540,
+          "selected": 0,
+          "coverage": 0.0,
+          "coverage_ci": [
+            0.0,
+            0.0
+          ],
+          "wrong": 0,
+          "risk": null,
+          "risk_ci": null,
+          "mean_regret_mm": null
+        },
+        {
+          "queries": 540,
+          "selected": 13,
+          "coverage": 0.024074074074074074,
+          "coverage_ci": [
+            0.0,
+            0.07222222222222222
+          ],
+          "wrong": 0,
+          "risk": 0.0,
+          "risk_ci": [
+            0.0,
+            0.0
+          ],
+          "mean_regret_mm": 0.0
+        },
+        {
+          "queries": 540,
+          "selected": 36,
+          "coverage": 0.06666666666666667,
+          "coverage_ci": [
+            0.0,
+            0.16666666666666666
+          ],
+          "wrong": 0,
+          "risk": 0.0,
+          "risk_ci": [
+            0.0,
+            0.0
+          ],
+          "mean_regret_mm": 0.0
+        },
+        {
+          "queries": 540,
+          "selected": 0,
+          "coverage": 0.0,
+          "coverage_ci": [
+            0.0,
+            0.0
+          ],
+          "wrong": 0,
+          "risk": null,
+          "risk_ci": null,
+          "mean_regret_mm": null
+        }
+      ]
+    }
+  }
+}

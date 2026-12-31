@@ -1,0 +1,22 @@
+{
+  "archive": "WorldEvidence_PLA01_Complete.zip",
+  "sha256": "9356145a0b77a4334ceb8d183c21c032b42b181536bd684d289425abae332134",
+  "files": {
+    "development.json": {
+      "member": "WorldEvidence_PLA01/results/dev_results.json",
+      "sha256": "2f0d4fc77586d79df809d021e8653b6cb76fc5f747930f0c1d1a2bff3f10245f"
+    },
+    "test.json": {
+      "member": "WorldEvidence_PLA01/results/test_results.json",
+      "sha256": "840b9882086adc530ea8bed905355bb3aa88d5bc200fb1fe8d517e6ae4ea70a7"
+    },
+    "development_metrics.csv": {
+      "member": "WorldEvidence_PLA01/results/dev_metrics.csv",
+      "sha256": "2f41fb5ef584e0eb24a34d80bae39324c309b8529bc10a2c4cf2953efea542d4"
+    },
+    "test_metrics.csv": {
+      "member": "WorldEvidence_PLA01/results/test_metrics.csv",
+      "sha256": "2faf8f6634ae805d1d85ebe2b526bb8cf68b4c679144c5cb978570d680c6841a"
+    }
+  }
+}

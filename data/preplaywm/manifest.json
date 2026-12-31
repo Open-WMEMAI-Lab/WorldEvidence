@@ -1,0 +1,113 @@
+{
+  "benchmark": "PreplayWM-OOD",
+  "version": "1.0.0",
+  "license": "CC-BY-4.0",
+  "total_suites": 13,
+  "total_tasks": 650,
+  "suites": [
+    {
+      "name": "tworoom_1b_crosswall",
+      "env_id": "swm/TwoRoom-v1",
+      "ood_axis": "non_convex_long_horizon",
+      "num_tasks": 50,
+      "file": "suites/tworoom_1b_crosswall.json",
+      "size_kb": 10.8
+    },
+    {
+      "name": "tworoom_2b_ood_red_wall",
+      "env_id": "swm/TwoRoom-v1",
+      "ood_axis": "unseen_visual_obstacle",
+      "num_tasks": 50,
+      "file": "suites/tworoom_2b_ood_red_wall.json",
+      "size_kb": 17.2
+    },
+    {
+      "name": "tworoom_2c_ood_invisible_glass",
+      "env_id": "swm/TwoRoom-v1",
+      "ood_axis": "invisible_rigid_barrier",
+      "num_tasks": 50,
+      "file": "suites/tworoom_2c_ood_invisible_glass.json",
+      "size_kb": 17.1
+    },
+    {
+      "name": "tworoom_2d_compound_crossdoor_glass",
+      "env_id": "swm/TwoRoom-v1",
+      "ood_axis": "compound_nonconvex_plus_invisible_barrier",
+      "num_tasks": 50,
+      "file": "suites/tworoom_2d_compound_crossdoor_glass.json",
+      "size_kb": 19.3
+    },
+    {
+      "name": "reacher_1b_hard_swing",
+      "env_id": "swm/ReacherDMControl-v0",
+      "ood_axis": "non_convex_long_horizon",
+      "num_tasks": 50,
+      "file": "suites/reacher_1b_hard_swing.json",
+      "size_kb": 12.0
+    },
+    {
+      "name": "reacher_2b_ood_invisible_arc",
+      "env_id": "swm/ReacherDMControl-v0",
+      "ood_axis": "invisible_rigid_barrier",
+      "num_tasks": 50,
+      "file": "suites/reacher_2b_ood_invisible_arc.json",
+      "size_kb": 18.1
+    },
+    {
+      "name": "reacher_2c_ood_2x_damping",
+      "env_id": "swm/ReacherDMControl-v0",
+      "ood_axis": "physical_parameter_shift",
+      "num_tasks": 50,
+      "file": "suites/reacher_2c_ood_2x_damping.json",
+      "size_kb": 17.3
+    },
+    {
+      "name": "pusht_1b_hard_contact",
+      "env_id": "swm/PushT-v1",
+      "ood_axis": "non_convex_long_horizon",
+      "num_tasks": 50,
+      "file": "suites/pusht_1b_hard_contact.json",
+      "size_kb": 44.6
+    },
+    {
+      "name": "pusht_2b_ood_invisible_bar_truepush",
+      "env_id": "swm/PushT-v1",
+      "ood_axis": "invisible_rigid_barrier",
+      "num_tasks": 50,
+      "file": "suites/pusht_2b_ood_invisible_bar_truepush.json",
+      "size_kb": 56.1
+    },
+    {
+      "name": "pusht_2c_ood_2x_mass",
+      "env_id": "swm/PushT-v1",
+      "ood_axis": "physical_parameter_shift",
+      "num_tasks": 50,
+      "file": "suites/pusht_2c_ood_2x_mass.json",
+      "size_kb": 48.2
+    },
+    {
+      "name": "ogbcube_1b_hard_3d_pickplace",
+      "env_id": "swm/OGBCube-v0",
+      "ood_axis": "non_convex_long_horizon",
+      "num_tasks": 50,
+      "file": "suites/ogbcube_1b_hard_3d_pickplace.json",
+      "size_kb": 202.0
+    },
+    {
+      "name": "ogbcube_2b_ood_invisible_3d_wall",
+      "env_id": "swm/OGBCube-v0",
+      "ood_axis": "invisible_rigid_barrier",
+      "num_tasks": 50,
+      "file": "suites/ogbcube_2b_ood_invisible_3d_wall.json",
+      "size_kb": 216.8
+    },
+    {
+      "name": "ogbcube_2c_ood_2p5x_mass",
+      "env_id": "swm/OGBCube-v0",
+      "ood_axis": "physical_parameter_shift",
+      "num_tasks": 50,
+      "file": "suites/ogbcube_2c_ood_2p5x_mass.json",
+      "size_kb": 202.7
+    }
+  ]
+}

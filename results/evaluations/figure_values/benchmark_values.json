@@ -1,0 +1,393 @@
+{
+  "scope": "Six reference-aligned compact sans-serif vector chart layouts; scientific values preserved. Exact prior verified frozen metrics retained. Source summaries independently compared where present. Per-pair and route values read from exact prior raw-array-based receipt. No new experiments, trajectories, uncertainty, or scientific claim.",
+  "figures": [
+    {
+      "figure_number": 29,
+      "name": "pla05q_integrity",
+      "source_pdf_sha256": "8127e81995a22558332948c9cd84bfbceb843246901f6e4dcf926e36eecc2174",
+      "new_pdf_sha256": "11fc100fcb09fe9b0d6ec2a5f40eff06a55479bd5652f1d8b1da1da1e8435b3e",
+      "png_sha256": "185d04818937b58b2368609a23a0824c2a4a4714e10a537ae76c8bb710a91ba6",
+      "source_receipt_sha256": "a4bb336c7f0d0d8435a7018dbee7b4a15fadcf351358e08fa6503823889e734d",
+      "source_original_hashes": {
+        "v1_refined/analysis/pla05q_pusht_integrity.json": "c921c043e0d1f88627246cbb730dcce065a99a4574b05a7cbf4474f329255841",
+        "v1_refined/analysis/pla05q_reacher_integrity.json": "5ea63944e3c834fea00cdd1b761105fd532b56067440c9173839db22ef9e503d"
+      },
+      "exact_values": [
+        [
+          30.115100701924483,
+          0.0
+        ],
+        [
+          0.07366470937167999,
+          0.0
+        ]
+      ],
+      "displayed_numeric_labels": [
+        "30.12",
+        "0.00",
+        "0.0737",
+        "0.0000"
+      ],
+      "all_labels_verified": true,
+      "vector_only": true,
+      "pdf_extent_pt": [
+        396.0,
+        151.1999969482422
+      ]
+    },
+    {
+      "figure_number": 36,
+      "name": "pla05q_cube_stop_resume",
+      "source_pdf_sha256": "77dd474818fee61cff9fbbd331e8cef77400e1b55ba65ea1f25235fa25804b52",
+      "new_pdf_sha256": "78e81d346e9b52e79877c71de9f62aad1c27a00295aa663ff6bd62f246670b93",
+      "png_sha256": "236982a5e00a67675fe28e2f0776d7a04d3f61dff10a26e5ad4e2bd55fab76d7",
+      "source_receipt_sha256": "a4bb336c7f0d0d8435a7018dbee7b4a15fadcf351358e08fa6503823889e734d",
+      "source_original_hashes": {
+        "v1_refined/analysis/pla05q_cube_stop_resume.json": "2109c56167a5cb8240d169c37afe1ebad6cb2e3a06dfec82287214d802b8afbb"
+      },
+      "exact_values": [
+        [
+          100.0,
+          0.0
+        ],
+        [
+          182.60597997751083,
+          12.889924511250078
+        ],
+        [
+          193.87506388872004,
+          13.03007127380153
+        ]
+      ],
+      "displayed_numeric_labels": [
+        "100",
+        "0",
+        "182.6",
+        "12.9",
+        "193.9",
+        "13.0"
+      ],
+      "all_labels_verified": true,
+      "vector_only": true,
+      "pdf_extent_pt": [
+        396.0,
+        154.8000030517578
+      ]
+    },
+    {
+      "figure_number": 37,
+      "name": "golewm_contextworld_cube_metrics",
+      "source_pdf_sha256": "ee737f3f95d67ff2464264256dbeba3ae1e5f9726fdd5be64c57576abc9ccd39",
+      "new_pdf_sha256": "6a646e533bec598d09c4d837e6ca18ad36856e0d911300bd316fe598a02ad066",
+      "png_sha256": "81185d2d9b3fb7248da150fb3f73dbe4051d067e66904323d50d05b79e338ce6",
+      "source_receipt_sha256": "a4bb336c7f0d0d8435a7018dbee7b4a15fadcf351358e08fa6503823889e734d",
+      "source_original_hashes": {
+        "v1_refined/analysis/pla05r_golewm_test.json": "b0b85cc43fa5f9ea1d4da5c3cf16e274ba88c36e769595d8e74930e079f9d1ea"
+      },
+      "exact_values": [
+        [
+          50.0,
+          50.0,
+          51.5625,
+          56.25
+        ],
+        [
+          0.9987680912017822,
+          0.9982682466506958,
+          0.9156762217183402,
+          0.9208084706372531
+        ],
+        [
+          1.8780280351638794,
+          0.9407598972320557,
+          1.6047831072473486,
+          1.7071681414341466
+        ]
+      ],
+      "displayed_numeric_labels": [
+        "50.00",
+        "50.00",
+        "51.56",
+        "56.25",
+        "0.999",
+        "0.998",
+        "0.916",
+        "0.921",
+        "1.878",
+        "0.941",
+        "1.605",
+        "1.707"
+      ],
+      "all_labels_verified": true,
+      "vector_only": true,
+      "pdf_extent_pt": [
+        396.0,
+        180.0
+      ]
+    },
+    {
+      "figure_number": 38,
+      "name": "golewm_pair_diagnostics",
+      "source_pdf_sha256": "3513da97287e9bbeb731d26462c03ea9fe62f67a4be81880e5478ab23292d476",
+      "new_pdf_sha256": "f8b17933e3247092f17e7835f2b92d5c596eaa33920143a602900919ab568a11",
+      "png_sha256": "ec54e7f7d835579855dab2d7510a8877d5e23cd0749276aedd6d262bb3f62dfb",
+      "source_receipt_sha256": "a4bb336c7f0d0d8435a7018dbee7b4a15fadcf351358e08fa6503823889e734d",
+      "source_original_hashes": {
+        "figure_r/pla05r_competitor/results/test.npz": "5d9b249eccd5473b211f83c06337552c45bcbe94e666a0e33cda43076b1bdc09"
+      },
+      "exact_values": {
+        "classification_counts": [
+          [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          [
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        "per_pair_nre_reduction": [
+          0.0025190380004548266,
+          -0.002465506486485844,
+          -0.003135461806596747,
+          -0.0068601288533959165,
+          0.0021379405193500747,
+          -0.001429297023043917,
+          0.013153548677512592,
+          0.002520204072640704,
+          0.0022356311358227576,
+          -0.0007097024221487912,
+          0.006056044370826276,
+          0.013762774166022151,
+          0.0009175938094679458,
+          -0.004231058265592086,
+          0.03089405052625825,
+          0.0035591358743448445,
+          0.0021845681932528855,
+          0.0009365113348061525,
+          0.0003244111471653764,
+          -0.0008568869737968182,
+          -0.0015760745464034782,
+          0.009813361170868432,
+          0.003798030079022359,
+          0.0058575800793469746,
+          -0.002481698362435992,
+          -0.0003982611312461316,
+          -0.002032261118656415,
+          -0.0012346100945178021,
+          -0.0003472013889118039,
+          0.008581770010239666,
+          0.00039556346207619917,
+          -0.003930005403261938
+        ],
+        "aggregate": 0.07795960275298479
+      },
+      "displayed_numeric_labels": [
+        "0/2",
+        "1/2",
+        "2/2"
+      ],
+      "all_labels_verified": true,
+      "vector_only": true,
+      "pdf_extent_pt": [
+        396.0,
+        219.60000610351562
+      ]
+    },
+    {
+      "figure_number": 39,
+      "name": "pla05r_common_menu_results",
+      "source_pdf_sha256": "e5d8a5fe4bd25f6cedcc701822e32c57b71706c1bb950b162e8af43fe9e3c755",
+      "new_pdf_sha256": "cc841664ce3cd6148e4a0803473a8085dec6c8d597ce2d0641026f688dc9e492",
+      "png_sha256": "05069d1eefd77d804cd649ff64c6dde784b77afc0ac084a5ebdf673ebc606892",
+      "source_receipt_sha256": "a4bb336c7f0d0d8435a7018dbee7b4a15fadcf351358e08fa6503823889e734d",
+      "source_original_hashes": {
+        "v1_refined/analysis/LeWM_summary.json": "9894e135f994a180ff4c1259527d205cacab2b9bbe4466e17729e51c4d1e46aa",
+        "v1_refined/analysis/GAWM_summary.json": "81920096b7f28d41c81e35579ecd342b37774b4a583e0cc28b10694df1547332"
+      },
+      "exact_values": [
+        [
+          [
+            2.3958317799782276,
+            0.7984849060628868
+          ],
+          [
+            2.4254767673088002,
+            2.9926360053087087
+          ]
+        ],
+        [
+          [
+            3.1502493582161875,
+            1.5529024843008468
+          ],
+          [
+            3.17989434554676,
+            3.747053583546668
+          ]
+        ]
+      ],
+      "displayed_numeric_labels": [
+        "2.40",
+        "0.80",
+        "2.43",
+        "2.99",
+        "3.15",
+        "1.55",
+        "3.18",
+        "3.75"
+      ],
+      "all_labels_verified": true,
+      "vector_only": true,
+      "pdf_extent_pt": [
+        396.0,
+        172.8000030517578
+      ]
+    },
+    {
+      "figure_number": 45,
+      "name": "route_memory_metrics",
+      "source_pdf_sha256": "917cd8a46ca74bc56bd65456ec71ab32cfed87717e2655cb6e405d8039bb48e8",
+      "new_pdf_sha256": "7a91032addf5fbfd11a5e0ee45a8c02d594fb491c21c55c90739818b4f3e38b0",
+      "png_sha256": "81b87c4906f06e6b306a16a6c2f528d98611ae4a5074613c38aedd81a8c4b1ea",
+      "source_receipt_sha256": "a4bb336c7f0d0d8435a7018dbee7b4a15fadcf351358e08fa6503823889e734d",
+      "source_original_hashes": {
+        "fourth_tworoom/route_memory_results.npz": "c4d62fa52646d6f8bddc067a07d1d147b6b6c1867f8b53b941ca5b9703773127"
+      },
+      "exact_values": [
+        [
+          100.0,
+          0.0,
+          0.0,
+          60.0
+        ],
+        [
+          14.38724530742522,
+          85.19247019237528,
+          86.46806250993093,
+          19.660556931092177
+        ],
+        [
+          0.0,
+          85.86,
+          28.94,
+          16.28
+        ]
+      ],
+      "displayed_numeric_labels": [
+        "100.0",
+        "0.0",
+        "0.0",
+        "60.0",
+        "14.4",
+        "85.2",
+        "86.5",
+        "19.7",
+        "0.0",
+        "85.9",
+        "28.9",
+        "16.3"
+      ],
+      "all_labels_verified": true,
+      "vector_only": true,
+      "pdf_extent_pt": [
+        396.0,
+        178.55999755859375
+      ]
+    }
+  ]
+}

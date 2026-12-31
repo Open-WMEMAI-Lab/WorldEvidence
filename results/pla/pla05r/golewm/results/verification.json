@@ -1,0 +1,137 @@
+{
+  "metrics_verified": 14,
+  "query_hash_overlap": {
+    "train": 0,
+    "development": 0
+  },
+  "pair_id_overlap": {
+    "train": 0,
+    "development": 0
+  },
+  "test_pairs": 32,
+  "checkpoint_load": {
+    "weights_sha256": "62e4d775144ad8cf9e9c8dbfee4b516a3ab951e98b460829d393c1cdfc3944fc",
+    "checkpoint_keys": 242,
+    "model_params": 15125796,
+    "torch_version": "2.7.1+cpu",
+    "missing_keys": [],
+    "unexpected_keys": []
+  },
+  "comparisons": {
+    "slot_readout minus slot_readout_swapped": {
+      "accuracy_pp": {
+        "delta": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ]
+      },
+      "nre": {
+        "delta": -0.002652805997058749,
+        "ci": [
+          -0.011182521283626557,
+          0.003999835613649336
+        ]
+      },
+      "endpoint_ratio": {
+        "delta": -0.0007443780195899308,
+        "ci": [
+          -0.0026582990249153227,
+          0.0012159212288679546
+        ]
+      }
+    },
+    "paired_residual minus slot_readout": {
+      "accuracy_pp": {
+        "delta": 6.25,
+        "ci": [
+          1.5625,
+          12.5
+        ]
+      },
+      "nre": {
+        "delta": -0.0779596080962048,
+        "ci": [
+          -0.1704167017062375,
+          -0.010106939475418126
+        ]
+      },
+      "endpoint_ratio": {
+        "delta": -0.1708598151642779,
+        "ci": [
+          -0.557322953607198,
+          0.11908546986868286
+        ]
+      }
+    },
+    "direct_residual minus slot_readout": {
+      "accuracy_pp": {
+        "delta": 1.5625,
+        "ci": [
+          0.0,
+          4.6875
+        ]
+      },
+      "nre": {
+        "delta": -0.08309185701511784,
+        "ci": [
+          -0.16003331991810407,
+          -0.029460918846448143
+        ]
+      },
+      "endpoint_ratio": {
+        "delta": -0.2732448425016273,
+        "ci": [
+          -0.6541054517246303,
+          0.00996093812129324
+        ]
+      }
+    },
+    "paired_residual minus direct_residual": {
+      "accuracy_pp": {
+        "delta": 4.6875,
+        "ci": [
+          0.0,
+          10.9375
+        ]
+      },
+      "nre": {
+        "delta": 0.005132248918913067,
+        "ci": [
+          -0.019520521256396958,
+          0.032262704845777514
+        ]
+      },
+      "endpoint_ratio": {
+        "delta": 0.10238502733734933,
+        "ci": [
+          0.07450441067098201,
+          0.1364034900532382
+        ]
+      }
+    },
+    "paired_residual minus paired_residual_swapped": {
+      "accuracy_pp": {
+        "delta": 12.5,
+        "ci": [
+          3.125,
+          25.0
+        ]
+      },
+      "nre": {
+        "delta": -0.5542805432874767,
+        "ci": [
+          -0.9460331579478133,
+          -0.2890864879877665
+        ]
+      },
+      "endpoint_ratio": {
+        "delta": -0.1555305571380409,
+        "ci": [
+          -0.24922669387941032,
+          -0.08477412597532756
+        ]
+      }
+    }
+  }
+}

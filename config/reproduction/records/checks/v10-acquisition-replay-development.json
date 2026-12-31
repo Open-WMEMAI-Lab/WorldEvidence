@@ -1,0 +1,48 @@
+{
+  "status": "development_acquisition_replay_check",
+  "source": "original checksum-verified V9 Push windows",
+  "test_robot": 1,
+  "validation_robot": 3,
+  "training_robots": [
+    5,
+    7,
+    8
+  ],
+  "training_windows": 56792,
+  "training_episodes": 1832,
+  "methods": [
+    "random",
+    "context",
+    "marginal",
+    "conditional",
+    "gain",
+    "full",
+    "blind"
+  ],
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "checks": [
+    {
+      "seed": 11,
+      "initial_ids_exact": true,
+      "all_seven_arm_ids_exact": true,
+      "gain_beta_max_absolute_delta": 0
+    },
+    {
+      "seed": 22,
+      "initial_ids_exact": true,
+      "all_seven_arm_ids_exact": true,
+      "gain_beta_max_absolute_delta": 0
+    },
+    {
+      "seed": 33,
+      "initial_ids_exact": true,
+      "all_seven_arm_ids_exact": true,
+      "gain_beta_max_absolute_delta": 0
+    }
+  ],
+  "limits": "Direct transcription of frozen numerical V10 acquisition functions and training-only sliced replay tested in local NumPy. No final-model retraining or new Lift outcome. Not an end-to-end test of audit_v10.py."
+}

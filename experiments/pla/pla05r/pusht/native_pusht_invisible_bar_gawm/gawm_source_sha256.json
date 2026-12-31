@@ -1,0 +1,11 @@
+{
+  "author_source_commit": "c8e50746e4f21c660d6dfaec97d5164db541b1e6",
+  "source_files": {
+    "data_adapters.py": "de714b46f2108c39e71e5a8b33ff73f123ac01740a32fc4a7725f148876f3a55",
+    "eval.py": "0c390afdb9138b5d61b02ba647822f009b9670d2546a795cfe2e28e6011bd9b5",
+    "jepa.py": "0b1dcc52f5de99999a3266cbcaec368adc466afe8758225a2f8b0dd670f157be",
+    "module.py": "3313a6f503105e8a0a20d38ff34419a942f539ae0fa7eafa3a3c3e96cc491afb",
+    "train.py": "7d3cc204556434826652eff13127fa1a670110354251f48dda6b3f10e91b20d6",
+    "utils.py": "83d746740fa6e5b97e32467a4fe4e97c7e55b91d13466ffce1646e01030c01ff"
+  }
+}

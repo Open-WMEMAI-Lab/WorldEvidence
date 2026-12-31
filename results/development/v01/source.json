@@ -1,0 +1,18 @@
+{
+  "archive": "worldevidence-pilot.zip",
+  "sha256": "b88d5488fb966477575a4b4d7da249d3363edca3ca574974714a3a1cc2a5e42e",
+  "files": {
+    "summary.json": {
+      "member": "diagnostics.json",
+      "sha256": "984726bc2e59a0b26b36bdfba54e76c8ffcd9663c8609a47755d38b7c8ad2702"
+    },
+    "oracle_summary.csv": {
+      "member": "oracle_summary.csv",
+      "sha256": "587b600fe29d5210f50123a37b061c25518db4d6bc412a016540c64ab7244cfe"
+    },
+    "probe_contrasts.csv": {
+      "member": "paired_probe_contrasts.csv",
+      "sha256": "d493b0f76d707439117cbe6204a5b143f3e5378e02a1e50bbe4008ae91e80de9"
+    }
+  }
+}

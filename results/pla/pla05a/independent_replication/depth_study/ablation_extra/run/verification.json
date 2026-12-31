@@ -1,0 +1,12 @@
+{
+  "episodes": 240,
+  "macros": 66048,
+  "microsteps": 1981440,
+  "python_macro_checks": 3840,
+  "decision_checks": 66048,
+  "pooled_RLS_actual_updates": 16512,
+  "matched_parent_reset_checks": 240,
+  "cue_independent_exact_episode_matches": 48,
+  "exact_trajectory_and_metric_checks": true,
+  "results_sha256": "a1a881549446b245956602b7ef048d2a730b106d53a10ccbcb57fa1374c65903"
+}

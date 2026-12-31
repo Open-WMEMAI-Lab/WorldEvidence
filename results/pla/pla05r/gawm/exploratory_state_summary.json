@@ -1,0 +1,22 @@
+{
+  "author_state_cost": {
+    "terminal_error_rad": 2.807707881008746,
+    "regret_rad": 2.053290302770786,
+    "rho": 0.7630769230769231,
+    "paired_regret_reduction_rad": 0.37218646453801424,
+    "paired_ci95_rad": [
+      0.038525158852031116,
+      0.7932676059883962
+    ]
+  },
+  "angular_only": {
+    "terminal_error_rad": 3.1246714318356417,
+    "regret_rad": 2.370253853597682,
+    "rho": -0.009230769230769226,
+    "paired_regret_reduction_rad": 0.05522291371111813,
+    "paired_ci95_rad": [
+      -0.019223016837411195,
+      0.1449801069096924
+    ]
+  }
+}

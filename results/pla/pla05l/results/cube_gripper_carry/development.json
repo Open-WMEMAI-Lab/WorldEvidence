@@ -1,0 +1,73 @@
+{
+  "train_pairs": 256,
+  "dev_pairs": 256,
+  "metrics": {
+    "query_kernel": {
+      "accuracy": 0.5,
+      "history_win": 0.0,
+      "nre": 1.0,
+      "endpoint_ratio": 0.5077113920602736,
+      "pairs": 256,
+      "target_separated": 256,
+      "official": null,
+      "width": 1.0,
+      "reg": 0.1
+    },
+    "history_kernel": {
+      "accuracy": 0.8203125,
+      "history_win": 0.8671875,
+      "nre": 0.1759073644858869,
+      "endpoint_ratio": 0.5146614681264945,
+      "pairs": 256,
+      "target_separated": 256,
+      "official": null,
+      "width": 1.0,
+      "reg": 0.001
+    },
+    "paired_kernel": {
+      "accuracy": 0.810546875,
+      "history_win": 0.890625,
+      "nre": 0.18188662353162446,
+      "endpoint_ratio": 0.5096592960843428,
+      "pairs": 256,
+      "target_separated": 256,
+      "official": null,
+      "width": 1.0,
+      "reg": 0.01
+    }
+  },
+  "source_manifest": [
+    {
+      "bytes": 20301444,
+      "component": "cube_gripper_carry",
+      "path": "components/cube-gripper-carry/training/data/0000011011010011001000118ea3b84206b674e538fb5e390f.lance",
+      "role": "dataset_payload",
+      "sha256": "d5edfa2e0f107e98e3eaf3149eaf19341c69e96f2eb27120cd63f047ff4fb78d",
+      "split": "training"
+    },
+    {
+      "bytes": 916,
+      "component": "cube_gripper_carry",
+      "path": "components/cube-gripper-carry/development/_transactions/0-1664704d-1558-4c1f-be37-65b8a8986a97.txn",
+      "role": "dataset_payload",
+      "sha256": "feb15e839025eafa5491d86e25d2c6ea7e35bc8ac9b18053cf6436a5dea69285",
+      "split": "development"
+    },
+    {
+      "bytes": 1909,
+      "component": "cube_gripper_carry",
+      "path": "components/cube-gripper-carry/development/_versions/18446744073709551614.manifest",
+      "role": "dataset_payload",
+      "sha256": "2a9fb0ecba87e86ed81a9189bd0655a3e810544c799edac545616b5789cd625a",
+      "split": "development"
+    },
+    {
+      "bytes": 20351930,
+      "component": "cube_gripper_carry",
+      "path": "components/cube-gripper-carry/development/data/11000001101001010001000058d62f4b2baa1136a862814316.lance",
+      "role": "dataset_payload",
+      "sha256": "5cf79d9a2c649ac2d76d92329147c74a667426f727360bad7fae86ab52b2f01c",
+      "split": "development"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "status": "independent_saved_coefficient_replay",
+  "jobs": 72,
+  "prediction_rows": 5187480,
+  "max_coordinate_delta_m": 2.2351741790771484e-8,
+  "max_episode_mean_delta_m": 3.651155169870357e-9,
+  "max_validation_scaled_delta": 5.960464477539063e-8,
+  "candidate_fits": 1152,
+  "per_episode_budget_checks": 805560,
+  "exact_episode_overlap": 0,
+  "archive_crc_sha_verified": 6,
+  "primary_delta_m": {
+    "mean_m": 0.0016520610705081345,
+    "low": 0.00275407193435563,
+    "high": -0.0032139857196145567
+  },
+  "primary_descriptive_pass": false,
+  "limits": "NumPy replay of saved prepared arrays, transforms and coefficients verified split indices, targets, training-only mean and standard deviation, validation minima, matched budgets, episode means, quantiles and motion metrics. Publisher LMDB reconstruction, acquisition refitting and hardware deployment were outside this check."
+}

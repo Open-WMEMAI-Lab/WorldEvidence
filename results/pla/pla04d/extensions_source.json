@@ -1,0 +1,14 @@
+{
+  "archive": "WorldEvidence_PLA04D_CPU_Extensions.zip",
+  "sha256": "235df4a017b4de5af95bbac234afb282f4e627bf2ab014c4dff38171917face5",
+  "files": {
+    "factorial.json": {
+      "member": "WorldEvidence_PLA04D/factorial_results.json",
+      "sha256": "94dab7114ae965d7331937c0ed9b8aa2369eb49f7eade9ea774147e8146756d5"
+    },
+    "mask_repair.json": {
+      "member": "WorldEvidence_PLA04D/mask_repair/results.json",
+      "sha256": "e58dbebe8a792553d0882f8453e2f83bb12c49f9730c365ca0e12e803d2d2464"
+    }
+  }
+}

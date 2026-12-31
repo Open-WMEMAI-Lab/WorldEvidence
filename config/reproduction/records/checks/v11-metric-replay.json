@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-29",
+  "scope": "Saved V11 prediction metric replay from six verified archives.",
+  "archives": {
+    "verified_sha256_and_crc": 6,
+    "manifest_files": 6,
+    "checkpoint_and_results_identical": true
+  },
+  "saved_metric_replay": {
+    "jobs": 72,
+    "fit_logs": 1152,
+    "reported_converged": 1152,
+    "prediction_evaluations": 5187480,
+    "metric_groups": 720,
+    "maximum_absolute_metric_difference_m": 2.0712614046125566e-7,
+    "metric_atol_m": 0.000001,
+    "metric_rtol": 0.000002,
+    "first_strict_comparison_exceeded_tolerance": true,
+    "robot_index_and_target_checks": true
+  },
+  "primary": {
+    "scope": "weak_to_smooth",
+    "horizon": 64,
+    "balanced_conditional_minus_random_mean_m": 0.0016520610705081345,
+    "low_m": 0.00275407193435563,
+    "high_m": -0.0032139857196145567,
+    "descriptive_pass": false
+  },
+  "limits": [
+    "Saved-record comparison; independent refitting and publisher raw-data reconstruction were outside this check.",
+    "Offline evaluation; hardware execution and causal safety were outside the evaluated scope."
+  ]
+}

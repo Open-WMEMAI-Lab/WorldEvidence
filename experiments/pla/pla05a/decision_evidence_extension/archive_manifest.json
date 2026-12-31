@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-27",
+  "archives": [
+    {
+      "name": "compound_01.zip",
+      "bytes": 54734523,
+      "sha256": "574b7b40612c5e0836ce0467684dbc68b74c6ac2e78526575ec3b59d8157f8b2",
+      "md5": "820a4d2ead229b3157493a6aba9981a0",
+      "members": 150
+    },
+    {
+      "name": "compound_02.zip",
+      "bytes": 54534420,
+      "sha256": "54f62a6ec460affafa042d0393f08c7bc4f95fa26cf8b83451538bc81d6b1eb0",
+      "md5": "7ff492c7a9ec629589855a1c645d51c3",
+      "members": 108
+    },
+    {
+      "name": "compound_03.zip",
+      "bytes": 31007758,
+      "sha256": "a63b81937ac79b7d1f4a1165545ba7ef21341b3487c104acdee1657b64e8b3c9",
+      "md5": "013aedb7780cc3b3f56c43bd0a822c60",
+      "members": 123
+    },
+    {
+      "name": "settling_01.zip",
+      "bytes": 53651225,
+      "sha256": "4257e65e6d6eb9aedd3a3d6ae3fc8343f0c05dedd00399636791707390989c6b",
+      "md5": "6b2d31e33f4f3188fe0847fe7614cd29",
+      "members": 26
+    },
+    {
+      "name": "settling_02.zip",
+      "bytes": 54218235,
+      "sha256": "7ed87a3617c0efec54296953048bc54104610dd076338ca30cbb619c2b0abd56",
+      "md5": "1bd81bf74dc76b44ec4f53ca24e2fa98",
+      "members": 23
+    },
+    {
+      "name": "settling_03.zip",
+      "bytes": 52465357,
+      "sha256": "f991dc9f80454322913046c43b6e480b8154660506e8f73a0119c67a8a1bff0b",
+      "md5": "899f4eafe79b7aad5b6faadeb7eb884e",
+      "members": 19
+    },
+    {
+      "name": "settling_04.zip",
+      "bytes": 35919290,
+      "sha256": "13264863d655910a5d49ed34ec4d6e9629f77f10eba644672ae466f455875f5d",
+      "md5": "77b25da83ce9bf805f7712f7cb5e933f",
+      "members": 16
+    },
+    {
+      "name": "safety_01.zip",
+      "bytes": 54766854,
+      "sha256": "310628a60930b66e4374b5f6002d47c642d14a550712cc780ea61f008aba8c7e",
+      "md5": "c7ab7bbb122950c990f7473714ad77eb",
+      "members": 111
+    },
+    {
+      "name": "safety_02.zip",
+      "bytes": 45971864,
+      "sha256": "7a303f8412047fb4a30e49be694a54ebc73679a11279406144dd1947b5940227",
+      "md5": "32da38541e70c60247b40dc7168da6b6",
+      "members": 96
+    },
+    {
+      "name": "WorldEvidence_Reacher_Native_Transfer_20261227.tar",
+      "bytes": 58368000,
+      "sha256": "4b88b76776e0a565ea487e60a818d4a3f14d96c275dd4652301b543060079f45",
+      "md5": "ee78c9c3d77b54bcd84d7cf1013e3677"
+    },
+    {
+      "name": "WorldEvidence_Reacher_SourceCase_Transfer_20261227.tar",
+      "bytes": 27320320,
+      "sha256": "be27f7f07abfb24c236e8dba4cbf1b2d517d8311ffd4cae545b21fc89122ec66",
+      "md5": "a2af13cff6c7473c32caaf1ef4de5d4c"
+    }
+  ],
+  "source_weights_sha256": "040a77869f3295dbffac2a1081ebb4a25a12aa4fac23e9aee92f38b2077679d2",
+  "source": "Previous prospective_control/archive_manifest.json, prospective_source.zip",
+  "verified": {
+    "phase": {
+      "episodes": 336,
+      "controls": 102912,
+      "microsteps": 3087360,
+      "max_abs_state_error": 0
+    },
+    "safety": {
+      "episodes": 204,
+      "controls": 71808,
+      "microsteps": 2154240,
+      "max_abs_state_error": 0
+    },
+    "settling": {
+      "mechanism_contexts": 80,
+      "controls": 186880,
+      "microsteps": 5606400,
+      "max_abs_state_error": 0
+    },
+    "branch": {
+      "queries": 160,
+      "actual_candidate_branches": 46240,
+      "selected_and_fixed_replayed": 472,
+      "all_predicted_arrays_verified": true
+    },
+    "reacher": {
+      "episodes": 474,
+      "controls": 47400,
+      "exact_replay_controls": 47400,
+      "candidate_predictions": 43257240
+    }
+  }
+}

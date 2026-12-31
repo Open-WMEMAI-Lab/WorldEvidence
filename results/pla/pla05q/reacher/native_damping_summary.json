@@ -1,0 +1,45 @@
+{
+  "source_suite": "reacher_2c_ood_2x_damping",
+  "source_suite_sha256": "23a298c05343cd55a57784c72c36df5bf3e88875eb09feea7e45aaec70b0c799",
+  "tasks": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "methods": {
+    "native_endpoint": {
+      "mean_terminal_qpos_error_rad": 3.28215561695556,
+      "mean_min_qpos_error_rad": 3.2079523598927135,
+      "final_success_at_0p15rad": 0,
+      "ever_success_at_0p15rad": 0,
+      "mean_native_transition_mse": 0.1130168841802515,
+      "mean_corrected_transition_mse": 0.11301688485546038
+    },
+    "observed_gain": {
+      "mean_terminal_qpos_error_rad": 2.429472643519024,
+      "mean_min_qpos_error_rad": 2.2818253056588227,
+      "final_success_at_0p15rad": 0,
+      "ever_success_at_0p15rad": 0,
+      "mean_native_transition_mse": 0.29463416321668773,
+      "mean_corrected_transition_mse": 0.07745205335086211
+    }
+  },
+  "baseline_caveat": "Budget-limited one-step original native checkpoint + author IDM selector, not full PreplayWM graph/CEM published baseline. Success radius 0.15 rad is declared local descriptive metric.",
+  "checkpoints": {
+    "lewm_sha256": "eb70b1fd5409f8f81875d62f5ee5a20dd220a3128a477de66b5760f475f0f469",
+    "idm_sha256": "1f51502fbf1f9e7e28e44b58f2f7187bc41d765d06d63e73e6a6719f5e8844fd",
+    "frozen_model_hash": "187e9e41bfbbb9636786d5a809e04a9d99d6ad00815dc099a7247e6f9977f731",
+    "frozen_idm_hash": "16b7b4d310420e156597816e5399ae7451782c9935c7fbcbd315c386c6c6331d"
+  },
+  "budgets": {
+    "candidates_per_block": 25,
+    "blocks": 20,
+    "physical_actions_per_block": 5,
+    "tasks_per_arm": 8
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "schema": "WorldEvidence.platform_only.reacher_independent_figure_provenance.v1",
+  "scope": "Browser-observed successful private Kaggle V2 offline independent audit; exactly downloaded figure artifacts locally verified and archived. This ledger is not the original audit JSON or raw trace archive.",
+  "audit": {
+    "notebook_version": 388403332,
+    "status_observed": "INDEPENDENT_RAW_ARCHIVE_METRICS_AND_CONTROLLER_PASS",
+    "source_notebook": "controlled_matrix/platform_only/notebooks/WorldEvidence_Reacher_Remedy_Independent_Archive_Audit_V2.ipynb",
+    "source_sha256": "dbe66e65a6cba539dda20638df348a2eb886ae829fcf8cd251d2008a7d375a31",
+    "source_run_version": 388383487,
+    "source_archive": "INTACT_Reacher_RGB_Proprio_Remedy_50_Cases.zip",
+    "source_archive_sha256": "87d4865dbee8a93e42671467c7839abe597ff59db13486e5392a5d439dc29997",
+    "episodes": 300,
+    "source_cases": 50,
+    "actual_controls": 30000,
+    "recomputed_controller_commands": 30000,
+    "archived_physical_replay_controls": 30000,
+    "archived_actor_calls": 1200,
+    "downloaded_artifacts": "Four exact vector PDFs and one exact PNG; each local SHA-256 and Git blob hash verified.",
+    "original_audit_json_downloaded_locally": false,
+    "raw_source_archive_downloaded_locally": false
+  },
+  "artifacts": [
+    {
+      "filename": "Reacher_Damping_Source_0_Native_Frames.pdf",
+      "bytes": 366796,
+      "sha256": "1dc53841b9b49c2c591898d6dfa42ae99e1442fb773a3314f63cfd47a76ec4b3",
+      "git_blob_sha1": "aab5cfe21ac557ec11236661987110d86f21a067",
+      "repository_path": "controlled_matrix/platform_only/figures/reacher_remedy_independent_audit/Reacher_Damping_Source_0_Native_Frames.pdf"
+    },
+    {
+      "filename": "Reacher_Goal_Error_Curves.pdf",
+      "bytes": 30772,
+      "sha256": "9880e93a4bef74bac8bd41aca27ee897ba2102e8d9fc7a9e2fd09813bfb614ff",
+      "git_blob_sha1": "53cffec5f236f88a2ec9bd221c6f7e7d1387bae5",
+      "repository_path": "controlled_matrix/platform_only/figures/reacher_remedy_independent_audit/Reacher_Goal_Error_Curves.pdf"
+    },
+    {
+      "filename": "Reacher_Goal_Error_Curves.png",
+      "bytes": 290452,
+      "sha256": "a3279dbe7c56ed19be0a55ace5e72db0e78784f097743f262b411fe3681e6a7e",
+      "git_blob_sha1": "af9a83cf731d4870c4a72cffbd5a5255c17051cc",
+      "repository_path": "controlled_matrix/platform_only/figures/reacher_remedy_independent_audit/Reacher_Goal_Error_Curves.png"
+    },
+    {
+      "filename": "Reacher_Hybrid_vs_PD_Ablation.pdf",
+      "bytes": 16677,
+      "sha256": "ca58f70ea82e37c448a60dd5cfbe0184c43f46727e347b549c55dd8415d1c46c",
+      "git_blob_sha1": "6bdc4b63307fe301a208d2123f92c57a123dfa51",
+      "repository_path": "controlled_matrix/platform_only/figures/reacher_remedy_independent_audit/Reacher_Hybrid_vs_PD_Ablation.pdf"
+    },
+    {
+      "filename": "Reacher_Success_Criteria.pdf",
+      "bytes": 18475,
+      "sha256": "1d284ddfd685e3547fbb9836d69e2b8018eeb25f30777edc1bee5bbb257e000e",
+      "git_blob_sha1": "e274fbd822a097389d4300bb83de12f2a3b4e86d",
+      "repository_path": "controlled_matrix/platform_only/figures/reacher_remedy_independent_audit/Reacher_Success_Criteria.pdf"
+    }
+  ],
+  "scientific_boundary": "The offline reader validated the exact archive, manifests, RGB target readout, controller actions and metrics against original arrays; original physical and neural exact replay supported by archived receipts. Offline reader did not itself rerun simulator or actor. This figure provenance records the separate matched source-suite diagnostic, not an equal-observation full-planner comparison or general model/AGI/safety superiority. No claim of local raw archive access, hardware transfer, pristine holdout or common-platform matrix qualification. Case 0 recorded frames are a predetermined illustrated source case, not a population result.",
+  "matrix_accounting": "No common-matrix/queue or original receipt modifications. Manuscript unaffected by this artifact commit."
+}
+

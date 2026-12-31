@@ -1,0 +1,95 @@
+{
+  "contact_friction": {
+    "raw_pairs": 512,
+    "excluded_overlap": 0,
+    "selected": "paired_kernel",
+    "metrics": {
+      "history_kernel": {
+        "accuracy": 0.9990234375,
+        "history_win": 0.9990234375,
+        "nre": 0.11342544914617483,
+        "endpoint_ratio": 0.0009473661760062446,
+        "pairs": 512,
+        "target_separated": 512
+      },
+      "paired_kernel": {
+        "accuracy": 0.9970703125,
+        "history_win": 0.998046875,
+        "nre": 0.10730771603538312,
+        "endpoint_ratio": 0.0011342207699916122,
+        "pairs": 512,
+        "target_separated": 512
+      },
+      "legacy_pair_centered": {
+        "accuracy": 0.9951171875,
+        "history_win": 0.9921875,
+        "nre": 0.11298558875458009,
+        "endpoint_ratio": 0.0030384911293038783,
+        "pairs": 512,
+        "target_separated": 512
+      }
+    }
+  },
+  "action_strength": {
+    "raw_pairs": 64,
+    "excluded_overlap": 0,
+    "selected": "paired_kernel",
+    "metrics": {
+      "history_kernel": {
+        "accuracy": 0.8828125,
+        "history_win": 0.8984375,
+        "nre": 0.6491544562965492,
+        "endpoint_ratio": 0.3275327944203163,
+        "pairs": 64,
+        "target_separated": 64
+      },
+      "paired_kernel": {
+        "accuracy": 0.8828125,
+        "history_win": 0.9453125,
+        "nre": 0.3408831240216521,
+        "endpoint_ratio": 0.27529261341612377,
+        "pairs": 64,
+        "target_separated": 64
+      },
+      "legacy_pair_centered": {
+        "accuracy": 0.671875,
+        "history_win": 0.71875,
+        "nre": 2.87316504473156,
+        "endpoint_ratio": 1.3978061751129316,
+        "pairs": 64,
+        "target_separated": 64
+      }
+    }
+  },
+  "motion_damping": {
+    "raw_pairs": 128,
+    "excluded_overlap": 0,
+    "selected": "history_kernel",
+    "metrics": {
+      "history_kernel": {
+        "accuracy": 0.9453125,
+        "history_win": 0.9609375,
+        "nre": 0.12630630968669293,
+        "endpoint_ratio": 0.018974864414983365,
+        "pairs": 128,
+        "target_separated": 128
+      },
+      "paired_kernel": {
+        "accuracy": 0.51171875,
+        "history_win": 0.515625,
+        "nre": 0.03444643040517998,
+        "endpoint_ratio": 0.8689010061058927,
+        "pairs": 128,
+        "target_separated": 128
+      },
+      "legacy_pair_centered": {
+        "accuracy": 0.5078125,
+        "history_win": 0.5078125,
+        "nre": 0.07599439268971743,
+        "endpoint_ratio": 1.5722280484659217,
+        "pairs": 128,
+        "target_separated": 128
+      }
+    }
+  }
+}

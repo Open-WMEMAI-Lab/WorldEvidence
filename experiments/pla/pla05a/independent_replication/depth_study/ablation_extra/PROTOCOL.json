@@ -1,0 +1,17 @@
+{
+ "study":"PLA05A independent additional documented control families",
+ "status":"New independent implementation, not recovery of original weights or exact source code.",
+ "source":"Parent independently regenerated and locked MuJoCo plant, 9600 source training trajectories, 2400 development transitions, four ridge experts and pooled ridge predictor.",
+ "cohorts":["ID","cue_shift","parameter_ood","tether_ood","compound_ood"],
+ "contexts":"12 seeds per cohort exactly identical to parent protocol, same eight-stage route, model switches, reset, physical thresholds, 17 actions and forced zero phases.",
+ "arms":{
+ "stationary":"Cumulative posterior log-likelihood over source bank using every executed transition, with uniform initial belief, clipped per-step Gaussian log likelihood [-30,0], no refresh. Frozen bank.",
+ "recent4":"Uniform-prior likelihood over up to the four most recent executed transitions, same clipped Gaussian likelihood and scales. Frozen bank.",
+ "pooled_rls":"Pooled ridge state transition model initialized at source-wide frozen weights; single expert actual recursive least squares update at each executed transition, covariance 0.2I, forgetting factor 0.995. No source-mode information or future evidence.",
+ "privileged_ridge":"At each stage, receive evaluator-provided true source-mode category (even under cue reversal) and select matching frozen source ridge expert; no true shifted physical parameters or future mechanism. Explicitly privileged reference, not native exact reference."
+ },
+ "control":"All arms same desired-velocity tracker, action space, actual simulator and scheduled goals. No observations within hypothetical rollouts.",
+ "metrics":"Safe-stage completion, eight-stage safe episode, any measured microstep violation, endpoint error and pause drift; paired context-level confidence intervals. Preserve all results, no held-out tuning.",
+ "comparison":"stationary versus recent4; pooled_rls versus existing frozen pooled tracker on matched root cohort; privileged ridge versus nonprivileged posterior trackers. Reuse exact shared root trace files for baseline outcomes, with matching seed/reset validation.",
+ "verification":"Exact replay all executed native traces, rederive stage metrics, compare ID/cue_shift controls' trajectories, and independently repeat online RLS estimator updates from actual observed transitions."
+}

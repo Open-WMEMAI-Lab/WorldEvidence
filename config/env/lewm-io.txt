@@ -1,0 +1,5 @@
+# LeWM TwoRoom evaluation
+h5py==3.16.0
+hdf5plugin==7.1.0
+imageio==2.38.0
+imageio-ffmpeg==0.8.1

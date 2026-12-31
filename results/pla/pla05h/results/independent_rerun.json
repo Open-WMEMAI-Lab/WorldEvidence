@@ -1,0 +1,20 @@
+{
+  "all_arrays_exact": true,
+  "arrays": {
+    "actions": true,
+    "horizons": true,
+    "offsets": true,
+    "calibration_qpos": true,
+    "calibration_state": true,
+    "calibration_params": true,
+    "calibration_last_ctrl": true,
+    "calibration_act": true,
+    "test_qpos": true,
+    "test_state": true,
+    "test_params": true,
+    "test_last_ctrl": true,
+    "test_act": true
+  },
+  "native_trajectories_per_run": 3200,
+  "scope": "fresh CPU rerun, same simulator and environment; not cross-platform replication"
+}

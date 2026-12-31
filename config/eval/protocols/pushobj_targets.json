@@ -1,0 +1,615 @@
+{
+  "publisher": "AdaJEPA PushObj",
+  "source_release": "https://github.com/agentic-learning-ai-lab/adajepa/tree/51d8665b7978824bd218decab9e05ddb6eb1f47b",
+  "source_files": {
+    "T": {
+      "path": "targets/val_T/plan_targets.pkl",
+      "sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    "I": {
+      "path": "targets/val_I/plan_targets.pkl",
+      "sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    }
+  },
+  "target_sha256": "b1ff69d9dace277e94bc93f985babdce1d9f0dc1dc3812c5646c6469f214dc68",
+  "target_bytes": 367516,
+  "selection": [
+    {
+      "seed": 307001,
+      "shape": "T",
+      "segment_index": 114,
+      "episode": 1112,
+      "offset": 85,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307101,
+      "shape": "T",
+      "segment_index": 328,
+      "episode": 1175,
+      "offset": 4,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307103,
+      "shape": "T",
+      "segment_index": 772,
+      "episode": 2645,
+      "offset": 28,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307105,
+      "shape": "T",
+      "segment_index": 998,
+      "episode": 842,
+      "offset": 68,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307107,
+      "shape": "T",
+      "segment_index": 226,
+      "episode": 1566,
+      "offset": 30,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307701,
+      "shape": "T",
+      "segment_index": 241,
+      "episode": 1918,
+      "offset": 9,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307703,
+      "shape": "T",
+      "segment_index": 479,
+      "episode": 1543,
+      "offset": 40,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307705,
+      "shape": "T",
+      "segment_index": 425,
+      "episode": 2256,
+      "offset": 17,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307707,
+      "shape": "T",
+      "segment_index": 996,
+      "episode": 2567,
+      "offset": 4,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307709,
+      "shape": "T",
+      "segment_index": 512,
+      "episode": 1208,
+      "offset": 47,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307711,
+      "shape": "T",
+      "segment_index": 777,
+      "episode": 608,
+      "offset": 2,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307713,
+      "shape": "T",
+      "segment_index": 411,
+      "episode": 918,
+      "offset": 31,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307715,
+      "shape": "T",
+      "segment_index": 490,
+      "episode": 2302,
+      "offset": 34,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307717,
+      "shape": "T",
+      "segment_index": 644,
+      "episode": 256,
+      "offset": 73,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307719,
+      "shape": "T",
+      "segment_index": 334,
+      "episode": 160,
+      "offset": 15,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307721,
+      "shape": "T",
+      "segment_index": 825,
+      "episode": 392,
+      "offset": 6,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307723,
+      "shape": "T",
+      "segment_index": 753,
+      "episode": 948,
+      "offset": 33,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307725,
+      "shape": "T",
+      "segment_index": 190,
+      "episode": 1640,
+      "offset": 104,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307727,
+      "shape": "T",
+      "segment_index": 111,
+      "episode": 1061,
+      "offset": 96,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307729,
+      "shape": "T",
+      "segment_index": 12,
+      "episode": 933,
+      "offset": 98,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307731,
+      "shape": "T",
+      "segment_index": 814,
+      "episode": 2666,
+      "offset": 57,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307733,
+      "shape": "T",
+      "segment_index": 89,
+      "episode": 2443,
+      "offset": 55,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307735,
+      "shape": "T",
+      "segment_index": 715,
+      "episode": 987,
+      "offset": 63,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307737,
+      "shape": "T",
+      "segment_index": 88,
+      "episode": 1069,
+      "offset": 45,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307739,
+      "shape": "T",
+      "segment_index": 595,
+      "episode": 1416,
+      "offset": 6,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307741,
+      "shape": "T",
+      "segment_index": 481,
+      "episode": 2634,
+      "offset": 67,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307743,
+      "shape": "T",
+      "segment_index": 339,
+      "episode": 2584,
+      "offset": 82,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307745,
+      "shape": "T",
+      "segment_index": 524,
+      "episode": 1893,
+      "offset": 86,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307747,
+      "shape": "T",
+      "segment_index": 839,
+      "episode": 1950,
+      "offset": 38,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307749,
+      "shape": "T",
+      "segment_index": 37,
+      "episode": 661,
+      "offset": 69,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307751,
+      "shape": "T",
+      "segment_index": 102,
+      "episode": 1372,
+      "offset": 11,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307753,
+      "shape": "T",
+      "segment_index": 436,
+      "episode": 1663,
+      "offset": 19,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307755,
+      "shape": "T",
+      "segment_index": 1,
+      "episode": 1003,
+      "offset": 57,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307757,
+      "shape": "T",
+      "segment_index": 928,
+      "episode": 368,
+      "offset": 32,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307759,
+      "shape": "T",
+      "segment_index": 300,
+      "episode": 1396,
+      "offset": 20,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307761,
+      "shape": "T",
+      "segment_index": 781,
+      "episode": 1145,
+      "offset": 24,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307763,
+      "shape": "T",
+      "segment_index": 314,
+      "episode": 1185,
+      "offset": 14,
+      "source_sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624"
+    },
+    {
+      "seed": 307002,
+      "shape": "I",
+      "segment_index": 585,
+      "episode": 717,
+      "offset": 80,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307102,
+      "shape": "I",
+      "segment_index": 243,
+      "episode": 1871,
+      "offset": 1,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307104,
+      "shape": "I",
+      "segment_index": 226,
+      "episode": 2041,
+      "offset": 160,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307106,
+      "shape": "I",
+      "segment_index": 324,
+      "episode": 1095,
+      "offset": 3,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307108,
+      "shape": "I",
+      "segment_index": 571,
+      "episode": 1424,
+      "offset": 15,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307702,
+      "shape": "I",
+      "segment_index": 357,
+      "episode": 2312,
+      "offset": 79,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307704,
+      "shape": "I",
+      "segment_index": 769,
+      "episode": 987,
+      "offset": 63,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307706,
+      "shape": "I",
+      "segment_index": 288,
+      "episode": 1504,
+      "offset": 91,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307708,
+      "shape": "I",
+      "segment_index": 668,
+      "episode": 1733,
+      "offset": 101,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307710,
+      "shape": "I",
+      "segment_index": 809,
+      "episode": 381,
+      "offset": 11,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307712,
+      "shape": "I",
+      "segment_index": 62,
+      "episode": 1894,
+      "offset": 31,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307714,
+      "shape": "I",
+      "segment_index": 54,
+      "episode": 1912,
+      "offset": 6,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307716,
+      "shape": "I",
+      "segment_index": 527,
+      "episode": 1169,
+      "offset": 7,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307718,
+      "shape": "I",
+      "segment_index": 920,
+      "episode": 1525,
+      "offset": 2,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307720,
+      "shape": "I",
+      "segment_index": 624,
+      "episode": 2641,
+      "offset": 100,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307722,
+      "shape": "I",
+      "segment_index": 945,
+      "episode": 2132,
+      "offset": 105,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307724,
+      "shape": "I",
+      "segment_index": 737,
+      "episode": 259,
+      "offset": 101,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307726,
+      "shape": "I",
+      "segment_index": 379,
+      "episode": 1734,
+      "offset": 130,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307728,
+      "shape": "I",
+      "segment_index": 965,
+      "episode": 1676,
+      "offset": 72,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307730,
+      "shape": "I",
+      "segment_index": 283,
+      "episode": 405,
+      "offset": 26,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307732,
+      "shape": "I",
+      "segment_index": 553,
+      "episode": 2152,
+      "offset": 57,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307734,
+      "shape": "I",
+      "segment_index": 156,
+      "episode": 1904,
+      "offset": 32,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307736,
+      "shape": "I",
+      "segment_index": 686,
+      "episode": 2293,
+      "offset": 27,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307738,
+      "shape": "I",
+      "segment_index": 757,
+      "episode": 2523,
+      "offset": 28,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307740,
+      "shape": "I",
+      "segment_index": 726,
+      "episode": 2686,
+      "offset": 16,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307742,
+      "shape": "I",
+      "segment_index": 755,
+      "episode": 2172,
+      "offset": 72,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307744,
+      "shape": "I",
+      "segment_index": 514,
+      "episode": 849,
+      "offset": 88,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307746,
+      "shape": "I",
+      "segment_index": 186,
+      "episode": 886,
+      "offset": 30,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307748,
+      "shape": "I",
+      "segment_index": 584,
+      "episode": 1127,
+      "offset": 3,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307750,
+      "shape": "I",
+      "segment_index": 644,
+      "episode": 107,
+      "offset": 11,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307752,
+      "shape": "I",
+      "segment_index": 381,
+      "episode": 1485,
+      "offset": 39,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307754,
+      "shape": "I",
+      "segment_index": 356,
+      "episode": 1900,
+      "offset": 144,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307756,
+      "shape": "I",
+      "segment_index": 458,
+      "episode": 2058,
+      "offset": 82,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307758,
+      "shape": "I",
+      "segment_index": 526,
+      "episode": 563,
+      "offset": 0,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307760,
+      "shape": "I",
+      "segment_index": 285,
+      "episode": 134,
+      "offset": 94,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307762,
+      "shape": "I",
+      "segment_index": 812,
+      "episode": 2070,
+      "offset": 34,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    },
+    {
+      "seed": 307764,
+      "shape": "I",
+      "segment_index": 148,
+      "episode": 2187,
+      "offset": 6,
+      "source_sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070"
+    }
+  ],
+  "studies": [
+    "PLA04A",
+    "DECISION_EVIDENCE",
+    "CONFIRMATORY"
+  ]
+}

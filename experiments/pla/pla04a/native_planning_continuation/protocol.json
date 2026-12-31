@@ -1,0 +1,189 @@
+{
+  "protocol": "Fresh episode-distinct archived upstream PushObj segment goals, physically valid reversal",
+  "date": "2026-12-17",
+  "checkpoint_sha256": "6a0a75a94eefa4ca1e261cd1010c2c886e1465ce77035ec8a802eb75db3ead95",
+  "source_commits": {
+    "ada": "51d8665b7978824bd218decab9e05ddb6eb1f47b",
+    "optta": "6b0ba9239359133f8c567d6f040ea4faceac961b"
+  },
+  "source_urls": {
+    "ada": "https://github.com/agentic-learning-ai-lab/adajepa.git",
+    "optta": "https://github.com/akshaymete/optta.git"
+  },
+  "frameskip": 5,
+  "dev_seed": 307001,
+  "test_seeds": [
+    307101,
+    307102,
+    307103,
+    307104,
+    307105,
+    307106,
+    307107,
+    307108
+  ],
+  "shapes": [
+    "T",
+    "I"
+  ],
+  "branches": [
+    "stable",
+    "reversal"
+  ],
+  "mechanisms": {
+    "A": {
+      "friction": 0.92,
+      "damping": 0.65
+    },
+    "B": {
+      "friction": 0.04,
+      "damping": 0.12
+    }
+  },
+  "mechanism_switch_raw_steps": [
+    10,
+    30
+  ],
+  "max_iter": 4,
+  "n_taken_actions": 2,
+  "horizon": 5,
+  "num_samples": 24,
+  "topk": 6,
+  "opt_steps": 3,
+  "reference_horizon_raw": 25,
+  "goal_min_translation_px": 35.0,
+  "arms": {
+    "frozen": "ada",
+    "adajepa": "ada",
+    "optta": "optta"
+  },
+  "adapt": {
+    "lr": 0.0005,
+    "steps": 1,
+    "optimizer": "adam",
+    "finetune_every": 1,
+    "replay_buffer": "recent5",
+    "finetune_encoder": true,
+    "encoder_lr": 1e-05,
+    "last_layer_only": true,
+    "encoder_last_layer_only": true
+  },
+  "optta": {
+    "optimism_ratio_target": 1.0,
+    "optimism_rho_schedule": "increasing",
+    "optimism_rho_schedule_steps": 4,
+    "optimism_elites": 24
+  },
+  "primary": "Exploratory mean paired reversal penalty contrast: (reversal-stable final position error) adapted minus frozen, and OpTTA minus frozen separately. Report both and raw cell errors; no claim of powered planning confirmation.",
+  "secondary": [
+    "OpTTA vs AdaJEPA",
+    "native original pose success",
+    "object-only success (20px and 20deg)",
+    "intervention recovery after switch",
+    "proprio-only and visual-only planning controls",
+    "reference reachability",
+    "action-only controls"
+  ],
+  "analysis": "Independent original episode identifier per shape, no outcome filtering; 8 CPU contexts and 64 prospectively disjoint GPU contexts. Report paired context bootstrap; two methods Holm secondary. Actual original episode IDs, offsets, trajectory replay, reference and contact receipts. Goal same across stable/reversal; no ground truth target fed into adaptation except native planner goal objective.",
+  "limitations": "Same base checkpoint, different source implementations. Native MPC control with cumulative deterministic replay rather than live hardware. Reduced budgets rather than paper defaults. Same planner search budget but OpTTA extra optimism compute. No third-party learned-memory checkpoint verified. Goal screen is independent of model outputs.",
+  "gpu_test_seeds": [
+    307701,
+    307702,
+    307703,
+    307704,
+    307705,
+    307706,
+    307707,
+    307708,
+    307709,
+    307710,
+    307711,
+    307712,
+    307713,
+    307714,
+    307715,
+    307716,
+    307717,
+    307718,
+    307719,
+    307720,
+    307721,
+    307722,
+    307723,
+    307724,
+    307725,
+    307726,
+    307727,
+    307728,
+    307729,
+    307730,
+    307731,
+    307732,
+    307733,
+    307734,
+    307735,
+    307736,
+    307737,
+    307738,
+    307739,
+    307740,
+    307741,
+    307742,
+    307743,
+    307744,
+    307745,
+    307746,
+    307747,
+    307748,
+    307749,
+    307750,
+    307751,
+    307752,
+    307753,
+    307754,
+    307755,
+    307756,
+    307757,
+    307758,
+    307759,
+    307760,
+    307761,
+    307762,
+    307763,
+    307764
+  ],
+  "limits": "Historical target and checkpoint archive digests verified, not independent redownload. Original dataset actions replayed under stable physical conditions to define goal, not original published benchmark scores. Stable and reversal both chosen physical conditions not known actual OOD relative to training distribution. CPU smaller search budget; GPU separate higher budget. No native published learned-memory model, no robot data.",
+  "gpu_budget": {
+    "max_iter": 20,
+    "n_taken_actions": 1,
+    "horizon": 5,
+    "num_samples": 200,
+    "topk": 30,
+    "opt_steps": 10,
+    "mechanism_switch_raw_steps": [
+      25,
+      65
+    ]
+  },
+  "target_sources": {
+    "T": {
+      "member": "targets/val_T/plan_targets.pkl",
+      "sha256": "f08486da48f7a6961e3d0035b48d9cd13515c0322bbacaf9dd9f973bf7bad624",
+      "n_segments": 1000,
+      "excluded_prior_seed_1_and_100_episodes": 94,
+      "selection": "shuffle indices with fixed shape-specific seed; first 37 distinct episode IDs not in prior samples, no displacement/contact/model filtering"
+    },
+    "I": {
+      "member": "targets/val_I/plan_targets.pkl",
+      "sha256": "a24f92689d55ccd57b5a3ce65f10ff8343bf5827bc960c10197fe6949cd17070",
+      "n_segments": 1000,
+      "excluded_prior_seed_1_and_100_episodes": 96,
+      "selection": "shuffle indices with fixed shape-specific seed; first 37 distinct episode IDs not in prior samples, no displacement/contact/model filtering"
+    }
+  },
+  "dev_seeds": [
+    307001,
+    307002
+  ],
+  "targets_sha256": "b1ff69d9dace277e94bc93f985babdce1d9f0dc1dc3812c5646c6469f214dc68"
+}

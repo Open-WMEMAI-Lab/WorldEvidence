@@ -1,0 +1,81 @@
+{
+  "status": "FULL_NATIVE_AND_ACTOR_CONTROLLER_PASS",
+  "evidence_type": "Kaggle UI-observed exact completion and performance summary; raw archive not yet independently downloaded or audited",
+  "notebook_version": 388383487,
+  "archive": "INTACT_Reacher_RGB_Proprio_Remedy_50_Cases.zip",
+  "archive_sha256": "87d4865dbee8a93e42671467c7839abe597ff59db13486e5392a5d439dc29997",
+  "input_manifest_sha256": "145f4c040e0351fd4ea639c1b94254ab235ceb24d43fc37015b548e516d130b1",
+  "author_checkpoint_sha256": "a51968d11733b8478cf524dedcbbcb430db9f6ea178fb2111d925db8b51c0ec4",
+  "cases": 50,
+  "episodes": 300,
+  "controls": 30000,
+  "physical_replay_controls": 30000,
+  "exact_actor_calls": 1200,
+  "metrics": {
+    "nominal_same_case": {
+      "direct_rgb": {
+        "terminal": 0,
+        "ever": 0,
+        "sustained": 0,
+        "terminal_error_rad": 3.6320644018151906
+      },
+      "topology_pd": {
+        "terminal": 30,
+        "ever": 47,
+        "sustained": 13,
+        "terminal_error_rad": 0.12727102243695604
+      },
+      "gated_actor_pd": {
+        "terminal": 36,
+        "ever": 47,
+        "sustained": 16,
+        "terminal_error_rad": 0.12433612122617577
+      }
+    },
+    "source_damping": {
+      "direct_rgb": {
+        "terminal": 0,
+        "ever": 0,
+        "sustained": 0,
+        "terminal_error_rad": 3.816159010804849
+      },
+      "topology_pd": {
+        "terminal": 50,
+        "ever": 50,
+        "sustained": 50,
+        "terminal_error_rad": 0.04554761032891339
+      },
+      "gated_actor_pd": {
+        "terminal": 50,
+        "ever": 50,
+        "sustained": 50,
+        "terminal_error_rad": 0.04787670011921147
+      }
+    }
+  },
+  "reported_paired_effects": {
+    "nominal_hybrid_minus_pd_terminal": {
+      "difference": 0.12,
+      "paired95": [
+        -0.04,
+        0.28
+      ]
+    },
+    "nominal_hybrid_minus_pd_sustained": {
+      "difference": 0.06,
+      "paired95": [
+        -0.04,
+        0.16
+      ]
+    },
+    "damping_hybrid_minus_pd_terminal_error_rad": {
+      "difference": 0.0023290897902980756,
+      "paired95": [
+        -0.005715003314388894,
+        0.010211516583365016
+      ]
+    }
+  },
+  "interpretation": "RGB goal and additional public proprioception in PD/hybrid arms. These are classical controls and an agreement-gated actor/PD combination, not a same-observation model-only comparison. Source cohort already examined. Positive feedback-versus-original effects; hybrid's marginal contribution over PD is inconclusive; both damping treatments reach the 50-case ceiling; slightly larger hybrid terminal error in damping, interval crossing zero. No official full planner or AGI/hardware safety claim.",
+  "publication": "Preserve separate platform-only evidence; do not merge into common matrix or manuscript pending independent archive audit."
+}

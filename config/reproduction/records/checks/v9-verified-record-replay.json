@@ -1,0 +1,75 @@
+{
+  "status": "independent_v9_archive_record_recomputation",
+  "archives": {
+    "worldevidence-real-v9-data.zip": {
+      "bytes": 110017405,
+      "sha256": "02ee7dc780762ffef4f571fc75f41318b8a5cfbdc5a460b7de6a917bbcba2d25"
+    },
+    "worldevidence-real-v9-results.zip": {
+      "bytes": 68543636,
+      "sha256": "58191ec4f735fb2c54e79922bf3b35c7cc5b93632d7266a1483269eba1a8d242"
+    },
+    "worldevidence-real-v9-checkpoint.zip": {
+      "bytes": 68543636,
+      "sha256": "58191ec4f735fb2c54e79922bf3b35c7cc5b93632d7266a1483269eba1a8d242"
+    }
+  },
+  "crc_passed": 3,
+  "checkpoint_equals_final": true,
+  "transitions": 2410084,
+  "episodes": 3200,
+  "windows": 99200,
+  "excluded": 0,
+  "unmarked_tail": 0,
+  "length_histogram": {
+    "752": 800,
+    "753": 1286,
+    "754": 955,
+    "755": 150,
+    "756": 8,
+    "758": 1
+  },
+  "hardware_ids": [
+    1,
+    3,
+    5,
+    7,
+    8
+  ],
+  "records_recomputed": 60800,
+  "max_episode_error_delta_m": 0,
+  "horizon_fit_inventory": 270,
+  "robot_macro_final_mm": {
+    "persistence": 10.553114488720894,
+    "random": 11.083116382360458,
+    "context": 13.10415305197239,
+    "marginal": 12.925092875957489,
+    "conditional": 13.183194398880005,
+    "full": 10.936835780739784,
+    "blind": 10.79825684428215
+  },
+  "retrospective_motion_at_least_20mm": {
+    "counts_per_robot": {
+      "1": 2332,
+      "3": 2087,
+      "5": 1720,
+      "7": 1756,
+      "8": 2268
+    },
+    "total": 10163,
+    "robot_macro_mm": {
+      "persistence": 52.257419377565384,
+      "random": 42.30045527219772,
+      "context": 39.527153968811035,
+      "marginal": 39.54606205224991,
+      "conditional": 39.44818526506424,
+      "full": 42.151738703250885,
+      "blind": 43.69940757751465
+    }
+  },
+  "backup": {
+    "verified_original_zip_count_in_assistant_runtime": 13,
+    "original_bytes_total": 1053419582
+  },
+  "limits": "Archive integrity and saved prediction arithmetic were verified. The motion subgroup is retrospective; raw LMDB reconstruction and hardware execution were outside this check."
+}

@@ -1,0 +1,101 @@
+[
+  {
+    "bytes": 56264177,
+    "component": "contact_friction",
+    "path": "components/pusht-contact-friction/training/data/0000101000100110001110103291a5437698a861f2dd996180.lance",
+    "role": "dataset_payload",
+    "sha256": "daac9c386a7758a9037ce753174756cc7adcd3786b06e85fda7e67c220feece2",
+    "split": "training",
+    "task": "contact_friction",
+    "partition": "fit",
+    "status": "verified"
+  },
+  {
+    "bytes": 56225521,
+    "component": "contact_friction",
+    "path": "components/pusht-contact-friction/training/data/001000010101111011101100e741304104b1d998f11b0abcd1.lance",
+    "role": "dataset_payload",
+    "sha256": "36b6a1972a790c44e86414e8a850dea1ea33dbeb11cad334cfb99f5ceaafc48c",
+    "split": "training",
+    "task": "contact_friction",
+    "partition": "fit",
+    "status": "verified"
+  },
+  {
+    "bytes": 56360241,
+    "component": "contact_friction",
+    "path": "components/pusht-contact-friction/training/data/0010001000011010101101016d792141149805dfe70b3935a9.lance",
+    "role": "dataset_payload",
+    "sha256": "25d04580e2248b52c3617e662021d97968f074c0eeabddcad6854b0973b88c0e",
+    "split": "training",
+    "task": "contact_friction",
+    "partition": "confirmation",
+    "status": "verified"
+  },
+  {
+    "bytes": 16291422,
+    "component": "action_strength",
+    "path": "components/pusht-action-strength/training/data/000000000100101000101000982d2842fc89248525d6be8969.lance",
+    "role": "dataset_payload",
+    "sha256": "c2903b67bd05babbdb6546e0f7e131a5d335d77d53857b0d3c12aaf44a4eb839",
+    "split": "training",
+    "task": "action_strength",
+    "partition": "fit",
+    "status": "verified"
+  },
+  {
+    "bytes": 16330528,
+    "component": "action_strength",
+    "path": "components/pusht-action-strength/training/data/00000000100010010111001071e957430ab5e6d9f8b6facf86.lance",
+    "role": "dataset_payload",
+    "sha256": "799dea6bb557095f41c0186610e251caf3d1c98087d7bfd2a9de8185088767a7",
+    "split": "training",
+    "task": "action_strength",
+    "partition": "fit",
+    "status": "verified"
+  },
+  {
+    "bytes": 16145657,
+    "component": "action_strength",
+    "path": "components/pusht-action-strength/training/data/000000001001000111111101b3e02d4c6990b5069671dd8a16.lance",
+    "role": "dataset_payload",
+    "sha256": "9b635b5c91ae9410b27a6f7d3b070f670b655536ba6d1045b00ed1583974317d",
+    "split": "training",
+    "task": "action_strength",
+    "partition": "confirmation",
+    "status": "verified"
+  },
+  {
+    "bytes": 25926189,
+    "component": "motion_damping",
+    "path": "components/pusht-motion-damping/training/data/000000001000010000001111900d4e425db8b79e04cee4d79f.lance",
+    "role": "dataset_payload",
+    "sha256": "ed7468cdacccae5548afd58b1888330c87acdab8967bbdcda6d6cd55951ac20d",
+    "split": "training",
+    "task": "motion_damping",
+    "partition": "fit",
+    "status": "verified"
+  },
+  {
+    "bytes": 25886061,
+    "component": "motion_damping",
+    "path": "components/pusht-motion-damping/training/data/000000001110010111101100ebe71a433192c2538a737a10dc.lance",
+    "role": "dataset_payload",
+    "sha256": "e0c82b52483676f5552fee9745bfda02c9266bb9c409b4e8ab10de9dc4d350c9",
+    "split": "training",
+    "task": "motion_damping",
+    "partition": "fit",
+    "status": "verified"
+  },
+  {
+    "bytes": 25763501,
+    "component": "motion_damping",
+    "path": "components/pusht-motion-damping/training/data/0000000100001000111110007c2d21434aabddd6fd382ea204.lance",
+    "role": "dataset_payload",
+    "sha256": "adb7f34ad4ddeebddf3c36f938903176e033245cdbb0094c642b07ca17005978",
+    "split": "training",
+    "task": "motion_damping",
+    "partition": "confirmation",
+    "status": "verified"
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "condition": "nominal",
+    "a": "learned_joint",
+    "b": "learned_endpoint",
+    "mean_mm": 10.613836972223858,
+    "p": 0.1440208528959835,
+    "holm_p": 0.576083411583934
+  },
+  {
+    "condition": "nominal",
+    "a": "learned_joint",
+    "b": "learned_hold",
+    "mean_mm": -2.133357001803177,
+    "p": 0.0026767068596700986,
+    "holm_p": 0.01873694801769069
+  },
+  {
+    "condition": "damping",
+    "a": "learned_joint",
+    "b": "learned_endpoint",
+    "mean_mm": 7.89809359031279,
+    "p": 0.269155131155048,
+    "holm_p": 0.7533955716123402
+  },
+  {
+    "condition": "damping",
+    "a": "learned_joint",
+    "b": "learned_hold",
+    "mean_mm": -6.647984395747287,
+    "p": 3.669331434458094e-05,
+    "holm_p": 0.0002935465147566475
+  },
+  {
+    "condition": "compound",
+    "a": "learned_joint",
+    "b": "learned_endpoint",
+    "mean_mm": -1.8872994349621413,
+    "p": 0.02919771559801403,
+    "holm_p": 0.17518629358808419
+  },
+  {
+    "condition": "compound",
+    "a": "learned_joint",
+    "b": "learned_hold",
+    "mean_mm": -13.545202013752208,
+    "p": 0.03904748542748996,
+    "holm_p": 0.1952374271374498
+  },
+  {
+    "condition": "harder",
+    "a": "learned_joint",
+    "b": "learned_endpoint",
+    "mean_mm": -8.464492271308961,
+    "p": 0.2511318572041134,
+    "holm_p": 0.7533955716123402
+  },
+  {
+    "condition": "harder",
+    "a": "learned_joint",
+    "b": "learned_hold",
+    "mean_mm": -4.135999626818073,
+    "p": 0.34188695668385916,
+    "holm_p": 0.7533955716123402
+  }
+]

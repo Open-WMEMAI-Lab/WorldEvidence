@@ -1,0 +1,9 @@
+{
+  "measurement_bundle_sha256": "67264a3136bb4f693204667e0fa9e270942c65e11e45b114756a74e54da50dd9",
+  "files": {
+    "summary.json": {
+      "archive_member": "worldevidence-v14-results/audit.json",
+      "sha256": "c5636af28966ca68d82f274409eb744471832fb1dbb7fcc2e21fc6414cc08c53"
+    }
+  }
+}

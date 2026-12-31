@@ -1,0 +1,14 @@
+{
+  "archive": "WorldEvidence_PLA04C_Original_Complete.zip",
+  "sha256": "d958420360977c5828fa5b11b740ade4a968c51c8d67177fb12797e8618ed09d",
+  "files": {
+    "original/summary.json": {
+      "member": "WorldEvidence_PLA04C/evaluation.json",
+      "sha256": "dee7ddcc59c2f1c258d7b3fd2180f02d124825e5b3e8e2d0c18cbd0f24ca49f1"
+    },
+    "original/verification.json": {
+      "member": "WorldEvidence_PLA04C/verification.json",
+      "sha256": "6c23e80587ac37fb3c2f12a1ce6cfa9f5c3445966a07314e1874a34ccd7fb988"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "archive": "WorldEvidence_PLA05E_CPU_Complete.zip",
+  "sha256": "d89572dbc703be842eddb00ef94ff0803f43b14a5d4630a8892123964f0294ea",
+  "files": {
+    "branch_summary.json": {
+      "member": "WorldEvidence_PLA05E/pla07/branch_analysis.json",
+      "sha256": "4d5f67402fcba665309b9b46b42f73d486672f11b3ca84c162cb5c93b290e082"
+    },
+    "deployment.json": {
+      "member": "WorldEvidence_PLA05E/pla07/deploy_verify.json",
+      "sha256": "098d037477895f2262a625d26ed84ce710387bc718f3eb2c538807550e531c60"
+    },
+    "budget.json": {
+      "member": "WorldEvidence_PLA05E/pla07/verification_budget.json",
+      "sha256": "56349c0d5a1a14d7504d09d622540a88436b3d8380a76d370e392166518fed0a"
+    },
+    "vla.json": {
+      "member": "WorldEvidence_PLA05E/pla07/vla_full_verify.json",
+      "sha256": "29e11deca0c4a3ae624eb344ae6274e984e91e74e162811ce5b9cd7aa2d2d243"
+    }
+  }
+}

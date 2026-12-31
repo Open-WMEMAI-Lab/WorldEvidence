@@ -1,0 +1,51 @@
+{
+  "protocol": {
+    "source_revision": "cd14112f9adcca4af9fe2e5caf6893c565f4214d",
+    "preplay_commit": "9ed4ab2ad5a4ee11cbf6ea4ae3beda4a3e47ca48",
+    "stablewm_commit": "21446f1ede6d5284e981bd7b47f432b994e6d812",
+    "suite": "pusht_2b_ood_invisible_bar_truepush",
+    "tasks": 50,
+    "steps_per_task": 25,
+    "probe": "constant normalized action along source agent-start to source barrier center, fixed before execution. Privileged obstacle geometry intentionally used only to trigger a diagnostic, not a deployable policy.",
+    "methods": [
+      "original wrapper output",
+      "post-intervention refresh"
+    ],
+    "same_physical_actions": true,
+    "primary": "componentwise and agent xy observation discrepancy versus live simulator state after wrapper.step",
+    "secondary": "velocity, reward, and termination agreement; exact paired live state traces",
+    "limits": "Source wrapper analytically rolls back agent after step; not native force-contact mesh. Real underlying Pymunk dynamics, authentic publisher cases, not paper's learned planner or actual hardware. Correction only refreshes interface after state mutation."
+  },
+  "tasks": 50,
+  "identical_live_state_trace_all_cases": true,
+  "methods": {
+    "original": {
+      "steps": 1250,
+      "hits": 1149,
+      "tasks_with_hit": 50,
+      "state_mismatch_steps": 1149,
+      "hit_state_mismatch_steps": 1149,
+      "mean_hit_xy_error_px": 30.115100701924483,
+      "max_xy_error_px": 40.78837530867882,
+      "mean_hit_velocity_error_px_s": 374.02780629437973,
+      "reward_mismatch_steps": 1149,
+      "term_mismatch_steps": 0
+    },
+    "refreshed": {
+      "steps": 1250,
+      "hits": 1149,
+      "tasks_with_hit": 50,
+      "state_mismatch_steps": 0,
+      "hit_state_mismatch_steps": 0,
+      "mean_hit_xy_error_px": 0.0,
+      "max_xy_error_px": 0.0,
+      "mean_hit_velocity_error_px_s": 0.0,
+      "reward_mismatch_steps": 0,
+      "term_mismatch_steps": 0
+    }
+  },
+  "source_json_sha256": "6ace16a732ecf724134bdcacb0496a0d6d3367409ad48c61487fc590acaefd92",
+  "original_wrapper_sha256": "fd925f2a2de7305e26dec49f2cc12c47d68a372f4d3e309d452c2697b57744f1",
+  "swm_env_sha256": "6b71f441a72ae94e631fc80c756717e8c5b229b964a9b197e2962675fae6f864",
+  "pymunk": "7.4.0"
+}

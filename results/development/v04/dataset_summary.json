@@ -1,0 +1,46 @@
+{
+  "status": "recorded_data_audit_passed",
+  "contexts": 192,
+  "stored_transitions": 1824768,
+  "oracle_goal_evaluations": 193536,
+  "robot_contact_pairs": 211460,
+  "effective_friction_samples": 1698399,
+  "splits": {
+    "id": {
+      "contexts": 32,
+      "support": 0.9507575757575757,
+      "contact_rollouts": 4011,
+      "min_context_max_displacement_m": 0.20040894064148326
+    },
+    "mass": {
+      "contexts": 32,
+      "support": 0.9678030303030303,
+      "contact_rollouts": 4026,
+      "min_context_max_displacement_m": 0.1833315029270585
+    },
+    "friction": {
+      "contexts": 32,
+      "support": 0.8432765151515151,
+      "contact_rollouts": 4036,
+      "min_context_max_displacement_m": 0.5536354913956579
+    },
+    "joint": {
+      "contexts": 32,
+      "support": 0.8465909090909092,
+      "contact_rollouts": 4016,
+      "min_context_max_displacement_m": 0.5753911013974157
+    },
+    "interpolation": {
+      "contexts": 32,
+      "support": 0.9438920454545454,
+      "contact_rollouts": 3982,
+      "min_context_max_displacement_m": 0.18196338611292834
+    },
+    "new_joint": {
+      "contexts": 32,
+      "support": 0.9071969696969697,
+      "contact_rollouts": 4039,
+      "min_context_max_displacement_m": 0.4515744900368842
+    }
+  }
+}

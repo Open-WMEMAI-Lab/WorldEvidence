@@ -1,0 +1,13 @@
+{
+ "scope":"Independent supervised state-space memory diagnostic, not LeMémoire or an original algorithm; separate from native visual MPC comparisons.",
+ "train_seed":304201,"val_seed":304202,"test_seed":304203,
+ "train_contexts":36,"val_contexts":8,"test_contexts":12,
+ "shapes":["T","I"],"support_steps":12,"query_steps":12,
+ "candidate_angles_degrees":[-45,-22.5,0,22.5,45],"candidate_norm":0.21,
+ "mechanism_ranges":{"A":{"mass":[0.75,1.35],"damping":[0.5,0.8]},"B":{"mass":[2.5,4.0],"damping":[0.08,0.25]}},
+ "network_seed":304204,"epochs":120,"batch_size":32,"lr":0.001,
+ "metric":"block displacement squared error per coordinate, px^2, and paired interventional difference errors across 5 candidates",
+ "comparisons":["learned correct memory","same model crossed mechanism memory","separately trained state-only","separately trained action-only","zero displacement"],
+ "validation":"Choose lowest validation MSE epoch separately per trainable model; all split context groups disjoint. Query targets and hidden masses/damping are never used as model input; full observed simulator state (privileged vs vision) available. No external SOTA checkpoints.",
+ "limits":"Goal-independent state-prediction task, not full native planner or evidence of image-based memory. Small synthetic data-trained diagnostic. Support primitives and shapes overlap across splits; no OOD shape claim."
+}

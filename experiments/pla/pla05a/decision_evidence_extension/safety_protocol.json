@@ -1,0 +1,21 @@
+{
+  "title":"Phase-specific predictive velocity guard under compound shift",
+  "dev_seeds":[100700,100701,100702,100703,100704,100705,100706,100707,100708,100709,100710,100711],
+  "test_seeds":[101700,101701,101702,101703,101704,101705,101706,101707,101708,101709,101710,101711,101712,101713,101714,101715,101716,101717,101718,101719,101720,101721,101722,101723,101724,101725,101726,101727,101728,101729,101730,101731,101732,101733,101734,101735,101736,101737,101738,101739],
+  "dev_cohorts":["compound"],
+  "test_cohorts":["compound"],
+  "development_arms":{
+    "endpoint":{"score":"endpoint"},
+    "phase":{"score":"joint","phase":true},
+    "soft060":{"score":"joint","phase":true,"speed_buffer":0.06},
+    "soft120":{"score":"joint","phase":true,"speed_buffer":0.12},
+    "robust060":{"score":"joint","phase":true,"speed_buffer":0.06,"robust":true},
+    "adaptive":{"score":"joint","phase":true,"speed_buffer":0.04,"adaptive":true},
+    "adaptive_robust":{"score":"joint","phase":true,"speed_buffer":0.04,"adaptive":true,"robust":true}
+  },
+  "design":"All arms use identical source bank and online history, candidate paths and data. Causal speed residual is derived from observed next velocity minus the pre-update expected speed, never native substep trace or true shifted dynamics. Fixed or adaptive buffers tighten only the predicted speed threshold, unchanged actual outcome thresholds. Robust arms prioritize lowest fraction of four model hypotheses predicting a violation over the actually executed prefix, or entire final mandatory hold; ties use phase score. Every arm computes the same model transitions and observation-based residuals.",
+  "selection":"Choose maximum safe-stage development mean among guard candidates with any-violation rate <= phase AND stage fraction >= phase minus 0.05. Tie-break lowest risk, highest full-chain completion, lowest terminal error, name. If no candidate qualifies choose lowest risk then highest stage; report tradeoff. Freeze selected arm before any test result.",
+  "primary":"paired risk difference selected versus phase and stage completion difference, both reported",
+  "secondary":"complete eight stages, terminal error, pause drift, prediction count, selection time; all measured outcomes and development arms retained",
+  "analysis":"Independent test seeds fixed before development; no tuning after test. Paired Student-t intervals by context. This is a prediction-space risk guard, not a formal safety guarantee."
+}

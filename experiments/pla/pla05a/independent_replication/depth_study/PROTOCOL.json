@@ -1,0 +1,56 @@
+{
+  "study": "Independent PLA05A depth, cue and guard controls",
+  "source": "Archived PLA05A report (19 December 2026), with regenerated PLA05A plant, contexts and source data frozen by independent_replication/protocol.json.",
+  "status": "New independent implementation; not recovery of original model weights, objective code or historical output.",
+  "training": {
+    "rows": 9600,
+    "development_rows": 2400,
+    "MLP_hidden_layers": [
+      48,
+      48
+    ],
+    "ensemble_seeds": [
+      81,
+      82,
+      83
+    ],
+    "epochs": 120,
+    "batch": 256,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "input": "Observed state/action generic 21-component basis and categorical four-way cue; standardization fit on source train only.",
+    "target": "relative next x,y and final vx,vy; standardization fit on source train only."
+  },
+  "cohorts": [
+    "ID",
+    "cue_shift",
+    "parameter_ood",
+    "tether_ood",
+    "compound_ood"
+  ],
+  "contexts": "The parent's 12 matched contexts per cohort; exactly identical parameter schedules and goals across policies. ID and cue_shift use identical mechanics and goal layouts. Compound OOD uses disjoint parameter shift and 6 zero-force macros.",
+  "arms": {
+    "markov_h1": "Frozen ridge bank, observed-transition Markov posterior, one-step sequential planner.",
+    "markov_h10": "Same model/posterior/action space/objective, beam width 6, horizon 10 (1.2 seconds).",
+    "markov_h10_riskfree": "Same H10 planner without predicted path-risk penalty; physical evaluation unchanged.",
+    "neural_cue_tracker": "Three standard 48x48 ReLU models, fixed average predictions, given categorical cue; desired velocity tracker exactly as parent.",
+    "neural_cue_h10": "Identical cue ensemble, same H10 beam planner and objective as Markov H10."
+  },
+  "beam": {
+    "width": 6,
+    "soft_cost": "sum(position_goal_error + 0.12*speed + 5*indicator(predicted midpoint or endpoint violation))",
+    "risk_free": "sum(position_goal_error + 0.12*speed)",
+    "lookahead": "Known scheduled goals and mandatory zero-force mask only, truncation at episode end; no future physical mode, true parameter or future cue; current estimated model held fixed within rollout.",
+    "tie_break": "stable action and beam index ordering"
+  },
+  "comparisons": [
+    "markov_h10 vs markov_h1",
+    "markov_h10 vs markov_h10_riskfree",
+    "neural_cue_tracker parameter shift",
+    "neural cue ID-to-cue reversal paired",
+    "neural_cue_h10 vs neural_cue_tracker"
+  ],
+  "metrics": "Native all-microstep zone/workspace/speed violation, safe stage and whole episode, terminal goal error, pause drift. Joint primary H10 gain >=10 percentage points, paired t interval excludes zero, no increase in mean episode violations. Context-level pairs only; guard modeled-risk decision not a physical certification. All outcomes retained. No test tuning.",
+  "verification": "Replay all native executed actions from initial state through every prescribed physical switch; independently calculate identical full microstep trace and all stage metrics.",
+  "separate_guard_study": "Same H10 risk-aware planner, prune predicted midpoint/endpoint constraint violations; longest reachable predicted-safe prefix; if no predicted-feasible first action, minimize predicted violation severity, then goal cost."
+}

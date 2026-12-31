@@ -1,0 +1,30 @@
+{
+  "archive": "WorldEvidence_DecisionEvidence_Complete.zip",
+  "sha256": "52266ff1d6ef9def400f1b9cab9fae2853825dfdf0d2dcdf3d187feb088a763d",
+  "files": {
+    "summary.json": {
+      "member": "WorldEvidence_DecisionEvidence/results.json",
+      "sha256": "6ccc5676bdbbfc8951c4c327c10bb5834d8a2735fd157dd3e6b52646c30a5de2"
+    },
+    "context_metrics.csv": {
+      "member": "WorldEvidence_DecisionEvidence/context_metrics.csv",
+      "sha256": "b400d9704daf20c7906a0f8737e6e64d5dd1b7d222ee7d57aad6b86785f4f569"
+    },
+    "factor_sensitivity.json": {
+      "member": "WorldEvidence_DecisionEvidence/factor_sensitivity.json",
+      "sha256": "327dc27fb935b7eb4c65661ccc4a88ed0ad3c0b050afd2802a90ca854757b996"
+    },
+    "native_summary.json": {
+      "member": "WorldEvidence_DecisionEvidence/native_decision_summary.json",
+      "sha256": "7197f07edbfc3b81fcd9f609008f8fcc773791b5d8b36c3c14aec5c78faa52bb"
+    },
+    "native_contrasts.json": {
+      "member": "WorldEvidence_DecisionEvidence/native_decision_exploratory_contrasts.json",
+      "sha256": "ed9636e2761529dc22d897773e6af32e8fb27c90a5caa95256ec09c8a7213f60"
+    },
+    "planning_summary.json": {
+      "member": "WorldEvidence_DecisionEvidence/native_continuation/planning/planning_analysis.json",
+      "sha256": "7dbb92ea073dad4c43d7f01ec2bc461ae1877d93966e98cf4567def9f82e3e54"
+    }
+  }
+}

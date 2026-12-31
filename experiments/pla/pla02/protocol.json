@@ -1,0 +1,21 @@
+{
+  "version":"PLA-02-1.0",
+  "question":"Does separate-component memory offer an advantage over joint episode memory when a physical mechanism partially changes or returns?",
+  "domains":["coupled_spring","coupled_viscous"],
+  "contexts_per_domain":{"train":1024,"dev":128,"test":512},
+  "seeds":{"train":902101,"dev":902102,"test":902103,"bootstrap":902104},
+  "dt_s":0.4,
+  "force_N":1.0,
+  "query_force_N":2.25,
+  "noise_velocity_sd_mps":[0.005,0.025,0.06],
+  "primary_noise":0.025,
+  "history_probes_per_stage":4,
+  "current_probes":4,
+  "min_changed_gain_gap":0.04,
+  "memory_drift_sd":0.015,
+  "memory_novel_weight":0.25,
+  "bootstrap_draws":4000,
+  "primary":{"stage":"stage2","contrast":"joint_memory minus component_memory","metric":"pure mode terminal velocity squared error","averaging":"equal weight return and alternate branches, sparse and balanced designs, both physical families; independent context cluster","direction":"positive","practical_margin_m2_s2":0.0001},
+  "secondary":["component vs reset and recent","stage1 changed and preserved nonzero response","stage2 return vs alternate","sparse twin ambiguity floor","balanced vs sparse","cross-context history placebo","prediction interval coverage","finite menu decision regret","noise robustness"],
+  "scope":"Analytical reset-based synthetic state-observation experiment. Known modal axes, constant forces, no learned latent representation. Protocol frozen internally before first evaluation. No external preregistration."
+}

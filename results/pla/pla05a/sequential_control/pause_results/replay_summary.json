@@ -1,0 +1,6 @@
+{
+  "episodes": 360,
+  "native_controls": 96000,
+  "native_microsteps": 2880000,
+  "max_abs_state_error": 0.0
+}

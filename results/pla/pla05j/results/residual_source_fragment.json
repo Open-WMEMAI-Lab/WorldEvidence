@@ -1,0 +1,13 @@
+[
+  {
+    "bytes": 25851501,
+    "component": "motion_damping",
+    "path": "components/pusht-motion-damping/training/data/000000111000001111011001c5bbda4a48935c68e2afa890e6.lance",
+    "role": "dataset_payload",
+    "sha256": "8d1f11491dd58edcb421686663d09caf0db0b856dac4ae1624cb7c56ba5e766b",
+    "split": "training",
+    "task": "motion_damping",
+    "partition": "fresh_confirmation",
+    "status": "verified"
+  }
+]

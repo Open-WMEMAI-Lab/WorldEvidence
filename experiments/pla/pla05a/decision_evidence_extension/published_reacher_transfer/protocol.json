@@ -1,0 +1,13 @@
+{
+  "study":"Independent transfer of endpoint-plus-hold criterion to published DeepMind Control Suite Reacher-hard (Tassa et al., 2018); custom intervention/shift conditions, not PreplayWM source tasks",
+  "source":"https://github.com/google-deepmind/dm_control/tree/main/dm_control/suite",
+  "native":"dm_control 1.0.54, MuJoCo 4.2.0; source observation position, velocity and to_target; native task reward with target+finger radius 0.025 m",
+  "predictor":"Frozen nominal MuJoCo model only, initialized from public qpos/qvel observations; no fitted or observed evaluation dynamics parameters. Goal vector reconstructed from public target displacement and published 0.12 m link lengths. Known nominal predictor is a classical model-based transfer, not a learned checkpoint.",
+  "development_seeds":[4100,4101,4102,4103],
+  "test_seeds":"41100 through 41131 inclusive; fixed before evaluation",
+  "conditions":{"nominal":"unmodified published environment","damping_ood":"both joint damping coefficients multiplied by 2","compound_ood":"both joint damping multiplied by 2.5; arm/hand/finger masses and inertias multiplied by 1.6"},
+  "control":"100 native steps, final 8 zero torque controls; at each decision enumerate all 13x13 pairs of actions, repeat each two steps, then predict 8 zeros. Execute first two steps and replan, except final 4 active controls execute both actions. All arms compute identical rollout lengths and candidate counts; final pair uses hold-only ranking for every arm. Fixed 13 actions: [-1,0,1]^2 plus +/-0.5 along each axis. No early stopping.",
+  "scores":{"endpoint":"distance at fourth predicted active step","hold_only":"distance at final predicted zero-command step","joint":"arithmetic mean of endpoint and hold-only distances"},
+  "primary":"terminal native reward=1 after hold; sustained native reward=1 at all 8 zero-control steps. Secondary terminal distance, prehold distance, maximum hold distance and absolute drift; paired context intervals over independent seeds, stratified by condition.",
+  "audit":"fresh native deterministic replay of all actions, exact observable states/rewards and MuJoCo integration state; independent summary computed from raw trajectories; preserve all development and test outcomes, no test tuning."
+}

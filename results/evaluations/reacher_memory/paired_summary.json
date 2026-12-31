@@ -1,0 +1,1062 @@
+{
+  "publisher_values": {
+    "n_cases": 36,
+    "means": {
+      "nominal": {
+        "terminal": 0.14793254941733108,
+        "success": 0.5,
+        "sustained": 0.3888888888888889,
+        "recovery": 4.555555555555555,
+        "recurrence_mean_error": 0.13772307034833178,
+        "damping_mae": 0.35538194444444443,
+        "controller_action_effort": 38.174999999999976
+      },
+      "full": {
+        "terminal": 0.1465471688575018,
+        "success": 0.5,
+        "sustained": 0.4166666666666667,
+        "recovery": 4.555555555555555,
+        "recurrence_mean_error": 0.13688934387499568,
+        "damping_mae": 0.3572812535797952,
+        "controller_action_effort": 38.18194444444442
+      },
+      "recent": {
+        "terminal": 0.10268918360949887,
+        "success": 0.8611111111111112,
+        "sustained": 0.5277777777777778,
+        "recovery": 1.0,
+        "recurrence_mean_error": 0.11592776202489422,
+        "damping_mae": 0.22956402960724237,
+        "controller_action_effort": 39.133333333333304
+      },
+      "reset": {
+        "terminal": 0.1387666380330121,
+        "success": 0.5277777777777778,
+        "sustained": 0.4166666666666667,
+        "recovery": 1.0,
+        "recurrence_mean_error": 0.12970544611704227,
+        "damping_mae": 0.11299595171790099,
+        "controller_action_effort": 38.56388888888886
+      },
+      "recurrent": {
+        "terminal": 0.13887692494367987,
+        "success": 0.5277777777777778,
+        "sustained": 0.4166666666666667,
+        "recovery": 1.0,
+        "recurrence_mean_error": 0.12980318799319754,
+        "damping_mae": 0.11156466337377438,
+        "controller_action_effort": 38.56388888888886
+      },
+      "no_probe_evidence": {
+        "terminal": 0.13025901091496017,
+        "success": 0.5833333333333334,
+        "sustained": 0.5,
+        "recovery": 1.0,
+        "recurrence_mean_error": 0.1170067989622568,
+        "damping_mae": 0.19555834102737102,
+        "controller_action_effort": 38.674999999999976
+      }
+    },
+    "paired_contrasts": {
+      "recent_minus_nominal": {
+        "terminal": {
+          "mean": -0.0452433658078322,
+          "paired_ci95": [
+            -0.060972160338088256,
+            -0.029779436819480372
+          ]
+        },
+        "success": {
+          "mean": 0.3611111111111111,
+          "paired_ci95": [
+            0.16666666666666666,
+            0.5555555555555556
+          ]
+        },
+        "sustained": {
+          "mean": 0.1388888888888889,
+          "paired_ci95": [
+            -0.027777777777777776,
+            0.3055555555555556
+          ]
+        },
+        "recovery": {
+          "mean": -3.5555555555555554,
+          "paired_ci95": [
+            -6.805555555555555,
+            -1.0
+          ]
+        },
+        "recurrence_mean_error": {
+          "mean": -0.021795308323437578,
+          "paired_ci95": [
+            -0.027878912427968514,
+            -0.01570754888953918
+          ]
+        },
+        "damping_mae": {
+          "mean": -0.12581791483720214,
+          "paired_ci95": [
+            -0.1468572046137098,
+            -0.10454207337083078
+          ]
+        },
+        "controller_action_effort": {
+          "mean": 0.9583333333333331,
+          "paired_ci95": [
+            0.7569444444444452,
+            1.1666666666666665
+          ]
+        }
+      },
+      "recurrent_minus_reset": {
+        "terminal": {
+          "mean": 0.00011028691066777918,
+          "paired_ci95": [
+            0.0,
+            0.00032703616521888995
+          ]
+        },
+        "success": {
+          "mean": 0.0,
+          "paired_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "sustained": {
+          "mean": 0.0,
+          "paired_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recovery": {
+          "mean": 0.0,
+          "paired_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recurrence_mean_error": {
+          "mean": 9.774187615525864e-05,
+          "paired_ci95": [
+            0.0,
+            0.0002592572928226909
+          ]
+        },
+        "damping_mae": {
+          "mean": -0.0014312883441266262,
+          "paired_ci95": [
+            -0.0017241658910598955,
+            -0.0011549465973685065
+          ]
+        },
+        "controller_action_effort": {
+          "mean": 0.0,
+          "paired_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "recurrent_minus_recent": {
+        "terminal": {
+          "mean": 0.03618774133418099,
+          "paired_ci95": [
+            0.019929837038370132,
+            0.05345428949063021
+          ]
+        },
+        "success": {
+          "mean": -0.3333333333333333,
+          "paired_ci95": [
+            -0.5277777777777778,
+            -0.1388888888888889
+          ]
+        },
+        "sustained": {
+          "mean": -0.1111111111111111,
+          "paired_ci95": [
+            -0.25,
+            0.027777777777777776
+          ]
+        },
+        "recovery": {
+          "mean": 0.0,
+          "paired_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recurrence_mean_error": {
+          "mean": 0.013875425968303344,
+          "paired_ci95": [
+            0.007915918927848502,
+            0.019898346566211894
+          ]
+        },
+        "damping_mae": {
+          "mean": -0.1179993662334679,
+          "paired_ci95": [
+            -0.1296644945013298,
+            -0.10668150288350195
+          ]
+        },
+        "controller_action_effort": {
+          "mean": -0.5694444444444446,
+          "paired_ci95": [
+            -0.7500000000000002,
+            -0.3958333333333337
+          ]
+        }
+      },
+      "no_probe_evidence_minus_recurrent": {
+        "terminal": {
+          "mean": -0.008617914028719696,
+          "paired_ci95": [
+            -0.020116073797962337,
+            0.0014798918428014882
+          ]
+        },
+        "success": {
+          "mean": 0.05555555555555555,
+          "paired_ci95": [
+            -0.05555555555555555,
+            0.16666666666666666
+          ]
+        },
+        "sustained": {
+          "mean": 0.08333333333333333,
+          "paired_ci95": [
+            -0.027777777777777776,
+            0.19444444444444445
+          ]
+        },
+        "recovery": {
+          "mean": 0.0,
+          "paired_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recurrence_mean_error": {
+          "mean": -0.01279638903094076,
+          "paired_ci95": [
+            -0.019934918111254057,
+            -0.0057788601232144484
+          ]
+        },
+        "damping_mae": {
+          "mean": 0.08399367765359671,
+          "paired_ci95": [
+            0.06350833696240608,
+            0.1040331856915662
+          ]
+        },
+        "controller_action_effort": {
+          "mean": 0.1111111111111111,
+          "paired_ci95": [
+            0.0,
+            0.22916666666666666
+          ]
+        }
+      }
+    }
+  },
+  "unseen_values": {
+    "n_cases": 36,
+    "means": {
+      "nominal": {
+        "terminal": 0.13782218746748534,
+        "success": 0.5555555555555556,
+        "sustained": 0.5,
+        "recovery": 5.944444444444445,
+        "recurrence_mean_error": 0.13612052904338257,
+        "damping_mae": 0.4909201388888891,
+        "controller_action_effort": 40.24444444444442
+      },
+      "full": {
+        "terminal": 0.1234025175652991,
+        "success": 0.8333333333333334,
+        "sustained": 0.7222222222222222,
+        "recovery": 3.6944444444444446,
+        "recurrence_mean_error": 0.11799919933750631,
+        "damping_mae": 0.4500471153187291,
+        "controller_action_effort": 40.424999999999976
+      },
+      "recent": {
+        "terminal": 0.11165818025557932,
+        "success": 0.9722222222222222,
+        "sustained": 0.75,
+        "recovery": 1.0,
+        "recurrence_mean_error": 0.1113370693230864,
+        "damping_mae": 0.27024492634800446,
+        "controller_action_effort": 41.18888888888886
+      },
+      "reset": {
+        "terminal": 0.12972431932475106,
+        "success": 0.6666666666666666,
+        "sustained": 0.6111111111111112,
+        "recovery": 1.0,
+        "recurrence_mean_error": 0.11911166229069477,
+        "damping_mae": 0.15213596443925245,
+        "controller_action_effort": 40.758333333333304
+      },
+      "recurrent": {
+        "terminal": 0.13213533927426047,
+        "success": 0.6388888888888888,
+        "sustained": 0.5277777777777778,
+        "recovery": 1.0,
+        "recurrence_mean_error": 0.12191408319599928,
+        "damping_mae": 0.16280671272445943,
+        "controller_action_effort": 40.75138888888886
+      },
+      "no_probe_evidence": {
+        "terminal": 0.112801794817237,
+        "success": 0.8055555555555556,
+        "sustained": 0.6666666666666666,
+        "recovery": 1.0,
+        "recurrence_mean_error": 0.10845779044267873,
+        "damping_mae": 0.25171435648906004,
+        "controller_action_effort": 40.8972222222222
+      }
+    },
+    "paired_contrasts": {
+      "recent_minus_nominal": {
+        "terminal": {
+          "mean": -0.02616400721190606,
+          "paired_ci95": [
+            -0.04090832682549894,
+            -0.011979455847956313
+          ]
+        },
+        "success": {
+          "mean": 0.4166666666666667,
+          "paired_ci95": [
+            0.25,
+            0.5833333333333334
+          ]
+        },
+        "sustained": {
+          "mean": 0.25,
+          "paired_ci95": [
+            0.05555555555555555,
+            0.4444444444444444
+          ]
+        },
+        "recovery": {
+          "mean": -4.944444444444445,
+          "paired_ci95": [
+            -8.834027777777779,
+            -1.9722222222222223
+          ]
+        },
+        "recurrence_mean_error": {
+          "mean": -0.02478345972029614,
+          "paired_ci95": [
+            -0.03107696057486128,
+            -0.01827711786623398
+          ]
+        },
+        "damping_mae": {
+          "mean": -0.22067521254088454,
+          "paired_ci95": [
+            -0.24169877354621558,
+            -0.2002528947763448
+          ]
+        },
+        "controller_action_effort": {
+          "mean": 0.9444444444444439,
+          "paired_ci95": [
+            0.777777777777777,
+            1.1249999999999993
+          ]
+        }
+      },
+      "recurrent_minus_reset": {
+        "terminal": {
+          "mean": 0.0024110199495094072,
+          "paired_ci95": [
+            0.0001745247182179007,
+            0.006334412018706517
+          ]
+        },
+        "success": {
+          "mean": -0.027777777777777776,
+          "paired_ci95": [
+            -0.08333333333333333,
+            0.0
+          ]
+        },
+        "sustained": {
+          "mean": -0.08333333333333333,
+          "paired_ci95": [
+            -0.16666666666666666,
+            0.0
+          ]
+        },
+        "recovery": {
+          "mean": 0.0,
+          "paired_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recurrence_mean_error": {
+          "mean": 0.002802420905304503,
+          "paired_ci95": [
+            0.0014306276292555822,
+            0.004361476400634934
+          ]
+        },
+        "damping_mae": {
+          "mean": 0.010670748285206949,
+          "paired_ci95": [
+            0.009915828791060587,
+            0.011461047073540965
+          ]
+        },
+        "controller_action_effort": {
+          "mean": -0.006944444444444444,
+          "paired_ci95": [
+            -0.020833333333333332,
+            0.0
+          ]
+        }
+      },
+      "recurrent_minus_recent": {
+        "terminal": {
+          "mean": 0.020477159018681232,
+          "paired_ci95": [
+            0.008159200521791565,
+            0.033235658451581294
+          ]
+        },
+        "success": {
+          "mean": -0.3333333333333333,
+          "paired_ci95": [
+            -0.5,
+            -0.19444444444444445
+          ]
+        },
+        "sustained": {
+          "mean": -0.2222222222222222,
+          "paired_ci95": [
+            -0.3888888888888889,
+            -0.08333333333333333
+          ]
+        },
+        "recovery": {
+          "mean": 0.0,
+          "paired_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recurrence_mean_error": {
+          "mean": 0.010577013872912877,
+          "paired_ci95": [
+            0.005840328541998456,
+            0.015082785403984018
+          ]
+        },
+        "damping_mae": {
+          "mean": -0.10743821362354497,
+          "paired_ci95": [
+            -0.12137435363519594,
+            -0.0945064407104436
+          ]
+        },
+        "controller_action_effort": {
+          "mean": -0.4374999999999998,
+          "paired_ci95": [
+            -0.6041666666666665,
+            -0.29166666666666646
+          ]
+        }
+      },
+      "no_probe_evidence_minus_recurrent": {
+        "terminal": {
+          "mean": -0.019333544457023517,
+          "paired_ci95": [
+            -0.031072637945805316,
+            -0.00813901191914655
+          ]
+        },
+        "success": {
+          "mean": 0.16666666666666666,
+          "paired_ci95": [
+            0.0,
+            0.3333333333333333
+          ]
+        },
+        "sustained": {
+          "mean": 0.1388888888888889,
+          "paired_ci95": [
+            -0.027777777777777776,
+            0.3055555555555556
+          ]
+        },
+        "recovery": {
+          "mean": 0.0,
+          "paired_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recurrence_mean_error": {
+          "mean": -0.013456292753320607,
+          "paired_ci95": [
+            -0.018192187964750372,
+            -0.009039067326234497
+          ]
+        },
+        "damping_mae": {
+          "mean": 0.08890764376460067,
+          "paired_ci95": [
+            0.0682340804180464,
+            0.10944198131772118
+          ]
+        },
+        "controller_action_effort": {
+          "mean": 0.14583333333333354,
+          "paired_ci95": [
+            0.0486111111111117,
+            0.24305555555555575
+          ]
+        }
+      }
+    }
+  },
+  "reverse": {
+    "n_cases": 36,
+    "means": {
+      "nominal": {
+        "terminal": 0.1191715629952978,
+        "success": 0.6944444444444444,
+        "sustained": 0.6944444444444444,
+        "recovery": 8.777777777777779,
+        "recurrence_mean_error": 0.12636833820766594,
+        "damping_mae": 0.8090798611111113,
+        "controller_action_effort": 66.08472222222223
+      },
+      "full": {
+        "terminal": 0.07557736048850068,
+        "success": 1.0,
+        "sustained": 1.0,
+        "recovery": 1.0,
+        "recurrence_mean_error": 0.07754224077411837,
+        "damping_mae": 0.4466681382477262,
+        "controller_action_effort": 70.23750000000001
+      },
+      "recent": {
+        "terminal": 0.06797948548021591,
+        "success": 1.0,
+        "sustained": 1.0,
+        "recovery": 1.25,
+        "recurrence_mean_error": 0.07557369769896424,
+        "damping_mae": 0.2755768014314242,
+        "controller_action_effort": 70.18888888888891
+      },
+      "reset": {
+        "terminal": 0.06733207786886616,
+        "success": 1.0,
+        "sustained": 1.0,
+        "recovery": 3.4166666666666665,
+        "recurrence_mean_error": 0.08461777583017284,
+        "damping_mae": 0.1787559003719841,
+        "controller_action_effort": 70.00833333333335
+      },
+      "recurrent": {
+        "terminal": 0.06741064644543765,
+        "success": 1.0,
+        "sustained": 1.0,
+        "recovery": 3.4166666666666665,
+        "recurrence_mean_error": 0.08636200393878246,
+        "damping_mae": 0.2010476230075148,
+        "controller_action_effort": 70.00833333333335
+      },
+      "no_probe_evidence": {
+        "terminal": 0.06830853029378137,
+        "success": 1.0,
+        "sustained": 1.0,
+        "recovery": 2.6666666666666665,
+        "recurrence_mean_error": 0.0861867475672008,
+        "damping_mae": 0.31610943921229256,
+        "controller_action_effort": 70.00833333333335
+      }
+    },
+    "paired_contrasts": {
+      "recent_minus_nominal": {
+        "terminal": {
+          "mean": -0.05119207751508188,
+          "paired_ci95": [
+            -0.0663591545717775,
+            -0.03568782578769042
+          ]
+        },
+        "success": {
+          "mean": 0.3055555555555556,
+          "paired_ci95": [
+            0.16666666666666666,
+            0.4722222222222222
+          ]
+        },
+        "sustained": {
+          "mean": 0.3055555555555556,
+          "paired_ci95": [
+            0.16666666666666666,
+            0.4722222222222222
+          ]
+        },
+        "recovery": {
+          "mean": -7.527777777777778,
+          "paired_ci95": [
+            -13.027777777777779,
+            -3.1666666666666665
+          ]
+        },
+        "recurrence_mean_error": {
+          "mean": -0.05079464050870167,
+          "paired_ci95": [
+            -0.0623913997110316,
+            -0.03903847654500425
+          ]
+        },
+        "damping_mae": {
+          "mean": -0.533503059679687,
+          "paired_ci95": [
+            -0.5498409545048232,
+            -0.5161229223006747
+          ]
+        },
+        "controller_action_effort": {
+          "mean": 4.104166666666667,
+          "paired_ci95": [
+            3.7777777777777777,
+            4.4375
+          ]
+        }
+      },
+      "recurrent_minus_reset": {
+        "terminal": {
+          "mean": 7.856857657149355e-05,
+          "paired_ci95": [
+            -1.3632779267803297e-05,
+            0.00022112285550436004
+          ]
+        },
+        "success": {
+          "mean": 0.0,
+          "paired_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "sustained": {
+          "mean": 0.0,
+          "paired_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recovery": {
+          "mean": 0.0,
+          "paired_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recurrence_mean_error": {
+          "mean": 0.0017442281086096313,
+          "paired_ci95": [
+            0.0010150921396755244,
+            0.002509067328809201
+          ]
+        },
+        "damping_mae": {
+          "mean": 0.022291722635530666,
+          "paired_ci95": [
+            0.02065106746686221,
+            0.023921183383426085
+          ]
+        },
+        "controller_action_effort": {
+          "mean": 0.0,
+          "paired_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "recurrent_minus_recent": {
+        "terminal": {
+          "mean": -0.0005688390347782509,
+          "paired_ci95": [
+            -0.006272776410411375,
+            0.004918012135832336
+          ]
+        },
+        "success": {
+          "mean": 0.0,
+          "paired_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "sustained": {
+          "mean": 0.0,
+          "paired_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recovery": {
+          "mean": 2.1666666666666665,
+          "paired_ci95": [
+            1.0555555555555556,
+            3.361111111111111
+          ]
+        },
+        "recurrence_mean_error": {
+          "mean": 0.010788306239818243,
+          "paired_ci95": [
+            0.00739428209678861,
+            0.014258256115661222
+          ]
+        },
+        "damping_mae": {
+          "mean": -0.07452917842390942,
+          "paired_ci95": [
+            -0.08441499293892293,
+            -0.0645775941398006
+          ]
+        },
+        "controller_action_effort": {
+          "mean": -0.18055555555555555,
+          "paired_ci95": [
+            -0.3333333333333333,
+            -0.04861111111111111
+          ]
+        }
+      },
+      "no_probe_evidence_minus_recurrent": {
+        "terminal": {
+          "mean": 0.000897883848343726,
+          "paired_ci95": [
+            -0.006736216513195121,
+            0.008449396805339729
+          ]
+        },
+        "success": {
+          "mean": 0.0,
+          "paired_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "sustained": {
+          "mean": 0.0,
+          "paired_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recovery": {
+          "mean": -0.75,
+          "paired_ci95": [
+            -1.6111111111111112,
+            0.027777777777777776
+          ]
+        },
+        "recurrence_mean_error": {
+          "mean": -0.00017525637158168265,
+          "paired_ci95": [
+            -0.003811727632367699,
+            0.0034691385802114953
+          ]
+        },
+        "damping_mae": {
+          "mean": 0.11506181620477779,
+          "paired_ci95": [
+            0.09502104611095048,
+            0.13595320476018657
+          ]
+        },
+        "controller_action_effort": {
+          "mean": 0.0,
+          "paired_ci95": [
+            -0.13194444444444445,
+            0.13194444444444445
+          ]
+        }
+      }
+    }
+  },
+  "static": {
+    "n_cases": 36,
+    "means": {
+      "nominal": {
+        "terminal": 0.13360059570587374,
+        "success": 0.6944444444444444,
+        "sustained": 0.5,
+        "recovery": 4.888888888888889,
+        "recurrence_mean_error": 0.13822518978563214,
+        "damping_mae": 0.0,
+        "controller_action_effort": 38.577777777777754
+      },
+      "full": {
+        "terminal": 0.13360059570587374,
+        "success": 0.6944444444444444,
+        "sustained": 0.5,
+        "recovery": 4.888888888888889,
+        "recurrence_mean_error": 0.13822518978563214,
+        "damping_mae": 5.581807677962192e-05,
+        "controller_action_effort": 38.577777777777754
+      },
+      "recent": {
+        "terminal": 0.09756095277768179,
+        "success": 1.0,
+        "sustained": 0.6111111111111112,
+        "recovery": 1.8888888888888888,
+        "recurrence_mean_error": 0.11634024817265368,
+        "damping_mae": 0.21853778520664657,
+        "controller_action_effort": 39.515277777777754
+      },
+      "reset": {
+        "terminal": 0.1359693009161229,
+        "success": 0.6666666666666666,
+        "sustained": 0.5277777777777778,
+        "recovery": 4.5,
+        "recurrence_mean_error": 0.13636713285225488,
+        "damping_mae": 0.004206296091651451,
+        "controller_action_effort": 38.59861111111108
+      },
+      "recurrent": {
+        "terminal": 0.1359693009161229,
+        "success": 0.6666666666666666,
+        "sustained": 0.5277777777777778,
+        "recovery": 4.5,
+        "recurrence_mean_error": 0.13636713285225488,
+        "damping_mae": 0.004206296091651451,
+        "controller_action_effort": 38.59861111111108
+      },
+      "no_probe_evidence": {
+        "terminal": 0.1374371285765032,
+        "success": 0.6388888888888888,
+        "sustained": 0.5,
+        "recovery": 3.2777777777777777,
+        "recurrence_mean_error": 0.12931210997493914,
+        "damping_mae": 0.06032213898893873,
+        "controller_action_effort": 38.765277777777754
+      }
+    },
+    "paired_contrasts": {
+      "recent_minus_nominal": {
+        "terminal": {
+          "mean": -0.03603964292819194,
+          "paired_ci95": [
+            -0.05217685341404171,
+            -0.020735821720703315
+          ]
+        },
+        "success": {
+          "mean": 0.3055555555555556,
+          "paired_ci95": [
+            0.16666666666666666,
+            0.4722222222222222
+          ]
+        },
+        "sustained": {
+          "mean": 0.1111111111111111,
+          "paired_ci95": [
+            -0.08333333333333333,
+            0.3055555555555556
+          ]
+        },
+        "recovery": {
+          "mean": -3.0,
+          "paired_ci95": [
+            -5.861111111111111,
+            -0.5277777777777778
+          ]
+        },
+        "recurrence_mean_error": {
+          "mean": -0.021884941612978447,
+          "paired_ci95": [
+            -0.028029624473014655,
+            -0.01598461962008241
+          ]
+        },
+        "damping_mae": {
+          "mean": 0.21853778520664655,
+          "paired_ci95": [
+            0.21155718084334973,
+            0.22586446119466622
+          ]
+        },
+        "controller_action_effort": {
+          "mean": 0.9375000000000002,
+          "paired_ci95": [
+            0.7567708333333334,
+            1.131944444444445
+          ]
+        }
+      },
+      "recurrent_minus_reset": {
+        "terminal": {
+          "mean": 0.0,
+          "paired_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "success": {
+          "mean": 0.0,
+          "paired_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "sustained": {
+          "mean": 0.0,
+          "paired_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recovery": {
+          "mean": 0.0,
+          "paired_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "recurrence_mean_error": {
+          "mean": 0.0,
+          "paired_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "damping_mae": {
+          "mean": 0.0,
+          "paired_ci95": [
+            0.0,
+            0.0
+          ]
+        },
+        "controller_action_effort": {
+          "mean": 0.0,
+          "paired_ci95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "recurrent_minus_recent": {
+        "terminal": {
+          "mean": 0.038408348138441094,
+          "paired_ci95": [
+            0.022593011206110583,
+            0.05451382499443371
+          ]
+        },
+        "success": {
+          "mean": -0.3333333333333333,
+          "paired_ci95": [
+            -0.5,
+            -0.19444444444444445
+          ]
+        },
+        "sustained": {
+          "mean": -0.08333333333333333,
+          "paired_ci95": [
+            -0.25,
+            0.08333333333333333
+          ]
+        },
+        "recovery": {
+          "mean": 2.611111111111111,
+          "paired_ci95": [
+            0.25,
+            5.416666666666667
+          ]
+        },
+        "recurrence_mean_error": {
+          "mean": 0.020026884679601203,
+          "paired_ci95": [
+            0.014424001981344383,
+            0.02560743762075959
+          ]
+        },
+        "damping_mae": {
+          "mean": -0.2143314891149951,
+          "paired_ci95": [
+            -0.2216105631295981,
+            -0.20729975180266869
+          ]
+        },
+        "controller_action_effort": {
+          "mean": -0.9166666666666669,
+          "paired_ci95": [
+            -1.1111111111111105,
+            -0.7361111111111113
+          ]
+        }
+      },
+      "no_probe_evidence_minus_recurrent": {
+        "terminal": {
+          "mean": 0.0014678276603803143,
+          "paired_ci95": [
+            -0.006980999009553622,
+            0.010215220580081025
+          ]
+        },
+        "success": {
+          "mean": -0.027777777777777776,
+          "paired_ci95": [
+            -0.1388888888888889,
+            0.05555555555555555
+          ]
+        },
+        "sustained": {
+          "mean": -0.027777777777777776,
+          "paired_ci95": [
+            -0.1388888888888889,
+            0.05555555555555555
+          ]
+        },
+        "recovery": {
+          "mean": -1.2222222222222223,
+          "paired_ci95": [
+            -2.9173611111111106,
+            -0.1388888888888889
+          ]
+        },
+        "recurrence_mean_error": {
+          "mean": -0.007055022877315702,
+          "paired_ci95": [
+            -0.011700305990373774,
+            -0.00307278637305275
+          ]
+        },
+        "damping_mae": {
+          "mean": 0.05611584289728728,
+          "paired_ci95": [
+            0.0506659773736859,
+            0.06197517332623932
+          ]
+        },
+        "controller_action_effort": {
+          "mean": 0.16666666666666666,
+          "paired_ci95": [
+            0.07621527777777784,
+            0.2777777777777778
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "physical_source_branches": 300,
+  "actual_control_calls_including_replayed_probes": 10500,
+  "candidate_actions_per_branch": 25,
+  "models": {
+    "GAWM": {
+      "case_rows_verified": 24,
+      "candidate_scores_verified": 600,
+      "checkpoint_frozen": "57ee30f83aa3f0ab5691aed7b7cf3de9168307e4cb57a3f993acca18a6bc0cc6"
+    },
+    "LeWM": {
+      "case_rows_verified": 24,
+      "candidate_scores_verified": 600,
+      "checkpoint_frozen": "187e9e41bfbbb9636786d5a809e04a9d99d6ad00815dc099a7247e6f9977f731"
+    }
+  }
+}

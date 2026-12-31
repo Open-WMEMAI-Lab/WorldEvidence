@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use WorldEvidence, please cite the associated preprint and the exact code/data version."
+title: "WorldEvidence: From Physical Experience to Decisions with World Models"
+authors:
+  - family-names: Basak
+    given-names: Riya
+version: "1.0"
+repository-code: "https://github.com/Open-WMEMAI-Lab/WorldEvidence"
+preferred-citation:
+  type: article
+  title: "WorldEvidence: From Physical Experience to Decisions with World Models"
+  authors:
+    - family-names: Basak
+      given-names: Riya
+  journal: Research Square
+  year: 2026
+  doi: "10.21203/rs.3.rs-12242340/v1"
+  url: "https://www.researchsquare.com/article/rs-12242340/v1"
