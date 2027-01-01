@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <b>[ <a href="https://www.researchsquare.com/article/rs-12242340/v1">Paper</a> | <a href="https://huggingface.co/datasets/AnnyaaB/WorldEvidence-release">Data &amp; Checkpoints</a> | <a href="#experiments">Experiments</a> | <a href="results/">Results</a> ]</b>
+  <b>[ <a href="https://www.researchsquare.com/article/rs-12242340/v1">Paper</a> | <a href="https://annyab.github.io/WorldEvidence-website/">Website</a> | <a href="https://huggingface.co/datasets/AnnyaaB/WorldEvidence-release">Data &amp; Checkpoints</a> ]</b>
 </p>
 
 <br>
